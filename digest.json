@@ -1,233 +1,183 @@
 {
-  "generated_at": "2026-11-28T04:43:08.682787+00:00",
+  "generated_at": "2026-11-29T03:43:03.615826+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "27 November 2026",
-      "period_start": "2026-11-27",
-      "period_end": "2026-11-27",
+      "label": "28 November 2026",
+      "period_start": "2026-11-28",
+      "period_end": "2026-11-28",
       "items": [
         {
-          "id": "8ee6fa50f0e4",
-          "title": "UX: Immediate Intent vs. Optimistic Update",
-          "url": "https://romshark.github.io/ux-immediate-intent/",
-          "hn": "https://news.ycombinator.com/item?id=50671245",
-          "points": 23,
-          "comments": 14,
-          "created_at_i": 1795810822,
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.844,
-          "why": []
-        },
-        {
-          "id": "6e544391b39b",
-          "title": "Usability Testing 101",
-          "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795798800,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.616,
+          "score": 5.205,
           "why": [
-            "editor's pick at NN/g"
+            "167 points"
           ]
         },
         {
-          "id": "6c177ca8ceac",
-          "title": "Design.md VS Code Extension",
-          "url": "https://christianoliff.com/blog/design-md-vs-code-extension/",
-          "hn": "https://christianoliff.com/blog/design-md-vs-code-extension/",
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795761811,
+          "created_at_i": 1795899632,
           "sources": [
-            "Sidebar"
+            "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.697,
+          "score": 3.402,
           "why": [
-            "editor's pick at Sidebar"
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "7089475fa9de",
-          "title": "Worn into shape",
-          "url": "https://mouthprint.com/e/worn-into-shape",
-          "hn": "https://mouthprint.com/e/worn-into-shape",
+          "id": "dac9c89911bb",
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795761990,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.365,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "8ee6fa50f0e4",
-          "title": "UX: Immediate Intent vs. Optimistic Update",
-          "url": "https://romshark.github.io/ux-immediate-intent/",
-          "hn": "https://news.ycombinator.com/item?id=50671245",
-          "points": 23,
-          "comments": 14,
-          "created_at_i": 1795810822,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.844,
-          "why": []
-        },
-        {
-          "id": "6e544391b39b",
-          "title": "Usability Testing 101",
-          "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795798800,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.616,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "6c177ca8ceac",
-          "title": "Design.md VS Code Extension",
-          "url": "https://christianoliff.com/blog/design-md-vs-code-extension/",
-          "hn": "https://christianoliff.com/blog/design-md-vs-code-extension/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795761811,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.697,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "7089475fa9de",
-          "title": "Worn into shape",
-          "url": "https://mouthprint.com/e/worn-into-shape",
-          "hn": "https://mouthprint.com/e/worn-into-shape",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795761990,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.365,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "35b6f0d4e3d4",
-          "title": "The year the web industry gave up",
-          "url": "https://dbushell.com/2026/11/25/web-industry/",
-          "hn": "https://dbushell.com/2026/11/25/web-industry/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795761913,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.364,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "37fab443c950",
-          "title": "I’m a 100x engineer now",
-          "url": "https://veszelovszki.com/a/tpe/",
-          "hn": "https://veszelovszki.com/a/tpe/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795761884,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.364,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "7ae02e4e640e",
-          "title": "How I use AI as a solo designer",
-          "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795778546,
+          "created_at_i": 1795860349,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 2.335,
+          "score": 2.305,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "106e9e0375d4",
-          "title": "The judge used to be the user",
-          "url": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32?sk=e8c664d3852c69ce41f28a0f997a2a71",
-          "hn": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32?sk=e8c664d3852c69ce41f28a0f997a2a71",
+          "id": "ed366076bd05",
+          "title": "What working with AI is doing to us",
+          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795762026,
+          "created_at_i": 1795866535,
           "sources": [
-            "Sidebar"
+            "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.565,
+          "score": 1.68,
           "why": [
-            "editor's pick at Sidebar"
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
           ]
         },
         {
-          "id": "caa40ef90613",
-          "title": "Designing (and Evolving) a New Web Performance Score – CSS Wizardry",
-          "url": "https://csswizardry.com/2024/11/designing-and-evolving-a-new-performance-score/",
-          "hn": "https://bsky.app/profile/csswizardry.com/post/3n3c445nshs2p",
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795779584,
+          "created_at_i": 1795899632,
           "sources": [
-            "Bluesky"
+            "Lenny's Newsletter"
           ],
-          "sharers": 1,
-          "score": 1.542,
+          "sharers": 0,
+          "score": 3.402,
           "why": [
-            "spotted on Bluesky"
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "dac9c89911bb",
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860349,
+          "sources": [
+            "UX Collective"
           ],
-          "authors": [
-            "csswizardry.com"
+          "sharers": 0,
+          "score": 2.305,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "ed366076bd05",
+          "title": "What working with AI is doing to us",
+          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795866535,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.68,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "b6683ae51ced",
+          "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+          "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860480,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.639,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a5e418061bd0",
+          "title": "The day after a holiday Japan doesn’t have",
+          "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860409,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.639,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         }
       ]
@@ -303,6 +253,23 @@
           ]
         },
         {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
+          ]
+        },
+        {
           "id": "91ef480232c5",
           "title": "Intel One Mono font (2023)",
           "url": "https://github.com/intel/intel-one-mono",
@@ -422,37 +389,20 @@
           ]
         },
         {
-          "id": "e573f4115502",
-          "title": "UI feed",
-          "url": "https://ui-feed.dev/",
-          "hn": "https://ui-feed.dev/",
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795504493,
+          "created_at_i": 1795899632,
           "sources": [
-            "Sidebar"
+            "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 3.375,
+          "score": 3.402,
           "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "fc4ae2cd20a2",
-          "title": "Is product design a people industry or a tech industry?",
-          "url": "https://uxdesign.cc/is-product-design-a-people-industry-or-a-tech-industry-b8f9acc8cb6d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/is-product-design-a-people-industry-or-a-tech-industry-b8f9acc8cb6d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795473634,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.323,
-          "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Lenny's Newsletter"
           ]
         }
       ],
@@ -519,6 +469,23 @@
           ]
         },
         {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
+          ]
+        },
+        {
           "id": "91ef480232c5",
           "title": "Intel One Mono font (2023)",
           "url": "https://github.com/intel/intel-one-mono",
@@ -635,6 +602,23 @@
           "score": 3.416,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795899632,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
@@ -1233,6 +1217,23 @@
           ]
         },
         {
+          "id": "dac9c89911bb",
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860349,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.305,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "6292312c1771",
           "title": "Relearn CSS layout",
           "url": "https://every-layout.dev",
@@ -1441,66 +1442,6 @@
           "why": [
             "editor's pick at UX Collective"
           ]
-        },
-        {
-          "id": "40a4fcf4c428",
-          "title": "rotate3d() | CSS-Tricks",
-          "url": "https://css-tricks.com/almanac/functions/r/rotate3d/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n32tnmjaxs2v",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795529988,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.61,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "fcccdf9faa18",
-          "title": "Fixing Illustrations on a Dark Background with CSS",
-          "url": "https://rknight.me/blog/fixing-illustrations-on-a-dark-background-with-css/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3n37tuvbbch2x",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795702030,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.604,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "d00916180cc1",
-          "title": "Web Performance Budgets, Pragmatically – CSS Wizardry",
-          "url": "https://csswizardry.com/2020/01/performance-budgets-pragmatically/",
-          "hn": "https://bsky.app/profile/csswizardry.com/post/3n32ol6hbk222",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795524538,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.571,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "csswizardry.com"
-          ]
         }
       ]
     },
@@ -1694,6 +1635,23 @@
           ]
         },
         {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
+          ]
+        },
+        {
           "id": "29c8dba282b0",
           "title": "The CSS caret-* properties and custom caret accessibility",
           "url": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
@@ -1729,23 +1687,6 @@
           "score": 4.778,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "91ef480232c5",
-          "title": "Intel One Mono font (2023)",
-          "url": "https://github.com/intel/intel-one-mono",
-          "hn": "https://news.ycombinator.com/item?id=50653667",
-          "points": 441,
-          "comments": 234,
-          "created_at_i": 1795687861,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 4.646,
-          "why": [
-            "441 points"
           ]
         }
       ],
@@ -1933,6 +1874,23 @@
           "score": 5.326,
           "why": [
             "heavily argued (30 comments)"
+          ]
+        },
+        {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
           ]
         },
         {
@@ -2557,6 +2515,23 @@
           "score": 3.416,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795899632,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
@@ -3450,40 +3425,6 @@
           ]
         },
         {
-          "id": "df7b2496f434",
-          "title": "🎙️ How I AI: How this founder built a better Duolingo with Codex",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-this-founder-built-a",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-how-this-founder-built-a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1794240080,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.589,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "35612161c8c9",
-          "title": "🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1794844975,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.589,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
           "id": "7da3b08fd70d",
           "title": "Introducing Adaptive Dark Mode",
           "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
@@ -3567,6 +3508,23 @@
       ],
       "authors": [
         "johncutle.fish"
+      ]
+    },
+    {
+      "id": "f68a8c3baa45",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "hn": "https://news.ycombinator.com/item?id=50677091",
+      "points": 167,
+      "comments": 62,
+      "created_at_i": 1795870215,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 5.205,
+      "why": [
+        "167 points"
       ]
     },
     {
@@ -3689,37 +3647,20 @@
       ]
     },
     {
-      "id": "e573f4115502",
-      "title": "UI feed",
-      "url": "https://ui-feed.dev/",
-      "hn": "https://ui-feed.dev/",
+      "id": "74744ab21ec3",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
       "points": 0,
       "comments": 0,
-      "created_at_i": 1795504493,
+      "created_at_i": 1795899632,
       "sources": [
-        "Sidebar"
+        "Lenny's Newsletter"
       ],
       "sharers": 0,
-      "score": 3.375,
+      "score": 3.402,
       "why": [
-        "editor's pick at Sidebar"
-      ]
-    },
-    {
-      "id": "fc4ae2cd20a2",
-      "title": "Is product design a people industry or a tech industry?",
-      "url": "https://uxdesign.cc/is-product-design-a-people-industry-or-a-tech-industry-b8f9acc8cb6d?source=rss----138adf9c44c---4",
-      "hn": "https://uxdesign.cc/is-product-design-a-people-industry-or-a-tech-industry-b8f9acc8cb6d?source=rss----138adf9c44c---4",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1795473634,
-      "sources": [
-        "UX Collective"
-      ],
-      "sharers": 0,
-      "score": 3.323,
-      "why": [
-        "editor's pick at UX Collective"
+        "editor's pick at Lenny's Newsletter"
       ]
     }
   ],

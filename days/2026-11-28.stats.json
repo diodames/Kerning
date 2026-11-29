@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-28",
+  "pool": 41,
+  "kept": 4,
+  "dropped": {
+    "already_closed": 1,
+    "below_threshold": 17,
+    "lexicon": 13,
+    "prerelease": 1,
+    "no_title": 3
+  },
+  "dropped_items": [
+    {
+      "url": "https://romshark.github.io/ux-immediate-intent/",
+      "title": "UX: Immediate Intent vs. Optimistic Update",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://makeprog.com/Products/VirtualProg/help/quanta.html",
+      "title": "Quanta AI – Manage Virtual Machines in VirtualProg with AI Chat",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://labs.opentangle.com/after-proof/",
+      "title": "Show HN: Free audiobook and eBook with the story of recent discoveries in math",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
+      "title": "Why optimistic updates are corrosive",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.20",
+      "title": "Carbon (IBM) — v12.0.0-alpha.20",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://nyti.ms/4j4oK9b",
+      "title": "Anita DeFrantz, Who Rowed Her Way Into Olympic History, Dies at 74",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/",
+      "title": "Inadvertent Algorithmic Cruelty",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://courses.joshwcomeau.com/wham/open-house/00-introduction",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.nytimes.com/2025/11/13/nyregion/subway-train-conductors-hochul.html",
+      "title": "Does the Subway Still Need Train Conductors?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.asahi.com/ajw/articles/17004201",
+      "title": "Researchers make leg support robot that syncs with user's steps",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://album.ink/StonesLIB",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://ft.trib.al/n1eqxfD",
+      "title": "Why Jensen Huang’s daily therapy sets a healthy example",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.chicagotribune.com/2026/11/27/mike-ervin-obit/?utm_campaign=mrf-bluesky-chicagotribune.com&utm_source=bluesky&utm_medium=social&mrfcid=202611286b07e702cee5eb3a5b015848",
+      "title": "Mike Ervin, disability rights activist and Chicago playwright, dies at 70",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.programmingfonts.org/",
+      "title": "Programming Fonts – Test Drive",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.27197",
+      "title": "Orbital Data Centers: Spacecraft Constraints and Economic Viability",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://archive95.net/",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://orion-launcher.com/en/",
+      "title": "Show HN: Orion game launcher, one app to rule them all",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0GuADEBqbYA",
+      "title": "Show HN: Figma rejected our plugin, so we open-sourced it",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://krishnapthm.github.io/canopy/",
+      "title": "Show HN: Canopy – an open canvas for coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.designboom.com/design/graphic-design-world-underground-networks-fonts-maps/",
+      "title": "Subway maps and signs became icons of graphic design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tucson.com/news/local/environment/article_82a8710a-eb98-4cd0-85eb-278f69abc29a.html",
+      "title": "'Heat storms' threaten Arizona's iconic saguaros",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50680076",
+      "title": "What are you doing while your agents are working?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mquan.github.io/netflix_challenge/",
+      "title": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Satwik-P28/Atlas",
+      "title": "Show HN: Atlas, an open-source financial research terminal",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50680216",
+      "title": "Tuffcode open source harness remembers what you do – Memory and Council",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/knowler/fuck-you-too-apple-element",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.nbcwashington.com/news/local/storm-blows-kennedy-center-tarp-down-showing-name-for-first-time-in-months/4188491/",
+      "title": "Storm blows down Kennedy Center tarp, showing name for first time in months",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
+      "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://twitch.tv/docvivileandra",
+      "title": "[Subathon Day 46] 10 hours on the clock and merch is live in the shop! | !bsky !discord !clip !subathonpoints !kofi !merch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.kevinkatzke.com/blog/every-marketing-manager-will-become-a-product-marketing-manager/",
+      "title": "Every Marketing Manager Will Need to Become a Product Marketing Manager",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://trylanes.com",
+      "title": "Show HN: Lanes, computer-use agents that find your first users",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "reason": "lexicon"
+    }
+  ]
+}

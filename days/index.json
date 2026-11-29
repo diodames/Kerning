@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T04:43:08.672661+00:00",
+  "updated_at": "2026-11-29T03:43:03.603163+00:00",
   "days": {
     "2026-10-01": {
       "items": [
@@ -11106,6 +11106,191 @@
         "lexicon": 18,
         "no_title": 1,
         "prerelease": 1
+      }
+    },
+    "2026-11-28": {
+      "items": [
+        {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
+          ]
+        },
+        {
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795899632,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "dac9c89911bb",
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860349,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.305,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "ed366076bd05",
+          "title": "What working with AI is doing to us",
+          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795866535,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.68,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "f68a8c3baa45",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "hn": "https://news.ycombinator.com/item?id=50677091",
+          "points": 167,
+          "comments": 62,
+          "created_at_i": 1795870215,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 5.205,
+          "why": [
+            "167 points"
+          ]
+        },
+        {
+          "id": "74744ab21ec3",
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795899632,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "dac9c89911bb",
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860349,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.305,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "ed366076bd05",
+          "title": "What working with AI is doing to us",
+          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795866535,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.68,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "b6683ae51ced",
+          "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+          "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860480,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.639,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a5e418061bd0",
+          "title": "The day after a holiday Japan doesn’t have",
+          "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795860409,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.639,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "pool": 41,
+      "kept": 4,
+      "dropped": {
+        "already_closed": 1,
+        "below_threshold": 17,
+        "lexicon": 13,
+        "prerelease": 1,
+        "no_title": 3
       }
     }
   }
