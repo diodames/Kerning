@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-29",
+  "pool": 33,
+  "kept": 4,
+  "dropped": {
+    "lexicon": 10,
+    "below_threshold": 17
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p",
+      "title": "TSMC's A14 1.4nm-class node is ready for chip design",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://circuitmill.com/en/",
+      "title": "Show HN: CircuitMill – web-based tool for PCB milling",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.kevinkatzke.com/blog/every-marketing-manager-will-become-a-product-marketing-manager/",
+      "title": "Every Marketing Manager Will Need to Become a Product Marketing Manager",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://trylanes.com",
+      "title": "Show HN: Lanes, computer-use agents that find your first users",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lmwarden.com/leanprompt/audits/",
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50686393",
+      "title": "Can I use QEMU untrusted?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nuv1.com/",
+      "title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "title": "Show HN: Interactive model benchmarks from routing real development work",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50686258",
+      "title": "Ask HN: Has anyone noticed Gemini Neon being overly enthusiastic?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://calyban.com/",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
+      "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ted.com/talks/brene_brown_listening_to_shame",
+      "title": "Listening to shame",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "title": "An exhaustive review of design tool hover areas",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://lore.kernel.org/all/20261123094313.336001b6251857b182339e6a@squashfs.org.uk/",
+      "title": "Squashfs maintainer: the AI assisted ability to find fault is exhausting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://brandur.org/fragments/fork-in-the-road",
+      "title": "A `fork(2)` in the road: Regimented stability versus relentless progress",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://vetal.dev/xray",
+      "title": "Show HN: Built a Interview Simulation App",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://vincent.bernat.ch/en/blog/2026-css-sidenotes",
+      "title": "Sidenotes with CSS Anchor Positioning",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://prism-css.drops.sh",
+      "title": "Prism CSS – Client-side inspector for clean Tailwind, design tokens and AI specs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50690208",
+      "title": "Ask HN: Android takes 14GB on my phone. Why does it not include a manual?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50691957",
+      "title": "Ask HN: Advice on Being a Founding Engineer?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50687875",
+      "title": "Ask HN: Do Japanese entrepreneurs have a chance to succeed in US market?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk1ODQyMDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk3MjI0Mzk5LCJpYXQiOjE3OTU4NDIwMDAsImp0aSI6ImEyNDExOTRjLWJmZjQtNGZhNC04OWVjLWQyM2FiMmFhNDE5YyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI2LzExLzI4L2lyYW4tdXNlZC1lbG9uLW11c2tzLXN0YXJsaW5rLWludGVybmV0LXNhdGVsbGl0ZS1zeXN0ZW0tYXR0YWNrLXVzLyJ9.4dpZX_ewdFkRpFQdsgdzjwL9gbC-HWdyR6hJMJBejQv",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://wapo.st/48MlZn2",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/blog/black-friday-2026/",
+      "title": "My Favourite Black Friday Deals • Josh W. Comeau",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/candiun/agents-director",
+      "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://courses.joshwcomeau.com/wham/open-house/03-smooth-scrolling",
+      "title": "Smooth Scrolling • Whimsical Animations",
+      "reason": "lexicon"
+    }
+  ]
+}

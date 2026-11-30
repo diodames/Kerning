@@ -1,183 +1,185 @@
 {
-  "generated_at": "2026-11-29T03:43:03.615826+00:00",
+  "generated_at": "2026-11-30T04:11:40.011752+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "28 November 2026",
-      "period_start": "2026-11-28",
-      "period_end": "2026-11-28",
+      "label": "29 November 2026",
+      "period_start": "2026-11-29",
+      "period_end": "2026-11-29",
       "items": [
         {
-          "id": "f68a8c3baa45",
-          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-          "url": "https://scriptor-pro.github.io/luciole-mono/",
-          "hn": "https://news.ycombinator.com/item?id=50677091",
-          "points": 167,
-          "comments": 62,
-          "created_at_i": 1795870215,
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
           "sources": [
-            "Hacker News"
+            "Hacker News",
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 5.205,
+          "score": 6.533,
           "why": [
-            "167 points"
+            "picked up by Hacker News and Lobsters"
           ]
         },
         {
-          "id": "74744ab21ec3",
-          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "id": "19e36e78f153",
+          "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
+          "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "hn": "https://aiforux.substack.com/p/november-23-november-29-round-up",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795899632,
+          "created_at_i": 1795982008,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 3.034,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
+          "id": "a785891e70e4",
+          "title": "Slow cooker agents",
+          "url": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "hn": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795973460,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.63,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "64fff85c524a",
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "hn": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795959092,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 3.402,
+          "score": 2.522,
           "why": [
             "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "dac9c89911bb",
-          "title": "The end of the interface is the beginning of design",
-          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795860349,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.305,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "ed366076bd05",
-          "title": "What working with AI is doing to us",
-          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795866535,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.68,
-          "why": [
-            "editor's pick at UX Collective"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "f68a8c3baa45",
-          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-          "url": "https://scriptor-pro.github.io/luciole-mono/",
-          "hn": "https://news.ycombinator.com/item?id=50677091",
-          "points": 167,
-          "comments": 62,
-          "created_at_i": 1795870215,
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
           "sources": [
-            "Hacker News"
+            "Hacker News",
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 5.205,
+          "score": 6.533,
           "why": [
-            "167 points"
+            "picked up by Hacker News and Lobsters"
           ]
         },
         {
-          "id": "74744ab21ec3",
-          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "id": "19e36e78f153",
+          "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
+          "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "hn": "https://aiforux.substack.com/p/november-23-november-29-round-up",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795899632,
+          "created_at_i": 1795982008,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 3.034,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
+          "id": "a785891e70e4",
+          "title": "Slow cooker agents",
+          "url": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "hn": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795973460,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.63,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "64fff85c524a",
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "hn": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795959092,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 3.402,
+          "score": 2.522,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "dac9c89911bb",
-          "title": "The end of the interface is the beginning of design",
-          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "id": "a7ccbd68a618",
+          "title": "🔵 Why SaaS can’t compete with the AI Labs",
+          "url": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai",
+          "hn": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795860349,
+          "created_at_i": 1795955803,
           "sources": [
-            "UX Collective"
+            "Department of Product"
           ],
           "sharers": 0,
-          "score": 2.305,
+          "score": 2.499,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Department of Product"
           ]
         },
         {
-          "id": "ed366076bd05",
-          "title": "What working with AI is doing to us",
-          "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "id": "bd8f3dd5aa3c",
+          "title": "Closing the Gap Between Canvas and Code",
+          "url": "https://southleft.substack.com/p/closing-the-gap-between-canvas-and",
+          "hn": "https://southleft.substack.com/p/closing-the-gap-between-canvas-and",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795866535,
+          "created_at_i": 1795869044,
           "sources": [
-            "UX Collective"
+            "Slot Machine"
           ],
           "sharers": 0,
-          "score": 1.68,
+          "score": 2.06,
           "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "b6683ae51ced",
-          "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-          "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795860480,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.639,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "a5e418061bd0",
-          "title": "The day after a holiday Japan doesn’t have",
-          "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795860409,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.639,
-          "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Slot Machine"
           ]
         }
       ]
@@ -191,6 +193,24 @@
       "week_label": "23–29 November 2026",
       "iso_week": "2026-W48",
       "items": [
+        {
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.533,
+          "why": [
+            "picked up by Hacker News and Lobsters"
+          ]
+        },
         {
           "id": "2202b68fa4e6",
           "title": "The Beauty of CSS Mixins",
@@ -357,21 +377,6 @@
           ]
         },
         {
-          "id": "36a937bcc40a",
-          "title": "Ask HN: What do you think of a revamped HN UI/UX?",
-          "url": "https://news.ycombinator.com/item?id=50650633",
-          "hn": "https://news.ycombinator.com/item?id=50650633",
-          "points": 1,
-          "comments": 5,
-          "created_at_i": 1795659737,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.448,
-          "why": []
-        },
-        {
           "id": "e453d80439c5",
           "title": "The Slopnami is an accessibility problem",
           "url": "https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/",
@@ -407,6 +412,24 @@
         }
       ],
       "candidates": [
+        {
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.533,
+          "why": [
+            "picked up by Hacker News and Lobsters"
+          ]
+        },
         {
           "id": "2202b68fa4e6",
           "title": "The Beauty of CSS Mixins",
@@ -690,6 +713,23 @@
           ]
         },
         {
+          "id": "19e36e78f153",
+          "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
+          "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "hn": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795982008,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 3.034,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
           "id": "288e32210c2c",
           "title": "Forward-deployed design as plumbing",
           "url": "https://blog.ronbronson.com/forward-deployed-design-as-plumbing",
@@ -755,6 +795,23 @@
           "score": 2.641,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a785891e70e4",
+          "title": "Slow cooker agents",
+          "url": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "hn": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795973460,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.63,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         },
         {
@@ -826,6 +883,23 @@
           ]
         },
         {
+          "id": "64fff85c524a",
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "hn": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795959092,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.522,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "df9acd756c94",
           "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
           "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
@@ -857,6 +931,23 @@
           "score": 2.511,
           "why": [
             "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "a7ccbd68a618",
+          "title": "🔵 Why SaaS can’t compete with the AI Labs",
+          "url": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai",
+          "hn": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795955803,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.499,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -1254,6 +1345,23 @@
           ]
         },
         {
+          "id": "bd8f3dd5aa3c",
+          "title": "Closing the Gap Between Canvas and Code",
+          "url": "https://southleft.substack.com/p/closing-the-gap-between-canvas-and",
+          "hn": "https://southleft.substack.com/p/closing-the-gap-between-canvas-and",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795869044,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 2.06,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
           "id": "3528cccf7615",
           "title": "Don’t make me read",
           "url": "https://uxdesign.cc/dont-make-me-read-a6821e418bb1?source=rss----138adf9c44c---4",
@@ -1337,111 +1445,6 @@
           "why": [
             "editor's pick at UX Collective"
           ]
-        },
-        {
-          "id": "b65bc526bebd",
-          "title": "Who draws the in-betweens?",
-          "url": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795558240,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.973,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "6c70931eb3ac",
-          "title": "Designing a composer",
-          "url": "https://pablostanley.substack.com/p/designing-a-composer",
-          "hn": "https://pablostanley.substack.com/p/designing-a-composer",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795447138,
-          "sources": [
-            "Pablo Stanley"
-          ],
-          "sharers": 0,
-          "score": 1.856,
-          "why": [
-            "editor's pick at Pablo Stanley"
-          ]
-        },
-        {
-          "id": "8f8f056e526d",
-          "title": "Applying accessibility fixes with stealth for the greater good",
-          "url": "https://piccalil.li/blog/applying-accessibility-fixes-with-stealth-for-the-greater-good/",
-          "hn": "https://bsky.app/profile/dbushell.com/post/3n34qwsnpwk22",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795595795,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.805,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "ecaeef9446ea",
-          "title": "🔵 Replit, Google and Vercel are betting on Agent Swarms",
-          "url": "https://departmentofproduct.substack.com/p/replit-google-and-vercel-are-betting",
-          "hn": "https://departmentofproduct.substack.com/p/replit-google-and-vercel-are-betting",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795351398,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.722,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "f6560265876c",
-          "title": "Decision theater, Human.MD, What is a researcher’s worth",
-          "url": "https://uxdesign.cc/decision-theater-human-md-what-is-a-researchers-worth-d7687978bd26?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/decision-theater-human-md-what-is-a-researchers-worth-d7687978bd26?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795436294,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.692,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "4df154bb43cf",
-          "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-          "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1795695511,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.692,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
         }
       ]
     },
@@ -1492,6 +1495,24 @@
           ],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.533,
+          "why": [
+            "picked up by Hacker News and Lobsters"
           ]
         },
         {
@@ -1671,23 +1692,6 @@
             "ericwbailey.website",
             "sarasoueidan.com"
           ]
-        },
-        {
-          "id": "06a612f5cbe4",
-          "title": "Sparkle buttons, Autonomy by design, AI reckoning in UX, Figma with MCP",
-          "url": "https://uxdesign.cc/sparkle-buttons-autonomy-by-design-ai-reckoning-in-ux-figma-with-mcp-c93e38fa36e3?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/sparkle-buttons-autonomy-by-design-ai-reckoning-in-ux-figma-with-mcp-c93e38fa36e3?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1793614942,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 4.778,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
         }
       ],
       "candidates": [
@@ -1733,6 +1737,24 @@
           ],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "6ac8ea9f7057",
+          "title": "Would you reconsider your Tufte CSS sidenotes?",
+          "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+          "hn": "https://news.ycombinator.com/item?id=50689735",
+          "points": 34,
+          "comments": 3,
+          "created_at_i": 1795970343,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.533,
+          "why": [
+            "picked up by Hacker News and Lobsters"
           ]
         },
         {
@@ -2784,6 +2806,23 @@
           ]
         },
         {
+          "id": "19e36e78f153",
+          "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
+          "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "hn": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1795982008,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 3.034,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
           "id": "80987bf094de",
           "title": "I was wrong about dark mode",
           "url": "https://dbushell.com/2026/11/09/dark-mode/",
@@ -3376,52 +3415,20 @@
           ]
         },
         {
-          "id": "2769f47996b6",
-          "title": "Implementing GPT-2 in CSS",
-          "url": "https://shubhampatil.dev/blog/gpt2-css",
-          "hn": "https://news.ycombinator.com/item?id=50400576",
-          "points": 20,
-          "comments": 3,
-          "created_at_i": 1794013270,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.628,
-          "why": []
-        },
-        {
-          "id": "0d3333ef9d9b",
-          "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
+          "id": "a785891e70e4",
+          "title": "Slow cooker agents",
+          "url": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+          "hn": "https://www.proofofconcept.pub/p/slow-cooker-agents",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1795279796,
+          "created_at_i": 1795973460,
           "sources": [
-            "Lenny's Newsletter"
+            "Proof of Concept"
           ],
           "sharers": 0,
-          "score": 2.611,
+          "score": 2.63,
           "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "1e84d1835ae4",
-          "title": "Your Last UX Audit Is Already Out of Date",
-          "url": "https://blog.fuguux.com/p/your-last-ux-audit-is-already-out",
-          "hn": "https://blog.fuguux.com/p/your-last-ux-audit-is-already-out",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1793831647,
-          "sources": [
-            "fuguUX’s Substack"
-          ],
-          "sharers": 0,
-          "score": 2.603,
-          "why": [
-            "editor's pick at fuguUX’s Substack"
+            "editor's pick at Proof of Concept"
           ]
         },
         {
@@ -3449,6 +3456,24 @@
     }
   },
   "items": [
+    {
+      "id": "6ac8ea9f7057",
+      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+      "hn": "https://news.ycombinator.com/item?id=50689735",
+      "points": 34,
+      "comments": 3,
+      "created_at_i": 1795970343,
+      "sources": [
+        "Hacker News",
+        "Lobsters"
+      ],
+      "sharers": 0,
+      "score": 6.533,
+      "why": [
+        "picked up by Hacker News and Lobsters"
+      ]
+    },
     {
       "id": "2202b68fa4e6",
       "title": "The Beauty of CSS Mixins",
@@ -3613,21 +3638,6 @@
       "why": [
         "editor's pick at NN/g"
       ]
-    },
-    {
-      "id": "36a937bcc40a",
-      "title": "Ask HN: What do you think of a revamped HN UI/UX?",
-      "url": "https://news.ycombinator.com/item?id=50650633",
-      "hn": "https://news.ycombinator.com/item?id=50650633",
-      "points": 1,
-      "comments": 5,
-      "created_at_i": 1795659737,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 3.448,
-      "why": []
     },
     {
       "id": "e453d80439c5",
