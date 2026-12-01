@@ -1,0 +1,343 @@
+{
+  "date": "2026-11-30",
+  "pool": 78,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 43,
+    "lexicon": 19,
+    "prerelease": 1,
+    "no_title": 3
+  },
+  "dropped_items": [
+    {
+      "url": "https://github.com/candiun/agents-director",
+      "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://zeroquarry.com/research/skills-over-mcp/",
+      "title": "Show HN: Teaching agents your secure development practices over MCP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://courses.joshwcomeau.com/wham/open-house/03-smooth-scrolling",
+      "title": "Smooth Scrolling • Whimsical Animations",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.esa.int/da/media/topography-of-tharsis-region-on-mars",
+      "title": "Topography of Tharsis Region on Mars",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://withfudge.com/tools/similar-font-finder",
+      "title": "Show HN: Find similar fonts by comparing glyph shapes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nylon.grandtheorem.com/",
+      "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.usefolio.ai",
+      "title": "Show HN: I built a shared drive that runs web apps",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/mkpaz/atlantafx",
+      "title": "Modern JavaFX CSS theme collection with additional controls",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50695529",
+      "title": "Ask HN: I can't come to a conclusion about AI. What should I do?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "title": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50697831",
+      "title": "Ask HN: How do you approach testing AI-powered features in applications?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://try.opencommerce.sh",
+      "title": "Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
+      "title": "My website is now its own social media account",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0-rc.0",
+      "title": "Carbon (IBM) — v11.122.0-rc.0",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/",
+      "title": "Another Q&A with JavaScript for Everyone author, Mat Marquis",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://internetsociety.bamboohr.com/careers/350",
+      "title": "Associate Program Officer I, Community",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://zeldman.com/2026/11/30/happy-20th-blue-beanie-day/",
+      "title": "Happy 20th Blue Beanie Day - Jeffrey Zeldman Presents",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://knowbility.org/blog/2022/why-we-celebrate-blue-beanie-day",
+      "title": "Blue Beanie Day 2022 — Knowbility",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://knowbility.org’s",
+      "title": "Old Gold: knowbility.org’s Sharron Rush on why we celebrate blue beanie day, and how you can, too.knowbility.org/blog/2022/wh...ay",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://mirrorproject.com/mirror/540/",
+      "title": "The Mirror Project | Jeffrey Zeldman | Ugly Hallway | New York",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.twitch.tv/Kanic",
+      "title": "Kanic - Live on Twitch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://qz.com/ai-chatbot-subscribers-retention-anthropic-openai-ipo-111826",
+      "title": "Most people who pay for AI chatbots quit within a year, study finds",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.bbc.co.uk/programmes/m00349wp",
+      "title": "BBC Radio 4 - Chiselled: My Reckoning with Eric Gill, Finding Betty",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/finiteloop/truss",
+      "title": "Truss: A programming language designed for agent-written software",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.browserlondon.com/blog/2026/11/23/best-dashboard-designs-to-learn-from-in-2027/",
+      "title": "Best Dashboard Designs to Learn from in 2027",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://crb.is/ai-designers.html",
+      "title": "Has AI rendered Human Designers unnecessary?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://medium.com/@monibsaadi/ek-a-programming-language-designed-for-agentic-coding-4a33282383a4",
+      "title": "Ek: A programming language designed for agentic coding",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50705172",
+      "title": "I needed a tool to for an LLM the design of the app, so I made Mermaid Sketcher",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gaidardzhiev.github.io/phosphor/",
+      "title": "Show HN: Plan 9-inspired computing environment running on static GitHub Pages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50704470",
+      "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://everythingfonts.com/glypha",
+      "title": "A browser-based font editor and creator",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.13508",
+      "title": "Inaccessibility of the Schwarzschild Singularity to Quantum Probes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/francozanardi/tscaps",
+      "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+      "title": "Almost impossible to escape': how Amazon won customers – then ensnared them",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/JustVugg/bunshin",
+      "title": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50706920",
+      "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://balajmarius.com/writings/hacking-the-casio-f-91w/",
+      "title": "Show HN: Hacking the Casio F-91W",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot at CES",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://schemaweaver.dev/blog/founder-briefing-mrr-churn-runway",
+      "title": "A Founder Uses Schema Weaver: A Tutorial on MRR, Churn, Cash and Runway",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://v4bel.github.io/linux/2026/11/30/independent2credit.html",
+      "title": "Independent2Credit: How to Get Credit for Any Research at Zero Cost",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iVQHJhaO_dY",
+      "title": "Who Profits When Healthcare Costs Rise [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://synthetic.aryaman.club",
+      "title": "Show HN: Ask 100 AI customers if they'd buy your product idea",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.red5.net/blog/what-is-ultra-low-latency-why-does-it-matter/",
+      "title": "What Is Ultra-Low Latency Streaming? Use Cases and Real-Time Delivery",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://spacenews.com/europes-space-community-makes-the-case-for-a-human-spaceflight-program/",
+      "title": "Europe's space community makes the case for a human spaceflight program",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
+      "title": "Court to hear gun-rights case on whether AR-15s can be banned",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://citadel5.com/gs-calc.html",
+      "title": "Show HN: GS-Calc v25 – Edit 4GB+ CSV and multi-million-row XLSX files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dontlognow.substack.com/p/how-a-copyright-infringement-case",
+      "title": "How a copyright infringement case gave us sunlight-sensitive vampires",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://piano.alexitc.com",
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+      "title": "Hard Problem of Consciousness",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.cornell.edu/stories/2026/11/chatbots-can-quash-emerging-conspiracy-theories",
+      "title": "Chatbots can quash emerging conspiracy theories",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://usetelos.ai/blog/pull-requests-considered-harmful",
+      "title": "Pull Requests Considered Harmful",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/",
+      "title": "Spain's conservatives win election as far-right surge reverberates across Europe",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.highavailabilitydata.com/?lang=en",
+      "title": "Show HN: HighAvailabilityData – free console for Patroni PostgreSQL HA clusters",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "title": "Agentic Commerce and Cart Construction",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://humandex.ai/hn",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50701847",
+      "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://courses.thecascade.dev/open-house/css-demystified-open-house/0-css-demystified/1-intro",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://jinxxy.com/Reval/furpaw",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://jinxxy.com/Reval/citywolf",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc3BFOfvDcWTuowKdWlbOe1KYusDtSAMSgGGzCvB7I1dCF1Qg/viewform?usp=publish-editor",
+      "title": "AI & Web development",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.tempertemper.net/blog/using-light-dark-without-getting-caught-out",
+      "title": "Using light-dark() without getting caught out",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pathfind.macwright.com/",
+      "title": "Pathfind",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm",
+      "title": "Forward deployed engineers: hire them, contract them, or hand deployment to a firm?—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    }
+  ]
+}

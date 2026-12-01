@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:11:40.000371+00:00",
+  "updated_at": "2026-12-01T11:44:43.261389+00:00",
   "days": {
     "2026-10-01": {
       "items": [
@@ -11475,6 +11475,292 @@
       "dropped": {
         "lexicon": 10,
         "below_threshold": 17
+      }
+    },
+    "2026-11-30": {
+      "items": [
+        {
+          "id": "136b27316001",
+          "title": "UI style guides",
+          "url": "https://aresluna.org/ui-style-guides/",
+          "hn": "https://aresluna.org/ui-style-guides/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796025994,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.393,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bb793410d37a",
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796054520,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "a2955fe51339",
+          "title": "Introducing Proof of Concept for Members",
+          "url": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
+          "hn": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796053965,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.585,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "d23c6c247e49",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "hn": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796047200,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.535,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "136b27316001",
+          "title": "UI style guides",
+          "url": "https://aresluna.org/ui-style-guides/",
+          "hn": "https://aresluna.org/ui-style-guides/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796025994,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.393,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bb793410d37a",
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796054520,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "a2955fe51339",
+          "title": "Introducing Proof of Concept for Members",
+          "url": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
+          "hn": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796053965,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.585,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "d23c6c247e49",
+          "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+          "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "hn": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796047200,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.535,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "06a6b859a640",
+          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "hn": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796043853,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.511,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "73404383dced",
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "hn": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796032800,
+          "sources": [
+            "Smashing Magazine"
+          ],
+          "sharers": 0,
+          "score": 2.436,
+          "why": [
+            "editor's pick at Smashing Magazine"
+          ]
+        },
+        {
+          "id": "87f2119e5073",
+          "title": "Live session on how OpenAI ships to a billion users",
+          "url": "https://bit.ly/side-chr1",
+          "hn": "https://bit.ly/side-chr1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796026080,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.394,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a2e9dee5fb85",
+          "title": "The AI illusion",
+          "url": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+          "hn": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796025945,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.393,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "23c75f965750",
+          "title": "DD417 / Here comes the corporate pivot",
+          "url": "https://www.densediscovery.com/issues/417/",
+          "hn": "https://www.densediscovery.com/issues/417/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796014143,
+          "sources": [
+            "Dense Discovery"
+          ],
+          "sharers": 0,
+          "score": 2.324,
+          "why": [
+            "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "8d2351ade7f3",
+          "title": "We’ve designed away the disagreement",
+          "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796077689,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.982,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "215ffd263980",
+          "title": "What AI is doing to us, How to write skills, Are we building better things",
+          "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796047067,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.734,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "9d9654171770",
+          "title": "Shut up and drive",
+          "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796036813,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.663,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "pool": 78,
+      "kept": 4,
+      "dropped": {
+        "below_threshold": 43,
+        "lexicon": 19,
+        "prerelease": 1,
+        "no_title": 3
       }
     }
   }
