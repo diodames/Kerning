@@ -1,6 +1,7 @@
 import os
 import tempfile
 import unittest
+from unittest.mock import patch
 from urllib.parse import urlparse
 
 _DB = os.path.join(tempfile.mkdtemp(), "kerning-test.db")
@@ -15,6 +16,7 @@ from app.config import is_dev_origin  # noqa: E402
 from app.crawl import pool_is_fresh, pool_items, upsert_rows  # noqa: E402
 from app.db import SessionLocal, init_db  # noqa: E402
 from app.main import app  # noqa: E402
+from app.models import UserDigest  # noqa: E402
 
 
 class AppTests(unittest.TestCase):
@@ -86,6 +88,45 @@ class AppTests(unittest.TestCase):
         r = self.client.delete("/me")
         self.assertEqual(r.status_code, 200)
         self.assertEqual(self.client.get("/me").status_code, 401)
+
+    def test_read_uses_the_signed_in_digest(self):
+        fresh = TestClient(app)
+        self.assertEqual(fresh.get("/api/read?id=aaaaaaaaaaaa").status_code, 401)
+        r = self.client.post(
+            "/auth/request",
+            json={"email": "reader@example.com", "timezone": "Europe/Prague"},
+        )
+        link = r.json().get("devLink")
+        parsed = urlparse(link)
+        self.client.get(parsed.path + "?" + parsed.query, follow_redirects=False)
+        self.assertEqual(self.client.get("/api/read?id=not-an-id").status_code, 400)
+        missing = self.client.get("/api/read?id=bbbbbbbbbbbb")
+        self.assertEqual(missing.status_code, 404)
+        self.assertEqual(missing.json()["error"], "not-in-digest")
+        me = self.client.get("/me").json()
+        db = SessionLocal()
+        db.add(UserDigest(
+            user_id=me["id"],
+            generated_at="t",
+            cadences={"weekly": {"items": [{
+                "id": "aaaaaaaaaaaa",
+                "url": "https://example.com/posts/a",
+                "title": "A",
+            }]}},
+        ))
+        db.commit()
+        db.close()
+        payload = {
+            "id": "aaaaaaaaaaaa", "url": "https://example.com/posts/a",
+            "view": "reader", "frame": False, "reason": None,
+            "article": {"html": "<p>Hello</p>"},
+        }
+        with patch("app.main.read_item", return_value=payload) as read:
+            found = self.client.get("/api/read?id=aaaaaaaaaaaa")
+        self.assertEqual(found.status_code, 200)
+        self.assertEqual(found.json()["view"], "reader")
+        self.assertEqual(read.call_args[0][0]["url"], "https://example.com/posts/a")
+        self.assertEqual(found.headers["cache-control"], "private, no-store")
 
     def test_upsert_pool(self):
         db = SessionLocal()

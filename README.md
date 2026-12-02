@@ -172,6 +172,80 @@ KERNING_DATA_DIR=path/to/data-checkout python3 kerning_fetch.py --close --date 2
 Each closed day has a `days/YYYY-MM-DD.stats.json` with drop counts
 (`prerelease`, `blocklist`, `below_threshold`, `lexicon`, …).
 
+### In-site reader
+
+Kerning follows the system appearance, paper when the system is light and
+the dark reading palette when it is dark.
+
+Clicking a story title opens it inside Kerning, in a full-screen reader with
+its own top and bottom bars. More like this and Less like this rate the
+story as they do on the list, then move on to the next story you haven't
+rated; tap the lit button again to undo. Previous and Next (or ←/→ and j/k)
+step through the edition as it was when the reader opened, and Save works as
+on the list. Esc or Back closes the reader and returns focus to the story.
+A `?read=<id>` link opens a story that is in the edition on screen or in
+your saved list. Cmd-click and middle-click still open the site itself.
+
+Each story shows one of three ways:
+
+- **Reader view** for free articles: Kerning's type, with the site, date,
+  reading time, and byline, and "Read on [site]" at the top and bottom. Aa
+  sets text size, column width, and sans or serif. Its theme follows the
+  system on Auto, the same as the app; Light and Dark apply only to the
+  reader. The choice stays in this browser (`kerning:reader-prefs`). Original swaps in the
+  publisher's page where the site allows framing.
+- **Original**, framed, when the page doesn't read as an article but the
+  site allows framing.
+- **Link out** otherwise: a card that opens the site in a new tab, and asks
+  "How was it?" when you come back.
+
+In reader view the bars slide away as you scroll down the article. Both
+come back when you scroll up about two lines, reach the top or the end, or
+move the mouse to the top or bottom edge. On a touch screen, a tap on the
+text shows or hides them. A bar that holds keyboard focus stays on screen.
+They don't hide in Original, on the link-out and end cards, while text
+settings are open, or during the flash after a rating. With reduced motion
+they fade instead of sliding.
+
+The browser asks `GET /api/read?id=<id>` which view to use. It takes a story
+id, never a URL, so it only fetches stories in the current digest (picks or
+candidates). Unknown ids get a 404 and malformed ones a 400. Answers are
+cached for 5 minutes in the browser and a day at the edge, then served stale
+for up to a week while they refresh. Failed fetches are cached for an hour.
+The fetch identifies itself as `KerningReader/1.0`, refuses private
+addresses (on every redirect too), and stops at 3 MB or 10 seconds.
+When the first pass is thin, it tries once more and gathers more of the
+page, then uses the page's own article or main if that block is still a
+full article. `kerning_serve.py` serves the same route locally. The hosted
+app answers it for the signed-in reader's digest. Plain static servers have
+no `/api/read`, so every story links out there.
+
+**Publisher policy.** Only free articles show in reader view, and they are
+always credited and linked:
+
+- Paywalled stories show the original: Substack paid posts, a `paywall`
+  block, or JSON-LD with `isAccessibleForFree: false`.
+- `noarchive` in `X-Robots-Tag` or the robots meta tag opts a page out, and
+  so does a domain under `reader_skip` in `kerning_lib/quality.json`. Add a
+  domain there when a publisher asks to be left out.
+- Framing follows the site's `frame-ancestors` and `X-Frame-Options` headers.
+- Images load from the publisher's own URLs. Videos and demos (YouTube,
+  Vimeo, Loom, CodePen, Figma) become links.
+- Pages with fewer than 150 words of article text show the original or link
+  out.
+
+**Safety.** The server keeps only allowlisted tags and attributes (nh3). The
+browser then rebuilds the article node by node and never sets `innerHTML`,
+because the sync session lives in `localStorage`. Links open in a new tab
+with `noopener`.
+
+**Rollout.** `READER_OPEN` in `index.html` turns the reader on for everyone.
+Set it to `false` to keep it behind `?beta=reader`, which turns it on in one
+browser (`kerning:beta-reader`).
+
+Test the reader with `python3 -m unittest tests.test_reader` (server) and
+`node --test tests/*.mjs` (browser helpers).
+
 ### Profiles and sync
 
 **Your own ranking.** Each closed day keeps its top 30 `candidates` next to
@@ -351,16 +425,19 @@ watches anyone and any feed you added, on top of the curated lists.
 
 | File | What it is |
 |---|---|
-| `index.html` | The reading app: HTML, CSS, and JS in one file, plus `taste.js` and `merge.js`. |
+| `index.html` | The reading app: HTML, CSS, and JS in one file, plus `taste.js`, `merge.js`, and `reader.js`. |
 | `taste.js` | Tokens, learned weights, and the personal rerank; shared with the weekly email. |
 | `merge.js` | Per-entry profile merge for sync across devices. |
+| `reader.js` | In-site reader helpers: text settings, next unrated story, view choice, when the bars hide, and the allowlist rebuild of article HTML. |
 | `scripts/weekly_email.mjs` | Weekly email: last seven closed days, ranked per opted-in reader, sent through Resend. |
 | `app/` | Hosted FastAPI, magic-link auth, Postgres models, crawl + cut jobs. |
 | `kerning_lib/` | Windows, pool, quality gate, collect/close, Blob/local store. |
-| `kerning_lib/quality.json` | Close-time thresholds, GitHub pre-release rules, domain lists. |
+| `kerning_lib/quality.json` | Close-time thresholds, GitHub pre-release rules, domain lists, `reader_skip`. |
+| `kerning_lib/reader.py` | Reader view for `/api/read`: guarded fetch, paywall, opt-out, and framing checks, extraction, and cleaning. |
+| `kerning_lib/digest_source.py` | Loads `digest.json` from the `data` branch for `/api/digest` and `/api/read`. |
 | `kerning_fetch.py` | Fetching, merging, scoring. `--collect` / `--close` / `--if-stale`. |
 | `kerning_serve.py` | Local single-user server. Serves the app; `POST /rebuild` is opt-in. |
-| `api/` | Vercel: `GET /api/digest` (from the `data` branch); unused Blob collect/close. |
+| `api/` | Vercel: `GET /api/digest` (from the `data` branch), `GET /api/read` (in-site reader); unused Blob collect/close. |
 | `vercel.json` | Static Vercel project, Python functions, no builds for `data`. |
 | `.github/workflows/` | Collect every 2h and close after Prague midnight, into `data`; hourly weekly email. |
 | `scripts/install-schedule.sh` | One-time install of the 00:20 LaunchAgent for the local path. |
@@ -451,3 +528,8 @@ for a personal reading list the practical risk is negligible.
   carries on without that source.
 - X needs `APIFY_TOKEN` in the environment or a local `.env`. Without it the
   local run skips X and still builds from everything else, including Bluesky.
+- Reader view keeps text over formatting. Table cells drop links and inline
+  code, formatting nested in formatting keeps one level, a link loses any
+  bold, italics, or code inside or around it, and quotes that sit in lists
+  or hold lists come through flattened. These work around trafilatura 2.0,
+  which loses spaces or reorders text in those spots.

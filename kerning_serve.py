@@ -8,6 +8,9 @@ kerning_fetch.py (collect, then close) or the nightly LaunchAgent.
 
 POST /rebuild (localhost only) runs kerning_fetch.py --if-stale and waits.
 The reader does not call that on open; it only loads digest.json.
+
+GET /api/read?id=<12 hex> answers the in-site reader from the local
+digest.json, like the Vercel function.
 """
 
 import argparse
@@ -17,6 +20,7 @@ import subprocess
 import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlparse
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _FETCH = os.path.join(_HERE, "kerning_fetch.py")
@@ -30,6 +34,33 @@ def _is_loopback(host):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path.split("?", 1)[0].rstrip("/") == "/api/read":
+            self._read()
+            return
+        super().do_GET()
+
+    def _read(self):
+        try:
+            from kerning_lib.reader import ID_RE, find_item, read_item
+        except ImportError as e:
+            self._json(501, {"error": "reader needs trafilatura and nh3: %s" % e})
+            return
+        item_id = (parse_qs(urlparse(self.path).query).get("id") or [""])[-1]
+        if not ID_RE.match(item_id):
+            self._json(400, {"error": "bad-id"})
+            return
+        try:
+            with open(_DIGEST, encoding="utf-8") as fh:
+                digest = json.load(fh)
+        except (OSError, ValueError):
+            digest = None
+        item = find_item(digest, item_id)
+        if item is None:
+            self._json(404, {"error": "not-in-digest"})
+            return
+        self._json(200, read_item(item))
+
     def do_POST(self):
         path = self.path.split("?", 1)[0].rstrip("/") or "/"
         if path != "/rebuild":

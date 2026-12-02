@@ -98,6 +98,21 @@ class RelevanceTests(unittest.TestCase):
         )
         self.assertEqual(kf.curation_strength(item), 1.0)
 
+    def test_why_skips_sources_and_comment_counts(self):
+        now = time.time()
+        item = _item(
+            title="Immediate intent vs optimistic update",
+            url="https://romshark.github.io/ux-immediate-intent/",
+            sources=["Hacker News", "Lobsters"],
+            points=49,
+            comments=47,
+            now=now,
+        )
+        kf.score(item, {}, now)
+        self.assertNotIn("picked up by Hacker News and Lobsters", item["why"])
+        self.assertIn("heavily argued", item["why"])
+        self.assertFalse(any("comment" in reason for reason in item["why"]))
+
 
 def scoreable_release(now):
     return _item(

@@ -13,7 +13,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 COPY kerning_lib ./kerning_lib
-COPY kerning_fetch.py index.html ./
+COPY kerning_fetch.py index.html reader.js ./
 COPY accounts.txt bsky-accounts.txt substack.txt ./
 COPY favicon.svg og-image.png llms.txt ./
 

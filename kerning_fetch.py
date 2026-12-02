@@ -1433,8 +1433,6 @@ def score(item, weights, now, recency_tau=7, skip_urls=None):
         total -= 50
 
     why = []
-    if n_src > 1:
-        why.append(f"picked up by {' and '.join(item['sources'])}")
     if sharers > 1:
         why.append(f"shared by {sharers} design accounts")
     elif sharers == 1 and n_src == 1 and posts < 2:
@@ -1448,7 +1446,7 @@ def score(item, weights, now, recency_tau=7, skip_urls=None):
     if item["points"] >= 150:
         why.append(f"{item['points']} points")
     if debate >= 0.7 and item["comments"] >= 25:
-        why.append(f"heavily argued ({item['comments']} comments)")
+        why.append("heavily argued")
     if curation and n_src == 1:
         why.append(f"editor's pick at {item['sources'][0]}")
     followed = [

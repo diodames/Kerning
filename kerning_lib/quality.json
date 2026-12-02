@@ -30,5 +30,8 @@
     "notion.com": ["notion"]
   },
   "saas_weight": 0.35,
-  "saas_low_points": 20
+  "saas_low_points": 20,
+  "reader_skip": [
+    "news.ycombinator.com"
+  ]
 }

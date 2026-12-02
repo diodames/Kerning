@@ -5,24 +5,14 @@ import json
 import os
 import sys
 
-import requests
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
 
-DIGEST_URL = os.environ.get(
-    "KERNING_DIGEST_URL",
-    "https://raw.githubusercontent.com/diodames/Kerning/data/digest.json",
-)
+from kerning_lib.digest_source import fetch_digest  # noqa: E402
 
 # The digest changes once a night; collect runs only touch the pool.
 EDGE_CACHE = "public, max-age=60, s-maxage=600, stale-while-revalidate=86400"
-
-
-def fetch_digest(url=DIGEST_URL):
-    r = requests.get(url, timeout=10)
-    if r.status_code == 404:
-        return None
-    r.raise_for_status()
-    data = r.json()
-    return data if isinstance(data, dict) else None
 
 
 class handler(BaseHTTPRequestHandler):

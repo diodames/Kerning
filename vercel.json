@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "pip install requests feedparser",
+  "installCommand": "pip install requests feedparser \"trafilatura>=2,<3\" \"nh3>=0.3\"",
   "env": {
     "DIGEST_TZ": "Europe/Prague"
   },
@@ -23,6 +23,10 @@
       "excludeFiles": "{app/**,tests/**,*.png,Dockerfile,fly.toml,docker-compose.yml}"
     },
     "api/digest.py": {
+      "maxDuration": 15,
+      "excludeFiles": "{app/**,tests/**,*.png,Dockerfile,fly.toml,docker-compose.yml}"
+    },
+    "api/read.py": {
       "maxDuration": 15,
       "excludeFiles": "{app/**,tests/**,*.png,Dockerfile,fly.toml,docker-compose.yml}"
     }

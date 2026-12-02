@@ -11,7 +11,7 @@ from typing import Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, RedirectResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 from starlette.middleware.base import BaseHTTPMiddleware
@@ -21,6 +21,7 @@ from app.db import get_db, init_db
 from app.jobs import enqueue
 from app.mail import send_magic_link
 from app.models import Job, MagicLink, Profile, Session as DbSession, Story, User, UserDigest
+from kerning_lib.reader import ID_RE, find_item, read_item
 
 ROOT = Path(__file__).resolve().parent.parent
 COOKIE = "kerning_session"
@@ -29,7 +30,7 @@ STATIC_OK = {
     "/index.html", "/digest.json", "/digest.md", "/accounts.txt",
     "/bsky-accounts.txt", "/substack.txt", "/favicon.svg", "/favicon.png",
     "/favicon.ico", "/apple-touch-icon.png", "/og-image.png", "/llms.txt",
-    "/taste.js", "/merge.js",
+    "/taste.js", "/merge.js", "/reader.js",
 }
 _HITS = defaultdict(deque)
 
@@ -274,6 +275,27 @@ def put_profile(body: dict, user: User = Depends(current_user), db: Session = De
     enqueue(db, "cut", user.id, delay_seconds=15 * 60, force=True)
     db.commit()
     return {"ok": True}
+
+
+@app.get("/api/read")
+def api_read(id: str = "", user: User = Depends(current_user), db: Session = Depends(get_db)):
+    """How to show one story from this reader's digest. Same rules as the public route."""
+    if not ID_RE.match(id or ""):
+        return JSONResponse(
+            {"error": "bad-id"}, status_code=400,
+            headers={"Cache-Control": "no-store", "X-Robots-Tag": "noindex"},
+        )
+    rec = db.get(UserDigest, user.id)
+    item = find_item({"cadences": (rec.cadences if rec else None) or {}}, id)
+    if item is None:
+        return JSONResponse(
+            {"error": "not-in-digest"}, status_code=404,
+            headers={"Cache-Control": "no-store", "X-Robots-Tag": "noindex"},
+        )
+    return JSONResponse(
+        read_item(item),
+        headers={"Cache-Control": "private, no-store", "X-Robots-Tag": "noindex"},
+    )
 
 
 @app.get("/me/digest")

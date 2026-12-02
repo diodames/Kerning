@@ -24,6 +24,24 @@
 <link rel="describedby" href="llms.txt">
 <link rel="alternate" type="text/markdown" href="digest.md" title="Current digest">
 <meta name="apple-mobile-web-app-title" content="Kerning">
+<meta name="theme-color" content="#f7f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
+<script>
+(function () {
+  var mode = "";
+  try {
+    var stored = localStorage.getItem("kerning:theme");
+    if (stored === "light" || stored === "dark") mode = stored;
+  } catch (e) {}
+  if (mode) document.documentElement.dataset.theme = mode;
+  else delete document.documentElement.dataset.theme;
+  if (!mode) return;
+  var color = mode === "dark" ? "#151514" : "#f7f5f2";
+  document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
+    meta.setAttribute("content", color);
+  });
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,7 +87,35 @@
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--paper); }
-  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  html { color-scheme: light; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  html[data-theme="dark"] {
+    --paper: #151514;
+    --sel: #2a2a28;
+    --ink: #ecebe7;
+    --ink-deep: #ffffff;
+    --mute: #a7a6a0;
+    --faint: #7b7a75;
+    --line: rgba(236, 235, 231, 0.14);
+    --sage: #86bb9d;
+    --warm: #e0957a;
+    --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) {
+      --paper: #151514;
+      --sel: #2a2a28;
+      --ink: #ecebe7;
+      --ink-deep: #ffffff;
+      --mute: #a7a6a0;
+      --faint: #7b7a75;
+      --line: rgba(236, 235, 231, 0.14);
+      --sage: #86bb9d;
+      --warm: #e0957a;
+      --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      color-scheme: dark;
+    }
+  }
   body {
     color: var(--ink);
     font-family: var(--type);
@@ -373,13 +419,23 @@
   }
   .body { min-width: 0; }
   a.title {
+    position: relative;
     font-size: var(--text-title); font-weight: 500;
     line-height: 1.28; letter-spacing: -0.03em;
     color: var(--ink); text-decoration: none;
-    display: block; max-width: 72ch;
+    display: block; width: fit-content; max-width: 100%;
     text-wrap: balance;
-    text-underline-offset: 4px;
-    text-decoration-thickness: from-font;
+  }
+  a.title::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -2px;
+    width: 100%; height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 350ms cubic-bezier(0, 0, 0.2, 1);
+    pointer-events: none;
   }
   a.title .title-dot {
     font-size: 0.55em;
@@ -413,7 +469,7 @@
   .meta a:hover { color: var(--ink); text-decoration: underline; }
   .why {
     display: flex; flex-wrap: wrap; align-items: baseline;
-    margin: 8px 0 0; font-size: var(--text-micro);
+    margin: 4px 0 0; font-size: var(--text-meta);
     color: var(--mute);
     text-wrap: pretty;
   }
@@ -424,28 +480,46 @@
   }
   .why .pos { color: var(--sage); }
   .why .neg { color: var(--warm); }
+  html[data-theme="dark"] .why .pos { color: color-mix(in srgb, var(--sage) 62%, var(--mute)); }
+  html[data-theme="dark"] .why .neg { color: color-mix(in srgb, var(--warm) 62%, var(--mute)); }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) .why .pos { color: color-mix(in srgb, var(--sage) 62%, var(--mute)); }
+    html:not([data-theme="light"]) .why .neg { color: color-mix(in srgb, var(--warm) 62%, var(--mute)); }
+  }
   .acts { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 6px; }
   .acts .up:hover { color: var(--sage); }
   .acts .down:hover { color: var(--warm); }
   #digest-list .acts,
-  #saved-list .acts { gap: 4px 32px; align-items: center; }
+  #saved-list .acts { gap: 4px 32px; align-items: center; margin-top: 16px; }
   #digest-list .acts-vote,
   #saved-list .acts-vote { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-  #digest-list .acts .text-act,
-  #saved-list .acts .text-act { color: var(--ink); }
   #digest-list .acts .up:hover,
   #digest-list .acts .up:focus-visible,
   #saved-list .acts .up:hover,
-  #saved-list .acts .up:focus-visible { color: var(--sage); text-decoration: underline; }
+  #saved-list .acts .up:focus-visible { color: var(--sage); }
   #digest-list .acts .down:hover,
   #digest-list .acts .down:focus-visible,
   #saved-list .acts .down:hover,
-  #saved-list .acts .down:focus-visible { color: var(--warm); text-decoration: underline; }
+  #saved-list .acts .down:focus-visible { color: var(--warm); }
   #digest-list .acts [data-act="save"]:hover,
   #digest-list .acts [data-act="save"]:focus-visible,
   #saved-list .acts [data-act="unsave"]:hover,
-  #saved-list .acts [data-act="unsave"]:focus-visible {
-    color: var(--ink); text-decoration: underline;
+  #saved-list .acts [data-act="unsave"]:focus-visible { color: var(--ink); }
+  #digest-list .acts .text-act,
+  #saved-list .acts .text-act,
+  .rd-bottom .text-act { position: relative; }
+  #digest-list .acts .text-act::after,
+  #saved-list .acts .text-act::after,
+  .rd-bottom .text-act::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 12px;
+    width: 100%; height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 350ms cubic-bezier(0, 0, 0.2, 1);
+    pointer-events: none;
   }
   #digest-list .acts.is-confirming .text-act,
   #saved-list .acts.is-confirming .text-act {
@@ -454,7 +528,9 @@
   #digest-list .acts.is-confirming .text-act.is-chosen,
   #saved-list .acts.is-confirming .text-act.is-chosen { opacity: 1; }
   @media (hover: none) {
-    #saved-list .acts .text-act:hover { color: var(--ink); text-decoration: none; }
+    #saved-list .acts .text-act:hover { color: var(--mute); text-decoration: none; }
+    #saved-list .acts .up.is-chosen:hover { color: var(--sage); }
+    #saved-list .acts .down.is-chosen:hover { color: var(--warm); }
   }
   #digest-list .acts .up.is-chosen,
   #saved-list .acts .up.is-chosen { color: var(--sage); }
@@ -674,6 +750,353 @@
   .ui-btn:disabled {
     pointer-events: none;
   }
+
+  html:has(#reader[open]) { overflow: hidden; }
+  .reader {
+    --rd-size: 1.125rem;
+    --rd-cols: 35;
+    --rd-font: var(--type);
+    --rd-shadow: 0 12px 32px rgba(12, 12, 12, 0.12), 0 1px 2px rgba(12, 12, 12, 0.06);
+    --measure: calc(var(--rd-cols) * var(--rd-size));
+    --rd-top-h: calc(56px + env(safe-area-inset-top, 0px));
+    --rd-bottom-h: calc(61px + env(safe-area-inset-bottom, 0px));
+    --rd-sb: 0px;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    letter-spacing: -0.02em;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out),
+      overlay 200ms var(--ease-out) allow-discrete,
+      display 200ms var(--ease-out) allow-discrete;
+  }
+  .reader[open] {
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    transform: none;
+  }
+  @starting-style {
+    .reader[open] {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+  .reader::backdrop { background: transparent; }
+  .reader[data-font="serif"] {
+    --rd-font: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  }
+  .reader[data-theme="light"] {
+    --paper: #f7f5f2;
+    --sel: color-mix(in srgb, white 72%, var(--paper));
+    --ink: #1a1a1a;
+    --ink-deep: #0c0c0c;
+    --mute: #5c5c58;
+    --faint: #8e8e8a;
+    --line: rgba(109, 109, 106, 0.18);
+    --sage: #3f6d56;
+    --warm: #8a3d28;
+    --rd-shadow: 0 12px 32px rgba(12, 12, 12, 0.12), 0 1px 2px rgba(12, 12, 12, 0.06);
+    color-scheme: light;
+  }
+  .reader[data-theme="dark"] {
+    --paper: #151514;
+    --sel: #2a2a28;
+    --ink: #ecebe7;
+    --ink-deep: #ffffff;
+    --mute: #a7a6a0;
+    --faint: #7b7a75;
+    --line: rgba(236, 235, 231, 0.14);
+    --sage: #86bb9d;
+    --warm: #e0957a;
+    --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
+  .rd-top {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: var(--rd-sb);
+    right: var(--rd-sb);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 16px;
+    min-height: calc(56px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) max(var(--pad), env(safe-area-inset-right, 0px)) 0
+      max(var(--pad), env(safe-area-inset-left, 0px));
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .rd-start { justify-self: start; display: flex; align-items: center; }
+  .rd-steps { display: flex; align-items: center; gap: 14px; }
+  .rd-pos {
+    margin: 0; min-width: 4.5em; text-align: center;
+    font-size: var(--text-meta); color: var(--faint);
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .rd-tools {
+    justify-self: end; display: flex; align-items: center; gap: 20px; min-width: 0;
+  }
+  .rd-tools .btn[aria-expanded="true"] { color: var(--ink); font-weight: 500; }
+  #rd-aa { padding-inline: 14px; margin-inline: -14px; }
+  .rd-steps .btn[aria-disabled="true"] { opacity: 0.4; cursor: default; }
+  .rd-steps .btn[aria-disabled="true"]:hover { color: var(--mute); }
+  .rd-steps .btn[aria-disabled="true"]:active { transform: none; }
+  .rd-open {
+    display: block; min-width: 0; padding: 0; line-height: 44px;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .rd-prefs {
+    position: absolute;
+    z-index: 2;
+    top: calc(var(--rd-top-h) + 8px);
+    right: calc(max(var(--pad), env(safe-area-inset-right, 0px)) + var(--rd-sb));
+    width: min(21rem, calc(100% - 2 * var(--pad)));
+    padding: 4px 20px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+    box-shadow: var(--rd-shadow);
+    animation: note-in 180ms var(--ease-out) both;
+  }
+  .rd-pref {
+    display: grid; grid-template-columns: 5rem minmax(0, 1fr);
+    align-items: center; gap: 12px;
+  }
+  .rd-pref + .rd-pref { border-top: 1px solid var(--line); }
+  .rd-pref-h { margin: 0; font-size: var(--text-meta); color: var(--mute); }
+  .rd-seg { display: flex; align-items: center; gap: 16px; }
+  .rd-seg .chip { font-size: 14px; }
+  .rd-seg .rd-a0 { font-size: 13px; }
+  .rd-seg .rd-a1 { font-size: 15px; }
+  .rd-seg .rd-a2 { font-size: 17px; }
+  .rd-seg .rd-a3 { font-size: 19px; }
+  .rd-seg [data-v="serif"] {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    letter-spacing: 0;
+  }
+  .rd-stage { position: relative; flex: 1 1 auto; min-height: 0; }
+  .rd-scroll {
+    position: absolute;
+    inset: 0;
+    padding-block: var(--rd-top-h) var(--rd-bottom-h);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable both-edges;
+    scroll-padding-block: var(--rd-top-h) var(--rd-bottom-h);
+    outline: none;
+  }
+  .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
+  .rd-frame {
+    position: absolute; top: var(--rd-top-h); left: 0;
+    width: 100%; height: calc(100% - var(--rd-top-h) - var(--rd-bottom-h));
+    border: 0; background: transparent;
+    opacity: 0;
+    transition: opacity 200ms var(--ease-out);
+  }
+  .rd-frame.is-loaded { opacity: 1; background: #fff; }
+  .rd-frame-note {
+    position: absolute; top: calc(var(--rd-top-h) + 40px); left: 0; right: 0;
+    margin: 0 auto; padding: 0 var(--pad); max-width: calc(var(--measure) + 2 * var(--pad));
+  }
+  .rd-article {
+    max-width: calc(var(--measure) + 2 * var(--pad));
+    margin: 0 auto;
+    padding: clamp(28px, 6vh, 56px) var(--pad) 72px;
+    font-family: var(--rd-font);
+    font-size: var(--rd-size);
+    line-height: 1.6;
+    letter-spacing: -0.01em;
+    overflow-wrap: break-word;
+  }
+  .reader[data-font="serif"] .rd-article { letter-spacing: 0; line-height: 1.55; }
+  .rd-meta {
+    display: flex; flex-wrap: wrap; margin: 0;
+    font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
+    line-height: 1.45; color: var(--mute);
+  }
+  .rd-meta > * + *::before,
+  .rd-byline > * + *::before {
+    content: "·";
+    margin-inline: 0.45em;
+    color: var(--faint);
+  }
+  .rd-title {
+    margin: 14px 0 0;
+    font-family: var(--type);
+    font-size: clamp(1.75rem, 1.25rem + 2vw, 2.625rem);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+  .rd-byline {
+    display: flex; flex-wrap: wrap; margin: 14px 0 0;
+    font-family: var(--type); font-size: 15px; letter-spacing: -0.02em;
+    line-height: 1.45; color: var(--mute);
+  }
+  .rd-byline a, .rd-foot a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: from-font;
+  }
+  .rd-byline a:hover, .rd-foot a:hover { color: var(--ink); }
+  .rd-body { margin-top: 36px; }
+  .rd-body > :first-child { margin-top: 0; }
+  .rd-body p, .rd-body ul, .rd-body ol, .rd-body dl, .rd-body blockquote,
+  .rd-body pre, .rd-body .rd-table { margin: 0 0 1.15em; }
+  .rd-body p { text-wrap: pretty; }
+  .rd-body h2, .rd-body h3, .rd-body h4, .rd-body h5, .rd-body h6 {
+    margin: 1.9em 0 0.6em;
+    font-family: var(--type);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  .rd-body h2 { font-size: 1.4em; }
+  .rd-body h3 { font-size: 1.2em; }
+  .rd-body h4, .rd-body h5, .rd-body h6 { font-size: 1em; }
+  .rd-body a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: from-font;
+    text-underline-offset: 0.18em;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  }
+  .rd-body a:hover { text-decoration-color: currentColor; }
+  .rd-body img {
+    display: block; max-width: 100%; height: auto;
+    margin: 1.6em auto; border-radius: 4px;
+  }
+  .rd-body figure { margin: 1.6em 0; }
+  .rd-body figure img { margin: 0 auto; }
+  .rd-body figcaption {
+    margin-top: 10px;
+    font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
+    line-height: 1.5; color: var(--mute); text-wrap: pretty;
+  }
+  .rd-body blockquote {
+    margin-inline: 0;
+    padding-left: 1.1em;
+    border-left: 2px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  }
+  .rd-body ul, .rd-body ol { padding-left: 1.3em; }
+  .rd-body li { margin: 0.35em 0; }
+  .rd-body li::marker { color: var(--faint); }
+  .rd-body dt { font-weight: 500; }
+  .rd-body dd { margin: 0 0 0.6em 1.3em; }
+  .rd-body code, .rd-body kbd, .rd-body samp {
+    font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.86em;
+    letter-spacing: 0;
+  }
+  .rd-body :not(pre) > code {
+    padding: 0.12em 0.32em;
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--ink) 6%, transparent);
+    overflow-wrap: anywhere;
+  }
+  .rd-body pre {
+    overflow-x: auto;
+    padding: 14px 16px;
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--ink) 5%, transparent);
+    font-size: 0.9em;
+    line-height: 1.5;
+    tab-size: 2;
+  }
+  .rd-body pre code { font-size: inherit; }
+  .rd-body hr { height: 0; margin: 2.2em 0; border: 0; border-top: 1px solid var(--line); }
+  .rd-body .rd-table { overflow-x: auto; }
+  .rd-body table {
+    border-collapse: collapse;
+    font-family: var(--type); font-size: 0.85em; letter-spacing: -0.01em;
+    line-height: 1.45; font-variant-numeric: tabular-nums;
+  }
+  .rd-body th, .rd-body td {
+    padding: 8px 16px 8px 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .rd-body th { font-weight: 500; }
+  .rd-body caption { caption-side: bottom; padding-top: 8px; color: var(--mute); text-align: left; }
+  .rd-body sup, .rd-body sub { font-size: 0.75em; line-height: 0; }
+  .rd-body mark { padding: 0 0.1em; background: color-mix(in srgb, #f2d264 45%, transparent); color: inherit; }
+  .rd-body abbr[title] { text-decoration: underline dotted; }
+  .rd-foot {
+    display: flex; flex-wrap: wrap; gap: 8px 24px;
+    margin-top: 48px; padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-family: var(--type); font-size: 15px; letter-spacing: -0.02em; color: var(--mute);
+  }
+  .rd-foot:empty { display: none; }
+  .rd-card {
+    max-width: calc(32rem + 2 * var(--pad));
+    margin: 0 auto;
+    padding: clamp(40px, 12vh, 112px) var(--pad) 72px;
+  }
+  .rd-card h2 {
+    margin: 12px 0 0;
+    font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  .rd-card .note { margin-top: 14px; font-size: 15px; }
+  .rd-card .note:empty { display: none; }
+  .rd-card-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .rd-card-acts .ui-btn { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .rd-bottom {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: var(--rd-sb);
+    right: var(--rd-sb);
+    padding: 0 max(var(--pad), env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px)
+      max(var(--pad), env(safe-area-inset-left, 0px));
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .rd-bottom-in {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px 24px;
+    max-width: var(--measure); min-height: 60px; margin: 0 auto;
+  }
+  .rd-bottom .acts-vote { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+  .rd-bottom .text-act { color: var(--ink); font-size: 15px; }
+  .rd-bottom .up:hover, .rd-bottom .up:focus-visible { color: var(--sage); }
+  .rd-bottom .down:hover, .rd-bottom .down:focus-visible { color: var(--warm); }
+  .rd-bottom .up.is-chosen { color: var(--sage); font-weight: 500; }
+  .rd-bottom .down.is-chosen { color: var(--warm); font-weight: 500; }
+  .rd-bottom .saved { font-weight: 500; }
+  .rd-top, .rd-bottom { transition: transform 220ms var(--ease-out); }
+  /* Keyboard focus keeps a bar on screen; a mouse click on a button doesn't. */
+  .reader[data-view="reader"][data-bars="hidden"] .rd-top:not(:has(:focus-visible)) {
+    transform: translateY(-100%);
+    transition-duration: 180ms;
+  }
+  .reader[data-view="reader"][data-bars="hidden"] .rd-bottom:not(:has(:focus-visible)) {
+    transform: translateY(100%);
+    transition-duration: 180ms;
+  }
+  .rd-top:has(:focus-visible), .rd-bottom:has(:focus-visible) { transition-duration: 0s; }
+
   .dlg .sync-msg { margin-top: 12px; }
   .dlg .sync-msg:empty { display: none; }
   #view-account .taste-primer strong { color: var(--ink); font-weight: 500; }
@@ -1094,10 +1517,59 @@
   .net .chip { font-size: 13px; min-height: 40px; padding: 6px 0; }
   .taste-primer { margin: 0 0 32px; }
   footer.site-foot {
-    display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
     margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--line);
   }
-  footer.site-foot .note { margin: 0; }
+  footer.site-foot .note { margin: 0; max-width: none; }
+  @media (min-width: 1100px) {
+    footer.site-foot .note { white-space: nowrap; }
+  }
+  .foot-end {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end;
+    gap: 4px 28px; margin-inline-start: auto;
+  }
+  .theme-switch {
+    position: relative;
+    display: inline-flex; align-items: center; flex-shrink: 0;
+    width: 32px; height: 20px; padding: 2px;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: color-mix(in srgb, var(--ink) 18%, var(--paper));
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    transition: background-color 180ms var(--ease-out);
+  }
+  .theme-switch::before {
+    content: "";
+    position: absolute;
+    inset: -12px -6px;
+  }
+  .theme-switch-thumb {
+    display: grid; place-items: center;
+    width: 16px; height: 16px; border-radius: 999px;
+    background: var(--paper); color: var(--ink);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    transform: translateX(0);
+    transition: transform 180ms var(--ease-out);
+  }
+  .theme-icon {
+    grid-area: 1 / 1;
+    width: 10px; height: 10px;
+    display: none;
+  }
+  .theme-icon-sun { display: block; }
+  html[data-theme="dark"] .theme-icon-sun { display: none; }
+  html[data-theme="dark"] .theme-icon-moon { display: block; }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) .theme-icon-sun { display: none; }
+    html:not([data-theme="light"]) .theme-icon-moon { display: block; }
+  }
+  .theme-switch[aria-checked="true"] { background: var(--ink); }
+  .theme-switch[aria-checked="true"] .theme-switch-thumb { transform: translateX(12px); }
+  html[data-theme="dark"] .theme-switch[aria-checked="false"] .theme-switch-thumb { background: var(--ink); }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) .theme-switch[aria-checked="false"] .theme-switch-thumb {
+      background: var(--ink);
+    }
+  }
   .copy { margin: 0; flex-shrink: 0; font-size: var(--text-meta); color: var(--mute); white-space: nowrap; }
   .copy a {
     color: inherit;
@@ -1112,7 +1584,14 @@
     .sel-opt:hover { background: color-mix(in srgb, var(--ink) 6%, var(--sel)); }
     .list:hover .item { opacity: 0.32; }
     .list:hover .item:hover { opacity: 1; }
-    a.title:hover { text-decoration: underline; }
+    a.title:hover::after,
+    a.title:focus-visible::after,
+    #digest-list .acts .text-act:hover::after,
+    #digest-list .acts .text-act:focus-visible::after,
+    #saved-list .acts .text-act:hover::after,
+    #saved-list .acts .text-act:focus-visible::after,
+    .rd-bottom .text-act:hover::after,
+    .rd-bottom .text-act:focus-visible::after { transform: scaleX(1); }
     .seeds:hover .seed-resource { opacity: 0.32; }
     .seeds:hover .seed-resource:hover { opacity: 1; }
     .rkind a.seed-main:hover .seed-title,
@@ -1148,8 +1627,33 @@
       animation: none !important;
       opacity: 0.45 !important;
     }
+    .reader {
+      transform: none !important;
+      transition-duration: 200ms !important;
+    }
+    .rd-top, .rd-bottom {
+      transform: none !important;
+      transition: opacity 150ms var(--ease-out) !important;
+    }
+    .reader[data-view="reader"][data-bars="hidden"] :is(.rd-top, .rd-bottom):not(:has(:focus-visible)) {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .rd-top:has(:focus-visible), .rd-bottom:has(:focus-visible) { transition-duration: 0s !important; }
   }
   @media (max-width: 640px) {
+    .reader { --rd-top-h: calc(52px + env(safe-area-inset-top, 0px)); }
+    .rd-top { column-gap: 10px; min-height: calc(52px + env(safe-area-inset-top, 0px)); }
+    .rd-steps { gap: 10px; }
+    .rd-tools { gap: 14px; }
+    .rd-wide {
+      position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+    }
+    .reader[data-view="reader"] .rd-open { display: none; }
+    .rd-bottom .acts-vote { gap: 4px 16px; }
+    .rd-bottom .text-act { font-size: 14px; }
+    .rd-body img { border-radius: 2px; }
     :root { --nav-h: 56px; }
     .tabs { gap: 16px; }
     .nav-auth { margin-left: 0; }
@@ -1158,11 +1662,10 @@
     li.item--plain { grid-template-columns: minmax(0, 1fr); }
     a.title { font-size: 1.0625rem; }
     .meta {
-      flex-wrap: nowrap;
+      flex-wrap: wrap;
       gap: 4px 12px;
       min-width: 0;
     }
-    .meta-sources { display: none; }
     .meta > span:first-child {
       min-width: 0;
       overflow: hidden;
@@ -1189,6 +1692,10 @@
     .site-nav, .tabs { gap: 12px; }
     .nav-logo-rest { display: none; }
     .dlg { padding-inline: 22px; }
+    .rd-pos {
+      position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap; min-width: 0;
+    }
   }
   @media (forced-colors: active) {
     .chip.on, .tab.on { outline: 2px solid CanvasText; }
@@ -1206,6 +1713,10 @@
     .ui-btn, .ui-btn--destructive { background: CanvasText; color: Canvas; border-color: CanvasText; }
     .chk-native:checked + .chk { background: CanvasText; border-color: CanvasText; color: Canvas; }
     .sel-opt.is-active, .sel-opt:hover { background: Highlight; color: HighlightText; }
+    .reader, .rd-top, .rd-bottom, .rd-prefs { background: Canvas; color: CanvasText; border-color: CanvasText; }
+    .rd-prefs .chip.on, .rd-bottom .is-chosen, .rd-bottom .saved { outline: 2px solid CanvasText; outline-offset: 2px; }
+    .rd-body a, .rd-byline a, .rd-foot a { color: LinkText; }
+    .rd-frame.is-loaded { background: Canvas; }
   }
 </style>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -1290,7 +1801,20 @@
       A digest from Hacker News, Lobsters, and design and product publications.
       Everything you add on Taste stays in this&nbsp;browser.
     </p>
-    <p class="copy">© 2026 Kerning<span class="hero-dot" aria-hidden="true"> · </span>Crafted by <a href="https://martinandrle.com/">Martin&nbsp;Andrle</a></p>
+    <div class="foot-end">
+      <p class="copy">© 2026 Kerning<span class="hero-dot" aria-hidden="true"> · </span>Crafted by <a href="https://martinandrle.com/">Martin&nbsp;Andrle</a></p>
+      <button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="theme-switch-thumb" aria-hidden="true">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 5.5V3.25M17.63 8.75l1.95-1.13M17.63 15.25l1.95 1.13M12 18.5v2.25M6.37 15.25l-1.95 1.13M6.37 8.75l-1.95-1.13"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </span>
+      </button>
+    </div>
   </footer>
 </div>
 
@@ -1327,8 +1851,94 @@
   </form>
 </dialog>
 
+<dialog id="reader" class="reader" aria-labelledby="rd-title" data-theme="auto" data-font="sans">
+  <header class="rd-top">
+    <div class="rd-start">
+      <button type="button" class="btn" data-rd="close">Close</button>
+    </div>
+    <div class="rd-steps">
+      <button type="button" class="btn" data-rd="prev" aria-keyshortcuts="ArrowLeft K">Previous</button>
+      <p class="rd-pos" id="rd-pos"></p>
+      <button type="button" class="btn" data-rd="next" aria-keyshortcuts="ArrowRight J">Next</button>
+    </div>
+    <div class="rd-tools">
+      <button type="button" class="btn" id="rd-aa" data-rd="prefs" aria-expanded="false" aria-controls="rd-prefs">Aa<span class="sr-only"> text settings</span></button>
+      <button type="button" class="btn" id="rd-mode" data-rd="mode" hidden>Original</button>
+      <a class="btn rd-open" id="rd-open" data-rd="away" href="./" target="_blank" rel="noreferrer">Open<span class="rd-wide" id="rd-open-site"></span></a>
+    </div>
+  </header>
+  <div class="rd-prefs" id="rd-prefs" role="group" aria-label="Text settings" hidden>
+    <div class="rd-pref">
+      <p class="rd-pref-h" id="rd-size-h">Size</p>
+      <div class="rd-seg" role="radiogroup" aria-labelledby="rd-size-h" data-pref="size">
+        <button type="button" class="chip rd-a0" role="radio" aria-checked="false" data-rd="pref" data-v="0" aria-label="Small">A</button>
+        <button type="button" class="chip rd-a1" role="radio" aria-checked="false" data-rd="pref" data-v="1" aria-label="Medium">A</button>
+        <button type="button" class="chip rd-a2" role="radio" aria-checked="false" data-rd="pref" data-v="2" aria-label="Large">A</button>
+        <button type="button" class="chip rd-a3" role="radio" aria-checked="false" data-rd="pref" data-v="3" aria-label="Extra large">A</button>
+      </div>
+    </div>
+    <div class="rd-pref">
+      <p class="rd-pref-h" id="rd-width-h">Width</p>
+      <div class="rd-seg" role="radiogroup" aria-labelledby="rd-width-h" data-pref="width">
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="narrow">Narrow</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="medium">Medium</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="wide">Wide</button>
+      </div>
+    </div>
+    <div class="rd-pref">
+      <p class="rd-pref-h" id="rd-font-h">Typeface</p>
+      <div class="rd-seg" role="radiogroup" aria-labelledby="rd-font-h" data-pref="font">
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="sans">Sans</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="serif">Serif</button>
+      </div>
+    </div>
+    <div class="rd-pref">
+      <p class="rd-pref-h" id="rd-theme-h">Theme</p>
+      <div class="rd-seg" role="radiogroup" aria-labelledby="rd-theme-h" data-pref="theme">
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="auto">Auto</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="light">Light</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-rd="pref" data-v="dark">Dark</button>
+      </div>
+    </div>
+  </div>
+  <div class="rd-stage">
+    <div class="rd-scroll" id="rd-scroll" tabindex="0">
+      <article class="rd-article" id="rd-article">
+        <header>
+          <p class="rd-meta" id="rd-meta"></p>
+          <h2 class="rd-title" id="rd-title"></h2>
+          <p class="rd-byline" id="rd-byline"></p>
+        </header>
+        <div class="rd-body" id="rd-body"></div>
+        <footer class="rd-foot" id="rd-foot"></footer>
+      </article>
+      <section class="rd-card" id="rd-card" aria-labelledby="rd-card-title" hidden>
+        <p class="rd-meta" id="rd-card-meta"></p>
+        <h2 id="rd-card-title"></h2>
+        <p class="note" id="rd-card-note"></p>
+        <div class="rd-card-acts" id="rd-card-acts"></div>
+      </section>
+    </div>
+    <p class="note rd-frame-note" id="rd-frame-note" hidden></p>
+    <iframe class="rd-frame" id="rd-frame" title="Original article" hidden
+      sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"
+      referrerpolicy="no-referrer" allow="fullscreen"></iframe>
+  </div>
+  <footer class="rd-bottom" id="rd-bottom">
+    <div class="rd-bottom-in">
+      <div class="acts-vote">
+        <button type="button" class="text-act up" data-rd="up" aria-pressed="false">More like this</button>
+        <button type="button" class="text-act down" data-rd="down" aria-pressed="false">Less like this</button>
+      </div>
+      <button type="button" class="text-act" data-rd="save" aria-pressed="false">Save</button>
+    </div>
+  </footer>
+  <p class="sr-only" id="rd-live" aria-live="polite"></p>
+</dialog>
+
 <script src="taste.js"></script>
 <script src="merge.js"></script>
+<script src="reader.js"></script>
 <script>
 "use strict";
 
@@ -2674,12 +3284,7 @@ function confirmDigestRate(btn, item, value) {
     return;
   }
   function commit() {
-    if (fromSaved && value > 0) moveSavedToTaste(item);
-    else if (fromSaved && value < 0) {
-      const i = savedIndex(item);
-      if (i >= 0) profile.saved.splice(i, 1);
-    }
-    rate(item, value);
+    applyRating(item, value, fromSaved);
   }
   if (prefersReducedMotion()) {
     commit();
@@ -2693,6 +3298,17 @@ function confirmDigestRate(btn, item, value) {
     itemEl.classList.add("item--exiting");
     window.setTimeout(function () { commit(); }, 160);
   }, 180);
+}
+
+// Shared by the lists and the reader. A liked saved story moves to Taste; a
+// disliked one leaves the reading list.
+function applyRating(item, value, fromSaved) {
+  if (fromSaved && value > 0) moveSavedToTaste(item);
+  else if (fromSaved && value < 0) {
+    const i = savedIndex(item);
+    if (i >= 0) profile.saved.splice(i, 1);
+  }
+  rate(item, value);
 }
 
 // A liked saved story leaves the reading list and joins Articles you like.
@@ -3944,7 +4560,67 @@ async function persistTimezone() {
   } catch (e) { /* labels still use the browser clock */ }
 }
 
+const THEME_KEY = "kerning:theme";
+const THEME_COLORS = { light: "#f7f5f2", dark: "#151514" };
+
+function storedTheme() {
+  try {
+    const t = localStorage.getItem(THEME_KEY);
+    if (t === "light" || t === "dark") return t;
+  } catch (e) { /* private mode */ }
+  return "";
+}
+
+function systemIsDark() {
+  return window.matchMedia("(prefers-color-scheme: dark)").matches;
+}
+
+function resolvedTheme() {
+  return storedTheme() || (systemIsDark() ? "dark" : "light");
+}
+
+function applyPageTheme() {
+  const stored = storedTheme();
+  const root = document.documentElement;
+  if (stored) root.dataset.theme = stored;
+  else delete root.dataset.theme;
+  const resolved = resolvedTheme();
+  document.querySelectorAll('meta[name="theme-color"]').forEach((meta) => {
+    if (!stored) {
+      const media = meta.getAttribute("media") || "";
+      meta.content = media.indexOf("dark") >= 0 ? THEME_COLORS.dark : THEME_COLORS.light;
+    } else {
+      meta.content = THEME_COLORS[resolved];
+    }
+  });
+  const sw = document.getElementById("theme-switch");
+  if (sw) sw.setAttribute("aria-checked", resolved === "dark" ? "true" : "false");
+}
+
+function setPageTheme(mode) {
+  if (mode !== "light" && mode !== "dark") return;
+  try { localStorage.setItem(THEME_KEY, mode); } catch (e) { /* private mode */ }
+  applyPageTheme();
+}
+
+function bindAppearance() {
+  const sw = document.getElementById("theme-switch");
+  if (!sw || sw.dataset.bound) return;
+  sw.dataset.bound = "1";
+  applyPageTheme();
+  sw.addEventListener("click", function () {
+    setPageTheme(resolvedTheme() === "dark" ? "light" : "dark");
+  });
+  const media = window.matchMedia("(prefers-color-scheme: dark)");
+  if (media.addEventListener) {
+    media.addEventListener("change", function () {
+      if (!storedTheme()) applyPageTheme();
+    });
+  }
+}
+
 async function boot() {
+  handleBetaReader();
   loadProfile();
   await resolveViewerTimeZone();
   const kind = await probeHost();
@@ -3964,7 +4640,7 @@ async function boot() {
     renderAuthSlot();
   }
   render();
-  load();
+  load().then(() => openReaderFromUrl());
   if (kind === "local") syncInit();
 }
 
@@ -4102,7 +4778,15 @@ function uniqueWhy(reasons, item) {
       continue;
     }
     if (item && item.points > 0 && /^\d+ points$/i.test(x.text)) continue;
+    if (item && item.sources && item.sources.length > 1
+        && /^picked up by /i.test(x.text)) continue;
+    if (item && item.comments > 0 && /^heavily argued \(\d+ comments?\)$/i.test(x.text)) {
+      x.text = "heavily argued";
+    }
+    const kept = x.text.toLowerCase();
+    if (seen[kept]) continue;
     seen[key] = true;
+    seen[kept] = true;
     out.push(x);
   }
   return out;
@@ -4132,8 +4816,8 @@ function itemHTML(item, i) {
   return '<li class="item">'
     + '<span class="rank">' + n + "</span>"
     + '<div class="body">'
-    + '<a class="title" href="' + esc(item.url) + '" target="_blank" rel="noreferrer">'
-    + formatTitle(item.title) + "</a>"
+    + '<a class="title" href="' + esc(item.url) + '" target="_blank" rel="noreferrer" data-read="'
+    + esc(item.id) + '">' + formatTitle(item.title) + "</a>"
     + '<p class="meta"><span>' + esc(dom) + "</span>"
     + (item.sources && item.sources.length > 1
         ? '<span class="meta-sources">' + esc(item.sources.join(" + ")) + "</span>" : "")
@@ -4175,8 +4859,8 @@ function savedItemHTML(item) {
   return '<li class="item item--plain">'
     + '<div class="body">'
     + (href
-        ? '<a class="title" href="' + esc(href) + '" target="_blank" rel="noreferrer">'
-          + formatTitle(title) + "</a>"
+        ? '<a class="title" href="' + esc(href) + '" target="_blank" rel="noreferrer" data-read="'
+          + esc(item.id) + '">' + formatTitle(title) + "</a>"
         : '<span class="title">' + formatTitle(title) + "</span>")
     + (meta.length ? '<p class="meta">' + meta.join("") + "</p>" : "")
     + '<div class="acts">'
@@ -4206,16 +4890,21 @@ function loadingNoteHTML(copy) {
     + '<span class="load-copy-text">' + copy + "</span></p>";
 }
 
-function renderDigest() {
-  const statusEl = document.getElementById("digest-status");
-  const listEl = document.getElementById("digest-list");
-  const stripsEl = document.getElementById("strips");
+// The digest stories still waiting for a rating, in list order.
+function visibleQueue() {
   const downCanons = downvotedCanonSet();
-  const queue = ranked.filter((it) => {
+  return ranked.filter((it) => {
     if (profile.ratings[it.id]) return false;
     const c = canonUrl(it.url);
     return !(c && downCanons[c]);
   });
+}
+
+function renderDigest() {
+  const statusEl = document.getElementById("digest-status");
+  const listEl = document.getElementById("digest-list");
+  const stripsEl = document.getElementById("strips");
+  const queue = visibleQueue();
   const nRatings = Object.keys(profile.ratings).length;
 
   if (status === "loading") {
@@ -5180,7 +5869,814 @@ function render() {
   renderAuthSlot();
   syncSelDots(sliding);
   queueHeroMorph();
+  if (readerOpen()) renderReaderChrome();
 }
+
+/* ---------------------------------------------------------------- */
+/* Reader                                                            */
+/* ---------------------------------------------------------------- */
+
+// A title click opens the full-screen reader. /api/read decides how a story
+// shows: in Kerning's type, framed, or as a link out with a rating on return.
+const READER_OPEN = true;
+const BETA_READER_KEY = "kerning:beta-reader";
+const READER_PREFS_KEY = "kerning:reader-prefs";
+const READ_ID_RE = /^[0-9a-f]{12}$/;
+const READ_TIMEOUT_MS = 20000;
+const RATE_FLASH_MS = 420;
+const READ_REASONS = {
+  paywall: "It\u2019s for subscribers, so it opens on the site.",
+  optout: "The publisher asks to be read on its own site.",
+  blocked: "The site didn\u2019t let Kerning load it, so it opens there.",
+  short: "It works best on the site.",
+  fetch_failed: "Kerning couldn\u2019t load it just now, so it opens on the site.",
+};
+
+const rd = {
+  list: [],
+  index: -1,
+  source: "digest",
+  resp: null,
+  view: "",
+  articleFor: "",
+  original: false,
+  readTop: 0,
+  ended: false,
+  returned: false,
+  busy: false,
+  seq: 0,
+  shut: true,
+  leaving: false,
+  away: "",
+  prefs: null,
+  restore: {},
+  bars: { hidden: false, lastY: 0, travel: 0, end: false, top: 0, bottom: 0 },
+};
+const readCache = new Map();
+let readerDeepLinkDone = false;
+let readHoverTimer = 0;
+let readerBarsFrame = 0;
+
+function readerEnabled() {
+  if (!window.KerningReader) return false;
+  if (READER_OPEN) return true;
+  try { return localStorage.getItem(BETA_READER_KEY) === "1"; } catch (e) { return false; }
+}
+
+// ?beta=reader turns the reader on in this browser. boot() runs it, since
+// handleSyncLinks() only runs when sync is configured.
+function handleBetaReader() {
+  const params = new URLSearchParams(location.search);
+  if (params.get("beta") !== "reader") return;
+  params.delete("beta");
+  try { localStorage.setItem(BETA_READER_KEY, "1"); } catch (e) { /* private mode */ }
+  const rest = params.toString();
+  history.replaceState(history.state, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
+}
+
+function readerOpen() {
+  const dlg = document.getElementById("reader");
+  return !!(dlg && dlg.open);
+}
+
+function readerItem() {
+  return rd.ended ? null : rd.list[rd.index] || null;
+}
+
+function readerUrl(id) {
+  return location.pathname + KerningReader.withRead(location.search, id) + location.hash;
+}
+
+function safeHref(url) {
+  return /^https?:\/\//i.test(String(url || "")) ? String(url) : "./";
+}
+
+function fetchRead(id) {
+  const key = String(id || "");
+  if (!READ_ID_RE.test(key)) return Promise.resolve(null);
+  if (readCache.has(key)) return readCache.get(key);
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), READ_TIMEOUT_MS);
+  const pending = fetch("/api/read?id=" + key, { signal: ctrl.signal })
+    .then((res) => (res.ok ? res.json() : null))
+    .catch(() => null)
+    .then((data) => {
+      clearTimeout(timer);
+      const ok = !!(data && typeof data === "object" && data.id === key);
+      if (!ok) readCache.delete(key);
+      return ok ? data : null;
+    });
+  readCache.set(key, pending);
+  return pending;
+}
+
+function readerPrefs() {
+  if (!rd.prefs) {
+    let stored = null;
+    try { stored = localStorage.getItem(READER_PREFS_KEY); } catch (e) { /* private mode */ }
+    rd.prefs = KerningReader.normalizePrefs(stored);
+  }
+  return rd.prefs;
+}
+
+function applyReaderPrefs() {
+  const dlg = document.getElementById("reader");
+  const p = readerPrefs();
+  dlg.style.setProperty("--rd-size", KerningReader.SIZES[p.size]);
+  dlg.style.setProperty("--rd-cols", String(KerningReader.WIDTHS[p.width]));
+  dlg.dataset.font = p.font;
+  dlg.dataset.theme = p.theme;
+  dlg.querySelectorAll("[data-pref]").forEach((group) => {
+    const value = String(p[group.dataset.pref]);
+    group.querySelectorAll("[data-v]").forEach((b) => {
+      const on = b.dataset.v === value;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-checked", on ? "true" : "false");
+    });
+  });
+}
+
+function setReaderPref(key, value) {
+  const scroll = document.getElementById("rd-scroll");
+  const room = scroll.scrollHeight - scroll.clientHeight;
+  const at = room > 0 ? scroll.scrollTop / room : 0;
+  const next = Object.assign({}, readerPrefs());
+  next[key] = key === "size" ? Number(value) : value;
+  rd.prefs = KerningReader.normalizePrefs(next);
+  try { localStorage.setItem(READER_PREFS_KEY, JSON.stringify(rd.prefs)); } catch (e) { /* private mode */ }
+  applyReaderPrefs();
+  const after = scroll.scrollHeight - scroll.clientHeight;
+  if (after > 0) scroll.scrollTop = at * after;
+  resetReaderBars();
+}
+
+function toggleReaderPrefs(open, focusTrigger) {
+  const panel = document.getElementById("rd-prefs");
+  const trigger = document.getElementById("rd-aa");
+  const show = open == null ? panel.hidden : !!open;
+  if (show === !panel.hidden) return;
+  panel.hidden = !show;
+  trigger.setAttribute("aria-expanded", show ? "true" : "false");
+  if (show) {
+    syncReaderBars();
+    const first = panel.querySelector('[aria-checked="true"]');
+    if (first) first.focus();
+  } else {
+    resetReaderBars();
+    if (focusTrigger) trigger.focus();
+  }
+}
+
+function readerSpan(text) {
+  const span = document.createElement("span");
+  span.textContent = text;
+  return span;
+}
+
+function readerButton(label, act, className) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = className;
+  b.dataset.rd = act;
+  b.textContent = label;
+  return b;
+}
+
+function readerSite(item, article) {
+  return (article && article.site) || domainOf(item.url) || "the site";
+}
+
+function readerSiteLink(item, label) {
+  const a = document.createElement("a");
+  a.href = safeHref(item.url);
+  a.target = "_blank";
+  a.rel = "noreferrer";
+  a.dataset.rd = "away";
+  a.textContent = label;
+  return a;
+}
+
+function readerDate(iso) {
+  const d = new Date(String(iso) + "T00:00:00");
+  if (isNaN(d.getTime())) return "";
+  return d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+}
+
+function readerDiscussion(item) {
+  const hn = item.hn || "";
+  if (!/^https?:\/\//i.test(hn) || canonUrl(hn) === canonUrl(item.url)) return null;
+  const onHn = domainOf(hn) === "news.ycombinator.com";
+  const n = Number(item.comments) || 0;
+  const label = n > 0
+    ? n + " comment" + (n === 1 ? "" : "s") + (onHn ? " on Hacker News" : "")
+    : (onHn ? "Discussion on Hacker News" : "Discussion");
+  const a = document.createElement("a");
+  a.href = hn;
+  a.target = "_blank";
+  a.rel = "noreferrer";
+  a.textContent = label;
+  return a;
+}
+
+function readerFind(id) {
+  const queue = visibleQueue();
+  let i = queue.findIndex((it) => String(it.id) === id);
+  if (i >= 0) return { list: queue, index: i, source: "digest" };
+  const saved = savedSorted().filter((s) => s.url);
+  i = saved.findIndex((s) => String(s.id) === id);
+  if (i >= 0) return { list: saved, index: i, source: "saved" };
+  const any = ranked.find((it) => String(it.id) === id) || raw.find((it) => String(it.id) === id);
+  return any ? { list: [any], index: 0, source: "digest" } : null;
+}
+
+function openReaderFromTitle(link) {
+  const id = String(link.dataset.read || "");
+  const fromSaved = !!link.closest("#saved-list");
+  const list = fromSaved ? savedSorted().filter((s) => s.url) : visibleQueue();
+  const index = list.findIndex((it) => String(it.id) === id);
+  if (index < 0) return false;
+  openReader(list, index, fromSaved ? "saved" : "digest");
+  return true;
+}
+
+// Opens ?read=<id> once the digest has loaded, or again when Forward
+// returns to a reader entry. The page underneath stays on the digest.
+function openReaderFromUrl(opts) {
+  const fromHistory = !!(opts && opts.fromHistory);
+  if (!fromHistory) {
+    if (readerDeepLinkDone) return;
+    readerDeepLinkDone = true;
+  }
+  const id = new URLSearchParams(location.search).get("read");
+  if (!id || !readerEnabled()) return;
+  const clean = readerUrl("");
+  const found = readerFind(String(id));
+  if (!found) {
+    history.replaceState(null, "", clean);
+    return;
+  }
+  if (!fromHistory) history.replaceState(null, "", clean);
+  if (found.source === "saved" && tab !== "saved") {
+    tab = "saved";
+    render();
+  }
+  openReader(found.list, found.index, found.source, { fromHistory: fromHistory });
+}
+
+function openReader(list, index, source, opts) {
+  const dlg = document.getElementById("reader");
+  if (!list[index]) return;
+  rd.list = list.slice();
+  rd.source = source;
+  rd.restore = {};
+  rd.shut = false;
+  applyReaderPrefs();
+  toggleReaderPrefs(false);
+  // While a close is still stepping back, popstate adds the entry once it lands.
+  // A reader entry that a close never stepped back from is reused, not stacked.
+  if (!(opts && opts.fromHistory) && !rd.leaving) {
+    const url = readerUrl(rd.list[index].id);
+    if (history.state && history.state.kerningReader) history.replaceState({ kerningReader: 1 }, "", url);
+    else history.pushState({ kerningReader: 1 }, "", url);
+  }
+  showStory(index, true);
+  if (!dlg.open) dlg.showModal();
+  document.getElementById("rd-scroll").focus({ preventScroll: true });
+}
+
+function showStory(index, quiet) {
+  const item = rd.list[index];
+  if (!item) return;
+  rd.index = index;
+  rd.ended = false;
+  rd.resp = null;
+  rd.view = "loading";
+  rd.articleFor = "";
+  rd.original = false;
+  rd.readTop = 0;
+  rd.returned = false;
+  rd.busy = false;
+  rd.away = "";
+  const seq = ++rd.seq;
+  if (history.state && history.state.kerningReader) {
+    history.replaceState(history.state, "", readerUrl(item.id));
+  }
+  stopReaderFrame();
+  showReaderLayer("article");
+  fillReaderHead(item, null);
+  document.getElementById("rd-body").innerHTML = loadingNoteHTML("Opening the story.");
+  document.getElementById("rd-foot").replaceChildren();
+  document.getElementById("rd-scroll").scrollTop = 0;
+  resetReaderBars();
+  renderReaderChrome();
+  if (!quiet) {
+    document.getElementById("rd-live").textContent = (index + 1) + " of " + rd.list.length + ": " + (item.title || "");
+  }
+  fetchRead(item.id).then((resp) => {
+    if (seq !== rd.seq) return;
+    rd.resp = resp;
+    renderReaderView();
+    const next = rd.list[index + 1];
+    if (next) fetchRead(next.id);
+  });
+}
+
+function renderReaderView() {
+  const item = readerItem();
+  if (!item) return;
+  rd.view = KerningReader.chooseView(rd.resp, rd.original);
+  if (rd.view !== "frame") stopReaderFrame();
+  if (rd.view === "reader") renderReaderArticle(item, rd.resp.article);
+  else if (rd.view === "frame") renderReaderFrame(item);
+  else renderReaderLink(item);
+  renderReaderChrome();
+}
+
+// Hiding the article for the original page collapses the scroll area, so its place is kept here.
+function toggleReaderOriginal() {
+  const scroller = document.getElementById("rd-scroll");
+  if (rd.view === "reader") rd.readTop = scroller.scrollTop;
+  rd.original = !rd.original;
+  renderReaderView();
+  if (rd.view === "reader") scroller.scrollTop = rd.readTop;
+  resetReaderBars();
+}
+
+function showReaderLayer(name) {
+  const frameOn = name === "frame";
+  document.getElementById("rd-article").hidden = name !== "article";
+  document.getElementById("rd-card").hidden = name !== "card";
+  document.getElementById("rd-frame").hidden = !frameOn;
+  document.getElementById("rd-frame-note").hidden = !frameOn;
+}
+
+function fillReaderHead(item, article) {
+  const site = readerSite(item, article);
+  const bits = [site];
+  if (article && article.date) bits.push(readerDate(article.date));
+  if (article && article.minutes) bits.push(article.minutes + " min read");
+  document.getElementById("rd-meta").replaceChildren(...bits.filter(Boolean).map(readerSpan));
+  document.getElementById("rd-title").textContent = item.title || site;
+  const byline = document.getElementById("rd-byline");
+  byline.replaceChildren();
+  if (article && article.byline) byline.appendChild(readerSpan("By " + article.byline));
+  if (article) byline.appendChild(readerSiteLink(item, "Read on " + site));
+}
+
+function renderReaderArticle(item, article) {
+  showReaderLayer("article");
+  if (rd.articleFor === String(item.id)) return;
+  rd.articleFor = String(item.id);
+  fillReaderHead(item, article);
+  const body = document.getElementById("rd-body");
+  body.replaceChildren(KerningReader.rebuildArticle(article.html, document));
+  playNoteIn(body);
+  const foot = document.getElementById("rd-foot");
+  foot.replaceChildren(readerSiteLink(item, "Read on " + readerSite(item, article)));
+  const talk = readerDiscussion(item);
+  if (talk) foot.appendChild(talk);
+}
+
+function renderReaderFrame(item) {
+  showReaderLayer("frame");
+  const frame = document.getElementById("rd-frame");
+  const url = safeHref(item.url);
+  if (frame.dataset.src === url) return;
+  frame.classList.remove("is-loaded");
+  frame.dataset.src = url;
+  document.getElementById("rd-frame-note").textContent = "Opening " + readerSite(item, null) + ".";
+  frame.src = url;
+}
+
+function stopReaderFrame() {
+  const frame = document.getElementById("rd-frame");
+  if (!frame.dataset.src) return;
+  frame.dataset.src = "";
+  frame.classList.remove("is-loaded");
+  frame.src = "about:blank";
+}
+
+function renderReaderLink(item) {
+  showReaderLayer("card");
+  const site = readerSite(item, null);
+  const reason = rd.resp && rd.resp.reason;
+  document.getElementById("rd-card-meta").replaceChildren(readerSpan(site));
+  document.getElementById("rd-card-title").textContent = rd.returned ? "How was it?" : (item.title || site);
+  document.getElementById("rd-card-note").textContent = rd.returned
+    ? item.title || ""
+    : (rd.resp ? READ_REASONS[reason] || READ_REASONS.fetch_failed : "It opens on the site, in a new tab.");
+  const open = readerSiteLink(item, "Open on " + site);
+  open.className = "btn ui-btn" + (rd.returned ? " ui-btn--outline" : "");
+  document.getElementById("rd-card-acts").replaceChildren(open);
+}
+
+function readerFresh() {
+  if (rd.source !== "digest") return [];
+  const have = new Set(rd.list.map((x) => String(x.id)));
+  return visibleQueue().filter((it) => !have.has(String(it.id)));
+}
+
+function showReaderEnd() {
+  rd.seq++;
+  rd.ended = true;
+  rd.view = "end";
+  rd.busy = false;
+  rd.away = "";
+  stopReaderFrame();
+  showReaderLayer("card");
+  const fresh = readerFresh();
+  const title = rd.source === "saved"
+    ? "That\u2019s your reading list."
+    : (mode === "curated" ? cadenceCopy(cadence).empty : "That\u2019s the list.");
+  document.getElementById("rd-card-meta").replaceChildren();
+  document.getElementById("rd-card-title").textContent = title;
+  document.getElementById("rd-card-note").textContent = fresh.length
+    ? "Your ratings brought in " + fresh.length + " more " + (fresh.length === 1 ? "story" : "stories") + "."
+    : "";
+  const acts = [];
+  if (fresh.length) acts.push(readerButton("Keep going", "keep", "btn ui-btn"));
+  acts.push(readerButton(rd.source === "saved" ? "Back to saved" : "Back to digest", "close",
+    "btn ui-btn" + (fresh.length ? " ui-btn--outline" : "")));
+  document.getElementById("rd-card-acts").replaceChildren(...acts);
+  document.getElementById("rd-scroll").scrollTop = 0;
+  resetReaderBars();
+  document.getElementById("rd-live").textContent = title;
+  renderReaderChrome();
+  acts[0].focus();
+}
+
+function readerKeepGoing() {
+  const fresh = readerFresh();
+  if (!fresh.length) {
+    closeReader();
+    return;
+  }
+  const start = rd.list.length;
+  rd.list = rd.list.concat(fresh);
+  showStory(start);
+  document.getElementById("rd-scroll").focus({ preventScroll: true });
+}
+
+function renderReaderChrome() {
+  const dlg = document.getElementById("reader");
+  const item = readerItem();
+  const n = rd.list.length;
+  dlg.dataset.view = rd.view;
+  syncReaderBars();
+  document.getElementById("rd-pos").textContent = rd.ended ? "End" : (rd.index + 1) + " of " + n;
+  dlg.querySelector('[data-rd="prev"]').setAttribute("aria-disabled", (rd.ended ? n === 0 : rd.index <= 0) ? "true" : "false");
+  dlg.querySelector('[data-rd="next"]').setAttribute("aria-disabled", rd.ended ? "true" : "false");
+  const aa = document.getElementById("rd-aa");
+  aa.hidden = rd.view !== "reader";
+  if (aa.hidden) toggleReaderPrefs(false);
+  const hasArticle = !!(rd.resp && rd.resp.view === "reader" && rd.resp.article);
+  const modeBtn = document.getElementById("rd-mode");
+  modeBtn.hidden = !item || !hasArticle || rd.resp.frame !== true;
+  modeBtn.textContent = rd.view === "frame" ? "Reader" : "Original";
+  const open = document.getElementById("rd-open");
+  open.hidden = !item;
+  document.getElementById("rd-bottom").hidden = !item;
+  if (!item) return;
+  open.href = safeHref(item.url);
+  document.getElementById("rd-open-site").textContent = " on " + readerSite(item, hasArticle ? rd.resp.article : null);
+  const rec = profile.ratings[item.id];
+  const liked = !!(rec && rec.r > 0);
+  const disliked = !!(rec && rec.r < 0);
+  const up = dlg.querySelector('[data-rd="up"]');
+  const down = dlg.querySelector('[data-rd="down"]');
+  up.classList.toggle("is-chosen", liked);
+  up.setAttribute("aria-pressed", liked ? "true" : "false");
+  up.textContent = liked ? "Liked" : "More like this";
+  down.classList.toggle("is-chosen", disliked);
+  down.setAttribute("aria-pressed", disliked ? "true" : "false");
+  down.textContent = disliked ? "Disliked" : "Less like this";
+  const save = dlg.querySelector('[data-rd="save"]');
+  const saved = isSaved(item);
+  save.classList.toggle("saved", saved);
+  save.setAttribute("aria-pressed", saved ? "true" : "false");
+  save.textContent = saved ? "Saved" : "Save";
+}
+
+function readerStep(dir) {
+  if (rd.ended) {
+    if (dir < 0 && rd.list.length) showStory(rd.list.length - 1);
+    return;
+  }
+  const i = rd.index + dir;
+  if (i < 0) return;
+  if (i >= rd.list.length) showReaderEnd();
+  else showStory(i);
+}
+
+// Saved stories leave the reading list when rated; keep what undo needs to put back.
+function readerApply(item, value) {
+  const fromSaved = rd.source === "saved";
+  if (fromSaved) {
+    const i = savedIndex(item);
+    const keep = { saved: i >= 0 ? Object.assign({}, profile.saved[i]) : null, article: "" };
+    const url = value > 0 ? normalizeArticleUrl(item.url || "") : "";
+    const canon = url ? canonUrl(url) : "";
+    if (canon && !(profile.seeds.articles || []).some((a) => canonUrl(a.url) === canon)) keep.article = canon;
+    rd.restore[item.id] = keep;
+  }
+  applyRating(item, value, fromSaved);
+}
+
+function readerUndo(item) {
+  const keep = rd.restore[item.id];
+  delete rd.restore[item.id];
+  if (keep && keep.saved && savedIndex(keep.saved) < 0) profile.saved.push(keep.saved);
+  if (keep && keep.article) {
+    profile.seeds.articles = (profile.seeds.articles || []).filter((a) => canonUrl(a.url) !== keep.article);
+  }
+  undo(item);
+}
+
+function readerRate(value) {
+  const item = readerItem();
+  if (!item || rd.busy) return;
+  const rec = profile.ratings[item.id];
+  if (rec && (rec.r > 0) === (value > 0)) {
+    readerUndo(item);
+    return;
+  }
+  if (rec) readerUndo(item);
+  readerApply(item, value);
+  rd.busy = true;
+  syncReaderBars();
+  const seq = rd.seq;
+  window.setTimeout(() => {
+    if (seq !== rd.seq || !readerOpen()) return;
+    rd.busy = false;
+    const ids = rd.list.map((x) => String(x.id));
+    const next = KerningReader.nextUnrated(ids, rd.index, (id) => !!profile.ratings[id]);
+    if (next >= 0) showStory(next);
+    else showReaderEnd();
+  }, RATE_FLASH_MS);
+}
+
+function readerSave() {
+  const item = readerItem();
+  if (item) toggleSave(item);
+}
+
+function closeReader() {
+  const dlg = document.getElementById("reader");
+  if (!dlg.open) return;
+  dlg.close();
+  readerShut();
+}
+
+// The dialog's close event arrives a task later, possibly after the reader has
+// opened again, so closing finishes here and the event only covers native closes.
+function readerShut() {
+  if (rd.shut) return;
+  rd.shut = true;
+  rd.seq++;
+  rd.busy = false;
+  rd.away = "";
+  stopReaderFrame();
+  toggleReaderPrefs(false);
+  if (history.state && history.state.kerningReader) {
+    rd.leaving = true;
+    history.back();
+  }
+  restoreReaderFocus();
+}
+
+// Focus goes back to the last story read, or the nearest one still listed.
+function restoreReaderFocus() {
+  const ids = rd.list.map((x) => String(x.id));
+  const at = Math.min(Math.max(rd.index, 0), ids.length - 1);
+  const order = ids.slice(at).concat(ids.slice(0, at).reverse());
+  for (const id of order) {
+    const link = document.querySelector('a.title[data-read="' + CSS.escape(id) + '"]');
+    if (link && link.offsetParent !== null) {
+      link.focus({ preventScroll: true });
+      link.scrollIntoView({ block: "center" });
+      return;
+    }
+  }
+  const current = document.querySelector(".tab.on");
+  if (current) current.focus();
+}
+
+// The original page scrolls inside its frame, out of sight, so only the article lets the bars go.
+function readerBarsPinned() {
+  return rd.view !== "reader" || rd.busy || !document.getElementById("rd-prefs").hidden;
+}
+
+function syncReaderBars() {
+  const dlg = document.getElementById("reader");
+  const bars = rd.bars.hidden && !readerBarsPinned() ? "hidden" : "shown";
+  if (dlg.dataset.bars !== bars) dlg.dataset.bars = bars;
+}
+
+// Called whenever code moves the article itself, so the jump doesn't count as reading.
+function resetReaderBars() {
+  rd.bars.hidden = false;
+  rd.bars.lastY = document.getElementById("rd-scroll").scrollTop;
+  rd.bars.travel = 0;
+  syncReaderBars();
+}
+
+function showReaderBars() {
+  if (!rd.bars.hidden) return;
+  rd.bars.hidden = false;
+  rd.bars.travel = 0;
+  syncReaderBars();
+}
+
+function readerBarsScrolled() {
+  readerBarsFrame = 0;
+  if (readerBarsPinned()) {
+    resetReaderBars();
+    return;
+  }
+  const y = document.getElementById("rd-scroll").scrollTop;
+  Object.assign(rd.bars, KerningReader.barsAfterScroll(rd.bars, y, { top: rd.bars.top, end: rd.bars.end }));
+  syncReaderBars();
+}
+
+(function bindReader() {
+  const dlg = document.getElementById("reader");
+  const frame = document.getElementById("rd-frame");
+  const scroller = document.getElementById("rd-scroll");
+  const topBar = dlg.querySelector(".rd-top");
+  const bottomBar = document.getElementById("rd-bottom");
+  let endWatch = null;
+  let endMargin = -1;
+  let tapReady = false;
+
+  scroller.addEventListener("scroll", () => {
+    if (!readerBarsFrame) readerBarsFrame = requestAnimationFrame(readerBarsScrolled);
+  }, { passive: true });
+
+  // The end counts once the article's footer clears the bottom bar, so the bar never covers the last lines.
+  function watchReaderEnd(bottom) {
+    if (endWatch) endWatch.disconnect();
+    endWatch = new IntersectionObserver((entries) => {
+      rd.bars.end = entries[entries.length - 1].isIntersecting;
+      if (rd.bars.end) showReaderBars();
+    }, { root: scroller, rootMargin: "0px 0px " + -bottom + "px 0px" });
+    endWatch.observe(document.getElementById("rd-foot"));
+  }
+
+  const sizeBars = new ResizeObserver(() => {
+    if (!dlg.open) return;
+    const top = topBar.offsetHeight;
+    const bottom = bottomBar.offsetHeight;
+    const gutter = scroller.offsetWidth - scroller.clientWidth;
+    const both = String(getComputedStyle(scroller).scrollbarGutter || "").includes("both");
+    dlg.style.setProperty("--rd-top-h", top + "px");
+    dlg.style.setProperty("--rd-bottom-h", bottom + "px");
+    dlg.style.setProperty("--rd-sb", (both ? gutter / 2 : gutter) + "px");
+    rd.bars.top = top;
+    rd.bars.bottom = bottom;
+    if (bottom !== endMargin) {
+      endMargin = bottom;
+      watchReaderEnd(bottom);
+    }
+  });
+  [topBar, bottomBar, scroller].forEach((el) => sizeBars.observe(el));
+
+  // The bars sit outside the scroller, so a wheel over one scrolls the article for it.
+  [topBar, bottomBar].forEach((bar) => {
+    bar.addEventListener("wheel", (e) => {
+      if (e.ctrlKey) return;
+      const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? scroller.clientHeight : 1;
+      scroller.scrollBy(0, e.deltaY * unit);
+    }, { passive: true });
+  });
+
+  dlg.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse" || !rd.bars.hidden) return;
+    if (e.clientY <= rd.bars.top || e.clientY >= dlg.clientHeight - rd.bars.bottom) showReaderBars();
+  }, { passive: true });
+
+  // A tap that clears a selection or closes text settings is only doing that.
+  scroller.addEventListener("pointerdown", (e) => {
+    const sel = window.getSelection();
+    const quiet = (!sel || sel.isCollapsed) && document.getElementById("rd-prefs").hidden;
+    tapReady = quiet && (e.pointerType === "touch" || e.pointerType === "pen");
+  }, { passive: true });
+
+  scroller.addEventListener("click", (e) => {
+    const tapped = tapReady;
+    tapReady = false;
+    if (!tapped || rd.view !== "reader" || rd.bars.end || scroller.scrollTop <= rd.bars.top) return;
+    if (e.target.closest("a, button, input, select, textarea, label, summary, audio, video")) return;
+    rd.bars.hidden = !rd.bars.hidden;
+    rd.bars.travel = 0;
+    syncReaderBars();
+  });
+
+  dlg.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-rd]");
+    if (!b) return;
+    const act = b.dataset.rd;
+    if (act === "away") {
+      const item = readerItem();
+      if (item) rd.away = String(item.id);
+      return;
+    }
+    if (b.getAttribute("aria-disabled") === "true") return;
+    if (act === "close") closeReader();
+    else if (act === "prev") readerStep(-1);
+    else if (act === "next") readerStep(1);
+    else if (act === "prefs") toggleReaderPrefs();
+    else if (act === "mode") toggleReaderOriginal();
+    else if (act === "up") readerRate(1);
+    else if (act === "down") readerRate(-1);
+    else if (act === "save") readerSave();
+    else if (act === "keep") readerKeepGoing();
+    else if (act === "pref") setReaderPref(b.closest("[data-pref]").dataset.pref, b.dataset.v);
+  });
+
+  dlg.addEventListener("keydown", (e) => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    const t = e.target;
+    if (t.closest("#rd-prefs") || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable) return;
+    if (e.key === "ArrowRight" || e.key === "j" || e.key === "J") {
+      e.preventDefault();
+      readerStep(1);
+    } else if (e.key === "ArrowLeft" || e.key === "k" || e.key === "K") {
+      e.preventDefault();
+      readerStep(-1);
+    }
+  });
+
+  document.getElementById("rd-prefs").addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const group = e.target.closest("[data-pref]");
+    const chip = e.target.closest("[data-v]");
+    if (!group || !chip) return;
+    const chips = Array.from(group.querySelectorAll("[data-v]"));
+    const i = chips.indexOf(chip);
+    const next = chips[(i + (e.key === "ArrowRight" ? 1 : -1) + chips.length) % chips.length];
+    next.focus();
+    setReaderPref(group.dataset.pref, next.dataset.v);
+    e.preventDefault();
+  });
+
+  dlg.addEventListener("pointerdown", (e) => {
+    if (document.getElementById("rd-prefs").hidden) return;
+    if (e.target.closest("#rd-prefs") || e.target.closest("#rd-aa")) return;
+    toggleReaderPrefs(false);
+  });
+
+  dlg.addEventListener("cancel", (e) => {
+    if (document.getElementById("rd-prefs").hidden) return;
+    e.preventDefault();
+    toggleReaderPrefs(false, true);
+  });
+
+  dlg.addEventListener("close", () => {
+    if (!dlg.open) readerShut();
+  });
+
+  frame.addEventListener("load", () => {
+    if (frame.dataset.src) frame.classList.add("is-loaded");
+  });
+
+  window.addEventListener("popstate", (e) => {
+    const onReader = !!(e.state && e.state.kerningReader);
+    if (rd.leaving) {
+      rd.leaving = false;
+      const item = rd.list[rd.index];
+      if (readerOpen() && !onReader && item) history.pushState({ kerningReader: 1 }, "", readerUrl(item.id));
+      return;
+    }
+    if (readerOpen()) {
+      if (!onReader) closeReader();
+      return;
+    }
+    if (onReader) openReaderFromUrl({ fromHistory: true });
+  });
+
+  // Coming back from a story that opened on its site: ask how it was.
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible" || !readerOpen() || !rd.away) return;
+    const away = rd.away;
+    rd.away = "";
+    const item = readerItem();
+    if (!item || String(item.id) !== away || rd.view !== "link" || profile.ratings[item.id]) return;
+    rd.returned = true;
+    renderReaderLink(item);
+    dlg.querySelector('[data-rd="up"]').focus();
+  });
+
+  document.addEventListener("pointerover", (e) => {
+    const link = e.target.closest && e.target.closest("a.title[data-read]");
+    clearTimeout(readHoverTimer);
+    if (!link || !readerEnabled()) return;
+    readHoverTimer = setTimeout(() => fetchRead(link.dataset.read), 120);
+  });
+  document.addEventListener("focusin", (e) => {
+    const link = e.target.closest && e.target.closest("a.title[data-read]");
+    if (link && readerEnabled()) fetchRead(link.dataset.read);
+  });
+})();
 
 /* ---------------------------------------------------------------- */
 /* Wiring                                                            */
@@ -5243,6 +6739,12 @@ document.getElementById("taste-panes").addEventListener("keydown", (e) => {
 });
 
 document.body.addEventListener("click", (e) => {
+  const title = e.target.closest("a.title[data-read]");
+  if (title) {
+    const plain = e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+    if (plain && readerEnabled() && openReaderFromTitle(title)) e.preventDefault();
+    return;
+  }
   const b = e.target.closest("[data-act]");
   if (!b) return;
   const act = b.dataset.act, id = b.dataset.id;
@@ -5409,6 +6911,7 @@ function queueHeroMorph() {
   });
 }
 
+bindAppearance();
 boot();
 window.addEventListener("resize", function () {
   syncSelDots(null);
