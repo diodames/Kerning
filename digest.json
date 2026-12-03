@@ -1,77 +1,81 @@
 {
-  "generated_at": "2026-12-01T23:51:48.562597+00:00",
+  "generated_at": "2026-12-03T05:00:16.316874+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "1 December 2026",
-      "period_start": "2026-12-01",
-      "period_end": "2026-12-01",
+      "label": "2 December 2026",
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-02",
       "items": [
         {
-          "id": "15567aa169e4",
-          "title": "UI SDK",
-          "url": "https://ui-sdk.dev/",
-          "hn": "https://ui-sdk.dev/",
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103756,
+          "created_at_i": 1796119200,
           "sources": [
-            "Sidebar"
+            "Smashing Magazine",
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 3.342,
-          "why": [
-            "editor's pick at Sidebar"
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
           ]
         },
         {
-          "id": "de9c3ccc9bd2",
-          "title": "The art of playing a supporting role",
-          "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
-          "hn": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103721,
+          "created_at_i": 1796137555,
           "sources": [
-            "Sidebar"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 2.675,
+          "sharers": 2,
+          "score": 4.215,
           "why": [
-            "editor's pick at Sidebar"
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
           ]
         },
         {
-          "id": "867947bc59bd",
-          "title": "Signs of the world",
-          "url": "https://signsofthe.world/",
-          "hn": "https://signsofthe.world/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796103828,
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
           "sources": [
-            "Sidebar"
+            "Hacker News"
           ],
           "sharers": 0,
-          "score": 2.343,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
+          "score": 3.573,
+          "why": []
         },
         {
-          "id": "a713ef8a2300",
-          "title": "Trimming the air above a capital letter",
-          "url": "https://www.carmenansio.com/articles/text-box-trim/",
-          "hn": "https://www.carmenansio.com/articles/text-box-trim/",
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103802,
+          "created_at_i": 1796188277,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.343,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -79,120 +83,362 @@
       ],
       "candidates": [
         {
-          "id": "15567aa169e4",
-          "title": "UI SDK",
-          "url": "https://ui-sdk.dev/",
-          "hn": "https://ui-sdk.dev/",
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103756,
+          "created_at_i": 1796119200,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796137555,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.215,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.573,
+          "why": []
+        },
+        {
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188277,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 3.342,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "de9c3ccc9bd2",
-          "title": "The art of playing a supporting role",
-          "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
-          "hn": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
+          "id": "93f91b7dc7dc",
+          "title": "Your model is a dependency",
+          "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "hn": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103721,
+          "created_at_i": 1796188687,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.675,
+          "score": 2.334,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "867947bc59bd",
-          "title": "Signs of the world",
-          "url": "https://signsofthe.world/",
-          "hn": "https://signsofthe.world/",
+          "id": "a3526ee1e1b3",
+          "title": "Agenti-quette",
+          "url": "https://www.agentiquette.dev/",
+          "hn": "https://www.agentiquette.dev/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103828,
+          "created_at_i": 1796188608,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.343,
+          "score": 2.334,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "a713ef8a2300",
-          "title": "Trimming the air above a capital letter",
-          "url": "https://www.carmenansio.com/articles/text-box-trim/",
-          "hn": "https://www.carmenansio.com/articles/text-box-trim/",
+          "id": "91a5375e14e7",
+          "title": "Bullish on human intelligence",
+          "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "hn": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796103802,
+          "created_at_i": 1796188578,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.343,
+          "score": 2.333,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "7e154205a3b1",
-          "title": "The man who keeps over 20% of the Internet running",
-          "url": "https://review.firstround.com/dane-knecht-cloudflare/",
-          "hn": "https://review.firstround.com/dane-knecht-cloudflare/",
+          "id": "27f144fbcdce",
+          "title": "Fragments",
+          "url": "https://tcosta.com/fragments/",
+          "hn": "https://tcosta.com/fragments/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796099566,
+          "created_at_i": 1796188302,
           "sources": [
-            "First Round Review"
+            "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.319,
+          "score": 2.332,
           "why": [
-            "editor's pick at First Round Review"
+            "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "23c75f965750",
-          "title": "DD417 / Here comes the corporate pivot",
-          "url": "https://www.densediscovery.com/issues/417/",
-          "hn": "https://www.densediscovery.com/issues/417/",
+          "id": "45c2103b48ed",
+          "title": "Spectrum (Adobe) — react-stately@3.52.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796014143,
+          "created_at_i": 1796172762,
           "sources": [
-            "Dense Discovery"
+            "Design systems"
           ],
           "sharers": 0,
-          "score": 1.972,
+          "score": 2.249,
           "why": [
-            "editor's pick at Dense Discovery"
+            "editor's pick at Design systems"
           ]
         },
         {
-          "id": "8d2351ade7f3",
-          "title": "We’ve designed away the disagreement",
-          "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+          "id": "5bfba4f110bd",
+          "title": "Spectrum (Adobe) — @react-spectrum/s2@1.9.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796077689,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "77a7b8e262f0",
+          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.6.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "15991cddb5a2",
+          "title": "Spectrum (Adobe) — react-aria-components@1.23.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "2d5e4d2fd04f",
+          "title": "Spectrum (Adobe) — react-aria@3.54.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "95cdd56ae812",
+          "title": "Primer (GitHub) — @primer/react@38.48.0",
+          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796136611,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.091,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c8300b763e66",
+          "title": "Be brief. Be brilliant. Be gone.",
+          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "hn": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133830,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.081,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5a73f2f7e635",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133600,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.08,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "636da4decc44",
+          "title": "Say it out loud: The answer to one of design’s most pressing problems",
+          "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165393,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.407,
+          "score": 1.747,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "c2671ac59f99",
+          "title": "Do AI models design apps that look native?",
+          "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125767,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.585,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "25d86d73733e",
+          "title": "You’re living in a networking event that never ends",
+          "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165377,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.413,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "9d346b445967",
+          "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+          "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125845,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "7bdaf3604ef9",
+          "title": "When GenAIs color brew for color deficiency",
+          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125740,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -208,6 +454,61 @@
       "week_label": "30 November – 6 December 2026",
       "iso_week": "2026-W49",
       "items": [
+        {
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796119200,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796137555,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.215,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.573,
+          "why": []
+        },
         {
           "id": "136b27316001",
           "title": "UI style guides",
@@ -238,6 +539,23 @@
           ],
           "sharers": 0,
           "score": 3.342,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188277,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -309,26 +627,64 @@
           "why": [
             "editor's pick at Product Talk"
           ]
-        },
-        {
-          "id": "867947bc59bd",
-          "title": "Signs of the world",
-          "url": "https://signsofthe.world/",
-          "hn": "https://signsofthe.world/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796103828,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.343,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ],
       "candidates": [
+        {
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796119200,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796137555,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.215,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.573,
+          "why": []
+        },
         {
           "id": "136b27316001",
           "title": "UI style guides",
@@ -359,6 +715,23 @@
           ],
           "sharers": 0,
           "score": 3.342,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188277,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -534,6 +907,74 @@
           ]
         },
         {
+          "id": "93f91b7dc7dc",
+          "title": "Your model is a dependency",
+          "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "hn": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188687,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.334,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a3526ee1e1b3",
+          "title": "Agenti-quette",
+          "url": "https://www.agentiquette.dev/",
+          "hn": "https://www.agentiquette.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.334,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "91a5375e14e7",
+          "title": "Bullish on human intelligence",
+          "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "hn": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188578,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.333,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "27f144fbcdce",
+          "title": "Fragments",
+          "url": "https://tcosta.com/fragments/",
+          "hn": "https://tcosta.com/fragments/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188302,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.332,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "23c75f965750",
           "title": "DD417 / Here comes the corporate pivot",
           "url": "https://www.densediscovery.com/issues/417/",
@@ -568,6 +1009,142 @@
           ]
         },
         {
+          "id": "45c2103b48ed",
+          "title": "Spectrum (Adobe) — react-stately@3.52.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "5bfba4f110bd",
+          "title": "Spectrum (Adobe) — @react-spectrum/s2@1.9.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "77a7b8e262f0",
+          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.6.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "15991cddb5a2",
+          "title": "Spectrum (Adobe) — react-aria-components@1.23.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "2d5e4d2fd04f",
+          "title": "Spectrum (Adobe) — react-aria@3.54.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "95cdd56ae812",
+          "title": "Primer (GitHub) — @primer/react@38.48.0",
+          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796136611,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.091,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c8300b763e66",
+          "title": "Be brief. Be brilliant. Be gone.",
+          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "hn": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133830,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.081,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5a73f2f7e635",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133600,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.08,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
           "id": "8d2351ade7f3",
           "title": "We’ve designed away the disagreement",
           "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
@@ -580,6 +1157,23 @@
           ],
           "sharers": 0,
           "score": 1.982,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "636da4decc44",
+          "title": "Say it out loud: The answer to one of design’s most pressing problems",
+          "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165393,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.747,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -617,6 +1211,74 @@
           "why": [
             "editor's pick at UX Collective"
           ]
+        },
+        {
+          "id": "c2671ac59f99",
+          "title": "Do AI models design apps that look native?",
+          "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125767,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.585,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "25d86d73733e",
+          "title": "You’re living in a networking event that never ends",
+          "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165377,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.413,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "9d346b445967",
+          "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+          "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125845,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "7bdaf3604ef9",
+          "title": "When GenAIs color brew for color deficiency",
+          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125740,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
         }
       ]
     },
@@ -625,6 +1287,61 @@
       "period_start": "2026-12-01",
       "period_end": "2026-12-31",
       "items": [
+        {
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796119200,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796137555,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.215,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.573,
+          "why": []
+        },
         {
           "id": "15567aa169e4",
           "title": "UI SDK",
@@ -638,6 +1355,23 @@
           ],
           "sharers": 0,
           "score": 3.342,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188277,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -667,23 +1401,6 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796103828,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.343,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "a713ef8a2300",
-          "title": "Trimming the air above a capital letter",
-          "url": "https://www.carmenansio.com/articles/text-box-trim/",
-          "hn": "https://www.carmenansio.com/articles/text-box-trim/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796103802,
           "sources": [
             "Sidebar"
           ],
@@ -696,6 +1413,61 @@
       ],
       "candidates": [
         {
+          "id": "04d4cd316e30",
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796119200,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "77a5fe647d62",
+          "title": "24 Accessibility Things That Bring Me Joy",
+          "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796137555,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.215,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ca335027acca",
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "hn": "https://news.ycombinator.com/item?id=50724381",
+          "points": 67,
+          "comments": 20,
+          "created_at_i": 1796179806,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.573,
+          "why": []
+        },
+        {
           "id": "15567aa169e4",
           "title": "UI SDK",
           "url": "https://ui-sdk.dev/",
@@ -708,6 +1480,23 @@
           ],
           "sharers": 0,
           "score": 3.342,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "398343941dd9",
+          "title": "Real-time first-person UI",
+          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188277,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -759,6 +1548,74 @@
           ],
           "sharers": 0,
           "score": 2.343,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "93f91b7dc7dc",
+          "title": "Your model is a dependency",
+          "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "hn": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188687,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.334,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a3526ee1e1b3",
+          "title": "Agenti-quette",
+          "url": "https://www.agentiquette.dev/",
+          "hn": "https://www.agentiquette.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.334,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "91a5375e14e7",
+          "title": "Bullish on human intelligence",
+          "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "hn": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188578,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.333,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "27f144fbcdce",
+          "title": "Fragments",
+          "url": "https://tcosta.com/fragments/",
+          "hn": "https://tcosta.com/fragments/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796188302,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.332,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -781,6 +1638,142 @@
           ]
         },
         {
+          "id": "45c2103b48ed",
+          "title": "Spectrum (Adobe) — react-stately@3.52.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "5bfba4f110bd",
+          "title": "Spectrum (Adobe) — @react-spectrum/s2@1.9.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "77a7b8e262f0",
+          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.6.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "15991cddb5a2",
+          "title": "Spectrum (Adobe) — react-aria-components@1.23.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "2d5e4d2fd04f",
+          "title": "Spectrum (Adobe) — react-aria@3.54.0",
+          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796172762,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.249,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "95cdd56ae812",
+          "title": "Primer (GitHub) — @primer/react@38.48.0",
+          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796136611,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.091,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c8300b763e66",
+          "title": "Be brief. Be brilliant. Be gone.",
+          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "hn": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133830,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.081,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5a73f2f7e635",
+          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796133600,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.08,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
           "id": "23c75f965750",
           "title": "DD417 / Here comes the corporate pivot",
           "url": "https://www.densediscovery.com/issues/417/",
@@ -795,6 +1788,57 @@
           "score": 1.972,
           "why": [
             "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "636da4decc44",
+          "title": "Say it out loud: The answer to one of design’s most pressing problems",
+          "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165393,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.747,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "c2671ac59f99",
+          "title": "Do AI models design apps that look native?",
+          "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125767,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.585,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "25d86d73733e",
+          "title": "You’re living in a networking event that never ends",
+          "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796165377,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.413,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -813,11 +1857,100 @@
           "why": [
             "editor's pick at UX Collective"
           ]
+        },
+        {
+          "id": "9d346b445967",
+          "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+          "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125845,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "7bdaf3604ef9",
+          "title": "When GenAIs color brew for color deficiency",
+          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796125740,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "04d4cd316e30",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n3me3slff22o",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796119200,
+      "sources": [
+        "Smashing Magazine",
+        "Bluesky"
+      ],
+      "sharers": 1,
+      "score": 5.429,
+      "why": [],
+      "authors": [
+        "smashingmagazine.com"
+      ]
+    },
+    {
+      "id": "77a5fe647d62",
+      "title": "24 Accessibility Things That Bring Me Joy",
+      "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
+      "hn": "https://bsky.app/profile/ericwbailey.website/post/3n3mjijfcj22m",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796137555,
+      "sources": [
+        "Bluesky"
+      ],
+      "sharers": 2,
+      "score": 4.215,
+      "why": [
+        "shared by 2 design accounts"
+      ],
+      "authors": [
+        "ericwbailey.website",
+        "piccalil.li"
+      ]
+    },
+    {
+      "id": "ca335027acca",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "hn": "https://news.ycombinator.com/item?id=50724381",
+      "points": 67,
+      "comments": 20,
+      "created_at_i": 1796179806,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.573,
+      "why": []
+    },
     {
       "id": "136b27316001",
       "title": "UI style guides",
@@ -848,6 +1981,23 @@
       ],
       "sharers": 0,
       "score": 3.342,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
+    {
+      "id": "398343941dd9",
+      "title": "Real-time first-person UI",
+      "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796188277,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 3.332,
       "why": [
         "editor's pick at Sidebar"
       ]
@@ -918,23 +2068,6 @@
       "score": 2.535,
       "why": [
         "editor's pick at Product Talk"
-      ]
-    },
-    {
-      "id": "867947bc59bd",
-      "title": "Signs of the world",
-      "url": "https://signsofthe.world/",
-      "hn": "https://signsofthe.world/",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796103828,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 2.343,
-      "why": [
-        "editor's pick at Sidebar"
       ]
     }
   ],

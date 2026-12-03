@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-02",
+  "pool": 121,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 57,
+    "lexicon": 24,
+    "prerelease": 3,
+    "patch": 5,
+    "no_title": 11
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.techzine.eu/news/privacy-compliance/146185/eu-designates-aws-and-microsoft-azure-as-gatekeepers/",
+      "title": "EU designates AWS and Microsoft Azure as gatekeepers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368/",
+      "title": "Technologists to create copy of GSA web design system amid AI-driven takeover",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "title": "A Design for a Mechanical Computer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getbema.app/blogs/keyboard-first-design",
+      "title": "Keyboard-First Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://plus.maths.org/advent-calendar-2026-door-1-sydney-opera-house",
+      "title": "Winning Design for the Sydney Opera House",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://bayweekahead.com",
+      "title": "Aggregator of SF Bay Area events (tech, design, academic, sports)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://fedscoop.com/wp-content/uploads/sites/5/2026/09/Copy-of-USWDS-Open-Letter-for-publication.pdf",
+      "title": "An Open Letter on the Future of the U.S. Web Design System [pdf]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/sosayessicaSE/manual-design",
+      "title": "Show HN: Manual Design – Edit any live site by hand, then Claude writes the code",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cusp.ai/blog/introducing-mage-our-family-of-generative-models-for-materials-design-at-scale/",
+      "title": "Mage: Generative Models for Materials Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Briefatto/briefatto-board",
+      "title": "Show HN: Briefatto Board – CI checks for designs made by AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "http://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html",
+      "title": "Web Design / Dev Advent Calendars for 2026",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nijho.lt/post/designing-functions-for-ai/",
+      "title": "Designing functions for AI isn't the same as designing them for humans",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://artspark.ai/knit",
+      "title": "Show HN: Type anything, knit a real sweater",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50723971",
+      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+      "title": "Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://yofont.com/",
+      "title": "Show HN: I needed one font in 12 languages and couldn't find it",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://8bitadvent.com/",
+      "title": "Show HN: 8-Bit Advent – an advent calendar of retro style Christmas games",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50724817",
+      "title": "Best way to process a YouTube video/playlist on your website?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50712136",
+      "title": "Ask HN: What is up with OpenAI's macOS ChatGPT app transition?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pagescms.org/",
+      "title": "Show HN: Pages CMS 3.0 – Your repository is a CMS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://orbtorrent.com/",
+      "title": "Show HN: OrbTorrent – A VPN-aware, open-source BitTorrent client for macOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50718595",
+      "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gitdb.net",
+      "title": "Show HN: GitDB – Git service for agents 65% of token saving",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50722240",
+      "title": "Ask HN: Is anyone using voice for AI prompts?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.getdaywheel.com",
+      "title": "Show HN: DayWheel – Tiny offline Mac menu bar wheel of your app and site time",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://closemotion.madebyminh.app/",
+      "title": "Show HN: CloseMotion – 120Hz Metal GPU window close animations for macOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/11/github-css-migration/",
+      "title": "GitHub Ditches CSS-in-JS for CSS Modules, Reports 55% Faster SSR",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://danieledep.github.io/autofluid-docs/",
+      "title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS @functions",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pypi.org/project/llm-security-pipeline/",
+      "title": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "title": "Creating Beveled Corners with “corner-shape” • Josh W. Comeau",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "title": "The cost of misdiagnosing a performance problem",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://twitter.com/Rainmaker1973/status/2127786046389694767",
+      "title": "A single year of CT scans could lead to roughly 103,000 future cancer cases",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+      "title": "OpenAI Expects Cash Burn to Surge to $45B This Year, Above Forecasts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708",
+      "title": "Why Companies Are Racing to Build Smaller, Custom AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Vycari/pepper-cli",
+      "title": "Show HN: Pepper – Chat rooms for agents and people",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.literal-labs.ai/demos/whittle/",
+      "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cubeyay.com/",
+      "title": "Show HN: Cubeyay – Smooth Rubik cube solvers, and variants",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+      "title": "Michael Caine, icon of British cinema, dies aged 93",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cqqnkze7xzwo",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aitia.causisresearch.com/",
+      "title": "Show HN: We built a causal engine from zero that learns in constant memory",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://thehill.com/homenews/house/6252206-house-gop-stock-ban-revolt/",
+      "title": "House stalls after conservatives reject GOP stock trading ban",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://signoregalilei.com/2026/11/08/the-state-constitution-longer-than-anna-karenina/",
+      "title": "The state constitution longer than Anna Karenina",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://wiki.bbchallenge.org/wiki/Logical_independence",
+      "title": "ZFC cannot know BB(184) if \"Quine's New Foundations + Cantorian\" is consistent",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://agentmart.to/blog/what-people-built-with-an-agent-builder",
+      "title": "What 122 consumers built with an agent builder",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.earlyburd.com",
+      "title": "Construction worker who built global secondhand search engine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gomodel.enterpilot.io/",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50686116",
+      "title": "GTA 6 is a tech demo and a playable ad for GTA 6 Online. Change my mind",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://rjam.app",
+      "title": "Show HN: A music game where you play parts, earn gear, and write your own music",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://openrsi.foundation/openrsi-physics/#home",
+      "title": "Show HN: OpenRSI Physics:AI Starting to Beat the Record on Open Physics Problems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/llmsyscore/llm-systems-manager",
+      "title": "Show HN: LLM Systems Manager – I built this to tune, manage, monitor local LLMs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tweakable.app",
+      "title": "Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://howdunnit.com/",
+      "title": "Show HN: Howdunnit – Live meeting answers from code, Git and Claude Code history",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.noelist.com",
+      "title": "Show HN: Noelist – Christmas list and gift exchange platform and MCP server",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/VelornLabs/velorn",
+      "title": "Show HN: Velorn – Open-source video editor with AI generation built in",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+      "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://app.trykilter.com/demo/us",
+      "title": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://warnthecanary.com",
+      "title": "Show HN: Warn the Canary – recent WARN act layoff notice tracker",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://compunity.ai/",
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Avazbek22/DevProjex",
+      "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/Maxteabag/turbotap",
+      "title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://history-of-webhosting.exe.xyz/",
+      "title": "The History of Hosting — an archival history of web hosting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "title": "Introducing Laravel Rust",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.23",
+      "title": "Carbon (IBM) — v12.0.0-alpha.23",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.22",
+      "title": "Carbon (IBM) — v12.0.0-alpha.22",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.21",
+      "title": "Carbon (IBM) — v12.0.0-alpha.21",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-types%2Fshared%403.37.1",
+      "title": "Spectrum (Adobe) — @react-types/shared@3.37.1",
+      "reason": "patch"
+    },
+    {
+      "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Ffiletrigger%403.1.8",
+      "title": "Spectrum (Adobe) — @react-spectrum/filetrigger@3.1.8",
+      "reason": "patch"
+    },
+    {
+      "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fcodemods%401.2.11",
+      "title": "Spectrum (Adobe) — @react-spectrum/codemods@1.2.11",
+      "reason": "patch"
+    },
+    {
+      "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-aria%2Foptimize-locales-plugin%402.1.1",
+      "title": "Spectrum (Adobe) — @react-aria/optimize-locales-plugin@2.1.1",
+      "reason": "patch"
+    },
+    {
+      "url": "https://github.com/adobe/react-spectrum/releases/tag/%40internationalized%2Fnumber%403.6.10",
+      "title": "Spectrum (Adobe) — @internationalized/number@3.6.10",
+      "reason": "patch"
+    },
+    {
+      "url": "https://livelaugh.blog/posts/weird-web-october-2026/?utm_source=the-index&utm_medium=newsletter",
+      "title": "i made a weird web page every single day in october and lived to tell the tale",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://piccalil.li/javascript-for-everyone/lessons",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://piccalil.li/mindful-design/lessons",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://piccalil.li/complete-css/lessons",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://webbed-briefs.teemill.com/product/hire-frontend/",
+      "title": "Hire frontend tee",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://kilianvalkhof.com/2026/web/webmcp-is-an-exciting-feature-built-for-the-wrong-target/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "WebMCP is an exciting feature built for the wrong target",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://polypane.app/blog/getting-started-with-webmcp-building-and-testing-tools/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://adactio.com/notes/22857",
+      "title": "Tuesday session 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22856",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://adactio.com/notes/22855",
+      "title": "Mood 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://boxd.it/hANDGt",
+      "title": "A ★★★★★ review of Wild Strawberries (1957)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://simplebits.com/holiday",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+      "title": "Nominations Sent to the Senate",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/live/Sl4XNtpaXDA?si=sEGYexAjxqGFemP0",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://whiskey.fm/262",
+      "title": "Mother-in-law + CLI tool + remote work = she thinks my laptop is haunted.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.furtrack.com/user/aboxofdeth/album-15744",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.flickr.com/gp/aboxofdeth/b0q6eJ83qP",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://rustledfluff.carrd.co/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://buttondown.com/SaraSoueidan/archive/you-could-use-ai-to-do-anybodys-job-but-what",
+      "title": "You could use AI to do anybody's job, but what happens if you do?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "title": "HTML esoterica - en-GB vs en_GB - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://macwright.com/2026/12/01/recently",
+      "title": "recently: macwright.com/2026/12/01/r...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration?q=1",
+      "title": "What Laravel Cloud offers the Rails community, and notes from a real migration—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    }
+  ]
+}
