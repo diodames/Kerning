@@ -1,211 +1,362 @@
 {
-  "generated_at": "2026-12-04T05:56:50.339027+00:00",
+  "generated_at": "2026-12-05T04:18:10.210319+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "3 December 2026",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-03",
+      "label": "4 December 2026",
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-04",
       "items": [
         {
-          "id": "1951d3d0aee3",
-          "title": "Declare: a UI language for you and your AI",
-          "url": "https://davidtemkin.github.io/declarelang/",
-          "hn": "https://davidtemkin.github.io/declarelang/",
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796281544,
+          "created_at_i": 1796321181,
           "sources": [
-            "Sidebar"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 3.371,
+          "sharers": 2,
+          "score": 4.258,
           "why": [
-            "editor's pick at Sidebar"
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
           ]
         },
         {
-          "id": "5a91428378f4",
-          "title": "How we secure Figma's multiplayer agent platform",
-          "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-          "hn": "https://news.ycombinator.com/item?id=50735274",
-          "points": 20,
-          "comments": 1,
-          "created_at_i": 1796242299,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.8,
-          "why": []
-        },
-        {
-          "id": "dc79571beeea",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796223403,
+          "created_at_i": 1796407200,
           "sources": [
             "NN/g"
           ],
           "sharers": 0,
-          "score": 2.759,
+          "score": 3.978,
           "why": [
             "editor's pick at NN/g"
           ]
         },
         {
-          "id": "9b54b8e98cb2",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796222548,
+          "created_at_i": 1796407200,
           "sources": [
             "NN/g"
           ],
           "sharers": 0,
-          "score": 2.756,
+          "score": 3.644,
           "why": [
             "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386038,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.487,
+          "why": [
+            "editor's pick at Design systems"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "1951d3d0aee3",
-          "title": "Declare: a UI language for you and your AI",
-          "url": "https://davidtemkin.github.io/declarelang/",
-          "hn": "https://davidtemkin.github.io/declarelang/",
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796281544,
+          "created_at_i": 1796321181,
           "sources": [
-            "Sidebar"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 3.371,
+          "sharers": 2,
+          "score": 4.258,
           "why": [
-            "editor's pick at Sidebar"
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
           ]
         },
         {
-          "id": "5a91428378f4",
-          "title": "How we secure Figma's multiplayer agent platform",
-          "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-          "hn": "https://news.ycombinator.com/item?id=50735274",
-          "points": 20,
-          "comments": 1,
-          "created_at_i": 1796242299,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.8,
-          "why": []
-        },
-        {
-          "id": "dc79571beeea",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796223403,
+          "created_at_i": 1796407200,
           "sources": [
             "NN/g"
           ],
           "sharers": 0,
-          "score": 2.759,
+          "score": 3.978,
           "why": [
             "editor's pick at NN/g"
           ]
         },
         {
-          "id": "9b54b8e98cb2",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796222548,
+          "created_at_i": 1796407200,
           "sources": [
             "NN/g"
           ],
           "sharers": 0,
-          "score": 2.756,
+          "score": 3.644,
           "why": [
             "editor's pick at NN/g"
           ]
         },
         {
-          "id": "2afd64e9aeb7",
-          "title": "The discipline of deletion",
-          "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-          "hn": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796281676,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.372,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "9c23dff5c6b1",
-          "title": "Carbon (IBM) — v11.122.0",
-          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0",
-          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796218363,
+          "created_at_i": 1796386038,
           "sources": [
             "Design systems"
           ],
           "sharers": 0,
-          "score": 2.074,
+          "score": 3.487,
           "why": [
             "editor's pick at Design systems"
           ]
         },
         {
-          "id": "49c573c040bc",
-          "title": "The designer you can’t afford to cut",
-          "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+          "id": "21081b097b60",
+          "title": "shadcn/ui — shadcn@4.24.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796249797,
+          "created_at_i": 1796290617,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "d3da433358a7",
+          "title": "shadcn/ui — @shadcn/registry@0.3.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796290614,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c989d5e14f09",
+          "title": "The people who hold design systems together",
+          "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386727,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 2.071,
+          "score": 3.025,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "239e20278281",
-          "title": "24 Accessibility",
-          "url": "https://www.24a11y.com",
-          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3oxyd4pf22c",
+          "id": "6336d2b76a68",
+          "title": "Will designers be granted access to the code repository?",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "hn": "https://elchdl.com/notes/essays/designers-in-the-repo/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796221837,
+          "created_at_i": 1796360640,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6e0682e44357",
+          "title": "System 0™",
+          "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "hn": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360580,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "2856278d4582",
+          "title": "2026 App Store Awards",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "hn": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360520,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "8ead89513810",
+          "title": "Every dog in NYC",
+          "url": "https://everydog.nyc/",
+          "hn": "https://everydog.nyc/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "06826c36f2db",
+          "title": "Soil, seeds and weather",
+          "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "hn": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281756,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0aa5413f300e",
+          "title": "I tracked down all 60 birds in GTA 6",
+          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "hn": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281722,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "e7dcc41efa1f",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796422965,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.979,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "d7ab97f49463",
+          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796366705,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.487,
+          "score": 1.764,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "79de6a83b014",
+          "title": "What a Year of Learning and Teaching Accessibility Taught Me - 24 Accessibility",
+          "url": "https://www.24a11y.com/2019/what-a-year-of-learning-and-teaching-accessibility-taught-me/",
+          "hn": "https://bsky.app/profile/arpit.codes/post/3n3szyzonsk2o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796361447,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.734,
           "why": [
             "spotted on Bluesky"
           ],
@@ -214,80 +365,57 @@
           ]
         },
         {
-          "id": "ad9394d99ed0",
-          "title": "Testing flashing content for accessibility issues",
-          "url": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n3p5aypef22z",
+          "id": "62b4e8d7d45d",
+          "title": "Hope lies where autocracies fail",
+          "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796213133,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.455,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "2b92dd280ff1",
-          "title": "Missing trash cans, shifting norms",
-          "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796249736,
+          "created_at_i": 1796335340,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.404,
+          "score": 1.4,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "d8ecc5fff3df",
-          "title": "CSS Golf ⛳ The Daily Hole in One",
-          "url": "https://golf.theadminbar.com/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3n3p5fumg3u2p",
+          "id": "52d07bdff021",
+          "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+          "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796227659,
+          "created_at_i": 1796298559,
           "sources": [
-            "Bluesky"
+            "UX Collective"
           ],
-          "sharers": 1,
-          "score": 1.176,
+          "sharers": 0,
+          "score": 1.252,
           "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
+            "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "eb6dc02575fa",
-          "title": "Advertising & Sponsorship | CSS-Tricks",
-          "url": "https://css-tricks.com/advertising/",
-          "hn": "https://bsky.app/profile/geoffgraham.me/post/3n3owoygb3s26",
+          "id": "54027a0e4226",
+          "title": "System Colors in CSS",
+          "url": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+          "hn": "https://bsky.app/profile/alvaromontoro.com/post/3n3rfbkhths2h",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796220450,
+          "created_at_i": 1796304825,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.148,
+          "score": 1.141,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
-            "geoffgraham.me"
+            "ericwbailey.website"
           ]
         }
       ]
@@ -321,6 +449,27 @@
           ]
         },
         {
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796321181,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.258,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
+          ]
+        },
+        {
           "id": "77a5fe647d62",
           "title": "24 Accessibility Things That Bring Me Joy",
           "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
@@ -342,6 +491,40 @@
           ]
         },
         {
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.978,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "ca335027acca",
           "title": "OpenMono: The open-source mono font",
           "url": "https://openmono.com/",
@@ -355,6 +538,23 @@
           "sharers": 0,
           "score": 3.573,
           "why": []
+        },
+        {
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386038,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.487,
+          "why": [
+            "editor's pick at Design systems"
+          ]
         },
         {
           "id": "136b27316001",
@@ -438,74 +638,6 @@
           "sharers": 0,
           "score": 2.8,
           "why": []
-        },
-        {
-          "id": "dc79571beeea",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796223403,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 2.759,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "9b54b8e98cb2",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796222548,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 2.756,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "bb793410d37a",
-          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796054520,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.589,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "a2955fe51339",
-          "title": "Introducing Proof of Concept for Members",
-          "url": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
-          "hn": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796053965,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.585,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
         }
       ],
       "candidates": [
@@ -526,6 +658,27 @@
           "why": [],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796321181,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.258,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
           ]
         },
         {
@@ -550,6 +703,40 @@
           ]
         },
         {
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.978,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "ca335027acca",
           "title": "OpenMono: The open-source mono font",
           "url": "https://openmono.com/",
@@ -563,6 +750,23 @@
           "sharers": 0,
           "score": 3.573,
           "why": []
+        },
+        {
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386038,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.487,
+          "why": [
+            "editor's pick at Design systems"
+          ]
         },
         {
           "id": "136b27316001",
@@ -630,6 +834,57 @@
           "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "21081b097b60",
+          "title": "shadcn/ui — shadcn@4.24.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796290617,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "d3da433358a7",
+          "title": "shadcn/ui — @shadcn/registry@0.3.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796290614,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c989d5e14f09",
+          "title": "The people who hold design systems together",
+          "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386727,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -937,6 +1192,74 @@
           ]
         },
         {
+          "id": "6336d2b76a68",
+          "title": "Will designers be granted access to the code repository?",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "hn": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360640,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6e0682e44357",
+          "title": "System 0™",
+          "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "hn": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360580,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "2856278d4582",
+          "title": "2026 App Store Awards",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "hn": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360520,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "8ead89513810",
+          "title": "Every dog in NYC",
+          "url": "https://everydog.nyc/",
+          "hn": "https://everydog.nyc/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "23c75f965750",
           "title": "DD417 / Here comes the corporate pivot",
           "url": "https://www.densediscovery.com/issues/417/",
@@ -1141,6 +1464,40 @@
           ]
         },
         {
+          "id": "06826c36f2db",
+          "title": "Soil, seeds and weather",
+          "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "hn": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281756,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0aa5413f300e",
+          "title": "I tracked down all 60 birds in GTA 6",
+          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "hn": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281722,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "8d2351ade7f3",
           "title": "We’ve designed away the disagreement",
           "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
@@ -1155,6 +1512,43 @@
           "score": 1.982,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "e7dcc41efa1f",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796422965,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.979,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "d7ab97f49463",
+          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796366705,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.764,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
           ]
         },
         {
@@ -1189,6 +1583,26 @@
           "score": 1.734,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "79de6a83b014",
+          "title": "What a Year of Learning and Teaching Accessibility Taught Me - 24 Accessibility",
+          "url": "https://www.24a11y.com/2019/what-a-year-of-learning-and-teaching-accessibility-taught-me/",
+          "hn": "https://bsky.app/profile/arpit.codes/post/3n3szyzonsk2o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796361447,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.734,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "sarasoueidan.com"
           ]
         },
         {
@@ -1264,114 +1678,6 @@
           "authors": [
             "piccalil.li"
           ]
-        },
-        {
-          "id": "25d86d73733e",
-          "title": "You’re living in a networking event that never ends",
-          "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796165377,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.413,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "2b92dd280ff1",
-          "title": "Missing trash cans, shifting norms",
-          "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796249736,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.404,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "9d346b445967",
-          "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
-          "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796125845,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.252,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "7bdaf3604ef9",
-          "title": "When GenAIs color brew for color deficiency",
-          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796125740,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.252,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "d8ecc5fff3df",
-          "title": "CSS Golf ⛳ The Daily Hole in One",
-          "url": "https://golf.theadminbar.com/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3n3p5fumg3u2p",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796227659,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.176,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "eb6dc02575fa",
-          "title": "Advertising & Sponsorship | CSS-Tricks",
-          "url": "https://css-tricks.com/advertising/",
-          "hn": "https://bsky.app/profile/geoffgraham.me/post/3n3owoygb3s26",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796220450,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.148,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "geoffgraham.me"
-          ]
         }
       ]
     },
@@ -1400,6 +1706,27 @@
           ]
         },
         {
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796321181,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.258,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
+          ]
+        },
+        {
           "id": "77a5fe647d62",
           "title": "24 Accessibility Things That Bring Me Joy",
           "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
@@ -1421,6 +1748,40 @@
           ]
         },
         {
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.978,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "ca335027acca",
           "title": "OpenMono: The open-source mono font",
           "url": "https://openmono.com/",
@@ -1434,6 +1795,23 @@
           "sharers": 0,
           "score": 3.573,
           "why": []
+        },
+        {
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386038,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.487,
+          "why": [
+            "editor's pick at Design systems"
+          ]
         },
         {
           "id": "1951d3d0aee3",
@@ -1502,40 +1880,6 @@
           "why": []
         },
         {
-          "id": "dc79571beeea",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796223403,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 2.759,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "9b54b8e98cb2",
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796222548,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 2.756,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
           "id": "de9c3ccc9bd2",
           "title": "The art of playing a supporting role",
           "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
@@ -1574,6 +1918,27 @@
           ]
         },
         {
+          "id": "3cd55661617c",
+          "title": "Writing Accessible Training Instructions for Screen Reader Users",
+          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796321181,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.258,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "sarasoueidan.com"
+          ]
+        },
+        {
           "id": "77a5fe647d62",
           "title": "24 Accessibility Things That Bring Me Joy",
           "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
@@ -1595,6 +1960,40 @@
           ]
         },
         {
+          "id": "07140aa9dd1c",
+          "title": "Design Systems 101",
+          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.978,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "d2982bab95f7",
+          "title": "UX Research Cheat Sheet",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796407200,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "ca335027acca",
           "title": "OpenMono: The open-source mono font",
           "url": "https://openmono.com/",
@@ -1608,6 +2007,23 @@
           "sharers": 0,
           "score": 3.573,
           "why": []
+        },
+        {
+          "id": "8aa1efa70956",
+          "title": "shadcn/ui — @shadcn/registry@0.3.1",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386038,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.487,
+          "why": [
+            "editor's pick at Design systems"
+          ]
         },
         {
           "id": "1951d3d0aee3",
@@ -1658,6 +2074,57 @@
           "score": 3.332,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "21081b097b60",
+          "title": "shadcn/ui — shadcn@4.24.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796290617,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "d3da433358a7",
+          "title": "shadcn/ui — @shadcn/registry@0.3.0",
+          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796290614,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "c989d5e14f09",
+          "title": "The people who hold design systems together",
+          "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796386727,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 3.025,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -1841,6 +2308,74 @@
           ],
           "sharers": 0,
           "score": 2.332,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6336d2b76a68",
+          "title": "Will designers be granted access to the code repository?",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "hn": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360640,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6e0682e44357",
+          "title": "System 0™",
+          "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "hn": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360580,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "2856278d4582",
+          "title": "2026 App Store Awards",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "hn": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360520,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "8ead89513810",
+          "title": "Every dog in NYC",
+          "url": "https://everydog.nyc/",
+          "hn": "https://everydog.nyc/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796360460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -2033,6 +2568,57 @@
           ]
         },
         {
+          "id": "06826c36f2db",
+          "title": "Soil, seeds and weather",
+          "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "hn": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281756,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0aa5413f300e",
+          "title": "I tracked down all 60 birds in GTA 6",
+          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "hn": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796281722,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 1.997,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "e7dcc41efa1f",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796422965,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.979,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "23c75f965750",
           "title": "DD417 / Here comes the corporate pivot",
           "url": "https://www.densediscovery.com/issues/417/",
@@ -2050,6 +2636,26 @@
           ]
         },
         {
+          "id": "d7ab97f49463",
+          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796366705,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.764,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
           "id": "636da4decc44",
           "title": "Say it out loud: The answer to one of design’s most pressing problems",
           "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
@@ -2064,6 +2670,26 @@
           "score": 1.747,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "79de6a83b014",
+          "title": "What a Year of Learning and Teaching Accessibility Taught Me - 24 Accessibility",
+          "url": "https://www.24a11y.com/2019/what-a-year-of-learning-and-teaching-accessibility-taught-me/",
+          "hn": "https://bsky.app/profile/arpit.codes/post/3n3szyzonsk2o",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796361447,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.734,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "sarasoueidan.com"
           ]
         },
         {
@@ -2175,6 +2801,23 @@
           ]
         },
         {
+          "id": "62b4e8d7d45d",
+          "title": "Hope lies where autocracies fail",
+          "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796335340,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.4,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "9d346b445967",
           "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
           "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
@@ -2199,6 +2842,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796125740,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.252,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "52d07bdff021",
+          "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+          "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796298559,
           "sources": [
             "UX Collective"
           ],
@@ -2247,6 +2907,26 @@
           "authors": [
             "geoffgraham.me"
           ]
+        },
+        {
+          "id": "54027a0e4226",
+          "title": "System Colors in CSS",
+          "url": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+          "hn": "https://bsky.app/profile/alvaromontoro.com/post/3n3rfbkhths2h",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796304825,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.141,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
         }
       ]
     }
@@ -2272,6 +2952,27 @@
       ]
     },
     {
+      "id": "3cd55661617c",
+      "title": "Writing Accessible Training Instructions for Screen Reader Users",
+      "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
+      "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796321181,
+      "sources": [
+        "Bluesky"
+      ],
+      "sharers": 2,
+      "score": 4.258,
+      "why": [
+        "shared by 2 design accounts"
+      ],
+      "authors": [
+        "ericwbailey.website",
+        "sarasoueidan.com"
+      ]
+    },
+    {
       "id": "77a5fe647d62",
       "title": "24 Accessibility Things That Bring Me Joy",
       "url": "https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/",
@@ -2293,6 +2994,40 @@
       ]
     },
     {
+      "id": "07140aa9dd1c",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796407200,
+      "sources": [
+        "NN/g"
+      ],
+      "sharers": 0,
+      "score": 3.978,
+      "why": [
+        "editor's pick at NN/g"
+      ]
+    },
+    {
+      "id": "d2982bab95f7",
+      "title": "UX Research Cheat Sheet",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796407200,
+      "sources": [
+        "NN/g"
+      ],
+      "sharers": 0,
+      "score": 3.644,
+      "why": [
+        "editor's pick at NN/g"
+      ]
+    },
+    {
       "id": "ca335027acca",
       "title": "OpenMono: The open-source mono font",
       "url": "https://openmono.com/",
@@ -2306,6 +3041,23 @@
       "sharers": 0,
       "score": 3.573,
       "why": []
+    },
+    {
+      "id": "8aa1efa70956",
+      "title": "shadcn/ui — @shadcn/registry@0.3.1",
+      "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+      "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796386038,
+      "sources": [
+        "Design systems"
+      ],
+      "sharers": 0,
+      "score": 3.487,
+      "why": [
+        "editor's pick at Design systems"
+      ]
     },
     {
       "id": "136b27316001",
@@ -2389,74 +3141,6 @@
       "sharers": 0,
       "score": 2.8,
       "why": []
-    },
-    {
-      "id": "dc79571beeea",
-      "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-      "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796223403,
-      "sources": [
-        "NN/g"
-      ],
-      "sharers": 0,
-      "score": 2.759,
-      "why": [
-        "editor's pick at NN/g"
-      ]
-    },
-    {
-      "id": "9b54b8e98cb2",
-      "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-      "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "hn": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796222548,
-      "sources": [
-        "NN/g"
-      ],
-      "sharers": 0,
-      "score": 2.756,
-      "why": [
-        "editor's pick at NN/g"
-      ]
-    },
-    {
-      "id": "bb793410d37a",
-      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "hn": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796054520,
-      "sources": [
-        "Lenny's Newsletter"
-      ],
-      "sharers": 0,
-      "score": 2.589,
-      "why": [
-        "editor's pick at Lenny's Newsletter"
-      ]
-    },
-    {
-      "id": "a2955fe51339",
-      "title": "Introducing Proof of Concept for Members",
-      "url": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
-      "hn": "https://www.proofofconcept.pub/p/introducing-proof-of-concept-for",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796053965,
-      "sources": [
-        "Proof of Concept"
-      ],
-      "sharers": 0,
-      "score": 2.585,
-      "why": [
-        "editor's pick at Proof of Concept"
-      ]
     }
   ],
   "week_start": "2026-11-30",

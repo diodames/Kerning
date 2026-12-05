@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-04",
+  "pool": 133,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 81,
+    "lexicon": 24,
+    "prerelease": 3,
+    "patch": 2,
+    "no_title": 4
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.newsonaut.com/articles/newspaper-design-elements-that-often-didnt-make-the-transition-to-the-web",
+      "title": "Newspaper design elements that often didn't make the transition to the web",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+      "title": "Domino: A robot dog I designed and built from scratch",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.pedbench.com",
+      "title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gestalt.stream/d",
+      "title": "Designs by Gestalt, the AI model that beat professional designers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "title": "Hardware design rules you should never break",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/joetex/SpiresCardGame",
+      "title": "Show HN: Spires, standard playing cards game I designed",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.red5.net/blog/pluggable-live-stream-analysis-extractor-analyzer/",
+      "title": "Pluggable Live Stream Analysis: Designing Red5's Extractor and Analyzer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
+      "title": "China's memory giant CXMT bets on domestic AI chip design as US tightens curbs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.dspe.nl/knowledge/dppm-cases/",
+      "title": "Design Principles for Precision Mechatronics",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Elecash/skillunit",
+      "title": "Show HN: SkillUnit – build your agent skill from your tests",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.thomasmcgee.co/note/making-a-font",
+      "title": "Making a Font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/robinpie/fontliberator",
+      "title": "Fontliberator – automatic font clean-room reimplementor",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aurion-mail.github.io/docs/",
+      "title": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mostlovedproduct.com/",
+      "title": "Show HN: Collect and triage feedback from users and AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/adriantips/boltossource",
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50743781",
+      "title": "Show HN: Omasheet – A Spreadsheet with Exact Numerics",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460",
+      "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+      "title": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.news.com.au/technology/online/hacking/woolworths-cyber-breach-exposes-data-of-14-million-customers/news-story/de1d6c56ababd846ef1b5a7ec69baea0",
+      "title": "Woolworths cyber breach exposes data of 14M customers",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/elsehow/cos-kit",
+      "title": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html",
+      "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked",
+      "title": "Woolworths Database of 14 Million Australian Customers Hacked",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "title": "Geothermal startup is betting lasers can slash drilling costs 95%",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/",
+      "title": "Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/",
+      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://streamhpc.com/blog/2026-12-03/aoko-3-unrolling-and-inlining/",
+      "title": "Advent of Kernel Optimization: What Loop Unrolling and Inlining Cost on a GPU",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getfloo.com/blog/introducing-hybrid-sandboxes",
+      "title": "We cut coding agent compute costs by 65% with hybrid sandboxes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.gstatic.com/images/branding/productlogos/maps_2025/v1/192px.svg",
+      "title": "Google Maps vector logo is 4,303,109 bytes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://squidmaps.io/",
+      "title": "Show HN: Squidmaps – make web maps without code and publish them instantly",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://firicon.vercel.app",
+      "title": "Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://iconists.co/central",
+      "title": "Central Icon System",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://macotron.statico.io/",
+      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://verisky.app/sail/",
+      "title": "Show HN: VeriSky Sail – when to leave on a sailing passage, checked in 5 models",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mexico-residency-guide.vercel.app/consulates",
+      "title": "Show HN: What each Mexican consulate asks in income for a residence visa",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+      "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/refs/heads/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints [pdf]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aeon.co/ideas/what-i-learned-as-a-hired-consultant-for-autodidact-physicists",
+      "title": "What I learned as a hired consultant to autodidact physicists (2016)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://therevelator.org/dugongs-cigarettes/",
+      "title": "Sea Mermaids, Cigarettes, E-Commerce, and the Conservation of Dugongs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/",
+      "title": "He Thought It Was a $49 Video Health Consult. Why Did It Cost More?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+      "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://brianpeek.com/coin-op-and-console-game-promo-tapes/",
+      "title": "Coin-Op and Console Game Promo Tapes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pryzmera.com/",
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://bannedwhere.com",
+      "title": "Show HN: BannedWhere – scan a US food barcode, see what Europe (EU) bans in it",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://depthfield.photo/",
+      "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50756320",
+      "title": "Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' comments",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50747535",
+      "title": "Ask HN: How are crypto exchanges preparing for post-quantum cryptography?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
+      "title": "from paper to screen: HarfBuzz and the shaping of digital text",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.28",
+      "title": "Carbon (IBM) — v12.0.0-alpha.28",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.27",
+      "title": "Carbon (IBM) — v12.0.0-alpha.27",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.26",
+      "title": "Carbon (IBM) — v12.0.0-alpha.26",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.1",
+      "title": "Carbon (IBM) — v11.122.1",
+      "reason": "patch"
+    },
+    {
+      "url": "https://piccalil.li/javascript-for-everyone/lessons/66",
+      "title": "The Intl Object - Challenge",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://capitoilette.com/2026/12/03/the-loneliness-of-the-long-hauler/",
+      "title": "The Loneliness of the Long-Hauler",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22867",
+      "title": "Thursday session 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://rachelandrew.co.uk/archives/2026/12/03/leaving-google/",
+      "title": "Leaving Google | Rachel Andrew",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/3/",
+      "title": "The struggle with the IME composition issue during form submit events - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable",
+      "title": "Redprints Advent: an open source advent calendar app built with Rails, Herb, and AnyCable—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://vertexfrontier.com/data-pipeline-design-patterns/",
+      "title": "Data Pipeline Design Patterns: 9 Fixes for the Failures Every Pipeline Hits",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QtuFPTpiIxA",
+      "title": "Malicious Internet Design [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/mannietech15/system-design-mastery",
+      "title": "Show HN: System design you can run: 25 concepts in plain Python, checked by CI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/weavon/weavon",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.padar.ai/",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://uxmovement.substack.com/p/why-users-see-banner-alerts-but-never",
+      "title": "Why Users See Banner Alerts But Ignore Them",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50762807",
+      "title": "Show HN: Tacit, silent speech headphones that work without calibration",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/",
+      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css/",
+      "title": "Meet Blades, a Worthy Successor to Pico CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "title": "Ukraine's robot missions and Russian war casualties both reach record highs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
+      "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://placesjournal.org/article/the-case-against-autopilot/",
+      "title": "The Case Against Autopilot",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.zwiftroutebuilder.com/",
+      "title": "Build Custom Zwift Routes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.blacksmith.sh/blog/the-cost-of-1-3-million-ceph-clones-a-day",
+      "title": "The cost of 1.3M Ceph clones a day",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+      "title": "The Cost of Getting Everything Right",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.tellgan.com/",
+      "title": "Tellgan – AI Cost Tracking",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mathstodon.xyz/@tao/117722803711982471",
+      "title": "Tao: Cryptocurrency may have the positive use case as a crumple zone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://evervault.com/blog/encryption-can-no-longer-be-cast-in-stone",
+      "title": "Encryption can no longer be cast in stone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cybersecuritynewsreport.com/2026-12-02-microsoft-ai-assisted-isp-intrusion-what-is-proven.html",
+      "title": "Microsoft's CyberStrikeAI ISP Case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://alec.is/posts/a-court-case-fits-in-a-context-window/",
+      "title": "A Court Case Fits in a Context Window",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cmp3vxqnk3p4o",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/farevalo27/status/2128891951617323027",
+      "title": "Show HN: Mechy",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://zoom.earth/places/russia/sarov/#map=wind-speed/model=icon/date=2026-12-04,09:00,+3",
+      "title": "Wind speed map Sarov Russia",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/posit-dev/mcp-console",
+      "title": "Show HN: MCP Console - A sandboxed, polyglot REPL for agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+      "title": "Meta Considers Phone-Like Device in Hardware 'Constellation' Built Around Muse",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://bizzit.ai/",
+      "title": "Show HN: 7 years from \"Yelp for sales\" to a business recommendation engine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://directory.tweet-brain.com",
+      "title": "Show HN: I made a free directory to find the best X Articles by topic",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/coPetence/speicher.md",
+      "title": "Show HN: Speicher.md Git-backed Markdown reader with IdP and MCP access control",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1",
+      "title": "shadcn/ui — shadcn@4.24.1",
+      "reason": "patch"
+    },
+    {
+      "url": "https://wil.to/js4e/newsletter/mat-update-32/",
+      "title": "Thank you for playing. wil.to/js4e/newslet...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=53jGXmbQIzw",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://piccalil.li/the-index/209/",
+      "title": "The Index: Issue #209",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/articles/22868",
+      "title": "Articles: Long-term Performance The closing talk from the performance.now() conference held in Amsterdam in November 2026. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.meetup.com/web-performance-ny/events/317161341/",
+      "title": "Standards from the Field, Thu, Dec 10, 2026, 6:00 PM   | Meetup",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.primarium.info",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://arpit.blog/links/2026/12/aria-is-a-polyfill/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/4/",
+      "title": "Hidden until found - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://gerlacdt.github.io/blog/posts/team_topologies/",
+      "title": "Team Topologies in IT: Cognitive Load, Platform Design, and Team Autonomy",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/AdityaJandu/rpc-dart",
+      "title": "Show HN: Flutter with Node.js with type-safe interface",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50763837",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://losslesslocker.com/",
+      "title": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/benediktbuenz/status/2128869023299277221",
+      "title": "Breaking a key would cost at least 12M USD if there is an n^1/3 attack",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/rorygallagher2024/glasshouse",
+      "title": "Glasshouse Home – Fixing Privacy LG TVs Plus Custom Dashboards",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cradlecms.com",
+      "title": "Cradle a CMS on SBC",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://taisho.design/en/blog/zero-inline-styles-strict-csp",
+      "title": "What a strict CSP blocks in inline styles, and what it lets through",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hopscotchbuilt.com/scanner/",
+      "title": "Show HN: Client-side PDF/CSV parser for HVAC supply-house warranty credits",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://iconicgames.com/devlog/finding-the-game-in-qubx-2.html",
+      "title": "Redesigning a 23 year old casual Windows game",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://foojay.io/today/why-jakartaee-2027/",
+      "title": "Why Use Jakarta EE in 2027: The Technical Case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://attic-pi.vercel.app/",
+      "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50766583",
+      "title": "A Decision Model for Cybersecurity",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/werg/chronolog",
+      "title": "A transactional, eventually consistent, decentralized SQLite",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/LightYagami2435/status/2125764345284243751",
+      "title": "Conspiracy theory: rumor that MIT proved P=BQP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lume.land/blog/posts/lume-4/",
+      "title": "The future of Lume",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.cuvave.com/product?id=fm-1",
+      "title": "",
+      "reason": "no_title"
+    }
+  ]
+}
