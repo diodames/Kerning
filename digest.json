@@ -1,310 +1,48 @@
 {
-  "generated_at": "2026-12-05T04:18:10.210319+00:00",
+  "generated_at": "2026-12-06T03:54:31.204836+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "4 December 2026",
-      "period_start": "2026-12-04",
-      "period_end": "2026-12-04",
+      "label": "5 December 2026",
+      "period_start": "2026-12-05",
+      "period_end": "2026-12-05",
       "items": [
         {
-          "id": "3cd55661617c",
-          "title": "Writing Accessible Training Instructions for Screen Reader Users",
-          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
-          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
+          "id": "440604f31682",
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796321181,
+          "created_at_i": 1796490128,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.617,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "6f66e50bdb2b",
+          "title": "The Accessibility Book Club",
+          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796453109,
           "sources": [
             "Bluesky"
           ],
-          "sharers": 2,
-          "score": 4.258,
+          "sharers": 1,
+          "score": 1.764,
           "why": [
-            "shared by 2 design accounts"
+            "spotted on Bluesky"
           ],
           "authors": [
-            "ericwbailey.website",
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "07140aa9dd1c",
-          "title": "Design Systems 101",
-          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796407200,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.978,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "d2982bab95f7",
-          "title": "UX Research Cheat Sheet",
-          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796407200,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "8aa1efa70956",
-          "title": "shadcn/ui — @shadcn/registry@0.3.1",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796386038,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.487,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "3cd55661617c",
-          "title": "Writing Accessible Training Instructions for Screen Reader Users",
-          "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
-          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3tdxif72k2e",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796321181,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 2,
-          "score": 4.258,
-          "why": [
-            "shared by 2 design accounts"
-          ],
-          "authors": [
-            "ericwbailey.website",
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "07140aa9dd1c",
-          "title": "Design Systems 101",
-          "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796407200,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.978,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "d2982bab95f7",
-          "title": "UX Research Cheat Sheet",
-          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796407200,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "8aa1efa70956",
-          "title": "shadcn/ui — @shadcn/registry@0.3.1",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796386038,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.487,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "21081b097b60",
-          "title": "shadcn/ui — shadcn@4.24.0",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796290617,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.025,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "d3da433358a7",
-          "title": "shadcn/ui — @shadcn/registry@0.3.0",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796290614,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.025,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "c989d5e14f09",
-          "title": "The people who hold design systems together",
-          "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796386727,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.025,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "6336d2b76a68",
-          "title": "Will designers be granted access to the code repository?",
-          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
-          "hn": "https://elchdl.com/notes/essays/designers-in-the-repo/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360640,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6e0682e44357",
-          "title": "System 0™",
-          "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
-          "hn": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360580,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "2856278d4582",
-          "title": "2026 App Store Awards",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-          "hn": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360520,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "8ead89513810",
-          "title": "Every dog in NYC",
-          "url": "https://everydog.nyc/",
-          "hn": "https://everydog.nyc/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "06826c36f2db",
-          "title": "Soil, seeds and weather",
-          "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
-          "hn": "https://infinitegarden.com/articles/soil-seeds-and-weather",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281756,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 1.997,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0aa5413f300e",
-          "title": "I tracked down all 60 birds in GTA 6",
-          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-          "hn": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281722,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 1.997,
-          "why": [
-            "editor's pick at Sidebar"
+            "ericwbailey.website"
           ]
         },
         {
@@ -319,7 +57,7 @@
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.979,
+          "score": 1.406,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -336,6 +74,45 @@
             "Bluesky"
           ],
           "sharers": 1,
+          "score": 1.392,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "440604f31682",
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796490128,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.617,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "6f66e50bdb2b",
+          "title": "The Accessibility Book Club",
+          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796453109,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
           "score": 1.764,
           "why": [
             "spotted on Bluesky"
@@ -345,77 +122,60 @@
           ]
         },
         {
-          "id": "79de6a83b014",
-          "title": "What a Year of Learning and Teaching Accessibility Taught Me - 24 Accessibility",
-          "url": "https://www.24a11y.com/2019/what-a-year-of-learning-and-teaching-accessibility-taught-me/",
-          "hn": "https://bsky.app/profile/arpit.codes/post/3n3szyzonsk2o",
+          "id": "e7dcc41efa1f",
+          "title": "To write better, break the rules",
+          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796361447,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.734,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "62b4e8d7d45d",
-          "title": "Hope lies where autocracies fail",
-          "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796335340,
+          "created_at_i": 1796422965,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.4,
+          "score": 1.406,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "52d07bdff021",
-          "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-          "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+          "id": "d7ab97f49463",
+          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
+          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796298559,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.252,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "54027a0e4226",
-          "title": "System Colors in CSS",
-          "url": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
-          "hn": "https://bsky.app/profile/alvaromontoro.com/post/3n3rfbkhths2h",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796304825,
+          "created_at_i": 1796366705,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.141,
+          "score": 1.392,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "b1cddf2a539b",
+          "title": "Using light-dark() without getting caught out | CSS-Tricks",
+          "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n3ug2qoqht2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796408749,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.209,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "geoffgraham.me"
           ]
         }
       ]
@@ -951,6 +711,23 @@
           "score": 2.675,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "440604f31682",
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796490128,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.617,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
@@ -1552,6 +1329,26 @@
           ]
         },
         {
+          "id": "6f66e50bdb2b",
+          "title": "The Accessibility Book Club",
+          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796453109,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.764,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
           "id": "636da4decc44",
           "title": "Say it out loud: The answer to one of design’s most pressing problems",
           "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
@@ -1637,46 +1434,6 @@
           "score": 1.585,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "239e20278281",
-          "title": "24 Accessibility",
-          "url": "https://www.24a11y.com",
-          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3oxyd4pf22c",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796221837,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.487,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "ad9394d99ed0",
-          "title": "Testing flashing content for accessibility issues",
-          "url": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n3p5aypef22z",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796213133,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.455,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
           ]
         }
       ]
@@ -2194,6 +1951,23 @@
           ]
         },
         {
+          "id": "440604f31682",
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796490128,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.617,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "2afd64e9aeb7",
           "title": "The discipline of deletion",
           "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
@@ -2656,6 +2430,26 @@
           ]
         },
         {
+          "id": "6f66e50bdb2b",
+          "title": "The Accessibility Book Club",
+          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796453109,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.764,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
           "id": "636da4decc44",
           "title": "Say it out loud: The answer to one of design’s most pressing problems",
           "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
@@ -2866,6 +2660,26 @@
           "score": 1.252,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "b1cddf2a539b",
+          "title": "Using light-dark() without getting caught out | CSS-Tricks",
+          "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n3ug2qoqht2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796408749,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.209,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "geoffgraham.me"
           ]
         },
         {

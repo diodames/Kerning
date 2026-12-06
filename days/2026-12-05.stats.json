@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-05",
+  "pool": 66,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 39,
+    "lexicon": 18,
+    "already_closed": 2,
+    "prerelease": 1,
+    "no_title": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://gerlacdt.github.io/blog/posts/team_topologies/",
+      "title": "Team Topologies in IT: Cognitive Load, Platform Design, and Team Autonomy",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/AdityaJandu/rpc-dart",
+      "title": "Show HN: Flutter with Node.js with type-safe interface",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50763837",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://losslesslocker.com/",
+      "title": "Show HN: Eff, Spotify. Stream the music you own, anywhere.",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/benediktbuenz/status/2128869023299277221",
+      "title": "Breaking a key would cost at least 12M USD if there is an n^1/3 attack",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/rorygallagher2024/glasshouse",
+      "title": "Glasshouse Home – Fixing Privacy LG TVs Plus Custom Dashboards",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cradlecms.com",
+      "title": "Cradle a CMS on SBC",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://taisho.design/en/blog/zero-inline-styles-strict-csp",
+      "title": "What a strict CSP blocks in inline styles, and what it lets through",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hopscotchbuilt.com/scanner/",
+      "title": "Show HN: Client-side PDF/CSV parser for HVAC supply-house warranty credits",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://iconicgames.com/devlog/finding-the-game-in-qubx-2.html",
+      "title": "Redesigning a 23 year old casual Windows game",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://foojay.io/today/why-jakartaee-2027/",
+      "title": "Why Use Jakarta EE in 2027: The Technical Case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://attic-pi.vercel.app/",
+      "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50766583",
+      "title": "A Decision Model for Cybersecurity",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/werg/chronolog",
+      "title": "A transactional, eventually consistent, decentralized SQLite",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/LightYagami2435/status/2125764345284243751",
+      "title": "Conspiracy theory: rumor that MIT proved P=BQP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/gitkb/meta",
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lume.land/blog/posts/lume-4/",
+      "title": "The future of Lume",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Research Cheat Sheet",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Design Systems 101",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.29",
+      "title": "Carbon (IBM) — v12.0.0-alpha.29",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.cuvave.com/product?id=fm-1",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/04/long-ago-blocks-away/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Long Ago & Blocks Away",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://macwright.com/2026/12/04/sans-ai",
+      "title": "Sans AI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/design-not-content-is-the-new-battleground-for-technology-law",
+      "title": "Design, Not Content, Is the New Battleground for Technology Law",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50769405",
+      "title": "Ask HN: As the interface becomes agentic, will GUI UX just rot?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
+      "title": "Show HN: KiwiBasil – MangoMint Data Export",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
+      "title": "Nvidia finds 'material weaknesses' in controls over financial reporting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://weft.zip",
+      "title": "Show HN: Weft – A Harness for Creating",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://chainyourmac.com/",
+      "title": "Show HN: ChainYourMac – a scrolling window manager for macOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "title": "California to require businesses to provide customers with human support",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "California requires large companies to offer human customer support",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://oxaide.com/developers",
+      "title": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://napavalleyregister.com/star/lifestyles/st-helena-charles-chuck-orear-obituary-photography-bliss/article_45be47fb-edbe-4301-8fa0-75cdbfb77a4b.html",
+      "title": "Former St. Helena photographer who took iconic Windows XP photo dies at 84",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50771681",
+      "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://youtube.com/shorts/GD0tqRdxFjk?is=w46gGV2RoLmRazxi",
+      "title": "I Built a Transparent Screen Into My PC Case",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://praxis.fast",
+      "title": "Praxis AI – an AI gateway. Composable by design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.16855",
+      "title": "Peer Prediction for Peer Review: Designing a Marketplace for Ideas",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://firsto.co/tools/social-media-kit",
+      "title": "Show HN: Social Media Kit – Client-side banners and avatars with safe zones",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50775020",
+      "title": "Ask HN: The next step after the commercialization of a technology?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/pinak3748/mobile-app-checks",
+      "title": "Show HN: Free Claude Code skills that catch App Store rejections",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "Your Attention Costs $100k",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+      "title": "Californians have the legal right to bypass customer service chatbots",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02638",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+      "title": "Mercedes reaches labour deal to secure German sites in cost row",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dualmac.app/blog/ipad-optimizations-dropped",
+      "title": "Replacing a memcpy with a Metal blit cost my iPad VNC client 15% more CPU",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://carbuzz.com/features/jdm-gentlemans-agreement-japanese-cars-276-hp/",
+      "title": "JDM Gentleman's Agreement: Why Iconic Japanese Cars Are Limited to 276 HP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50776299",
+      "title": "Ask HN: Where to Pivot from Here?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "title": "addEventListener discards duplicates",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://meowni.ca/posts/metronomes/",
+      "title": "Metronomes in JavaScript (2019)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://zeldman.com",
+      "title": "Hand crafted for your pleasure. From the 1990s web: zeldman.com wallpaper.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html?unlocked_article_code=1.VlE.ayI5.sPbk_0Rf_FqI&smid=url-share",
+      "title": "At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast (Gift Article)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/5?s",
+      "title": "HTML-in-Canvas: The “why” behind the viral - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high?utm_source=activity_item",
+      "title": "TBM 454: A Different Kind of High Agency",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/jamesccupps/Slate",
+      "title": "Slate text editor – Goldilocks Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://deepak-chauhan-portfolio-flax.vercel.app",
+      "title": "Show HN: Next.js 3D portfolio with idle WebGL and Accept: text/Markdown",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/charles-orear-windows-xp-bliss-photographer-dies-1836836",
+      "title": "Charles O'Rear, Photographer Behind the Iconic Windows XP Wallpaper, Dies at 84",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/IPv6/DifflyWiki",
+      "title": "Show HN: DifflyWiki – A tiny, Git-diff-friendly single-file wiki (<50 KB)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+      "reason": "lexicon"
+    }
+  ]
+}
