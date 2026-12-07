@@ -1,181 +1,145 @@
 {
-  "generated_at": "2026-12-06T03:54:31.204836+00:00",
+  "generated_at": "2026-12-07T04:13:43.363946+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "5 December 2026",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
+      "label": "6 December 2026",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-06",
       "items": [
         {
-          "id": "440604f31682",
-          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.171,
+          "why": []
+        },
+        {
+          "id": "b79d18931dad",
+          "title": "The mindsets you need thrive in the AI era",
+          "url": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "hn": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796490128,
+          "created_at_i": 1796579118,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.637,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "734b28b978bc",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "hn": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796563888,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.617,
+          "score": 2.522,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "6f66e50bdb2b",
-          "title": "The Accessibility Book Club",
-          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "id": "936b09391546",
+          "title": "A forklift to pick a daisy",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796453109,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.764,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "e7dcc41efa1f",
-          "title": "To write better, break the rules",
-          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796422965,
+          "created_at_i": 1796572854,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.406,
+          "score": 1.788,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "d7ab97f49463",
-          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
-          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796366705,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.392,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "440604f31682",
-          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.171,
+          "why": []
+        },
+        {
+          "id": "b79d18931dad",
+          "title": "The mindsets you need thrive in the AI era",
+          "url": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "hn": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796490128,
+          "created_at_i": 1796579118,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.637,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "734b28b978bc",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "hn": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796563888,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.617,
+          "score": 2.522,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "6f66e50bdb2b",
-          "title": "The Accessibility Book Club",
-          "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3vpesfjdd2a",
+          "id": "936b09391546",
+          "title": "A forklift to pick a daisy",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796453109,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.764,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "e7dcc41efa1f",
-          "title": "To write better, break the rules",
-          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796422965,
+          "created_at_i": 1796572854,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.406,
+          "score": 1.788,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "d7ab97f49463",
-          "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
-          "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3t6vrbwr42x",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796366705,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.392,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "b1cddf2a539b",
-          "title": "Using light-dark() without getting caught out | CSS-Tricks",
-          "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n3ug2qoqht2g",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796408749,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.209,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "geoffgraham.me"
           ]
         }
       ]
@@ -385,18 +349,18 @@
           ]
         },
         {
-          "id": "5a91428378f4",
-          "title": "How we secure Figma's multiplayer agent platform",
-          "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-          "hn": "https://news.ycombinator.com/item?id=50735274",
-          "points": 20,
-          "comments": 1,
-          "created_at_i": 1796242299,
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 2.8,
+          "score": 3.171,
           "why": []
         }
       ],
@@ -597,6 +561,21 @@
           ]
         },
         {
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.171,
+          "why": []
+        },
+        {
           "id": "21081b097b60",
           "title": "shadcn/ui — shadcn@4.24.0",
           "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
@@ -714,6 +693,23 @@
           ]
         },
         {
+          "id": "b79d18931dad",
+          "title": "The mindsets you need thrive in the AI era",
+          "url": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "hn": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796579118,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.637,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
           "id": "440604f31682",
           "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
           "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -779,6 +775,23 @@
           "score": 2.535,
           "why": [
             "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "734b28b978bc",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "hn": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796563888,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.522,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
@@ -1309,6 +1322,23 @@
           ]
         },
         {
+          "id": "936b09391546",
+          "title": "A forklift to pick a daisy",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796572854,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.788,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "d7ab97f49463",
           "title": "Building Strategic Accessibility Programs: The Four Areas That Matter Most",
           "url": "https://www.24a11y.com/2026/building-strategic-accessibility-programs-the-four-areas-that-matter-most/",
@@ -1361,77 +1391,6 @@
           ],
           "sharers": 0,
           "score": 1.747,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "215ffd263980",
-          "title": "What AI is doing to us, How to write skills, Are we building better things",
-          "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796047067,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.734,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "79de6a83b014",
-          "title": "What a Year of Learning and Teaching Accessibility Taught Me - 24 Accessibility",
-          "url": "https://www.24a11y.com/2019/what-a-year-of-learning-and-teaching-accessibility-taught-me/",
-          "hn": "https://bsky.app/profile/arpit.codes/post/3n3szyzonsk2o",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796361447,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.734,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "9d9654171770",
-          "title": "Shut up and drive",
-          "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796036813,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.663,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "c2671ac59f99",
-          "title": "Do AI models design apps that look native?",
-          "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796125767,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.585,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -1622,6 +1581,21 @@
           ]
         },
         {
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.171,
+          "why": []
+        },
+        {
           "id": "5a91428378f4",
           "title": "How we secure Figma's multiplayer agent platform",
           "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
@@ -1635,23 +1609,6 @@
           "sharers": 0,
           "score": 2.8,
           "why": []
-        },
-        {
-          "id": "de9c3ccc9bd2",
-          "title": "The art of playing a supporting role",
-          "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
-          "hn": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796103721,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.675,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ],
       "candidates": [
@@ -1834,6 +1791,21 @@
           ]
         },
         {
+          "id": "1cb0af37c8d1",
+          "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+          "url": "https://github.com/rbanffy/vt330-font",
+          "hn": "https://news.ycombinator.com/item?id=50784948",
+          "points": 10,
+          "comments": 3,
+          "created_at_i": 1796573606,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.171,
+          "why": []
+        },
+        {
           "id": "21081b097b60",
           "title": "shadcn/ui — shadcn@4.24.0",
           "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
@@ -1951,6 +1923,23 @@
           ]
         },
         {
+          "id": "b79d18931dad",
+          "title": "The mindsets you need thrive in the AI era",
+          "url": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "hn": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796579118,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.637,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
           "id": "440604f31682",
           "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
           "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -1963,6 +1952,23 @@
           ],
           "sharers": 0,
           "score": 2.617,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "734b28b978bc",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "hn": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796563888,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.522,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
@@ -2407,6 +2413,23 @@
           "score": 1.972,
           "why": [
             "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "936b09391546",
+          "title": "A forklift to pick a daisy",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796572854,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.788,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -2942,18 +2965,18 @@
       ]
     },
     {
-      "id": "5a91428378f4",
-      "title": "How we secure Figma's multiplayer agent platform",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "hn": "https://news.ycombinator.com/item?id=50735274",
-      "points": 20,
-      "comments": 1,
-      "created_at_i": 1796242299,
+      "id": "1cb0af37c8d1",
+      "title": "Rbanffy/vt330-font: A TTF version of the VT-330 ROM fonts",
+      "url": "https://github.com/rbanffy/vt330-font",
+      "hn": "https://news.ycombinator.com/item?id=50784948",
+      "points": 10,
+      "comments": 3,
+      "created_at_i": 1796573606,
       "sources": [
         "Hacker News"
       ],
       "sharers": 0,
-      "score": 2.8,
+      "score": 3.171,
       "why": []
     }
   ],

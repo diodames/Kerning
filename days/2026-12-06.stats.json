@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-06",
+  "pool": 51,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 35,
+    "lexicon": 11,
+    "already_closed": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://github.com/jamesccupps/Slate",
+      "title": "Slate text editor – Goldilocks Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://deepak-chauhan-portfolio-flax.vercel.app",
+      "title": "Show HN: Next.js 3D portfolio with idle WebGL and Accept: text/Markdown",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nature.com/articles/s44360-026-00223-w",
+      "title": "Deep learning for kidney cancer screening using non-contrast computed tomography",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://labshelf.org/",
+      "title": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/charles-orear-windows-xp-bliss-photographer-dies-1836836",
+      "title": "Charles O'Rear, Photographer Behind the Iconic Windows XP Wallpaper, Dies at 84",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50779728",
+      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/IPv6/DifflyWiki",
+      "title": "Show HN: DifflyWiki – A tiny, Git-diff-friendly single-file wiki (<50 KB)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/the-accessibility-book-club/",
+      "title": "The Accessibility Book Club",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://www.rocketcom.com/portfolio/astro-ux-design-system/",
+      "title": "U.S. Space Force design system",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dottedmag.net/blog/p256-system-level-conflict/",
+      "title": "P-256 and the Cost of Compatibility",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/",
+      "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lifework.marioishikawa.com/the-case-of-the-vanilla-allergic-pontiac/",
+      "title": "The Case of the Vanilla-Allergic Pontiac",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.arresteddevops.com/just-geeking/",
+      "title": "Just Geeking with Cassidy Williams",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50749099",
+      "title": "Ask HN: What if all banking records vanished worldwide?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://visualci.com/",
+      "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480/liveblog_6b14a731e4b0a71739b22829",
+      "title": "Soldiers Were Reportedly Told To Film Firing Squad Execution For Future Social Media Content",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://anisota.net/harvest",
+      "title": "Anisota Harvest 2026 (Bluesky Wrapped)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "title": "Robotic dog designed to scare off bears",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://superpolator.com/designspace.html",
+      "title": "Designspace Theory",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://itsfoss.com/news/openeuler-as-agentic-os/",
+      "title": "AI Agents Need an Operating System Designed Around Them",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wcSPRh_1r6s",
+      "title": "Podcast: Using AI to design a drug against disordered proteins [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50784844",
+      "title": "Show HN: I built an accessibility-first writing and research app",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50783800",
+      "title": "Ask HN: What apps are not preinstalled with standard Linux distros, but should?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://micro.mu?v=2.23.0",
+      "title": "Show HN: Mu – A self hosted personal workspace",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://heyweb.ai/",
+      "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://x.com/Qvinfor/status/2129627007114002584?a=gx3imp8mxjpyhc0YDG4&s=20",
+      "title": "MTP with nearly no overhead and extra compute cost",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.web3isgoinggreat.com/?id=ethereum-foundation-bn254-warning",
+      "title": "Ethereum Foundation says that cryptography behind Tornado Cash considered broken",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50781750",
+      "title": "I'm looking for a group to discuss CS and share growth and fun",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mrbruh.com/zoom/",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/varveio/varve",
+      "title": "Show HN: Varve – Inventory, du, costs and tags for S3/GCS/Azure and filesystems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DO-178B",
+      "title": "DO-178B: Software Considerations in Airborne Systems and Equipment Certification",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3600006.3613150",
+      "title": "QuePaxa: Escaping the Tyranny of Timeouts in Consensus",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models",
+      "title": "Continual Constitutional Convention: LLMs revise the documents that govern them",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hcli.io/",
+      "title": "HCLI: Exposing and Consuming REST APIs as CLI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50785957",
+      "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iVI7DV9NW_8",
+      "title": "A time travel game with consistent timelines [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://coveredyears.com/",
+      "title": "Show HN: If your income stopped today, how many years would you be covered?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22869",
+      "title": "Sunday session 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://coffeencode.cc/author/danielmorrisey.com/3n3riixtz527r",
+      "title": "Post editing is coming to Bluesky",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://24ways.org/2018/be-the-villain/",
+      "title": "Be the Villain",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "title": "Ethereum Foundation: BN254 is weak, urges Tornado Cash users to withdraw funds",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://trybotzero.com/bot-bill-check",
+      "title": "Show HN: Paste your access log and see what AI crawlers cost you",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://1password.com/blog/what-nsas-post-quantum-guidance-means-for-1password-customers",
+      "title": "What the NSA's post-quantum guidance means for 1Password customers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.drawox.online",
+      "title": "DrawOx – AI-powered construction management platform",
+      "reason": "below_threshold"
+    }
+  ]
+}
