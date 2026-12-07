@@ -1,4 +1,4 @@
-/* Kerning reader: text settings, story order, view choice, bar visibility, and article nodes.
+/* Kerning reader: text settings, story order, view choice, TL;DR text, bar visibility, and article nodes.
  *
  * Helpers for the in-site reader in index.html. Nothing here reads globals;
  * rebuildArticle builds into the document it is given.
@@ -43,6 +43,16 @@
     if (article && !preferOriginal) return "reader";
     if (resp.frame === true) return "frame";
     return article ? "reader" : "link";
+  }
+
+  const TLDR_MAX = 1200;
+
+  /** An article's TL;DR as one trimmed line, or "" when it has none. */
+  function tldrText(article) {
+    const raw = article && typeof article === "object" ? article.tldr : "";
+    if (typeof raw !== "string") return "";
+    const text = raw.replace(/\s+/g, " ").trim();
+    return text.length > TLDR_MAX ? text.slice(0, TLDR_MAX - 1).trimEnd() + "\u2026" : text;
   }
 
   /** The page's query string with ?read= set to id, or removed when id is empty. */
@@ -178,6 +188,8 @@
     normalizePrefs: normalizePrefs,
     nextUnrated: nextUnrated,
     chooseView: chooseView,
+    TLDR_MAX: TLDR_MAX,
+    tldrText: tldrText,
     withRead: withRead,
     BARS_HIDE_PX: BARS_HIDE_PX,
     BARS_SHOW_PX: BARS_SHOW_PX,

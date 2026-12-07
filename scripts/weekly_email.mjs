@@ -5,15 +5,20 @@
 //   node scripts/weekly_email.mjs [--dry-run] [--days state/days] [--out out]
 //   node scripts/weekly_email.mjs --dry-run --digest state/digest.json --profile kerning-profile.json --to you@example.com
 //
+// With ANTHROPIC_API_KEY set, each reader gets a one-page letter about their
+// own stories. Without it, or when the letter fails, the email is the list.
+//
 // Env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, KERNING_MAIL_FROM,
-// KERNING_MAIL_ONLY, KERNING_SITE_URL. The repo is public, so logs carry counts,
-// never addresses.
+// KERNING_MAIL_ONLY, KERNING_SITE_URL, ANTHROPIC_API_KEY. The repo is public, so
+// logs carry counts, never addresses.
 
+import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const require = createRequire(import.meta.url);
 const {
   buildWeights, personalize, hasLearnedTaste, domainOf, diversifyItems,
@@ -303,14 +308,24 @@ function itemMetaHtml(it) {
   return bits.join(" &middot; ");
 }
 
-function render(pack, ranked, unsubUrl) {
-  const label = pack.label || pack.week_label || "The last seven days";
-  const intro = ranked.personal
-    ? "The last seven days, ranked by your taste."
-    : "The last seven days as published. Rate a few stories on Kerning and next week\u2019s email follows your taste.";
-  const subject = "Kerning \u00b7 " + label;
+function siteHtml(it) {
+  const domain = domainOf(it.url);
+  if (!domain) return "";
+  return `<a href="${esc(it.url)}" style="color:#6b6b6b;text-decoration:none;">${esc(domain)}</a>`;
+}
 
-  const rows = ranked.items.map((it, i) => `
+function noteFor(notes, it) {
+  const text = notes && typeof notes[it.id] === "string" ? notes[it.id].trim() : "";
+  return text;
+}
+
+const LETTER_KICKER = {
+  personal: "The last seven days, in your order.",
+  published: "The last seven days as published.",
+};
+
+function listRows(items) {
+  return items.map((it, i) => `
           <tr>
             <td style="width:32px;vertical-align:top;font-size:13px;color:#8a8a8a;padding:0 0 18px;font-variant-numeric:tabular-nums;">${String(i + 1).padStart(2, "0")}</td>
             <td style="vertical-align:top;padding:0 0 18px;">
@@ -318,6 +333,49 @@ function render(pack, ranked, unsubUrl) {
               <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${itemMetaHtml(it)}</div>
             </td>
           </tr>`).join("");
+}
+
+function letterRows(items, notes) {
+  return items.map((it) => {
+    const note = noteFor(notes, it);
+    const body = note
+      ? `\n              <div style="font-size:15px;line-height:1.5;padding-top:6px;">${esc(note)}</div>`
+      : "";
+    return `
+          <tr>
+            <td colspan="2" style="vertical-align:top;padding:0 0 22px;">
+              <a href="${esc(it.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>${body}
+              <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${siteHtml(it)}</div>
+            </td>
+          </tr>`;
+  }).join("");
+}
+
+function render(pack, ranked, unsubUrl, letter) {
+  const label = pack.label || pack.week_label || "The last seven days";
+  const intro = ranked.personal
+    ? "The last seven days, ranked by your taste."
+    : "The last seven days as published. Rate a few stories on Kerning and next week\u2019s email follows your taste.";
+  const opening = letter && typeof letter.opening === "string" ? letter.opening.trim() : "";
+  const notes = letter && letter.notes && typeof letter.notes === "object" && !Array.isArray(letter.notes)
+    ? letter.notes : null;
+  const useLetter = !!(opening && notes);
+  const kicker = LETTER_KICKER[ranked.personal ? "personal" : "published"];
+  const subject = "Kerning \u00b7 " + label;
+
+  const rows = useLetter ? letterRows(ranked.items, notes) : listRows(ranked.items);
+  const lead = useLetter
+    ? `
+          <tr>
+            <td colspan="2" style="font-size:14px;line-height:1.5;color:#6b6b6b;padding:0 0 12px;">${esc(kicker)}</td>
+          </tr>
+          <tr>
+            <td colspan="2" style="font-size:16px;line-height:1.55;letter-spacing:-0.01em;padding:0 0 28px;">${esc(opening)}</td>
+          </tr>`
+    : `
+          <tr>
+            <td colspan="2" style="font-size:16px;line-height:1.5;letter-spacing:-0.01em;padding:0 0 28px;">${esc(intro)}</td>
+          </tr>`;
 
   const footer = unsubUrl
     ? `You get this because you turned on the weekly email in your Kerning account.<br>
@@ -343,10 +401,7 @@ function render(pack, ranked, unsubUrl) {
           </tr>
           <tr>
             <td colspan="2" style="font-size:14px;color:#6b6b6b;padding:0 0 20px;">${esc(label)}</td>
-          </tr>
-          <tr>
-            <td colspan="2" style="font-size:16px;line-height:1.5;letter-spacing:-0.01em;padding:0 0 28px;">${esc(intro)}</td>
-          </tr>${rows}
+          </tr>${lead}${rows}
           <tr>
             <td colspan="2" style="padding:14px 0 32px;">
               <a href="${esc(SITE_URL)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">Open Kerning</a>
@@ -365,9 +420,21 @@ function render(pack, ranked, unsubUrl) {
 </html>
 `;
 
+  const textItems = useLetter
+    ? ranked.items.map((it) => {
+      const lines = [it.title];
+      const note = noteFor(notes, it);
+      if (note) lines.push(note);
+      const site = domainOf(it.url);
+      if (site) lines.push(site);
+      lines.push(it.url);
+      return lines.join("\n");
+    })
+    : ranked.items.map((it, i) => (i + 1) + ". " + it.title + "\n   " + it.url + "\n   " + itemMeta(it));
   const text = [
-    "Kerning", label, "", intro, "",
-    ...ranked.items.map((it, i) => (i + 1) + ". " + it.title + "\n   " + it.url + "\n   " + itemMeta(it)),
+    "Kerning", label, "", useLetter ? kicker : intro, "",
+    ...(useLetter ? [opening, ""] : []),
+    ...textItems,
     "", "Open Kerning: " + SITE_URL,
     unsubUrl ? "Unsubscribe: " + unsubUrl : "",
   ].join("\n");
@@ -434,6 +501,48 @@ async function send(reader, mail) {
   if (!res.ok) throw new Error("Resend " + res.status + " " + (await res.text()));
 }
 
+function pythonBin() {
+  if (process.env.KERNING_PYTHON) return process.env.KERNING_PYTHON;
+  const venv = join(ROOT, ".venv", "bin", "python");
+  if (existsSync(venv)) return venv;
+  return "python3";
+}
+
+// One process writes every reader's letter. {} means each email stays a list.
+function lettersFor(groups) {
+  let run;
+  try {
+    run = spawnSync(pythonBin(), ["-m", "kerning_lib.letter"], {
+      input: JSON.stringify(groups),
+      encoding: "utf8",
+      cwd: ROOT,
+      timeout: 9 * 60 * 1000,
+    });
+  } catch (err) {
+    console.error("letter: " + redact(err.message));
+    return {};
+  }
+  if (!run || run.error || run.status !== 0 || !run.stdout) {
+    console.error("letter: " + redact((run && (run.stderr || run.error)) || "no letter"));
+    return {};
+  }
+  try {
+    const data = JSON.parse(run.stdout);
+    return data && typeof data === "object" && !Array.isArray(data) ? data : {};
+  } catch (e) {
+    console.error("letter: the reply was not json");
+    return {};
+  }
+}
+
+function letterFor(letters, key) {
+  const letter = letters && letters[key];
+  if (!letter || typeof letter !== "object" || Array.isArray(letter)) return null;
+  if (typeof letter.opening !== "string" || !letter.opening.trim()) return null;
+  if (!letter.notes || typeof letter.notes !== "object" || Array.isArray(letter.notes)) return null;
+  return letter;
+}
+
 function loadPack(args, now) {
   if (args.days) {
     return loadRollingPack(args.days, now);
@@ -468,15 +577,25 @@ async function main() {
   if (ONLY) readers = readers.filter((r) => String(r.email).toLowerCase() === ONLY);
   console.log(total + " reader(s) due, " + readers.length + " after KERNING_MAIL_ONLY.");
 
+  const ranked = readers.map((reader) => rankFor(reader.profile, pack));
+  let letters = {};
+  if ((process.env.ANTHROPIC_API_KEY || "").trim()) {
+    letters = lettersFor(ranked.map((r, i) => ({
+      key: String(i),
+      items: r.items.map((it) => ({ id: it.id, url: it.url, title: it.title })),
+    })));
+  }
+
   if (args.dryRun) mkdirSync(args.out, { recursive: true });
   let sent = 0, failed = 0;
   for (let i = 0; i < readers.length; i++) {
     const reader = readers[i];
-    const ranked = rankFor(reader.profile, pack);
     // Previews can land in a public artifact, so they never carry a real token.
     const unsubUrl = args.dryRun && reader.unsubUrl ? SITE_URL + "?unsubscribe=preview" : reader.unsubUrl;
-    const mail = render(pack, ranked, unsubUrl);
-    const tag = "reader " + (i + 1) + (ranked.personal ? " (personal)" : " (published picks)");
+    const letter = letterFor(letters, String(i));
+    const mail = render(pack, ranked[i], unsubUrl, letter);
+    const tag = "reader " + (i + 1) + (ranked[i].personal ? " (personal)" : " (published picks)")
+      + (letter ? ", letter" : ", list");
     if (args.dryRun) {
       const base = join(args.out, "weekly-" + (i + 1));
       writeFileSync(base + ".html", mail.html);

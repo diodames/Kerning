@@ -27,7 +27,7 @@
       "excludeFiles": "{app/**,tests/**,*.png,Dockerfile,fly.toml,docker-compose.yml}"
     },
     "api/read.py": {
-      "maxDuration": 15,
+      "maxDuration": 25,
       "excludeFiles": "{app/**,tests/**,*.png,Dockerfile,fly.toml,docker-compose.yml}"
     }
   },

@@ -14,6 +14,7 @@ _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
+from kerning_lib import tldr  # noqa: E402
 from kerning_lib.digest_source import fetch_digest  # noqa: E402
 from kerning_lib.http import query_params  # noqa: E402
 from kerning_lib.reader import ID_RE, find_item, read_item  # noqa: E402
@@ -59,11 +60,20 @@ class handler(BaseHTTPRequestHandler):
             _send(self, 404, {"error": "not-in-digest"}, MISSING_CACHE)
             return
         payload = read_item(item)
-        cache = RETRY_CACHE if payload["reason"] == "fetch_failed" else READ_CACHE
-        _send(self, 200, payload, cache)
+        _send(self, 200, payload, cache_for(payload))
 
     def log_message(self, fmt, *args):
         sys.stderr.write("%s - %s\n" % (self.address_string(), fmt % args))
+
+
+def cache_for(payload):
+    """Fetch failures, and articles missing a TL;DR the key could add, are retried soon."""
+    if payload.get("reason") == "fetch_failed":
+        return RETRY_CACHE
+    article = payload.get("article") or {}
+    if payload.get("view") == "reader" and tldr.enabled() and not article.get("tldr"):
+        return RETRY_CACHE
+    return READ_CACHE
 
 
 def _send(http, status, payload, cache):

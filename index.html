@@ -929,7 +929,8 @@
     line-height: 1.45; color: var(--mute);
   }
   .rd-meta > * + *::before,
-  .rd-byline > * + *::before {
+  .rd-byline > * + *::before,
+  .rd-tldr-label > * + *::before {
     content: "·";
     margin-inline: 0.45em;
     color: var(--faint);
@@ -955,6 +956,19 @@
     text-decoration-thickness: from-font;
   }
   .rd-byline a:hover, .rd-foot a:hover { color: var(--ink); }
+  .rd-tldr {
+    margin: 24px 0 0; padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--sel);
+    color: var(--ink);
+  }
+  .rd-tldr-label {
+    display: flex; flex-wrap: wrap; margin-bottom: 4px;
+    font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
+    line-height: 1.45; color: var(--mute);
+  }
+  .rd-tldr-label > * + * { color: var(--faint); }
+  .rd-tldr-text { display: block; line-height: 1.5; text-wrap: pretty; }
   .rd-body { margin-top: 36px; }
   .rd-body > :first-child { margin-top: 0; }
   .rd-body p, .rd-body ul, .rd-body ol, .rd-body dl, .rd-body blockquote,
@@ -1908,6 +1922,7 @@
           <p class="rd-meta" id="rd-meta"></p>
           <h2 class="rd-title" id="rd-title"></h2>
           <p class="rd-byline" id="rd-byline"></p>
+          <p class="rd-tldr" id="rd-tldr" hidden><span class="rd-tldr-label"><span>TL;DR</span> <span>AI summary</span></span> <span class="rd-tldr-text" id="rd-tldr-text"></span></p>
         </header>
         <div class="rd-body" id="rd-body"></div>
         <footer class="rd-foot" id="rd-foot"></footer>
@@ -5883,6 +5898,8 @@ const BETA_READER_KEY = "kerning:beta-reader";
 const READER_PREFS_KEY = "kerning:reader-prefs";
 const READ_ID_RE = /^[0-9a-f]{12}$/;
 const READ_TIMEOUT_MS = 20000;
+// Bump when /api/read answers gain a field, so answers cached at the edge are skipped.
+const READ_VERSION = "2";
 const RATE_FLASH_MS = 420;
 const READ_REASONS = {
   paywall: "It\u2019s for subscribers, so it opens on the site.",
@@ -5957,7 +5974,7 @@ function fetchRead(id) {
   if (readCache.has(key)) return readCache.get(key);
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), READ_TIMEOUT_MS);
-  const pending = fetch("/api/read?id=" + key, { signal: ctrl.signal })
+  const pending = fetch("/api/read?id=" + key + "&v=" + READ_VERSION, { signal: ctrl.signal })
     .then((res) => (res.ok ? res.json() : null))
     .catch(() => null)
     .then((data) => {
@@ -6221,6 +6238,9 @@ function fillReaderHead(item, article) {
   byline.replaceChildren();
   if (article && article.byline) byline.appendChild(readerSpan("By " + article.byline));
   if (article) byline.appendChild(readerSiteLink(item, "Read on " + site));
+  const tldr = KerningReader.tldrText(article);
+  document.getElementById("rd-tldr-text").textContent = tldr;
+  document.getElementById("rd-tldr").hidden = !tldr;
 }
 
 function renderReaderArticle(item, article) {
@@ -6230,6 +6250,7 @@ function renderReaderArticle(item, article) {
   fillReaderHead(item, article);
   const body = document.getElementById("rd-body");
   body.replaceChildren(KerningReader.rebuildArticle(article.html, document));
+  playNoteIn(document.getElementById("rd-tldr"));
   playNoteIn(body);
   const foot = document.getElementById("rd-foot");
   foot.replaceChildren(readerSiteLink(item, "Read on " + readerSite(item, article)));

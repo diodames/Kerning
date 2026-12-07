@@ -189,7 +189,7 @@ your saved list. Cmd-click and middle-click still open the site itself.
 Each story shows one of three ways:
 
 - **Reader view** for free articles: Kerning's type, with the site, date,
-  reading time, and byline, and "Read on [site]" at the top and bottom. Aa
+  reading time, byline, and TL;DR, and "Read on [site]" at the top and bottom. Aa
   sets text size, column width, and sans or serif. Its theme follows the
   system on Auto, the same as the app; Light and Dark apply only to the
   reader. The choice stays in this browser (`kerning:reader-prefs`). Original swaps in the
@@ -218,7 +218,21 @@ When the first pass is thin, it tries once more and gathers more of the
 page, then uses the page's own article or main if that block is still a
 full article. `kerning_serve.py` serves the same route locally. The hosted
 app answers it for the signed-in reader's digest. Plain static servers have
-no `/api/read`, so every story links out there.
+no `/api/read`, so every story links out there. The browser adds `v=`
+(`READ_VERSION` in `index.html`) to the request; bump it when the answer
+gains a field, so answers already cached at the edge are skipped.
+
+**TL;DR.** Reader view opens with a TL;DR of four or five sentences under
+the byline, labeled as an AI summary. The server writes it with Claude Haiku
+5.5 (`claude-haiku-5-5`, or `KERNING_TLDR_MODEL`) from the article text it
+extracted, up to 6,000 words, and sends it in the same `/api/read` answer.
+Only reader-view articles get one, so paywalled, opted-out, framed, and
+link-out stories never reach the model. Set `ANTHROPIC_API_KEY` in the
+Vercel project, in the shell for `kerning_serve.py`, or with `fly secrets set`
+for the hosted app. Without the key, or when the model is slow or fails,
+articles open as before with no TL;DR. While the key is set, an answer
+missing its TL;DR is cached for an hour instead of a day, so a later open
+tries again.
 
 **Publisher policy.** Only free articles show in reader view, and they are
 always credited and linked:
@@ -243,8 +257,8 @@ with `noopener`.
 Set it to `false` to keep it behind `?beta=reader`, which turns it on in one
 browser (`kerning:beta-reader`).
 
-Test the reader with `python3 -m unittest tests.test_reader` (server) and
-`node --test tests/*.mjs` (browser helpers).
+Test the reader with `python3 -m unittest tests.test_reader tests.test_tldr`
+(server) and `node --test tests/*.mjs` (browser helpers).
 
 ### Profiles and sync
 
@@ -322,6 +336,17 @@ month, 100 a day). Each reader gets at most one email per ISO week
 (`last_sent_week` is the reader's week at send time). The in-app Weekly
 tab stays a Monday–Sunday magazine week.
 
+When `ANTHROPIC_API_KEY` is set, the email is a one-page letter about that
+reader's own stories, in the order their taste ranked them. The opening is
+three or four sentences and names a connection only when the summaries
+support one. Each story follows as its title, which links to the article,
+then two sentences drawn from the article's TL;DR, then the site. Paywalled,
+opted-out, and short stories stay a title and a site. The letter is written
+by `kerning_lib/letter.py` (Claude Haiku 5.5, the same key as the reader
+TL;DR) from the articles themselves, one fetch per URL per run. Without the
+key, or when a reader has fewer than two TL;DRs or the reply fails, that
+reader gets the numbered list instead, and the send continues.
+
 Setup:
 
 1. SQL editor in Supabase:
@@ -367,6 +392,8 @@ Setup:
    - `SUPABASE_SERVICE_ROLE_KEY`: Supabase → Project Settings → API keys →
      service_role. It bypasses row-level security, so it lives only here.
    - `RESEND_API_KEY`: the key from step 2.
+   - `ANTHROPIC_API_KEY`: the same key as on Vercel. Without it the email
+     stays the numbered list.
    - `KERNING_MAIL_FROM` (repository variable): `Kerning <digest@kerningdigest.com>`
      once the domain is verified in Resend. Without it the script falls back
      to `onboarding@resend.dev`, which only delivers to the Resend account.
@@ -396,6 +423,9 @@ Preview locally without sending:
 node scripts/weekly_email.mjs --dry-run --days path/to/days \
   --profile kerning-profile.json --to you@example.com
 ```
+
+A dry run with the key in the environment writes the letter; without it, the
+list. The preview says which one each file is.
 
 Opening the file directly with `file://` means the browser blocks
 `fetch()` of `digest.json`, and the app silently falls back to querying
@@ -428,12 +458,14 @@ watches anyone and any feed you added, on top of the curated lists.
 | `index.html` | The reading app: HTML, CSS, and JS in one file, plus `taste.js`, `merge.js`, and `reader.js`. |
 | `taste.js` | Tokens, learned weights, and the personal rerank; shared with the weekly email. |
 | `merge.js` | Per-entry profile merge for sync across devices. |
-| `reader.js` | In-site reader helpers: text settings, next unrated story, view choice, when the bars hide, and the allowlist rebuild of article HTML. |
-| `scripts/weekly_email.mjs` | Weekly email: last seven closed days, ranked per opted-in reader, sent through Resend. |
+| `reader.js` | In-site reader helpers: text settings, next unrated story, view choice, TL;DR text, when the bars hide, and the allowlist rebuild of article HTML. |
+| `scripts/weekly_email.mjs` | Weekly email: last seven closed days, ranked per opted-in reader, sent through Resend. A letter when the key is set, the list otherwise. |
 | `app/` | Hosted FastAPI, magic-link auth, Postgres models, crawl + cut jobs. |
 | `kerning_lib/` | Windows, pool, quality gate, collect/close, Blob/local store. |
 | `kerning_lib/quality.json` | Close-time thresholds, GitHub pre-release rules, domain lists, `reader_skip`. |
 | `kerning_lib/reader.py` | Reader view for `/api/read`: guarded fetch, paywall, opt-out, and framing checks, extraction, and cleaning. |
+| `kerning_lib/tldr.py` | Reader TL;DRs: four or five sentences per article from Claude Haiku 5.5, off without `ANTHROPIC_API_KEY`. |
+| `kerning_lib/letter.py` | Weekly letter: an opening plus two sentences per story, from those TL;DRs. |
 | `kerning_lib/digest_source.py` | Loads `digest.json` from the `data` branch for `/api/digest` and `/api/read`. |
 | `kerning_fetch.py` | Fetching, merging, scoring. `--collect` / `--close` / `--if-stale`. |
 | `kerning_serve.py` | Local single-user server. Serves the app; `POST /rebuild` is opt-in. |
@@ -448,7 +480,7 @@ watches anyone and any feed you added, on top of the curated lists.
 | `digest.json` | Generated locally. Fallback snapshot when `/api/digest` fails. |
 | `digest.md` | Generated locally. The digest as plain text. |
 | `docker-compose.yml` | Postgres + web + worker for the hosted app. |
-| `.env.example` | Secrets template (`DATABASE_URL`, mail, origin, `CRON_SECRET`). |
+| `.env.example` | Secrets template (`DATABASE_URL`, mail, origin, `CRON_SECRET`, `ANTHROPIC_API_KEY`). |
 
 ## Changing the look
 

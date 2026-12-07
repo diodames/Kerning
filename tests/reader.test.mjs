@@ -4,8 +4,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 const {
-  normalizePrefs, nextUnrated, chooseView, withRead, barsAfterScroll, rebuildArticle,
-  DEFAULT_PREFS, SIZES, BARS_HIDE_PX, BARS_SHOW_PX,
+  normalizePrefs, nextUnrated, chooseView, tldrText, withRead, barsAfterScroll, rebuildArticle,
+  DEFAULT_PREFS, SIZES, TLDR_MAX, BARS_HIDE_PX, BARS_SHOW_PX,
 } = require("../reader.js");
 
 test("prefs fall back to defaults field by field", () => {
@@ -45,6 +45,22 @@ test("view choice follows the answer and the Original toggle", () => {
   assert.equal(chooseView({ view: "link", frame: false, reason: "blocked" }), "link");
   assert.equal(chooseView({ view: "reader", frame: false, article: { html: 3 } }), "link");
   assert.equal(chooseView({ view: "link", frame: "true" }), "link");
+});
+
+test("the TL;DR is one trimmed line, or nothing", () => {
+  assert.equal(tldrText({ tldr: "  Spacing gives\n each line   room.  " }), "Spacing gives each line room.");
+  assert.equal(tldrText({ tldr: "" }), "");
+  assert.equal(tldrText({ tldr: "   " }), "");
+  assert.equal(tldrText({ tldr: 42 }), "");
+  assert.equal(tldrText({ tldr: ["Hi"] }), "");
+  assert.equal(tldrText({ html: "<p>Hi</p>" }), "");
+  assert.equal(tldrText(null), "");
+  assert.equal(tldrText("Hi"), "");
+  const paragraph = "This sentence is about as long as one in a TL;DR paragraph. ".repeat(5).trim();
+  assert.equal(tldrText({ tldr: paragraph }), paragraph);
+  const long = tldrText({ tldr: "word ".repeat(400) });
+  assert.equal(long, "word ".repeat(239) + "word\u2026");
+  assert.equal(long.length, TLDR_MAX);
 });
 
 test("?read= is set and cleared without touching other params", () => {

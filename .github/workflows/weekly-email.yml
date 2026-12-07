@@ -27,6 +27,13 @@ jobs:
         with:
           node-version: "24"
 
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install reader dependencies
+        run: pip install requests "trafilatura>=2,<3" "nh3>=0.3"
+
       - name: Check out the data branch
         run: |
           git fetch --depth=1 origin data
@@ -36,6 +43,7 @@ jobs:
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           KERNING_MAIL_FROM: ${{ vars.KERNING_MAIL_FROM }}
           DIGEST_TZ: Europe/Prague
           DRY_RUN: ${{ github.event.inputs.dry_run }}

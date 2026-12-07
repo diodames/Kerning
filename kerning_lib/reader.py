@@ -23,6 +23,8 @@ from lxml import etree
 from lxml import html as lxml_html
 from trafilatura.utils import decode_file
 
+from kerning_lib import tldr
+
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _QUALITY_PATH = os.path.join(_HERE, "quality.json")
 
@@ -870,8 +872,12 @@ def _is_html(headers):
     return not kind or "html" in kind
 
 
-def read_item(item, fetch=None, skip=None):
-    """How to show one digest story: reader view, framed original, or a link."""
+def read_item(item, fetch=None, skip=None, summarize=None):
+    """How to show one digest story: reader view, framed original, or a link.
+
+    Only a reader-view article gets a TL;DR, so opted-out, paywalled and
+    short pages never reach the model.
+    """
     url = item.get("url") or ""
     out = {
         "id": item.get("id"),
@@ -900,6 +906,7 @@ def read_item(item, fetch=None, skip=None):
             sys.stderr.write("reader: could not extract %s: %s\n" % (url, e))
             article = None
         if article:
+            article["tldr"] = (summarize or tldr.summarize)(url, article)
             out["view"] = READER
             out["article"] = article
             return out

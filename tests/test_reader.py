@@ -509,13 +509,20 @@ class FindItemTests(unittest.TestCase):
 
 class ReadItemTests(unittest.TestCase):
     ITEM = {"id": "aaaaaaaaaaaa", "url": BASE, "title": "Spacing that reads well"}
+    TLDR = "Spacing gives each line room to breathe."
 
     def read(self, page_or_error, skip=()):
         def fetch(url):
             if isinstance(page_or_error, Exception):
                 raise page_or_error
             return page_or_error
-        return reader.read_item(dict(self.ITEM), fetch=fetch, skip=list(skip))
+
+        def summarize(url, article):
+            self.asked.append((url, article["title"]))
+            return self.TLDR
+
+        self.asked = []
+        return reader.read_item(dict(self.ITEM), fetch=fetch, skip=list(skip), summarize=summarize)
 
     def test_free_article_gets_reader_view(self):
         out = self.read(_page(ARTICLE))
@@ -525,6 +532,25 @@ class ReadItemTests(unittest.TestCase):
         self.assertEqual(out["id"], "aaaaaaaaaaaa")
         self.assertEqual(out["url"], BASE)
         self.assertIn("<h2>Measure</h2>", out["article"]["html"])
+        self.assertEqual(out["article"]["tldr"], self.TLDR)
+        self.assertEqual(self.asked, [(BASE, "Spacing that reads well")])
+
+    def test_only_reader_articles_are_summarized(self):
+        paid = ARTICLE.replace("<article>", '<article><div class="paywall"></div>')
+        for page in (_page(paid), _page(SHORT), _page(ARTICLE, {"X-Robots-Tag": "noarchive"}),
+                     reader.FetchError("blocked")):
+            out = self.read(page)
+            self.assertIsNone(out["article"])
+            self.assertEqual(self.asked, [])
+
+    def test_the_tldr_module_writes_it_by_default(self):
+        with patch.object(reader.tldr, "summarize", return_value=self.TLDR) as summarize:
+            out = reader.read_item(dict(self.ITEM), fetch=lambda url: _page(ARTICLE), skip=[])
+        self.assertEqual(out["article"]["tldr"], self.TLDR)
+        summarize.assert_called_once()
+        with patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""}):
+            out = reader.read_item(dict(self.ITEM), fetch=lambda url: _page(ARTICLE), skip=[])
+        self.assertEqual(out["article"]["tldr"], "")
 
     def test_paywalled_article_shows_the_original(self):
         paid = ARTICLE.replace("<article>", '<article><div class="paywall"></div>')
@@ -582,6 +608,9 @@ class ReadHandlerTests(unittest.TestCase):
 
     def setUp(self):
         api_read._memo.update(at=0.0, data=None)
+        env = patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""})
+        env.start()
+        self.addCleanup(env.stop)
 
     def get(self, query, digest=None, payload=None):
         req = ReadRequest("/api/read" + query)
@@ -622,6 +651,21 @@ class ReadHandlerTests(unittest.TestCase):
         blocked = dict(payload, reason="blocked")
         req, _, _ = self.get("?id=aaaaaaaaaaaa", payload=blocked)
         self.assertEqual(req.sent["Cache-Control"], api_read.READ_CACHE)
+
+    def test_a_missing_tldr_is_retried_soon_when_the_key_is_set(self):
+        article = {"html": "<p>Hi</p>", "tldr": ""}
+        payload = {"id": "aaaaaaaaaaaa", "view": "reader", "reason": None, "article": article}
+        req, _, _ = self.get("?id=aaaaaaaaaaaa", payload=payload)
+        self.assertEqual(req.sent["Cache-Control"], api_read.READ_CACHE)
+        with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test-key"}):
+            req, _, _ = self.get("?id=aaaaaaaaaaaa", payload=payload)
+            self.assertEqual(req.sent["Cache-Control"], api_read.RETRY_CACHE)
+            done = dict(payload, article=dict(article, tldr="Hi, briefly."))
+            req, _, _ = self.get("?id=aaaaaaaaaaaa", payload=done)
+            self.assertEqual(req.sent["Cache-Control"], api_read.READ_CACHE)
+            linked = {"id": "aaaaaaaaaaaa", "view": "link", "reason": "paywall", "article": None}
+            req, _, _ = self.get("?id=aaaaaaaaaaaa", payload=linked)
+            self.assertEqual(req.sent["Cache-Control"], api_read.READ_CACHE)
 
     def test_digest_errors_are_not_cached(self):
         req = ReadRequest("/api/read?id=aaaaaaaaaaaa")
