@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:11:47.409989+00:00",
+  "updated_at": "2026-12-08T04:59:42.822268+00:00",
   "items": {
     "https://developer.apple.com/pass-designer": {
       "key": "https://developer.apple.com/pass-designer",
@@ -4472,7 +4472,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-10-09T20:07:52.892279+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=49960159": {
       "key": "https://news.ycombinator.com/item?id=49960159",
@@ -5457,23 +5457,26 @@
     },
     "https://smashingmagazine.com/2026/10/how-name-things": {
       "key": "https://smashingmagazine.com/2026/10/how-name-things",
-      "url": "https://smashingmagazine.com/2026/10/how-name-things/",
+      "url": "https://www.smashingmagazine.com/2026/10/how-name-things/",
       "title": "A Practical Guide To Naming Things",
-      "discussion": "",
+      "discussion": "https://bsky.app/profile/smashingmagazine.com/post/3n43uqxxkfc25",
       "source": "Smashing Magazine",
       "sources": [
-        "Smashing Magazine"
+        "Smashing Magazine",
+        "Bluesky"
       ],
       "points": 0,
       "comments": 0,
       "ts": 1791280800.0,
       "curated": true,
       "always_relevant": false,
-      "authors": [],
-      "sharers": 0,
-      "share_engagement": 0,
+      "authors": [
+        "smashingmagazine.com"
+      ],
+      "sharers": 1,
+      "share_engagement": 2,
       "first_seen": "2026-10-09T20:07:52.892279+00:00",
-      "last_seen": "2026-10-31T18:31:47.826479+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/teslers-law-complexity-survived-the-chat-field-it-just-moved-to-a-different-place-in-the-journey-8a63f099f490": {
       "key": "https://uxdesign.cc/teslers-law-complexity-survived-the-chat-field-it-just-moved-to-a-different-place-in-the-journey-8a63f099f490",
@@ -7444,12 +7447,13 @@
         "piccalil.li",
         "joshwcomeau.com",
         "khoi.bsky.social",
-        "sarasoueidan.com"
+        "sarasoueidan.com",
+        "macwright.com"
       ],
       "sharers": 4,
       "share_engagement": 265,
       "first_seen": "2026-10-09T20:07:52.892279+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://derekhanson.blog/wordpress-agencies-spacefast": {
       "key": "https://derekhanson.blog/wordpress-agencies-spacefast",
@@ -8136,7 +8140,7 @@
       "sharers": 6,
       "share_engagement": 1003,
       "first_seen": "2026-10-09T20:07:52.892279+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://wil.to/posts/googles-prompt-api": {
       "key": "https://wil.to/posts/googles-prompt-api",
@@ -11844,7 +11848,7 @@
       "sharers": 3,
       "share_engagement": 483,
       "first_seen": "2026-10-12T15:18:00.652104+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lennysnewsletter.com/p/how-i-ai-how-meta-designed-muse-with": {
       "key": "https://lennysnewsletter.com/p/how-i-ai-how-meta-designed-muse-with",
@@ -15181,7 +15185,7 @@
         "Hacker News"
       ],
       "points": 21,
-      "comments": 0,
+      "comments": 2,
       "ts": 1792023959.0,
       "curated": false,
       "always_relevant": false,
@@ -15189,7 +15193,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-10-15T04:34:30.343607+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://towerpanic.com/": {
       "key": "https://towerpanic.com/",
@@ -17061,7 +17065,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-10-16T18:01:46.760826+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.42.0": {
       "key": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.42.0",
@@ -32940,7 +32944,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 7,
+      "points": 8,
       "comments": 0,
       "ts": 1793287712.0,
       "curated": false,
@@ -32949,7 +32953,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-10-31T23:21:59.021175+00:00",
-      "last_seen": "2026-12-06T13:24:39.608220+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://insideclimatenews.org/news/28102026/antarctic-sea-ice-decline-triggers-ocean-changes": {
       "key": "https://insideclimatenews.org/news/28102026/antarctic-sea-ice-decline-triggers-ocean-changes",
@@ -56263,7 +56267,7 @@
       "sharers": 3,
       "share_engagement": 466,
       "first_seen": "2026-11-16T18:29:31.820280+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://codepen.io/leannerenard/full/gbmEjGx": {
       "key": "https://codepen.io/leannerenard/full/gbmEjGx",
@@ -56351,7 +56355,7 @@
       "sharers": 1,
       "share_engagement": 13,
       "first_seen": "2026-11-16T18:29:31.820280+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://zeldman.com/2026/11/16/standout-designs-for-the-web": {
       "key": "https://zeldman.com/2026/11/16/standout-designs-for-the-web",
@@ -57532,7 +57536,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-17T22:18:20.509241+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://euronews.com/2026/11/11/eu-targets-subscription-traps-addictive-design-and-hidden-fees-with-new-digital-rules": {
       "key": "https://euronews.com/2026/11/11/eu-targets-subscription-traps-addictive-design-and-hidden-fees-with-new-digital-rules",
@@ -57852,7 +57856,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-17T22:18:20.509241+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://apps.apple.com/us/app/sigmap-wifi-heatmap/id6819154750": {
       "key": "https://apps.apple.com/us/app/sigmap-wifi-heatmap/id6819154750",
@@ -59039,7 +59043,7 @@
       "sharers": 2,
       "share_engagement": 106,
       "first_seen": "2026-11-18T17:13:44.892863+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/journal/22840": {
       "key": "https://adactio.com/journal/22840",
@@ -59875,7 +59879,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-19T10:17:12.881845+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://twitter.com/aaronsibarium/status/2122361245357478085": {
       "key": "https://twitter.com/aaronsibarium/status/2122361245357478085",
@@ -62516,7 +62520,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-22T02:12:09.687965+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50595097": {
       "key": "https://news.ycombinator.com/item?id=50595097",
@@ -63181,7 +63185,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-23T14:33:12.541271+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://top10q.app/": {
       "key": "https://top10q.app/",
@@ -65321,7 +65325,7 @@
       "sharers": 2,
       "share_engagement": 1252,
       "first_seen": "2026-11-25T00:40:55.213200+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://rudyfaile.com/2026/11/22/everything-is-just-data": {
       "key": "https://rudyfaile.com/2026/11/22/everything-is-just-data",
@@ -66107,7 +66111,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-25T21:38:27.619428+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/ArcadeMakerSources/ArcadeMaker/blob/master/src/Exp/libs/linq.txt": {
       "key": "https://github.com/ArcadeMakerSources/ArcadeMaker/blob/master/src/Exp/libs/linq.txt",
@@ -67126,7 +67130,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-26T13:54:47.364729+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://blog.maximeheckel.com/posts/lighting-that-feels-just-right": {
       "key": "https://blog.maximeheckel.com/posts/lighting-that-feels-just-right",
@@ -67678,7 +67682,7 @@
       "sharers": 2,
       "share_engagement": 231,
       "first_seen": "2026-11-26T22:58:03.287421+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://aftermath.site/how-quit-cancel-spotify": {
       "key": "https://aftermath.site/how-quit-cancel-spotify",
@@ -68785,7 +68789,7 @@
       "sharers": 2,
       "share_engagement": 114,
       "first_seen": "2026-11-28T02:39:54.138726+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nytimes.com/2025/11/13/nyregion/subway-train-conductors-hochul.html": {
       "key": "https://nytimes.com/2025/11/13/nyregion/subway-train-conductors-hochul.html",
@@ -69185,7 +69189,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 473,
+      "points": 475,
       "comments": 201,
       "ts": 1795887968.0,
       "curated": false,
@@ -69194,7 +69198,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-28T21:43:36.966764+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50680076": {
       "key": "https://news.ycombinator.com/item?id=50680076",
@@ -69403,7 +69407,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-29T03:01:35.959171+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://circuitmill.com/en": {
       "key": "https://circuitmill.com/en",
@@ -69771,7 +69775,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-11-29T21:44:28.231061+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://prism-css.drops.sh/": {
       "key": "https://prism-css.drops.sh/",
@@ -70700,7 +70704,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://vitalik.eth.limo/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html": {
       "key": "https://vitalik.eth.limo/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html",
@@ -70820,7 +70824,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://browserlondon.com/blog/2026/11/23/best-dashboard-designs-to-learn-from-in-2027": {
       "key": "https://browserlondon.com/blog/2026/11/23/best-dashboard-designs-to-learn-from-in-2027",
@@ -71180,7 +71184,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50676612": {
       "key": "https://news.ycombinator.com/item?id=50676612",
@@ -71340,7 +71344,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-06T03:13:10.538596+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous": {
       "key": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
@@ -71351,7 +71355,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 366,
+      "points": 367,
       "comments": 266,
       "ts": 1796052709.0,
       "curated": false,
@@ -71360,7 +71364,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://arxiv.org/abs/2605.13508": {
       "key": "https://arxiv.org/abs/2605.13508",
@@ -71660,7 +71664,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50706920": {
       "key": "https://news.ycombinator.com/item?id=50706920",
@@ -72320,7 +72324,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness": {
       "key": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
@@ -72820,7 +72824,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-01T06:50:36.675376+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://courses.thecascade.dev/open-house/css-demystified-open-house/0-css-demystified/1-intro": {
       "key": "https://courses.thecascade.dev/open-house/css-demystified-open-house/0-css-demystified/1-intro",
@@ -73055,7 +73059,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368": {
       "key": "https://nextgov.com/digital-government/2026/10/technologists-create-trustworthy-copy-gsa-web-design-system-amid-ai-driven-takeover/416368",
@@ -73075,7 +73079,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://timhutton.github.io/2026/11/30/mechanical-computer.html": {
       "key": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
@@ -73086,7 +73090,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 48,
+      "points": 57,
       "comments": 0,
       "ts": 1796143206.0,
       "curated": false,
@@ -73095,7 +73099,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://getbema.app/blogs/keyboard-first-design": {
       "key": "https://getbema.app/blogs/keyboard-first-design",
@@ -73115,7 +73119,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://plus.maths.org/advent-calendar-2026-door-1-sydney-opera-house": {
       "key": "https://plus.maths.org/advent-calendar-2026-door-1-sydney-opera-house",
@@ -73135,7 +73139,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://bayweekahead.com/": {
       "key": "https://bayweekahead.com/",
@@ -73175,7 +73179,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/sosayessicaSE/manual-design": {
       "key": "https://github.com/sosayessicaSE/manual-design",
@@ -73255,7 +73259,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nijho.lt/post/designing-functions-for-ai": {
       "key": "https://nijho.lt/post/designing-functions-for-ai",
@@ -73315,7 +73319,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://priorlabs.ai/blog-posts/tabpfn-4": {
       "key": "https://priorlabs.ai/blog-posts/tabpfn-4",
@@ -73346,7 +73350,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 372,
+      "points": 373,
       "comments": 113,
       "ts": 1796179806.0,
       "curated": false,
@@ -73355,7 +73359,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://yofont.com/": {
       "key": "https://yofont.com/",
@@ -73375,7 +73379,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://8bitadvent.com/": {
       "key": "https://8bitadvent.com/",
@@ -73395,7 +73399,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50724817": {
       "key": "https://news.ycombinator.com/item?id=50724817",
@@ -73415,7 +73419,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50712136": {
       "key": "https://news.ycombinator.com/item?id=50712136",
@@ -73435,7 +73439,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://pagescms.org/": {
       "key": "https://pagescms.org/",
@@ -73455,7 +73459,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://orbtorrent.com/": {
       "key": "https://orbtorrent.com/",
@@ -73475,7 +73479,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50718595": {
       "key": "https://news.ycombinator.com/item?id=50718595",
@@ -73495,7 +73499,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://gitdb.net/": {
       "key": "https://gitdb.net/",
@@ -73535,7 +73539,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://getdaywheel.com/": {
       "key": "https://getdaywheel.com/",
@@ -73555,7 +73559,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://closemotion.madebyminh.app/": {
       "key": "https://closemotion.madebyminh.app/",
@@ -73575,7 +73579,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://infoq.com/news/2026/11/github-css-migration": {
       "key": "https://infoq.com/news/2026/11/github-css-migration",
@@ -73595,7 +73599,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://danieledep.github.io/autofluid-docs": {
       "key": "https://danieledep.github.io/autofluid-docs",
@@ -73615,7 +73619,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://pypi.org/project/llm-security-pipeline": {
       "key": "https://pypi.org/project/llm-security-pipeline",
@@ -73635,7 +73639,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://joshwcomeau.com/css/bevel-corners": {
       "key": "https://joshwcomeau.com/css/bevel-corners",
@@ -73659,7 +73663,7 @@
       "sharers": 1,
       "share_engagement": 266,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://aboutamazon.com/amazon-ergo": {
       "key": "https://aboutamazon.com/amazon-ergo",
@@ -73670,7 +73674,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 1832,
+      "points": 1837,
       "comments": 717,
       "ts": 1796147550.0,
       "curated": false,
@@ -73679,7 +73683,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://requesty.ai/blog/claude-5-minute-prompt-cache": {
       "key": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
@@ -73699,7 +73703,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://sltrib.com/annual-report-2026": {
       "key": "https://sltrib.com/annual-report-2026",
@@ -73719,7 +73723,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem": {
       "key": "https://modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
@@ -73759,7 +73763,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs": {
       "key": "https://npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
@@ -73859,7 +73863,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://literal-labs.ai/demos/whittle": {
       "key": "https://literal-labs.ai/demos/whittle",
@@ -73879,7 +73883,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cubeyay.com/": {
       "key": "https://cubeyay.com/",
@@ -73899,7 +73903,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies": {
       "key": "https://theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
@@ -73919,7 +73923,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://bbc.com/news/articles/cqqnkze7xzwo": {
       "key": "https://bbc.com/news/articles/cqqnkze7xzwo",
@@ -73939,7 +73943,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://aitia.causisresearch.com/": {
       "key": "https://aitia.causisresearch.com/",
@@ -73959,7 +73963,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://thehill.com/homenews/house/6252206-house-gop-stock-ban-revolt": {
       "key": "https://thehill.com/homenews/house/6252206-house-gop-stock-ban-revolt",
@@ -73979,7 +73983,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://signoregalilei.com/2026/11/08/the-state-constitution-longer-than-anna-karenina": {
       "key": "https://signoregalilei.com/2026/11/08/the-state-constitution-longer-than-anna-karenina",
@@ -74119,7 +74123,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://openrsi.foundation/openrsi-physics": {
       "key": "https://openrsi.foundation/openrsi-physics",
@@ -74270,8 +74274,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 238,
-      "comments": 290,
+      "points": 239,
+      "comments": 301,
       "ts": 1796140900.0,
       "curated": false,
       "always_relevant": false,
@@ -74279,7 +74283,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://app.trykilter.com/demo/us": {
       "key": "https://app.trykilter.com/demo/us",
@@ -74339,7 +74343,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/Avazbek22/DevProjex": {
       "key": "https://github.com/Avazbek22/DevProjex",
@@ -74370,8 +74374,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 122,
-      "comments": 697,
+      "points": 123,
+      "comments": 721,
       "ts": 1796140900.0,
       "curated": false,
       "always_relevant": false,
@@ -74379,7 +74383,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/Maxteabag/turbotap": {
       "key": "https://github.com/Maxteabag/turbotap",
@@ -74439,7 +74443,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist": {
       "key": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
@@ -74462,7 +74466,7 @@
       "sharers": 1,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb": {
       "key": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb",
@@ -74482,7 +74486,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb": {
       "key": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb",
@@ -74502,7 +74506,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9": {
       "key": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9",
@@ -74582,7 +74586,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://agentiquette.dev/": {
       "key": "https://agentiquette.dev/",
@@ -74602,7 +74606,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html": {
       "key": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
@@ -74622,7 +74626,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://tcosta.com/fragments": {
       "key": "https://tcosta.com/fragments",
@@ -74642,7 +74646,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lukew.com/ff/2175/real-time-first-person-user-interfaces": {
       "key": "https://lukew.com/ff/2175/real-time-first-person-user-interfaces",
@@ -74662,7 +74666,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille": {
       "key": "https://producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille",
@@ -74682,7 +74686,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0": {
       "key": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
@@ -74702,7 +74706,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.23": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.23",
@@ -74722,7 +74726,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.22": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.22",
@@ -74782,7 +74786,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/react-stately%403.52.0",
@@ -74802,7 +74806,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
@@ -74822,7 +74826,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Ffiletrigger%403.1.8": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Ffiletrigger%403.1.8",
@@ -74842,7 +74846,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fcodemods%401.2.11": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fcodemods%401.2.11",
@@ -74862,7 +74866,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
@@ -74882,7 +74886,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
@@ -74902,7 +74906,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
@@ -74922,7 +74926,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40react-aria%2Foptimize-locales-plugin%402.1.1": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40react-aria%2Foptimize-locales-plugin%402.1.1",
@@ -74942,7 +74946,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adobe/react-spectrum/releases/tag/%40internationalized%2Fnumber%403.6.10": {
       "key": "https://github.com/adobe/react-spectrum/releases/tag/%40internationalized%2Fnumber%403.6.10",
@@ -74962,7 +74966,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://24a11y.com/2026/24-accessibility-things-that-bring-me-joy": {
       "key": "https://24a11y.com/2026/24-accessibility-things-that-bring-me-joy",
@@ -75162,7 +75166,7 @@
       "sharers": 1,
       "share_engagement": 4,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/notes/22856": {
       "key": "https://adactio.com/notes/22856",
@@ -75184,7 +75188,7 @@
       "sharers": 1,
       "share_engagement": 6,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/notes/22855": {
       "key": "https://adactio.com/notes/22855",
@@ -75206,7 +75210,7 @@
       "sharers": 1,
       "share_engagement": 2,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://boxd.it/hANDGt": {
       "key": "https://boxd.it/hANDGt",
@@ -75294,7 +75298,7 @@
       "sharers": 1,
       "share_engagement": 2,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://whiskey.fm/262": {
       "key": "https://whiskey.fm/262",
@@ -75316,7 +75320,7 @@
       "sharers": 1,
       "share_engagement": 5,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://furtrack.com/user/aboxofdeth/album-15744": {
       "key": "https://furtrack.com/user/aboxofdeth/album-15744",
@@ -75427,7 +75431,7 @@
       "sharers": 2,
       "share_engagement": 390,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://htmhell.dev/adventcalendar/2026/1": {
       "key": "https://htmhell.dev/adventcalendar/2026/1",
@@ -75450,7 +75454,7 @@
       "sharers": 1,
       "share_engagement": 59,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://macwright.com/2026/12/01/recently": {
       "key": "https://macwright.com/2026/12/01/recently",
@@ -75472,7 +75476,7 @@
       "sharers": 1,
       "share_engagement": 7,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration?q=1": {
       "key": "https://evilmartians.com/chronicles/what-laravel-cloud-offers-the-rails-community-and-notes-from-a-real-migration?q=1",
@@ -75494,7 +75498,7 @@
       "sharers": 1,
       "share_engagement": 3,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lennysnewsletter.com/p/be-brief-be-brilliant-be-gone": {
       "key": "https://lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
@@ -75514,7 +75518,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-02T05:45:02.937074+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
       "key": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
@@ -75525,8 +75529,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 199,
-      "comments": 182,
+      "points": 202,
+      "comments": 183,
       "ts": 1796235752.0,
       "curated": false,
       "always_relevant": false,
@@ -75534,7 +75538,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://devmaxx.dev/advent": {
       "key": "https://devmaxx.dev/advent",
@@ -75554,7 +75558,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://precedents.dev/": {
       "key": "https://precedents.dev/",
@@ -75574,7 +75578,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50726922": {
       "key": "https://news.ycombinator.com/item?id=50726922",
@@ -75594,7 +75598,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://datawrapper.de/blog/road-collisions-berlin": {
       "key": "https://datawrapper.de/blog/road-collisions-berlin",
@@ -75614,7 +75618,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://mostlyquantized.com/blog/format-coordinates": {
       "key": "https://mostlyquantized.com/blog/format-coordinates",
@@ -75674,7 +75678,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://oyayla.com/writing/above-the-harness": {
       "key": "https://oyayla.com/writing/above-the-harness",
@@ -75714,7 +75718,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://joisig.com/code-like-a-viking": {
       "key": "https://joisig.com/code-like-a-viking",
@@ -75774,7 +75778,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens": {
       "key": "https://academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
@@ -75785,7 +75789,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 169,
+      "points": 170,
       "comments": 30,
       "ts": 1796217538.0,
       "curated": false,
@@ -75794,7 +75798,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://opencode.ai/font": {
       "key": "https://opencode.ai/font",
@@ -75814,7 +75818,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai": {
       "key": "https://rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
@@ -75834,7 +75838,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://creativebloq.com/news/yes-the-gta-logo-is-based-on-a-free-font-inspired-by-a-game-show-heres-where-to-get-it": {
       "key": "https://creativebloq.com/news/yes-the-gta-logo-is-based-on-a-free-font-inspired-by-a-game-show-heres-where-to-get-it",
@@ -75854,7 +75858,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cloudeurope.eu/fonts-for-europe": {
       "key": "https://cloudeurope.eu/fonts-for-europe",
@@ -75874,7 +75878,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://george.mand.is/2026/11/one-font-tells-truths-the-other-only-lies": {
       "key": "https://george.mand.is/2026/11/one-font-tells-truths-the-other-only-lies",
@@ -75894,7 +75898,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/Aurion-Mail/docs": {
       "key": "https://github.com/Aurion-Mail/docs",
@@ -75914,7 +75918,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://getresident.app/": {
       "key": "https://getresident.app/",
@@ -75934,7 +75938,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://vibefield.ai/": {
       "key": "https://vibefield.ai/",
@@ -75954,7 +75958,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/ebonnal/streamable": {
       "key": "https://github.com/ebonnal/streamable",
@@ -75974,7 +75978,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/StoriInnovations/OffSight": {
       "key": "https://github.com/StoriInnovations/OffSight",
@@ -76014,7 +76018,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://turnshift.app/tools/team-calendar": {
       "key": "https://turnshift.app/tools/team-calendar",
@@ -76054,7 +76058,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://codefloe.com/yeikoff/pipiti": {
       "key": "https://codefloe.com/yeikoff/pipiti",
@@ -76074,7 +76078,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://strata-lang.dev/": {
       "key": "https://strata-lang.dev/",
@@ -76094,7 +76098,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50741720": {
       "key": "https://news.ycombinator.com/item?id=50741720",
@@ -76134,7 +76138,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://shadcndraw.com/": {
       "key": "https://shadcndraw.com/",
@@ -76154,7 +76158,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://box2unlock.github.io/look": {
       "key": "https://box2unlock.github.io/look",
@@ -76174,7 +76178,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://ephemera.streefland.co.uk/": {
       "key": "https://ephemera.streefland.co.uk/",
@@ -76194,7 +76198,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002": {
       "key": "https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002",
@@ -76414,7 +76418,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://drawdy.io/": {
       "key": "https://drawdy.io/",
@@ -76454,7 +76458,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://sitetoolsbox.com/tool.php?slug=avatar-maker": {
       "key": "https://sitetoolsbox.com/tool.php?slug=avatar-maker",
@@ -76474,7 +76478,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://alborzmail.com/": {
       "key": "https://alborzmail.com/",
@@ -76494,7 +76498,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://gamemaker.io/en/blog/gamemaker-ai-contributions": {
       "key": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -76514,7 +76518,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://twitter.com/lostbutlucky/status/2128341153087184906": {
       "key": "https://twitter.com/lostbutlucky/status/2128341153087184906",
@@ -76534,7 +76538,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://theargumentmag.com/p/the-core-anti-pangram-constituency": {
       "key": "https://theargumentmag.com/p/the-core-anti-pangram-constituency",
@@ -76774,7 +76778,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50729939": {
       "key": "https://news.ycombinator.com/item?id=50729939",
@@ -76794,7 +76798,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://anthropic.com/research/wellbeing-ai-use": {
       "key": "https://anthropic.com/research/wellbeing-ai-use",
@@ -76814,7 +76818,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50730078": {
       "key": "https://news.ycombinator.com/item?id=50730078",
@@ -76874,7 +76878,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b": {
       "key": "https://nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b",
@@ -76894,7 +76898,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb": {
       "key": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
@@ -76914,7 +76918,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe": {
       "key": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe",
@@ -76934,7 +76938,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://gabrielvaldivia.com/notes/the-discipline-of-deletion": {
       "key": "https://gabrielvaldivia.com/notes/the-discipline-of-deletion",
@@ -76954,7 +76958,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://davidtemkin.github.io/declarelang": {
       "key": "https://davidtemkin.github.io/declarelang",
@@ -76974,7 +76978,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.25": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.25",
@@ -76994,7 +76998,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.24": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.24",
@@ -77014,7 +77018,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0",
@@ -77034,7 +77038,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://golf.theadminbar.com/": {
       "key": "https://golf.theadminbar.com/",
@@ -77054,9 +77058,9 @@
         "piccalil.li"
       ],
       "sharers": 1,
-      "share_engagement": 10,
+      "share_engagement": 12,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues": {
       "key": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues",
@@ -77077,9 +77081,9 @@
         "ericwbailey.website"
       ],
       "sharers": 2,
-      "share_engagement": 108,
+      "share_engagement": 110,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://24a11y.com/2026/ai-is-breaking-the-web-faster-than-its-fixing-it": {
       "key": "https://24a11y.com/2026/ai-is-breaking-the-web-faster-than-its-fixing-it",
@@ -77103,7 +77107,7 @@
       "sharers": 3,
       "share_engagement": 127,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://osssaysno.com/": {
       "key": "https://osssaysno.com/",
@@ -77125,7 +77129,7 @@
       "sharers": 1,
       "share_engagement": 19,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/watch?v=0vNQF_n2tLE": {
       "key": "https://youtube.com/watch?v=0vNQF_n2tLE",
@@ -77147,7 +77151,7 @@
       "sharers": 1,
       "share_engagement": 40,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://piccalil.li/blog/our-principles-on-ai": {
       "key": "https://piccalil.li/blog/our-principles-on-ai",
@@ -77169,7 +77173,7 @@
       "sharers": 1,
       "share_engagement": 28,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/notes/22861": {
       "key": "https://adactio.com/notes/22861",
@@ -77191,7 +77195,7 @@
       "sharers": 1,
       "share_engagement": 5,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://blog.jim-nielsen.com/2026/art-directed-blog-posts": {
       "key": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts",
@@ -77214,7 +77218,7 @@
       "sharers": 2,
       "share_engagement": 30,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://kagi.com/p/THANKS2693A930223BF09126": {
       "key": "https://kagi.com/p/THANKS2693A930223BF09126",
@@ -77368,7 +77372,7 @@
       "sharers": 1,
       "share_engagement": 11,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://htmhell.dev/adventcalendar/2026/2": {
       "key": "https://htmhell.dev/adventcalendar/2026/2",
@@ -77390,7 +77394,7 @@
       "sharers": 1,
       "share_engagement": 23,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding": {
       "key": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding",
@@ -77412,7 +77416,7 @@
       "sharers": 1,
       "share_engagement": 59,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://css-tricks.com/advertising": {
       "key": "https://css-tricks.com/advertising",
@@ -77434,7 +77438,7 @@
       "sharers": 1,
       "share_engagement": 5,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://macwright.com/2026/12/02/geospatial-ai": {
       "key": "https://macwright.com/2026/12/02/geospatial-ai",
@@ -77456,7 +77460,7 @@
       "sharers": 1,
       "share_engagement": 6,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app": {
       "key": "https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app",
@@ -77478,7 +77482,7 @@
       "sharers": 1,
       "share_engagement": 5,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/watch?v=ThPnPT-F1ek": {
       "key": "https://youtube.com/watch?v=ThPnPT-F1ek",
@@ -77500,7 +77504,7 @@
       "sharers": 1,
       "share_engagement": 3,
       "first_seen": "2026-12-03T07:08:28.103052+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://newsonaut.com/articles/newspaper-design-elements-that-often-didnt-make-the-transition-to-the-web": {
       "key": "https://newsonaut.com/articles/newspaper-design-elements-that-often-didnt-make-the-transition-to-the-web",
@@ -77520,7 +77524,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/Blacksheep909/Domino-ESP32-Quadruped": {
       "key": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
@@ -77540,7 +77544,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://pedbench.com/": {
       "key": "https://pedbench.com/",
@@ -77560,7 +77564,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://gestalt.stream/d": {
       "key": "https://gestalt.stream/d",
@@ -77580,19 +77584,19 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://predictabledesigns.com/hardware-design-rules-never-break": {
       "key": "https://predictabledesigns.com/hardware-design-rules-never-break",
       "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "title": "Hardware design rules you should never break",
+      "title": "Electronic hardware design rules",
       "discussion": "https://news.ycombinator.com/item?id=50753954",
       "source": "Hacker News",
       "sources": [
         "Hacker News"
       ],
-      "points": 439,
-      "comments": 126,
+      "points": 529,
+      "comments": 166,
       "ts": 1796340229.0,
       "curated": false,
       "always_relevant": false,
@@ -77600,7 +77604,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/joetex/SpiresCardGame": {
       "key": "https://github.com/joetex/SpiresCardGame",
@@ -77700,7 +77704,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://thomasmcgee.co/note/making-a-font": {
       "key": "https://thomasmcgee.co/note/making-a-font",
@@ -77720,7 +77724,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/robinpie/fontliberator": {
       "key": "https://github.com/robinpie/fontliberator",
@@ -77740,7 +77744,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://aurion-mail.github.io/docs": {
       "key": "https://aurion-mail.github.io/docs",
@@ -77760,7 +77764,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://mostlovedproduct.com/": {
       "key": "https://mostlovedproduct.com/",
@@ -77800,7 +77804,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/adriantips/boltossource": {
       "key": "https://github.com/adriantips/boltossource",
@@ -77820,7 +77824,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50743781": {
       "key": "https://news.ycombinator.com/item?id=50743781",
@@ -77840,7 +77844,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a": {
       "key": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
@@ -77860,7 +77864,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://data.yappman.com/shelf-price-index": {
       "key": "https://data.yappman.com/shelf-price-index",
@@ -77880,7 +77884,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460": {
       "key": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460",
@@ -77900,7 +77904,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175": {
       "key": "https://cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
@@ -77940,7 +77944,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/elsehow/cos-kit": {
       "key": "https://github.com/elsehow/cos-kit",
@@ -77980,7 +77984,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked": {
       "key": "https://bloomberg.com/news/articles/2026-12-04/woolworths-database-of-14-million-australian-customers-hacked",
@@ -78120,7 +78124,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://squidmaps.io/": {
       "key": "https://squidmaps.io/",
@@ -78140,7 +78144,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://firicon.vercel.app/": {
       "key": "https://firicon.vercel.app/",
@@ -78160,7 +78164,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://iconists.co/central": {
       "key": "https://iconists.co/central",
@@ -78180,7 +78184,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://macotron.statico.io/": {
       "key": "https://macotron.statico.io/",
@@ -78200,7 +78204,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://verisky.app/sail": {
       "key": "https://verisky.app/sail",
@@ -78220,7 +78224,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://mexico-residency-guide.vercel.app/consulates": {
       "key": "https://mexico-residency-guide.vercel.app/consulates",
@@ -78240,18 +78244,18 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-06T13:24:39.608220+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games": {
       "key": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games",
       "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
       "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
-      "discussion": "https://news.ycombinator.com/item?id=50778946",
+      "discussion": "https://news.ycombinator.com/item?id=50757054",
       "source": "Hacker News",
       "sources": [
         "Hacker News"
       ],
-      "points": 3,
+      "points": 6,
       "comments": 0,
       "ts": 1796364705.0,
       "curated": false,
@@ -78260,7 +78264,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/MiniMax-AI/MiniMax-M4/raw/refs/heads/main/docs/MiniMax_M4_Technical_Report.pdf": {
       "key": "https://github.com/MiniMax-AI/MiniMax-M4/raw/refs/heads/main/docs/MiniMax_M4_Technical_Report.pdf",
@@ -78440,7 +78444,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50756320": {
       "key": "https://news.ycombinator.com/item?id=50756320",
@@ -78460,7 +78464,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50747535": {
       "key": "https://news.ycombinator.com/item?id=50747535",
@@ -78480,7 +78484,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://behdad.org/doc/from-paper-to-screen.pdf": {
       "key": "https://behdad.org/doc/from-paper-to-screen.pdf",
@@ -78500,7 +78504,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b": {
       "key": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b",
@@ -78520,7 +78524,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8": {
       "key": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
@@ -78540,7 +78544,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://elchdl.com/notes/essays/designers-in-the-repo": {
       "key": "https://elchdl.com/notes/essays/designers-in-the-repo",
@@ -78560,7 +78564,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher": {
       "key": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
@@ -78580,7 +78584,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards": {
       "key": "https://apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards",
@@ -78600,7 +78604,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://everydog.nyc/": {
       "key": "https://everydog.nyc/",
@@ -78620,7 +78624,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://infinitegarden.com/articles/soil-seeds-and-weather": {
       "key": "https://infinitegarden.com/articles/soil-seeds-and-weather",
@@ -78640,7 +78644,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife": {
       "key": "https://audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
@@ -78660,7 +78664,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.28": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.28",
@@ -78680,7 +78684,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.27": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.27",
@@ -78700,7 +78704,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.26": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.26",
@@ -78720,7 +78724,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.1": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.1",
@@ -78740,7 +78744,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0": {
       "key": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
@@ -78760,7 +78764,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0": {
       "key": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
@@ -78780,7 +78784,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://piccalil.li/javascript-for-everyone/lessons/66": {
       "key": "https://piccalil.li/javascript-for-everyone/lessons/66",
@@ -78803,7 +78807,7 @@
       "sharers": 2,
       "share_engagement": 40,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://capitoilette.com/2026/12/03/the-loneliness-of-the-long-hauler": {
       "key": "https://capitoilette.com/2026/12/03/the-loneliness-of-the-long-hauler",
@@ -78825,7 +78829,7 @@
       "sharers": 1,
       "share_engagement": 42,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/notes/22867": {
       "key": "https://adactio.com/notes/22867",
@@ -78847,7 +78851,7 @@
       "sharers": 1,
       "share_engagement": 4,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://rachelandrew.co.uk/archives/2026/12/03/leaving-google": {
       "key": "https://rachelandrew.co.uk/archives/2026/12/03/leaving-google",
@@ -78869,7 +78873,7 @@
       "sharers": 1,
       "share_engagement": 164,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users": {
       "key": "https://24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users",
@@ -78892,7 +78896,7 @@
       "sharers": 2,
       "share_engagement": 27,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://htmhell.dev/adventcalendar/2026/3": {
       "key": "https://htmhell.dev/adventcalendar/2026/3",
@@ -78914,7 +78918,7 @@
       "sharers": 1,
       "share_engagement": 31,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://alvaromontoro.com/blog/68118/system-colors-in-css": {
       "key": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
@@ -78936,7 +78940,7 @@
       "sharers": 1,
       "share_engagement": 28,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable": {
       "key": "https://evilmartians.com/chronicles/redprints-advent-an-open-source-advent-calendar-app-built-with-rails-herb-and-anycable",
@@ -78958,7 +78962,7 @@
       "sharers": 1,
       "share_engagement": 4,
       "first_seen": "2026-12-04T06:50:06.797989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://vertexfrontier.com/data-pipeline-design-patterns": {
       "key": "https://vertexfrontier.com/data-pipeline-design-patterns",
@@ -78978,7 +78982,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/watch?v=QtuFPTpiIxA": {
       "key": "https://youtube.com/watch?v=QtuFPTpiIxA",
@@ -78998,7 +79002,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/mannietech15/system-design-mastery": {
       "key": "https://github.com/mannietech15/system-design-mastery",
@@ -79018,7 +79022,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/weavon/weavon": {
       "key": "https://github.com/weavon/weavon",
@@ -79029,8 +79033,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 348,
-      "comments": 173,
+      "points": 349,
+      "comments": 174,
       "ts": 1796400199.0,
       "curated": false,
       "always_relevant": false,
@@ -79038,7 +79042,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://padar.ai/": {
       "key": "https://padar.ai/",
@@ -79058,7 +79062,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxmovement.substack.com/p/why-users-see-banner-alerts-but-never": {
       "key": "https://uxmovement.substack.com/p/why-users-see-banner-alerts-but-never",
@@ -79078,7 +79082,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50762807": {
       "key": "https://news.ycombinator.com/item?id=50762807",
@@ -79109,7 +79113,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 2,
+      "points": 3,
       "comments": 2,
       "ts": 1796370726.0,
       "curated": false,
@@ -79118,7 +79122,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css": {
       "key": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css",
@@ -79138,7 +79142,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs": {
       "key": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
@@ -79158,7 +79162,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://parseable.com/blog/total-tokens-to-root-cause": {
       "key": "https://parseable.com/blog/total-tokens-to-root-cause",
@@ -79418,7 +79422,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/posit-dev/mcp-console": {
       "key": "https://github.com/posit-dev/mcp-console",
@@ -79458,7 +79462,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T03:26:14.659270+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://bizzit.ai/": {
       "key": "https://bizzit.ai/",
@@ -79478,7 +79482,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://directory.tweet-brain.com/": {
       "key": "https://directory.tweet-brain.com/",
@@ -79518,7 +79522,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-06T13:24:39.608220+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111": {
       "key": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111",
@@ -79538,7 +79542,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1": {
       "key": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1",
@@ -79558,7 +79562,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1": {
       "key": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
@@ -79578,7 +79582,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://wil.to/js4e/newsletter/mat-update-32": {
       "key": "https://wil.to/js4e/newsletter/mat-update-32",
@@ -79600,7 +79604,7 @@
       "sharers": 1,
       "share_engagement": 15,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/watch?v=53jGXmbQIzw": {
       "key": "https://youtube.com/watch?v=53jGXmbQIzw",
@@ -79622,7 +79626,7 @@
       "sharers": 1,
       "share_engagement": 58,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://piccalil.li/the-index/209": {
       "key": "https://piccalil.li/the-index/209",
@@ -79644,7 +79648,7 @@
       "sharers": 1,
       "share_engagement": 15,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/articles/22868": {
       "key": "https://adactio.com/articles/22868",
@@ -79666,7 +79670,7 @@
       "sharers": 1,
       "share_engagement": 3,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://meetup.com/web-performance-ny/events/317161341": {
       "key": "https://meetup.com/web-performance-ny/events/317161341",
@@ -79732,7 +79736,7 @@
       "sharers": 1,
       "share_engagement": 9,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://arpit.blog/links/2026/12/aria-is-a-polyfill": {
       "key": "https://arpit.blog/links/2026/12/aria-is-a-polyfill",
@@ -79754,7 +79758,7 @@
       "sharers": 1,
       "share_engagement": 9,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://htmhell.dev/adventcalendar/2026/4": {
       "key": "https://htmhell.dev/adventcalendar/2026/4",
@@ -79776,7 +79780,7 @@
       "sharers": 1,
       "share_engagement": 27,
       "first_seen": "2026-12-04T16:57:22.895199+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://gerlacdt.github.io/blog/posts/team_topologies": {
       "key": "https://gerlacdt.github.io/blog/posts/team_topologies",
@@ -79796,7 +79800,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/AdityaJandu/rpc-dart": {
       "key": "https://github.com/AdityaJandu/rpc-dart",
@@ -79827,7 +79831,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 16,
+      "points": 17,
       "comments": 18,
       "ts": 1796404929.0,
       "curated": false,
@@ -79836,7 +79840,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://losslesslocker.com/": {
       "key": "https://losslesslocker.com/",
@@ -79856,7 +79860,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://twitter.com/benediktbuenz/status/2128869023299277221": {
       "key": "https://twitter.com/benediktbuenz/status/2128869023299277221",
@@ -79976,7 +79980,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://foojay.io/today/why-jakartaee-2027": {
       "key": "https://foojay.io/today/why-jakartaee-2027",
@@ -80087,8 +80091,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 1,
-      "comments": 0,
+      "points": 25,
+      "comments": 10,
       "ts": 1796310479.0,
       "curated": false,
       "always_relevant": false,
@@ -80096,7 +80100,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-06T03:13:10.538596+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lume.land/blog/posts/lume-4": {
       "key": "https://lume.land/blog/posts/lume-4",
@@ -80107,7 +80111,7 @@
       "sources": [
         "Lobsters"
       ],
-      "points": 15,
+      "points": 16,
       "comments": 9,
       "ts": 1796407506.151,
       "curated": false,
@@ -80116,7 +80120,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nngroup.com/articles/ux-research-cheat-sheet": {
       "key": "https://nngroup.com/articles/ux-research-cheat-sheet",
@@ -80136,7 +80140,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nngroup.com/articles/design-systems-101": {
       "key": "https://nngroup.com/articles/design-systems-101",
@@ -80156,7 +80160,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e": {
       "key": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e",
@@ -80176,7 +80180,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.29": {
       "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.29",
@@ -80196,7 +80200,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cuvave.com/product?id=fm-1": {
       "key": "https://cuvave.com/product?id=fm-1",
@@ -80219,7 +80223,7 @@
       "sharers": 2,
       "share_engagement": 120,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://zeldman.com/2026/12/04/long-ago-blocks-away": {
       "key": "https://zeldman.com/2026/12/04/long-ago-blocks-away",
@@ -80263,7 +80267,7 @@
       "sharers": 1,
       "share_engagement": 11,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://macwright.com/2026/12/04/sans-ai": {
       "key": "https://macwright.com/2026/12/04/sans-ai",
@@ -80283,9 +80287,9 @@
         "macwright.com"
       ],
       "sharers": 1,
-      "share_engagement": 101,
+      "share_engagement": 129,
       "first_seen": "2026-12-05T00:54:42.012043+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/design-not-content-is-the-new-battleground-for-technology-law": {
       "key": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/design-not-content-is-the-new-battleground-for-technology-law",
@@ -80325,7 +80329,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa": {
       "key": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
@@ -80345,7 +80349,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803": {
       "key": "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
@@ -80365,7 +80369,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://weft.zip/": {
       "key": "https://weft.zip/",
@@ -80385,7 +80389,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://chainyourmac.com/": {
       "key": "https://chainyourmac.com/",
@@ -80405,7 +80409,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://calmatters.digitaldemocracy.org/bills/b-29278": {
       "key": "https://calmatters.digitaldemocracy.org/bills/b-29278",
@@ -80416,8 +80420,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 715,
-      "comments": 424,
+      "points": 722,
+      "comments": 429,
       "ts": 1796457658.0,
       "curated": false,
       "always_relevant": false,
@@ -80425,7 +80429,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent": {
       "key": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
@@ -80436,7 +80440,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 4,
+      "points": 5,
       "comments": 0,
       "ts": 1796445490.0,
       "curated": false,
@@ -80445,7 +80449,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-06T03:13:10.538596+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://oxaide.com/developers": {
       "key": "https://oxaide.com/developers",
@@ -80485,7 +80489,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50771681": {
       "key": "https://news.ycombinator.com/item?id=50771681",
@@ -80497,7 +80501,7 @@
         "Hacker News"
       ],
       "points": 2,
-      "comments": 3,
+      "comments": 4,
       "ts": 1796461786.0,
       "curated": false,
       "always_relevant": false,
@@ -80505,7 +80509,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/shorts/GD0tqRdxFjk?is=w46gGV2RoLmRazxi": {
       "key": "https://youtube.com/shorts/GD0tqRdxFjk?is=w46gGV2RoLmRazxi",
@@ -80527,7 +80531,7 @@
       "sharers": 1,
       "share_engagement": 5,
       "first_seen": "2026-12-05T10:38:40.179230+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://praxis.fast/": {
       "key": "https://praxis.fast/",
@@ -80547,7 +80551,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://arxiv.org/abs/2303.16855": {
       "key": "https://arxiv.org/abs/2303.16855",
@@ -80587,7 +80591,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50775020": {
       "key": "https://news.ycombinator.com/item?id=50775020",
@@ -80607,7 +80611,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/pinak3748/mobile-app-checks": {
       "key": "https://github.com/pinak3748/mobile-app-checks",
@@ -80627,7 +80631,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://tornikeo.com/your-attention-costs-100k": {
       "key": "https://tornikeo.com/your-attention-costs-100k",
@@ -80638,8 +80642,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 1262,
-      "comments": 496,
+      "points": 1273,
+      "comments": 499,
       "ts": 1796467313.0,
       "curated": false,
       "always_relevant": false,
@@ -80647,7 +80651,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://pluralistic.net/2026/12/05/thank-you-come-again": {
       "key": "https://pluralistic.net/2026/12/05/thank-you-come-again",
@@ -80687,7 +80691,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/google-deepmind/formal-papers": {
       "key": "https://github.com/google-deepmind/formal-papers",
@@ -80707,7 +80711,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05": {
       "key": "https://reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05",
@@ -80767,7 +80771,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50776299": {
       "key": "https://news.ycombinator.com/item?id=50776299",
@@ -80778,7 +80782,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 5,
+      "points": 6,
       "comments": 8,
       "ts": 1796495131.0,
       "curated": false,
@@ -80787,7 +80791,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://journals.sagepub.com/doi/10.1177/10949968261487442": {
       "key": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
@@ -80807,7 +80811,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50773852": {
       "key": "https://news.ycombinator.com/item?id=50773852",
@@ -80819,7 +80823,7 @@
         "Hacker News"
       ],
       "points": 66,
-      "comments": 35,
+      "comments": 36,
       "ts": 1796480492.0,
       "curated": false,
       "always_relevant": false,
@@ -80827,7 +80831,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://devblogs.microsoft.com/oldnewthing/20261204-32?p=112926%2F": {
       "key": "https://devblogs.microsoft.com/oldnewthing/20261204-32?p=112926%2F",
@@ -80838,8 +80842,8 @@
       "sources": [
         "Lobsters"
       ],
-      "points": 22,
-      "comments": 14,
+      "points": 23,
+      "comments": 16,
       "ts": 1796501676.297,
       "curated": false,
       "always_relevant": false,
@@ -80847,7 +80851,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://meowni.ca/posts/metronomes": {
       "key": "https://meowni.ca/posts/metronomes",
@@ -80867,7 +80871,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://zeldman.com/": {
       "key": "https://zeldman.com/",
@@ -80887,9 +80891,9 @@
         "zeldman.bsky.social"
       ],
       "sharers": 1,
-      "share_engagement": 23,
+      "share_engagement": 24,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html?unlocked_article_code=1.VlE.ayI5.sPbk_0Rf_FqI&smid=url-share": {
       "key": "https://nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html?unlocked_article_code=1.VlE.ayI5.sPbk_0Rf_FqI&smid=url-share",
@@ -80933,7 +80937,7 @@
       "sharers": 1,
       "share_engagement": 43,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://css-tricks.com/using-light-dark-without-getting-caught-out": {
       "key": "https://css-tricks.com/using-light-dark-without-getting-caught-out",
@@ -80955,7 +80959,7 @@
       "sharers": 1,
       "share_engagement": 19,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high": {
       "key": "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high",
@@ -80977,7 +80981,7 @@
       "sharers": 1,
       "share_engagement": 8,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lennysnewsletter.com/p/community-wisdom-missing-the-joy": {
       "key": "https://lennysnewsletter.com/p/community-wisdom-missing-the-joy",
@@ -80997,7 +81001,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-05T20:25:33.399923+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/jamesccupps/Slate": {
       "key": "https://github.com/jamesccupps/Slate",
@@ -81017,7 +81021,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://deepak-chauhan-portfolio-flax.vercel.app/": {
       "key": "https://deepak-chauhan-portfolio-flax.vercel.app/",
@@ -81037,7 +81041,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nature.com/articles/s44360-026-00223-w": {
       "key": "https://nature.com/articles/s44360-026-00223-w",
@@ -81057,7 +81061,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://labshelf.org/": {
       "key": "https://labshelf.org/",
@@ -81077,7 +81081,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://ibtimes.co.uk/charles-orear-windows-xp-bliss-photographer-dies-1836836": {
       "key": "https://ibtimes.co.uk/charles-orear-windows-xp-bliss-photographer-dies-1836836",
@@ -81088,7 +81092,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 9,
+      "points": 10,
       "comments": 0,
       "ts": 1796507696.0,
       "curated": false,
@@ -81097,7 +81101,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50779728": {
       "key": "https://news.ycombinator.com/item?id=50779728",
@@ -81117,7 +81121,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/IPv6/DifflyWiki": {
       "key": "https://github.com/IPv6/DifflyWiki",
@@ -81181,7 +81185,7 @@
       "sharers": 1,
       "share_engagement": 10,
       "first_seen": "2026-12-06T03:13:10.538596+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://rocketcom.com/portfolio/astro-ux-design-system": {
       "key": "https://rocketcom.com/portfolio/astro-ux-design-system",
@@ -81201,7 +81205,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T13:24:39.608220+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://dottedmag.net/blog/p256-system-level-conflict": {
       "key": "https://dottedmag.net/blog/p256-system-level-conflict",
@@ -81221,7 +81225,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T13:24:39.608220+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper": {
       "key": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper",
@@ -81341,7 +81345,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T13:24:39.608220+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480/liveblog_6b14a731e4b0a71739b22829": {
       "key": "https://huffpost.com/entry/live-updates_n_6b0d40f6e4b0944088255480/liveblog_6b14a731e4b0a71739b22829",
@@ -81361,9 +81365,9 @@
         "zeldman.bsky.social"
       ],
       "sharers": 1,
-      "share_engagement": 765,
+      "share_engagement": 772,
       "first_seen": "2026-12-06T13:24:39.608220+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://anisota.net/harvest": {
       "key": "https://anisota.net/harvest",
@@ -81385,7 +81389,7 @@
       "sharers": 1,
       "share_engagement": 3,
       "first_seen": "2026-12-06T13:24:39.608220+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306": {
       "key": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306",
@@ -81396,8 +81400,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 55,
-      "comments": 61,
+      "points": 57,
+      "comments": 62,
       "ts": 1796582313.0,
       "curated": false,
       "always_relevant": false,
@@ -81405,7 +81409,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://superpolator.com/designspace.html": {
       "key": "https://superpolator.com/designspace.html",
@@ -81425,7 +81429,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://itsfoss.com/news/openeuler-as-agentic-os": {
       "key": "https://itsfoss.com/news/openeuler-as-agentic-os",
@@ -81445,7 +81449,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://youtube.com/watch?v=wcSPRh_1r6s": {
       "key": "https://youtube.com/watch?v=wcSPRh_1r6s",
@@ -81465,7 +81469,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/rbanffy/vt330-font": {
       "key": "https://github.com/rbanffy/vt330-font",
@@ -81477,7 +81481,7 @@
         "Hacker News"
       ],
       "points": 13,
-      "comments": 6,
+      "comments": 8,
       "ts": 1796573606.0,
       "curated": false,
       "always_relevant": false,
@@ -81485,7 +81489,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50784844": {
       "key": "https://news.ycombinator.com/item?id=50784844",
@@ -81505,7 +81509,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50783800": {
       "key": "https://news.ycombinator.com/item?id=50783800",
@@ -81525,7 +81529,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://micro.mu/?v=2.23.0": {
       "key": "https://micro.mu/?v=2.23.0",
@@ -81557,7 +81561,7 @@
         "Hacker News"
       ],
       "points": 1,
-      "comments": 3,
+      "comments": 4,
       "ts": 1796564400.0,
       "curated": false,
       "always_relevant": false,
@@ -81565,7 +81569,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://x.com/Qvinfor/status/2129627007114002584?a=gx3imp8mxjpyhc0YDG4&s=20": {
       "key": "https://x.com/Qvinfor/status/2129627007114002584?a=gx3imp8mxjpyhc0YDG4&s=20",
@@ -81576,7 +81580,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 6,
+      "points": 7,
       "comments": 0,
       "ts": 1796579367.0,
       "curated": false,
@@ -81585,7 +81589,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://web3isgoinggreat.com/?id=ethereum-foundation-bn254-warning": {
       "key": "https://web3isgoinggreat.com/?id=ethereum-foundation-bn254-warning",
@@ -81631,13 +81635,13 @@
       "key": "https://mrbruh.com/zoom",
       "url": "https://mrbruh.com/zoom/",
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "discussion": "https://news.ycombinator.com/item?id=50783956",
+      "discussion": "https://news.ycombinator.com/item?id=50803168",
       "source": "Hacker News",
       "sources": [
         "Hacker News"
       ],
-      "points": 5,
-      "comments": 0,
+      "points": 67,
+      "comments": 2,
       "ts": 1796566413.0,
       "curated": false,
       "always_relevant": false,
@@ -81645,7 +81649,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/varveio/varve": {
       "key": "https://github.com/varveio/varve",
@@ -81676,7 +81680,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 53,
+      "points": 59,
       "comments": 10,
       "ts": 1796593000.0,
       "curated": false,
@@ -81685,7 +81689,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://en.wikipedia.org/wiki/DO-178B": {
       "key": "https://en.wikipedia.org/wiki/DO-178B",
@@ -81705,7 +81709,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://dl.acm.org/doi/10.1145/3600006.3613150": {
       "key": "https://dl.acm.org/doi/10.1145/3600006.3613150",
@@ -81825,7 +81829,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204": {
       "key": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
@@ -81845,7 +81849,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/notes/22869": {
       "key": "https://adactio.com/notes/22869",
@@ -81867,7 +81871,7 @@
       "sharers": 1,
       "share_engagement": 2,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://coffeencode.cc/author/danielmorrisey.com/3n3riixtz527r": {
       "key": "https://coffeencode.cc/author/danielmorrisey.com/3n3riixtz527r",
@@ -81889,7 +81893,7 @@
       "sharers": 1,
       "share_engagement": 64,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://24ways.org/2018/be-the-villain": {
       "key": "https://24ways.org/2018/be-the-villain",
@@ -81911,7 +81915,7 @@
       "sharers": 1,
       "share_engagement": 11,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the": {
       "key": "https://proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
@@ -81931,7 +81935,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role": {
       "key": "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
@@ -81951,7 +81955,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-06T21:50:10.397543+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://joindeeni.com/": {
       "key": "https://joindeeni.com/",
@@ -81971,7 +81975,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://github.com/0xCUB3/wBlock/releases/tag/4.0.0": {
       "key": "https://github.com/0xCUB3/wBlock/releases/tag/4.0.0",
@@ -82011,7 +82015,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://trybotzero.com/bot-bill-check": {
       "key": "https://trybotzero.com/bot-bill-check",
@@ -82082,7 +82086,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 10,
+      "points": 14,
       "comments": 0,
       "ts": 1796603539.0,
       "curated": false,
@@ -82091,7 +82095,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters": {
       "key": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters",
@@ -82143,7 +82147,7 @@
         "Hacker News"
       ],
       "points": 4,
-      "comments": 1,
+      "comments": 2,
       "ts": 1796601467.0,
       "curated": false,
       "always_relevant": false,
@@ -82151,7 +82155,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://route12.app/": {
       "key": "https://route12.app/",
@@ -82171,7 +82175,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://whiskey.fm/": {
       "key": "https://whiskey.fm/",
@@ -82191,9 +82195,9 @@
         "nerdy.dev"
       ],
       "sharers": 1,
-      "share_engagement": 20,
+      "share_engagement": 24,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nerdy.dev/new-whiskey-fm-website": {
       "key": "https://nerdy.dev/new-whiskey-fm-website",
@@ -82213,14 +82217,14 @@
         "nerdy.dev"
       ],
       "sharers": 1,
-      "share_engagement": 20,
+      "share_engagement": 24,
       "first_seen": "2026-12-07T03:26:14.659270+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://cnn.com/2026/12/07/style/shigeru-ban-emergency-architect": {
       "key": "https://cnn.com/2026/12/07/style/shigeru-ban-emergency-architect",
       "url": "https://www.cnn.com/2026/12/07/style/shigeru-ban-emergency-architect",
-      "title": "Aarchitect creates genius designs using cardboard",
+      "title": "Architect creates genius designs using cardboard",
       "discussion": "https://news.ycombinator.com/item?id=50794142",
       "source": "Hacker News",
       "sources": [
@@ -82235,7 +82239,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://pleochroma.com/": {
       "key": "https://pleochroma.com/",
@@ -82286,8 +82290,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 7,
-      "comments": 2,
+      "points": 9,
+      "comments": 5,
       "ts": 1796633214.0,
       "curated": false,
       "always_relevant": false,
@@ -82295,7 +82299,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://kerfcss.dev/": {
       "key": "https://kerfcss.dev/",
@@ -82306,7 +82310,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 2,
+      "points": 3,
       "comments": 0,
       "ts": 1796654852.0,
       "curated": false,
@@ -82315,7 +82319,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50791073": {
       "key": "https://news.ycombinator.com/item?id=50791073",
@@ -82335,7 +82339,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://news.ycombinator.com/item?id=50795289": {
       "key": "https://news.ycombinator.com/item?id=50795289",
@@ -82355,7 +82359,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://web3isgoinggreat.com/single/ethereum-foundation-bn254-warning": {
       "key": "https://web3isgoinggreat.com/single/ethereum-foundation-bn254-warning",
@@ -82367,7 +82371,7 @@
         "Hacker News"
       ],
       "points": 5,
-      "comments": 1,
+      "comments": 2,
       "ts": 1796649800.0,
       "curated": false,
       "always_relevant": false,
@@ -82375,7 +82379,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation": {
       "key": "https://aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation",
@@ -82406,7 +82410,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 1,
+      "points": 2,
       "comments": 0,
       "ts": 1796655241.0,
       "curated": false,
@@ -82415,7 +82419,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://msn.com/en-us/food-and-drink/general/iconic-nyc-grocery-store-frequented-by-a-listers-is-closing-after-nearly-a-century/ar-AA2iemYr": {
       "key": "https://msn.com/en-us/food-and-drink/general/iconic-nyc-grocery-store-frequented-by-a-listers-is-closing-after-nearly-a-century/ar-AA2iemYr",
@@ -82435,7 +82439,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://marginalrevolution.com/marginalrevolution/2026/11/was-achilles-conscious.html": {
       "key": "https://marginalrevolution.com/marginalrevolution/2026/11/was-achilles-conscious.html",
@@ -82455,7 +82459,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://blog.goose.love/": {
       "key": "https://blog.goose.love/",
@@ -82526,7 +82530,7 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 2,
+      "points": 3,
       "comments": 0,
       "ts": 1796651963.0,
       "curated": false,
@@ -82535,7 +82539,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://hiroshi.dev/posts/hallucination-free-information-extraction": {
       "key": "https://hiroshi.dev/posts/hallucination-free-information-extraction",
@@ -82586,8 +82590,8 @@
       "sources": [
         "Hacker News"
       ],
-      "points": 105,
-      "comments": 23,
+      "points": 538,
+      "comments": 157,
       "ts": 1796652415.0,
       "curated": false,
       "always_relevant": false,
@@ -82595,7 +82599,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://heydonworks.com/article/the-command-element": {
       "key": "https://heydonworks.com/article/the-command-element",
@@ -82607,7 +82611,7 @@
         "Lobsters",
         "Bluesky"
       ],
-      "points": 2,
+      "points": 6,
       "comments": 0,
       "ts": 1796636495.834,
       "curated": false,
@@ -82619,7 +82623,7 @@
       "sharers": 2,
       "share_engagement": 84,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://bit.ly/side-mag6": {
       "key": "https://bit.ly/side-mag6",
@@ -82639,7 +82643,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://hcokim.com/ai-design": {
       "key": "https://hcokim.com/ai-design",
@@ -82659,7 +82663,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://polykatamari.bisks.net/": {
       "key": "https://polykatamari.bisks.net/",
@@ -82679,7 +82683,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://design.google/library/google-ai-era-visual-identity": {
       "key": "https://design.google/library/google-ai-era-visual-identity",
@@ -82699,7 +82703,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://armanckeser.com/writing/ai-words-2026": {
       "key": "https://armanckeser.com/writing/ai-words-2026",
@@ -82719,7 +82723,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://producttalk.org/chs-14-15-start-small-and-iterate": {
       "key": "https://producttalk.org/chs-14-15-start-small-and-iterate",
@@ -82739,7 +82743,7 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://adactio.com/journal/22870": {
       "key": "https://adactio.com/journal/22870",
@@ -82759,9 +82763,9 @@
         "adactio.com"
       ],
       "sharers": 1,
-      "share_engagement": 2,
+      "share_engagement": 4,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://wordpress.org/news/2026/11/7-2-release-celebration": {
       "key": "https://wordpress.org/news/2026/11/7-2-release-celebration",
@@ -82783,7 +82787,7 @@
       "sharers": 1,
       "share_engagement": 1,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://nerdy.dev/anchored-auto-layout": {
       "key": "https://nerdy.dev/anchored-auto-layout",
@@ -82803,9 +82807,9 @@
         "nerdy.dev"
       ],
       "sharers": 1,
-      "share_engagement": 81,
+      "share_engagement": 93,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://thedealersden.com/listing/black-dog-with-yellow-eyes/351244": {
       "key": "https://thedealersden.com/listing/black-dog-with-yellow-eyes/351244",
@@ -82847,9 +82851,9 @@
         "ericwbailey.website"
       ],
       "sharers": 1,
-      "share_engagement": 55,
+      "share_engagement": 65,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://twitch.tv/lion_byte": {
       "key": "https://twitch.tv/lion_byte",
@@ -82869,9 +82873,9 @@
         "ericwbailey.website"
       ],
       "sharers": 1,
-      "share_engagement": 55,
+      "share_engagement": 65,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     },
     "https://lennysnewsletter.com/p/how-two-basketball-coaches-built": {
       "key": "https://lennysnewsletter.com/p/how-two-basketball-coaches-built",
@@ -82891,7 +82895,1085 @@
       "sharers": 0,
       "share_engagement": 0,
       "first_seen": "2026-12-07T15:11:47.409989+00:00",
-      "last_seen": "2026-12-07T15:11:47.409989+00:00"
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck": {
+      "key": "https://allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck",
+      "url": "https://www.allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck/",
+      "title": "Before AI Can Design Boards, It Needs a Spellcheck",
+      "discussion": "https://news.ycombinator.com/item?id=50797628",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 4,
+      "comments": 3,
+      "ts": 1796663397.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design": {
+      "key": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
+      "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
+      "title": "Cognitive Tax of Bad Design",
+      "discussion": "https://news.ycombinator.com/item?id=50801889",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796684199.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://devblogs.microsoft.com/oldnewthing/20261207-00?p=112931%2F": {
+      "key": "https://devblogs.microsoft.com/oldnewthing/20261207-00?p=112931%2F",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "title": "API design note: Avoiding the mutex trap",
+      "discussion": "https://news.ycombinator.com/item?id=50801506",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796682172.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://twitter.com/0xca0a/status/2129957800721986041": {
+      "key": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "url": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "title": "Show HN: Automation, chat, code and now design in Pine",
+      "discussion": "https://news.ycombinator.com/item?id=50799976",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796674359.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://systomic.dev/": {
+      "key": "https://systomic.dev/",
+      "url": "https://systomic.dev/",
+      "title": "Systomic: Turn your design system into lint rules",
+      "discussion": "https://news.ycombinator.com/item?id=50798313",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796666766.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338": {
+      "key": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "title": "Design for a Bitcoin Cryptography Upgrade",
+      "discussion": "https://news.ycombinator.com/item?id=50802856",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796691035.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://mansgreback.com/journal/sans-ai-font-decoded": {
+      "key": "https://mansgreback.com/journal/sans-ai-font-decoded",
+      "url": "https://mansgreback.com/journal/sans-ai-font-decoded",
+      "title": "Sans AI, decoded: RMIT's anti-AI font reads back without AI",
+      "discussion": "https://news.ycombinator.com/item?id=50798270",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796666550.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://logo.im/": {
+      "key": "https://logo.im/",
+      "url": "https://logo.im/",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "discussion": "https://news.ycombinator.com/item?id=50796262",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796656799.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://testflight.apple.com/join/aTs659p3": {
+      "key": "https://testflight.apple.com/join/aTs659p3",
+      "url": "https://testflight.apple.com/join/aTs659p3",
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "discussion": "https://news.ycombinator.com/item?id=50800511",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 5,
+      "comments": 0,
+      "ts": 1796676762.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://antithesis.com/blog/2026/reliable-ui": {
+      "key": "https://antithesis.com/blog/2026/reliable-ui",
+      "url": "https://antithesis.com/blog/2026/reliable-ui/",
+      "title": "Can we make user interfaces reliable?",
+      "discussion": "https://news.ycombinator.com/item?id=50804406",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796705510.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/sandover/plasmite": {
+      "key": "https://github.com/sandover/plasmite",
+      "url": "https://github.com/sandover/plasmite",
+      "title": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+      "discussion": "https://news.ycombinator.com/item?id=50798681",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796668460.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://isoboard.app/": {
+      "key": "https://isoboard.app/",
+      "url": "https://isoboard.app/",
+      "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+      "discussion": "https://news.ycombinator.com/item?id=50797001",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796660312.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/speakrail/speakrail": {
+      "key": "https://github.com/speakrail/speakrail",
+      "url": "https://github.com/speakrail/speakrail",
+      "title": "Show HN: I turned Qwen into an interactive voice agent",
+      "discussion": "https://news.ycombinator.com/item?id=50797080",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 4,
+      "comments": 4,
+      "ts": 1796660680.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://theoma.ai/": {
+      "key": "https://theoma.ai/",
+      "url": "https://theoma.ai",
+      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+      "discussion": "https://news.ycombinator.com/item?id=50798431",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 5,
+      "comments": 2,
+      "ts": 1796667339.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50796504": {
+      "key": "https://news.ycombinator.com/item?id=50796504",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "discussion": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 241,
+      "comments": 224,
+      "ts": 1796657946.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50796383": {
+      "key": "https://news.ycombinator.com/item?id=50796383",
+      "url": "https://news.ycombinator.com/item?id=50796383",
+      "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
+      "discussion": "https://news.ycombinator.com/item?id=50796383",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 3,
+      "comments": 11,
+      "ts": 1796657321.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://peakload.dev/": {
+      "key": "https://peakload.dev/",
+      "url": "https://peakload.dev",
+      "title": "Show HN: Peakload – Practice system design on a deterministic simulator",
+      "discussion": "https://news.ycombinator.com/item?id=50801051",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796679761.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://langfuse.com/blog/2026-11-20-design-system": {
+      "key": "https://langfuse.com/blog/2026-11-20-design-system",
+      "url": "https://langfuse.com/blog/2026-11-20-design-system",
+      "title": "Component APIs as guardrails for coding agents",
+      "discussion": "https://news.ycombinator.com/item?id=50797036",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 3,
+      "comments": 0,
+      "ts": 1796660492.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css": {
+      "key": "https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css",
+      "url": "https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css/",
+      "title": "GeaStack builds native device interfaces in TypeScript, JSX and CSS",
+      "discussion": "https://news.ycombinator.com/item?id=50799988",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 3,
+      "comments": 0,
+      "ts": 1796674420.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://ondrejkonecny.com/blog/writing-css-how-we-got-to-where-we-are-today": {
+      "key": "https://ondrejkonecny.com/blog/writing-css-how-we-got-to-where-we-are-today",
+      "url": "https://www.ondrejkonecny.com/blog/writing-css-how-we-got-to-where-we-are-today/",
+      "title": "Writing CSS: How we got to where we are today",
+      "discussion": "https://news.ycombinator.com/item?id=50797196",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796661237.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css": {
+      "key": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css",
+      "url": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css/",
+      "title": "You can delete that transitionend listener with CSS",
+      "discussion": "https://news.ycombinator.com/item?id=50800181",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796675295.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://cbc.ca/lite/story/9.7444960": {
+      "key": "https://cbc.ca/lite/story/9.7444960",
+      "url": "https://www.cbc.ca/lite/story/9.7444960",
+      "title": "MLB pitchers found guilty of rigging games, laundering money in corruption case",
+      "discussion": "https://news.ycombinator.com/item?id=50803144",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 5,
+      "comments": 1,
+      "ts": 1796693309.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://prince-webdesign.nl/tk5": {
+      "key": "https://prince-webdesign.nl/tk5",
+      "url": "https://www.prince-webdesign.nl/tk5",
+      "title": "MVS Turnkey 5 Update 6",
+      "discussion": "https://news.ycombinator.com/item?id=50801062",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796679826.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50797973": {
+      "key": "https://news.ycombinator.com/item?id=50797973",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "discussion": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 463,
+      "comments": 441,
+      "ts": 1796665056.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://checkmatedetective.com/": {
+      "key": "https://checkmatedetective.com/",
+      "url": "https://checkmatedetective.com/",
+      "title": "Show HN: Checkmate Detective – A daily chess murder mystery puzzle",
+      "discussion": "https://news.ycombinator.com/item?id=50796910",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796659880.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://phoronix.com/news/KDE-Plasma-6.9-System-Tray": {
+      "key": "https://phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+      "title": "KDE Plasma 6.9 Will Let You Re-Arrange System Tray Icons",
+      "discussion": "https://news.ycombinator.com/item?id=50796433",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796657545.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50779755": {
+      "key": "https://news.ycombinator.com/item?id=50779755",
+      "url": "https://news.ycombinator.com/item?id=50779755",
+      "title": "Tell HN: OpenAI, please consider open-sourcing old models",
+      "discussion": "https://news.ycombinator.com/item?id=50779755",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 20,
+      "comments": 0,
+      "ts": 1796518767.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful": {
+      "key": "https://bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "discussion": "https://news.ycombinator.com/item?id=50797795",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 6,
+      "comments": 1,
+      "ts": 1796664112.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks": {
+      "key": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks",
+      "url": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks/",
+      "title": "Spain's Constitutional Court Won't Hear Challenge to LaLiga's Piracy IP Blocks",
+      "discussion": "https://news.ycombinator.com/item?id=50798195",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 4,
+      "comments": 0,
+      "ts": 1796666201.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/richardyliu/FloeDB": {
+      "key": "https://github.com/richardyliu/FloeDB",
+      "url": "https://github.com/richardyliu/FloeDB",
+      "title": "Show HN: Floe – Zero-consensus hybrid vector/BM25 search on S3 and R2 (Rust)",
+      "discussion": "https://news.ycombinator.com/item?id=50797857",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 4,
+      "comments": 0,
+      "ts": 1796664408.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/moli-green/moli-sns": {
+      "key": "https://github.com/moli-green/moli-sns",
+      "url": "https://github.com/moli-green/moli-sns",
+      "title": "Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL",
+      "discussion": "https://news.ycombinator.com/item?id=50804023",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796701879.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://getfacets.app/": {
+      "key": "https://getfacets.app/",
+      "url": "https://getfacets.app",
+      "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync",
+      "discussion": "https://news.ycombinator.com/item?id=50801015",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796679549.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://kavanah.ai/": {
+      "key": "https://kavanah.ai/",
+      "url": "https://kavanah.ai",
+      "title": "Show HN: Kavanah – project management your AI agents can operate",
+      "discussion": "https://news.ycombinator.com/item?id=50800597",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796677196.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://getfrostbyte.dev/?via=hn": {
+      "key": "https://getfrostbyte.dev/?via=hn",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "discussion": "https://news.ycombinator.com/item?id=50802246",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 9,
+      "comments": 5,
+      "ts": 1796686716.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://onlinecompiler.io/docs": {
+      "key": "https://onlinecompiler.io/docs",
+      "url": "https://onlinecompiler.io/docs",
+      "title": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
+      "discussion": "https://news.ycombinator.com/item?id=50797394",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796662238.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50798828": {
+      "key": "https://news.ycombinator.com/item?id=50798828",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "discussion": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 786,
+      "comments": 87,
+      "ts": 1796669169.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://anthropic.com/research/social-science-rct": {
+      "key": "https://anthropic.com/research/social-science-rct",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "title": "Anthropic RCT: Claude Code users started 14% more projects, no more papers",
+      "discussion": "https://news.ycombinator.com/item?id=50800207",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796675390.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://venturenews.fyi/?=hn": {
+      "key": "https://venturenews.fyi/?=hn",
+      "url": "https://venturenews.fyi/?=hn",
+      "title": "Show HN: Venture News – free Crunchbase alternative",
+      "discussion": "https://news.ycombinator.com/item?id=50801569",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 2,
+      "comments": 0,
+      "ts": 1796682476.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991": {
+      "key": "https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991",
+      "url": "https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991",
+      "title": "Show HN: Widget Remote for Roku",
+      "discussion": "https://news.ycombinator.com/item?id=50803236",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 2,
+      "ts": 1796693956.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://news.ycombinator.com/item?id=50802231": {
+      "key": "https://news.ycombinator.com/item?id=50802231",
+      "url": "https://news.ycombinator.com/item?id=50802231",
+      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+      "discussion": "https://news.ycombinator.com/item?id=50802231",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "points": 1,
+      "comments": 0,
+      "ts": 1796686621.0,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b": {
+      "key": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b",
+      "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+      "title": "Why do we hate greed but love getting rich?",
+      "discussion": "",
+      "source": "UX Collective",
+      "sources": [
+        "UX Collective"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796674354.0,
+      "curated": true,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.30": {
+      "key": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.30",
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.30",
+      "title": "Carbon (IBM) — v12.0.0-alpha.30",
+      "discussion": "",
+      "source": "Design systems",
+      "sources": [
+        "Design systems"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796688605.0,
+      "curated": true,
+      "always_relevant": true,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/appearance": {
+      "key": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/appearance",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/appearance#results_2",
+      "title": "I need to know who at MDN created this unhinged list of ice cream flavors.",
+      "discussion": "https://bsky.app/profile/bradfrost.com/post/3n44bogisci2i",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796678919.587,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "bradfrost.com"
+      ],
+      "sharers": 1,
+      "share_engagement": 18,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://j7l.uk/": {
+      "key": "https://j7l.uk/",
+      "url": "https://j7l.uk/",
+      "title": "",
+      "discussion": "https://bsky.app/profile/zeldman.bsky.social/post/3n43yek3dv72f",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796668923.663,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "zeldman.bsky.social"
+      ],
+      "sharers": 1,
+      "share_engagement": 4,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition": {
+      "key": "https://theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+      "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+      "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+      "discussion": "https://bsky.app/profile/zeldman.bsky.social/post/3n43p2tx7lc2i",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796658935.272,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "zeldman.bsky.social"
+      ],
+      "sharers": 1,
+      "share_engagement": 10,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://web.archive.org/web/20230321193540/http://coudal.com": {
+      "key": "https://web.archive.org/web/20230321193540/http://coudal.com",
+      "url": "https://web.archive.org/web/20230321193540/http://coudal.com/",
+      "title": "",
+      "discussion": "https://bsky.app/profile/zeldman.bsky.social/post/3n43nsbf63k2k",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796657573.63,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "zeldman.bsky.social"
+      ],
+      "sharers": 1,
+      "share_engagement": 13,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://github.com/w3c/csswg-drafts/issues/14796": {
+      "key": "https://github.com/w3c/csswg-drafts/issues/14796",
+      "url": "https://github.com/w3c/csswg-drafts/issues/14796",
+      "title": "",
+      "discussion": "https://bsky.app/profile/joshtumath.uk/post/3n43troh5ks2b",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796663996.222,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "una.im"
+      ],
+      "sharers": 1,
+      "share_engagement": 56,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://nerdy.dev/www-ep263-ai-is-making-developers-10x-faster-at-becoming-obsolete": {
+      "key": "https://nerdy.dev/www-ep263-ai-is-making-developers-10x-faster-at-becoming-obsolete",
+      "url": "https://nerdy.dev/www-ep263-ai-is-making-developers-10x-faster-at-becoming-obsolete",
+      "title": "WWW Ep263 AI Is Making Developers 10x Faster At Becoming Obsolete",
+      "discussion": "https://bsky.app/profile/nerdy.dev/post/3n44m32i2ce2p",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796690080.629,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "nerdy.dev"
+      ],
+      "sharers": 1,
+      "share_engagement": 1,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism": {
+      "key": "https://24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism",
+      "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+      "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+      "discussion": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3y7timouu2q",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796539501.918,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "ericwbailey.website"
+      ],
+      "sharers": 1,
+      "share_engagement": 12,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you": {
+      "key": "https://24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you",
+      "url": "https://www.24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you/",
+      "title": "You Can’t be Accessible if People Can’t Understand You",
+      "discussion": "https://bsky.app/profile/24accessibility.bsky.social/post/3n42qcivcep2q",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796625904.85,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "ericwbailey.website"
+      ],
+      "sharers": 1,
+      "share_engagement": 5,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://htmhell.dev/adventcalendar/2026/7": {
+      "key": "https://htmhell.dev/adventcalendar/2026/7",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/7",
+      "title": "Build an Accessible Responsive Header Navigation with HTML and CSS - HTMHell",
+      "discussion": "https://bsky.app/profile/matuzo.at/post/3n42nk63st22q",
+      "source": "Bluesky",
+      "sources": [
+        "Bluesky"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796622942.005,
+      "curated": false,
+      "always_relevant": false,
+      "authors": [
+        "ericwbailey.website"
+      ],
+      "sharers": 1,
+      "share_engagement": 21,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://densediscovery.com/issues/418": {
+      "key": "https://densediscovery.com/issues/418",
+      "url": "https://www.densediscovery.com/issues/418/",
+      "title": "DD418 / Blame it on the rectangle",
+      "discussion": "",
+      "source": "Dense Discovery",
+      "sources": [
+        "Dense Discovery"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796618113.0,
+      "curated": true,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
+    },
+    "https://lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches": {
+      "key": "https://lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "discussion": "",
+      "source": "Lenny's Newsletter",
+      "sources": [
+        "Lenny's Newsletter"
+      ],
+      "points": 0,
+      "comments": 0,
+      "ts": 1796659307.0,
+      "curated": true,
+      "always_relevant": false,
+      "authors": [],
+      "sharers": 0,
+      "share_engagement": 0,
+      "first_seen": "2026-12-08T04:59:42.822268+00:00",
+      "last_seen": "2026-12-08T04:59:42.822268+00:00"
     }
   }
 }
