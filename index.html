@@ -1033,19 +1033,15 @@
     text-decoration-thickness: from-font;
   }
   .rd-byline a:hover, .rd-foot a:hover { color: var(--ink); }
-  /* Editorial brief: sage rule + wash, not a gray summary card. */
+  /* Soft wash brief: quiet --sel panel, no accent rule. */
   .rd-tldr {
     display: block;
     margin: 28px 0 0;
-    padding: 15px 1.15em 15px 1.2em;
+    padding: 15px 1.15em;
     border: 0;
-    border-left: 2px solid var(--sage);
-    border-radius: 0 8px 8px 0;
-    background: color-mix(in srgb, var(--sage) 9%, var(--paper));
+    border-radius: 8px;
+    background: var(--sel);
     color: var(--ink);
-  }
-  .reader[data-theme="dark"] .rd-tldr {
-    background: color-mix(in srgb, var(--sage) 11%, var(--paper));
   }
   .rd-tldr[hidden] { display: none; }
   .rd-tldr-label {
@@ -1057,7 +1053,7 @@
     letter-spacing: 0.08em;
     line-height: 1.35;
     text-transform: uppercase;
-    color: var(--sage);
+    color: var(--mute);
   }
   .rd-tldr-label > *:first-child { letter-spacing: 0.12em; }
   .rd-tldr-label > * + * {
