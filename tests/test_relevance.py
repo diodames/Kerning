@@ -114,6 +114,34 @@ class RelevanceTests(unittest.TestCase):
         self.assertFalse(any("comment" in reason for reason in item["why"]))
 
 
+ROUNDUP = "\U0001f399\ufe0f How I AI: How two basketball coaches use AI to decide who plays and how to practice"
+EPISODE = ("How two basketball coaches built an AI assistant coach with Claude Code"
+           " | Bill Dettering and Mike Murphy (Hoopsalytics)")
+LENNY = "https://www.lennysnewsletter.com/p/"
+
+
+class CollapseStoryTests(unittest.TestCase):
+    def test_a_roundup_and_its_episode_become_the_fuller_post(self):
+        roundup = {"title": ROUNDUP, "url": LENNY + "how-i-ai-how-two-basketball-coaches", "score": 2.589}
+        episode = {"title": EPISODE, "url": LENNY + "how-two-basketball-coaches-built", "score": 2.51}
+        other = {"title": "Community wisdom: missing the joy of building", "url": LENNY + "community-wisdom", "score": 2.2}
+        out = kf.collapse_stories([roundup, episode, other])
+        self.assertEqual([it["title"] for it in out], [EPISODE, other["title"]])
+        self.assertEqual(out[0]["score"], 2.589)
+        self.assertEqual(out[0]["url"], episode["url"])
+
+    def test_the_same_phrase_on_another_site_stays(self):
+        episode = {"title": EPISODE, "url": LENNY + "how-two-basketball-coaches-built", "score": 2}
+        thread = {"title": EPISODE, "url": "https://news.ycombinator.com/item?id=1", "score": 3}
+        out = kf.collapse_stories([thread, episode])
+        self.assertEqual(len(out), 2)
+
+    def test_a_generic_shared_phrase_stays(self):
+        button = {"title": "How to design a button", "url": "https://example.com/button", "score": 3}
+        system = {"title": "How to design a system", "url": "https://example.com/system", "score": 2}
+        self.assertEqual(len(kf.collapse_stories([button, system])), 2)
+
+
 def scoreable_release(now):
     return _item(
         title="Primer (GitHub) — @primer/react@38.44.0",

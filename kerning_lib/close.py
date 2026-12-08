@@ -94,6 +94,7 @@ def _filter_and_score(raw_items, cfg, now_ts, tau, limit, skip_keys=None):
             scored["score"] = round(scored["score"] * weight, 3)
         ranked.append(scored)
     ranked.sort(key=lambda x: x["score"], reverse=True)
+    ranked = kf.collapse_stories(ranked)
     kept = kf.diversify(ranked, limit)
     return kept, dropped, _candidates(kept, ranked)
 

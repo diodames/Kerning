@@ -95,3 +95,40 @@ test("diversity caps two per domain; pinned items keep their slot", () => {
   assert.ok(pinned.includes("s4"));
   assert.equal(pinned.length, 3);
 });
+
+const ROUNDUP = "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice";
+const EPISODE = "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)";
+const LENNY = "https://www.lennysnewsletter.com/p/";
+
+function learned() {
+  const p = profile({ ratings: { z: { r: 1, title: "Quilting patterns", url: "https://quilt.example/a" } } });
+  return { p: p, w: buildWeights(p, []) };
+}
+
+test("a roundup and its episode become the fuller post", () => {
+  const { p, w } = learned();
+  const roundup = item("r", ROUNDUP, LENNY + "how-i-ai", { score: 2.589 });
+  const episode = item("e", EPISODE, LENNY + "episode", { score: 2.51 });
+  const other = item("o", "Community wisdom: missing the joy of building", LENNY + "wisdom", { score: 2.2 });
+  const far = item("f", "Notes from a workshop", "https://other.example/f", { score: 1 });
+  const picks = [roundup, episode, other, far];
+  const out = personalize(p, w, picks, picks);
+  assert.ok(out.some((i) => i.id === "e"));
+  assert.ok(!out.some((i) => i.id === "r"));
+  assert.ok(out.some((i) => i.id === "o"));
+  const kept = out.find((i) => i.id === "e");
+  assert.equal(kept.score, 2.589);
+  assert.equal(kept.url, episode.url);
+  assert.ok(kept.total >= other.score);
+});
+
+test("the same phrase on another site, and a generic phrase, both stay", () => {
+  const { p, w } = learned();
+  const episode = item("e", EPISODE, LENNY + "episode", { score: 2 });
+  const thread = item("h", EPISODE, "https://news.ycombinator.com/item?id=1", { score: 3 });
+  const button = item("b", "How to design a button", "https://example.com/button", { score: 4 });
+  const system = item("s", "How to design a system", "https://example.com/system", { score: 3.5 });
+  const picks = [button, system, thread, episode];
+  const out = personalize(p, w, picks, picks);
+  assert.deepEqual(out.map((i) => i.id).sort(), ["b", "e", "h", "s"]);
+});

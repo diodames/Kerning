@@ -203,6 +203,16 @@ CURATION_BY_DOMAIN = {
 
 MAX_PER_DOMAIN = 2
 MAX_PER_SOURCE = 4
+# Function words of three or more letters. A shared phrase counts only when
+# the four-word run still holds three words that are not in this set.
+_STORY_STOP = frozenset({
+    "how", "the", "and", "with", "from", "for", "that", "this", "are", "was",
+    "use", "using", "who", "what", "when", "your", "into", "its", "but", "not",
+    "you", "can", "has", "have", "had", "his", "her", "our", "their", "than",
+    "then", "them", "also", "just", "about", "over", "after", "more", "most",
+    "some", "any", "all", "via", "new", "why", "where", "which", "while",
+    "will", "been", "they", "one", "get",
+})
 DAILY_LIMIT = 4         # last complete calendar day only
 SHORTLIST = 40          # how many candidates get a buzz lookup
 
@@ -1462,6 +1472,77 @@ def score(item, weights, now, recency_tau=7, skip_urls=None):
     item["relevance"] = rel
     item["why"] = why
     return item
+
+
+def story_words(title):
+    """Lowercase words, with emoji and punctuation removed."""
+    return [w for w in re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).split() if w]
+
+
+def _content_word(word):
+    return len(word) >= 3 and word not in _STORY_STOP
+
+
+def _story_phrases(words):
+    phrases = set()
+    for i in range(len(words) - 3):
+        run = words[i:i + 4]
+        if sum(1 for w in run if _content_word(w)) >= 3:
+            phrases.add(tuple(run))
+    return phrases
+
+
+def same_story(a, b):
+    """True when two posts on one site share a four-word run of real words."""
+    da = domain_of((a or {}).get("url") or "")
+    db = domain_of((b or {}).get("url") or "")
+    if not da or da != db:
+        return False
+    phrases = _story_phrases(story_words((a or {}).get("title")))
+    if not phrases:
+        return False
+    words = story_words((b or {}).get("title"))
+    for i in range(len(words) - 3):
+        run = tuple(words[i:i + 4])
+        if run in phrases and sum(1 for w in run if _content_word(w)) >= 3:
+            return True
+    return False
+
+
+def _content_count(item):
+    return sum(1 for w in story_words(item.get("title")) if _content_word(w))
+
+
+def _as_number(value):
+    try:
+        return float(value or 0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def collapse_stories(items):
+    """One post per story. The fuller title stays and keeps the pair's higher score.
+
+    Same site and a shared four-word run. A tie on length keeps the higher score.
+    """
+    kept = []
+    for it in items or []:
+        twin_i = next((i for i, k in enumerate(kept) if same_story(k, it)), None)
+        if twin_i is None:
+            kept.append(it)
+            continue
+        twin = kept[twin_i]
+        score = max(_as_number(twin.get("score")), _as_number(it.get("score")))
+        it_fuller = _content_count(it) > _content_count(twin) or (
+            _content_count(it) == _content_count(twin)
+            and _as_number(it.get("score")) > _as_number(twin.get("score"))
+        )
+        winner = dict(it if it_fuller else twin)
+        winner["score"] = score
+        if "total" in twin or "total" in it:
+            winner["total"] = max(_as_number(twin.get("total")), _as_number(it.get("total")))
+        kept[twin_i] = winner
+    return kept
 
 
 def diversify(items, limit):

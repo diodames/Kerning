@@ -37,6 +37,15 @@
 
   const MAX_PER_DOMAIN = 2;
   const MAX_PER_SOURCE = 4;
+  // Same list as _STORY_STOP in kerning_fetch.py.
+  const STORY_STOP = new Set([
+    "how", "the", "and", "with", "from", "for", "that", "this", "are", "was",
+    "use", "using", "who", "what", "when", "your", "into", "its", "but", "not",
+    "you", "can", "has", "have", "had", "his", "her", "our", "their", "than",
+    "then", "them", "also", "just", "about", "over", "after", "more", "most",
+    "some", "any", "all", "via", "new", "why", "where", "which", "while",
+    "will", "been", "they", "one", "get",
+  ]);
   const TASTE_WEIGHT = 2.0;
   const DOWNVOTE_PENALTY = 8;
   const MATCHES_PROFILE = "matches your profile";
@@ -198,8 +207,68 @@
     return !!(c && (canons || downvotedCanons(profile))[c]);
   }
 
+  function storyWords(title) {
+    return String(title || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(/\s+/).filter(Boolean);
+  }
+
+  function isContentWord(word) {
+    return word.length >= 3 && !STORY_STOP.has(word);
+  }
+
+  function contentCount(title) {
+    return storyWords(title).filter(isContentWord).length;
+  }
+
+  /** Same site and a shared four-word run that still holds three real words. */
+  function sameStory(a, b) {
+    const da = domainOf(a && a.url);
+    const db = domainOf(b && b.url);
+    if (!da || da !== db) return false;
+    const wa = storyWords(a && a.title);
+    const phrases = new Set();
+    for (let i = 0; i <= wa.length - 4; i++) {
+      const run = wa.slice(i, i + 4);
+      if (run.filter(isContentWord).length >= 3) phrases.add(run.join(" "));
+    }
+    if (!phrases.size) return false;
+    const wb = storyWords(b && b.title);
+    for (let i = 0; i <= wb.length - 4; i++) {
+      const run = wb.slice(i, i + 4);
+      if (run.filter(isContentWord).length >= 3 && phrases.has(run.join(" "))) return true;
+    }
+    return false;
+  }
+
+  function asNumber(value) {
+    return typeof value === "number" ? value : 0;
+  }
+
+  /** One post per story. The fuller title stays and keeps the pair's higher score. */
+  function collapseStories(items) {
+    const kept = [];
+    (items || []).forEach((it) => {
+      const idx = kept.findIndex((k) => sameStory(k, it));
+      if (idx < 0) { kept.push(it); return; }
+      const twin = kept[idx];
+      const fuller = contentCount(it.title) > contentCount(twin.title)
+        || (contentCount(it.title) === contentCount(twin.title) && asNumber(it.score) > asNumber(twin.score));
+      const winner = Object.assign({}, fuller ? it : twin);
+      winner.score = Math.max(asNumber(twin.score), asNumber(it.score));
+      if ("total" in twin || "total" in it) {
+        winner.total = Math.max(asNumber(twin.total), asNumber(it.total));
+      }
+      kept[idx] = winner;
+    });
+    return kept;
+  }
+
   // Same caps as diversify() in kerning_fetch.py. Pinned items keep their slots.
   function diversifyItems(items, limit, pinned) {
+    const collapsed = collapseStories(items);
+    const pinnedIds = {};
+    (pinned || []).forEach((it) => { if (it && it.id) pinnedIds[it.id] = true; });
+    pinned = collapsed.filter((it) => pinnedIds[it.id]);
+    items = collapsed;
     const perDomain = {};
     const perSource = {};
     const out = [];
