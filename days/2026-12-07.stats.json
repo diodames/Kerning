@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-07",
+  "pool": 88,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 55,
+    "lexicon": 15,
+    "no_title": 5
+  },
+  "dropped_items": [
+    {
+      "url": "https://joindeeni.com/",
+      "title": "Show HN: Deeni Islamic companion app meets Duolingo",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/0xCUB3/wBlock/releases/tag/4.0.0",
+      "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "title": "Ethereum Foundation: BN254 is weak, urges Tornado Cash users to withdraw funds",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://trybotzero.com/bot-bill-check",
+      "title": "Show HN: Paste your access log and see what AI crawlers cost you",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://1password.com/blog/what-nsas-post-quantum-guidance-means-for-1password-customers",
+      "title": "What the NSA's post-quantum guidance means for 1Password customers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/us-appeals-court-declines-rehear-thomson-reuters-ai-training-case-2026-12-02/",
+      "title": "US appeals court declines to rehear Thomson Reuters AI training case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.whatupsf.com/",
+      "title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters/",
+      "title": "I get bureaucrats to consider my ideas (a.k.a. why context matters)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.drawox.online",
+      "title": "DrawOx – AI-powered construction management platform",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://agum.com",
+      "title": "Show HN: Agum – A Good User Messenger",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://route12.app/",
+      "title": "Show HN: RouteTwelve – Share directions the way you would in person",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://whiskey.fm",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://nerdy.dev/new-whiskey-fm-website",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/07/style/shigeru-ban-emergency-architect",
+      "title": "Architect creates genius designs using cardboard",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pleochroma.com/",
+      "title": "Pleochroma Gem Design Suite",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKmdvq1Tcx7Y-_aRYpHtXQbgrNUR1bmGQVbwOaO9jCozmv-g/viewform?usp=dialog",
+      "title": "Design Engineer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://contextwaise.com",
+      "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://kerfcss.dev/",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50791073",
+      "title": "How to use private apps without Play Protect nightmare? (Android)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50795289",
+      "title": "SaaS is not dead. This is what we did for a to-b order",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.web3isgoinggreat.com/single/ethereum-foundation-bn254-warning",
+      "title": "Assume it's cooked: Ethereum Foundation warns Tornado Cash cryptography broken",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation/",
+      "title": "Raising the (token) cost of memory-safety exploitation",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/sf-symbols-can-find-icons-from-sketches/",
+      "title": "Apple's SF Symbols App Can Find Icons from Your Sketches",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.msn.com/en-us/food-and-drink/general/iconic-nyc-grocery-store-frequented-by-a-listers-is-closing-after-nearly-a-century/ar-AA2iemYr",
+      "title": "Iconic NYC grocery store is closing after nearly a century",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/was-achilles-conscious.html",
+      "title": "Was Achilles Conscious?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.goose.love",
+      "title": "I prompted 19 models 220 times to find out which one understood consent",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sandstorm.org/news/2026-12-07-please-enable-telemetry",
+      "title": "Please consider enabling opt-in telemetry",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2dL4MKtlZ4E",
+      "title": "Norwegian Consumer Council: A Day in Hell [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.swissinfo.ch/eng/various/crack-zurich-is-also-considering-controlled-distribution-of-cocaine/92498510",
+      "title": "Zurich considers controlled cocaine distribution to tackle crack crisis",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hiroshi.dev/posts/hallucination-free-information-extraction/",
+      "title": "Verbatim extraction with byte-level constrained decoding",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/samyfodil/musql",
+      "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-command-element/",
+      "title": "The command element",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/journal/22870",
+      "title": "Journal: Decades 2006: Children of Men; 2016: Brexit; 2026: Today. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://wordpress.org/news/2026/11/7-2-release-celebration/",
+      "title": "Join the WordPress 7.2 Release Celebration Livestream",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.thedealersden.com/listing/black-dog-with-yellow-eyes/351244",
+      "title": "Floppy ears AND floppy lips? In this economy?? www.thedealersden.com/listing/blac...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://vale.rocks/posts/aria-history",
+      "title": "The History of WAI-ARIA",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://twitch.tv/lion_byte",
+      "title": "lion_byte - Twitch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck/",
+      "title": "Before AI Can Design Boards, It Needs a Spellcheck",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
+      "title": "Cognitive Tax of Bad Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "title": "API design note: Avoiding the mutex trap",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "title": "Show HN: Automation, chat, code and now design in Pine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://systomic.dev/",
+      "title": "Systomic: Turn your design system into lint rules",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mansgreback.com/journal/sans-ai-font-decoded",
+      "title": "Sans AI, decoded: RMIT's anti-AI font reads back without AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://logo.im/",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://testflight.apple.com/join/aTs659p3",
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/sandover/plasmite",
+      "title": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://isoboard.app/",
+      "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/speakrail/speakrail",
+      "title": "Show HN: I turned Qwen into an interactive voice agent",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://theoma.ai",
+      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://peakload.dev",
+      "title": "Show HN: Peakload – Practice system design on a deterministic simulator",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://langfuse.com/blog/2026-11-20-design-system",
+      "title": "Component APIs as guardrails for coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css/",
+      "title": "GeaStack builds native device interfaces in TypeScript, JSX and CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.ondrejkonecny.com/blog/writing-css-how-we-got-to-where-we-are-today/",
+      "title": "Writing CSS: How we got to where we are today",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css/",
+      "title": "You can delete that transitionend listener with CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.prince-webdesign.nl/tk5",
+      "title": "MVS Turnkey 5 Update 6",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://checkmatedetective.com/",
+      "title": "Show HN: Checkmate Detective – A daily chess murder mystery puzzle",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+      "title": "KDE Plasma 6.9 Will Let You Re-Arrange System Tray Icons",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks/",
+      "title": "Spain's Constitutional Court Won't Hear Challenge to LaLiga's Piracy IP Blocks",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/richardyliu/FloeDB",
+      "title": "Show HN: Floe – Zero-consensus hybrid vector/BM25 search on S3 and R2 (Rust)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getfacets.app",
+      "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kavanah.ai",
+      "title": "Show HN: Kavanah – project management your AI agents can operate",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://onlinecompiler.io/docs",
+      "title": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "title": "Anthropic RCT: Claude Code users started 14% more projects, no more papers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://venturenews.fyi/?=hn",
+      "title": "Show HN: Venture News – free Crunchbase alternative",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/appearance#results_2",
+      "title": "I need to know who at MDN created this unhinged list of ice cream flavors.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://j7l.uk/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+      "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://web.archive.org/web/20230321193540/http://coudal.com/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://github.com/w3c/csswg-drafts/issues/14796",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you/",
+      "title": "You Can’t be Accessible if People Can’t Understand You",
+      "reason": "lexicon"
+    }
+  ]
+}
