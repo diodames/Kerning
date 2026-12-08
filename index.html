@@ -333,8 +333,18 @@
     animation: note-in 220ms var(--ease-out) both;
   }
   @keyframes note-in {
-    from { opacity: 0; transform: translateY(8px); }
+    from { opacity: 0; transform: translateY(var(--rd-step-in, 8px)); }
     to { opacity: 1; transform: none; }
+  }
+  .rd-step-in {
+    animation: note-in 300ms var(--ease-out) both;
+  }
+  .rd-article.is-step-out,
+  .rd-card.is-step-out {
+    opacity: 0;
+    transform: translateY(var(--rd-step-out, -10px));
+    transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+    pointer-events: none;
   }
   .is-leave {
     animation: view-out 180ms var(--ease-out) both;
@@ -776,8 +786,7 @@
     letter-spacing: -0.02em;
     overflow: hidden;
     opacity: 0;
-    transform: translateY(8px);
-    transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out),
+    transition: opacity 200ms var(--ease-out),
       overlay 200ms var(--ease-out) allow-discrete,
       display 200ms var(--ease-out) allow-discrete;
   }
@@ -785,15 +794,78 @@
     display: flex;
     flex-direction: column;
     opacity: 1;
-    transform: none;
   }
   @starting-style {
     .reader[open] {
       opacity: 0;
-      transform: translateY(8px);
     }
   }
-  .reader::backdrop { background: transparent; }
+  /* Title morph: paper is already there; the clone carries the eye. */
+  .reader[open][data-morphing="open"],
+  .reader[open][data-morphing="close"] {
+    opacity: 1;
+    transition: overlay 200ms var(--ease-out) allow-discrete,
+      display 200ms var(--ease-out) allow-discrete;
+  }
+  @starting-style {
+    .reader[open][data-morphing="open"] {
+      opacity: 1;
+    }
+  }
+  .reader.is-morph-snap {
+    transition-duration: 0s !important;
+    opacity: 0;
+  }
+  .reader::backdrop {
+    background: color-mix(in srgb, var(--ink) 14%, transparent);
+    opacity: 0;
+    transition: opacity 200ms var(--ease-out),
+      display 200ms var(--ease-out) allow-discrete,
+      overlay 200ms var(--ease-out) allow-discrete;
+  }
+  .reader[open]::backdrop { opacity: 1; }
+  @starting-style {
+    .reader[open]::backdrop { opacity: 0; }
+  }
+  .reader[data-morphing="open"] .rd-top,
+  .reader[data-morphing="open"] .rd-bottom {
+    opacity: 0;
+  }
+  .reader[data-morphing="open"] .rd-top { transform: translateY(-8px); }
+  .reader[data-morphing="open"] .rd-bottom { transform: translateY(8px); }
+  .reader[data-morphing="open"] .rd-meta,
+  .reader[data-morphing="open"] .rd-byline,
+  .reader[data-morphing="open"] .rd-tldr,
+  .reader[data-morphing="open"] .rd-body,
+  .reader[data-morphing="open"] .rd-foot,
+  .reader[data-morphing="open"] .rd-card {
+    opacity: 0 !important;
+    animation: none !important;
+  }
+  .reader[data-morphing] .rd-title { opacity: 0 !important; }
+  .reader[data-morphing="close"] .rd-top,
+  .reader[data-morphing="close"] .rd-bottom,
+  .reader[data-morphing="close"] .rd-stage,
+  .reader[data-morphing="close"] .rd-prefs {
+    opacity: 0;
+    transition: opacity 200ms var(--ease-out);
+  }
+  .rd-title-clone {
+    position: fixed;
+    z-index: 20;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--type);
+    font-weight: 500;
+    text-align: left;
+    text-wrap: balance;
+    transform-origin: top left;
+    pointer-events: none;
+    will-change: transform;
+  }
   .reader[data-font="serif"] {
     --rd-font: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   }
@@ -895,9 +967,14 @@
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
-    scrollbar-gutter: stable both-edges;
+    scrollbar-gutter: auto;
+    scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) var(--paper);
     scroll-padding-block: var(--rd-top-h) var(--rd-bottom-h);
     outline: none;
+  }
+  /* A reserved gutter is a white strip on iOS, where the scrollbar already overlays. */
+  @media (hover: hover) and (pointer: fine) {
+    .rd-scroll { scrollbar-gutter: stable both-edges; }
   }
   .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
   .rd-frame {
@@ -956,19 +1033,64 @@
     text-decoration-thickness: from-font;
   }
   .rd-byline a:hover, .rd-foot a:hover { color: var(--ink); }
+  /* Editorial brief: sage rule + wash, not a gray summary card. */
   .rd-tldr {
-    margin: 24px 0 0; padding: 14px 16px;
-    border-radius: 12px;
-    background: var(--sel);
+    display: block;
+    margin: 28px 0 0;
+    padding: 15px 1.15em 15px 1.2em;
+    border: 0;
+    border-left: 2px solid var(--sage);
+    border-radius: 0 8px 8px 0;
+    background: color-mix(in srgb, var(--sage) 9%, var(--paper));
     color: var(--ink);
   }
-  .rd-tldr-label {
-    display: flex; flex-wrap: wrap; margin-bottom: 4px;
-    font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
-    line-height: 1.45; color: var(--mute);
+  .reader[data-theme="dark"] .rd-tldr {
+    background: color-mix(in srgb, var(--sage) 11%, var(--paper));
   }
-  .rd-tldr-label > * + * { color: var(--faint); }
-  .rd-tldr-text { display: block; line-height: 1.5; text-wrap: pretty; }
+  .rd-tldr[hidden] { display: none; }
+  .rd-tldr-label {
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    margin: 0 0 8px;
+    font-family: var(--type);
+    font-size: var(--text-micro);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+    text-transform: uppercase;
+    color: var(--sage);
+  }
+  .rd-tldr-label > *:first-child { letter-spacing: 0.12em; }
+  .rd-tldr-label > * + * {
+    color: var(--faint);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-transform: none;
+  }
+  .rd-tldr-label > * + *::before {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .rd-tldr-text {
+    display: block;
+    margin: 0;
+    max-width: 52ch;
+    font-size: 0.95em;
+    line-height: 1.55;
+    letter-spacing: -0.015em;
+    text-wrap: pretty;
+  }
+  .reader[data-font="serif"] .rd-tldr-text {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+  .rd-tldr.note-in {
+    animation: none;
+  }
+  .rd-tldr.note-in .rd-tldr-label,
+  .rd-tldr.note-in .rd-tldr-text {
+    animation: note-in 260ms var(--ease-out) both;
+  }
+  .rd-tldr.note-in .rd-tldr-text { animation-delay: 70ms; }
   .rd-body { margin-top: 36px; }
   .rd-body > :first-child { margin-top: 0; }
   .rd-body p, .rd-body ul, .rd-body ol, .rd-body dl, .rd-body blockquote,
@@ -1099,7 +1221,7 @@
   .rd-bottom .up.is-chosen { color: var(--sage); font-weight: 500; }
   .rd-bottom .down.is-chosen { color: var(--warm); font-weight: 500; }
   .rd-bottom .saved { font-weight: 500; }
-  .rd-top, .rd-bottom { transition: transform 220ms var(--ease-out); }
+  .rd-top, .rd-bottom { transition: transform 220ms var(--ease-out), opacity 220ms var(--ease-out); }
   /* Keyboard focus keeps a bar on screen; a mouse click on a button doesn't. */
   .reader[data-view="reader"][data-bars="hidden"] .rd-top:not(:has(:focus-visible)) {
     transform: translateY(-100%);
@@ -1642,9 +1764,21 @@
       opacity: 0.45 !important;
     }
     .reader {
-      transform: none !important;
       transition-duration: 200ms !important;
     }
+    .reader[data-morphing="open"] .rd-top,
+    .reader[data-morphing="close"] .rd-top,
+    .reader[data-morphing="open"] .rd-bottom,
+    .reader[data-morphing="close"] .rd-bottom {
+      transform: none !important;
+    }
+    .rd-title-clone { transition-duration: 0.01ms !important; }
+    .rd-article.is-step-out,
+    .rd-card.is-step-out {
+      transform: none !important;
+      transition-duration: 0.01ms !important;
+    }
+    .rd-step-in { animation-duration: 0.01ms !important; }
     .rd-top, .rd-bottom {
       transform: none !important;
       transition: opacity 150ms var(--ease-out) !important;
@@ -1922,7 +2056,10 @@
           <p class="rd-meta" id="rd-meta"></p>
           <h2 class="rd-title" id="rd-title"></h2>
           <p class="rd-byline" id="rd-byline"></p>
-          <p class="rd-tldr" id="rd-tldr" hidden><span class="rd-tldr-label"><span>TL;DR</span> <span>AI summary</span></span> <span class="rd-tldr-text" id="rd-tldr-text"></span></p>
+          <aside class="rd-tldr" id="rd-tldr" hidden>
+            <p class="rd-tldr-label"><span>TL;DR</span> <span>AI summary</span></p>
+            <p class="rd-tldr-text" id="rd-tldr-text"></p>
+          </aside>
         </header>
         <div class="rd-body" id="rd-body"></div>
         <footer class="rd-foot" id="rd-foot"></footer>
@@ -4698,9 +4835,18 @@ function playLeave(els) {
 
 function playNoteIn(el) {
   if (!el) return;
-  el.classList.remove("note-in");
+  el.classList.remove("note-in", "rd-step-in");
+  el.style.removeProperty("--rd-step-in");
   void el.offsetWidth;
   el.classList.add("note-in");
+}
+
+function playStepIn(el, fromY) {
+  if (!el) return;
+  el.classList.remove("note-in", "rd-step-in");
+  el.style.setProperty("--rd-step-in", (fromY == null ? 10 : fromY) + "px");
+  void el.offsetWidth;
+  el.classList.add("rd-step-in");
 }
 
 function setAuthNote(el, value, asHtml) {
@@ -5928,7 +6074,12 @@ const rd = {
   prefs: null,
   restore: {},
   bars: { hidden: false, lastY: 0, travel: 0, end: false, top: 0, bottom: 0 },
+  morph: { from: null, clone: null, timer: 0, phase: "" },
+  step: { timer: 0, dir: 0, gen: 0 },
 };
+const MORPH_OPEN_MS = 320;
+const MORPH_CLOSE_MS = 240;
+const STEP_OUT_MS = 180;
 const readCache = new Map();
 let readerDeepLinkDone = false;
 let readHoverTimer = 0;
@@ -6106,13 +6257,208 @@ function readerFind(id) {
   return any ? { list: [any], index: 0, source: "digest" } : null;
 }
 
+function morphTitleLink(id) {
+  if (id == null || id === "") return null;
+  return document.querySelector('a.title[data-read="' + CSS.escape(String(id)) + '"]');
+}
+
+function morphClearTimer() {
+  if (rd.morph.timer) {
+    clearTimeout(rd.morph.timer);
+    rd.morph.timer = 0;
+  }
+}
+
+function morphShowSource() {
+  const from = rd.morph.from;
+  if (from) from.style.visibility = "";
+  rd.morph.from = null;
+}
+
+function morphRemoveClone() {
+  const clone = rd.morph.clone;
+  if (clone && clone.parentNode) clone.parentNode.removeChild(clone);
+  rd.morph.clone = null;
+}
+
+// Drops an in-flight title morph. keepSource hides the list title across a close.
+function morphCancel(opts) {
+  const keepSource = !!(opts && opts.keepSource);
+  const dlg = document.getElementById("reader");
+  morphClearTimer();
+  morphRemoveClone();
+  if (!keepSource) morphShowSource();
+  rd.morph.phase = "";
+  if (dlg) {
+    dlg.removeAttribute("data-morphing");
+    dlg.classList.remove("is-morph-snap");
+  }
+  const title = document.getElementById("rd-title");
+  if (title) title.style.opacity = "";
+}
+
+function morphCanRun(source) {
+  if (prefersReducedMotion() || !source || !source.isConnected) return false;
+  const rect = source.getBoundingClientRect();
+  return rect.width >= 2 && rect.height >= 2;
+}
+
+function morphReadStyles(el) {
+  const cs = getComputedStyle(el);
+  return {
+    fontFamily: cs.fontFamily,
+    fontSize: cs.fontSize,
+    fontWeight: cs.fontWeight,
+    letterSpacing: cs.letterSpacing,
+    lineHeight: cs.lineHeight,
+    color: cs.color,
+  };
+}
+
+function morphMakeClone(text, last, styles) {
+  const clone = document.createElement("p");
+  clone.className = "rd-title-clone";
+  clone.setAttribute("aria-hidden", "true");
+  clone.textContent = text;
+  Object.assign(clone.style, {
+    left: last.left + "px",
+    top: last.top + "px",
+    width: last.width + "px",
+    fontFamily: styles.fontFamily,
+    fontSize: styles.fontSize,
+    fontWeight: styles.fontWeight,
+    letterSpacing: styles.letterSpacing,
+    lineHeight: styles.lineHeight,
+    color: styles.color,
+  });
+  return clone;
+}
+
+function morphInvert(clone, first, last) {
+  const dx = first.left - last.left;
+  const dy = first.top - last.top;
+  const sx = first.width / Math.max(last.width, 1);
+  const sy = first.height / Math.max(last.height, 1);
+  clone.style.transition = "none";
+  clone.style.transform = "translate(" + dx + "px, " + dy + "px) scale(" + sx + ", " + sy + ")";
+}
+
+function morphAnimate(clone, ms, onDone) {
+  morphClearTimer();
+  let finished = false;
+  const finish = (e) => {
+    if (finished) return;
+    if (e && e.target !== clone) return;
+    if (e && e.propertyName && e.propertyName !== "transform") return;
+    finished = true;
+    clone.removeEventListener("transitionend", finish);
+    morphClearTimer();
+    onDone();
+  };
+  clone.addEventListener("transitionend", finish);
+  rd.morph.timer = window.setTimeout(finish, ms + 80);
+  requestAnimationFrame(() => {
+    clone.style.transition = "transform " + ms + "ms var(--ease-out)";
+    clone.style.transform = "none";
+  });
+}
+
+function morphStaggerOpen() {
+  playNoteIn(document.getElementById("rd-meta"));
+  window.setTimeout(() => playNoteIn(document.getElementById("rd-byline")), 90);
+  const tldr = document.getElementById("rd-tldr");
+  if (tldr && !tldr.hidden) window.setTimeout(() => playNoteIn(tldr), 180);
+  const body = document.getElementById("rd-body");
+  if (body && body.childNodes.length) window.setTimeout(() => playNoteIn(body), 180);
+}
+
+function morphFinishOpen() {
+  const dlg = document.getElementById("reader");
+  morphRemoveClone();
+  rd.morph.phase = "";
+  if (dlg) dlg.removeAttribute("data-morphing");
+  // The dialog covers the list; restore so prev/next and a later close see a real title.
+  morphShowSource();
+  morphStaggerOpen();
+}
+
+function morphPrepareOpen(source) {
+  const dlg = document.getElementById("reader");
+  if (!dlg || !morphCanRun(source)) return null;
+  morphCancel();
+  const first = source.getBoundingClientRect();
+  rd.morph.from = source;
+  rd.morph.phase = "open";
+  source.style.visibility = "hidden";
+  dlg.setAttribute("data-morphing", "open");
+  return first;
+}
+
+function morphRunOpen(source, first) {
+  const dlg = document.getElementById("reader");
+  const title = document.getElementById("rd-title");
+  if (!dlg || !title || !source || !first || rd.morph.phase !== "open") {
+    morphCancel();
+    return false;
+  }
+  const last = title.getBoundingClientRect();
+  if (last.width < 2 || last.height < 2) {
+    morphCancel();
+    return false;
+  }
+  morphRemoveClone();
+  const clone = morphMakeClone(title.textContent || source.textContent || "", last, morphReadStyles(title));
+  morphInvert(clone, first, last);
+  dlg.appendChild(clone);
+  rd.morph.clone = clone;
+  morphAnimate(clone, MORPH_OPEN_MS, morphFinishOpen);
+  return true;
+}
+
+function morphRunClose(done) {
+  const dlg = document.getElementById("reader");
+  const title = document.getElementById("rd-title");
+  const item = rd.list[rd.index];
+  const target = morphTitleLink(item && item.id) || rd.morph.from;
+  if (!dlg || !title || !morphCanRun(target) || rd.ended) {
+    morphCancel();
+    done();
+    return;
+  }
+  morphCancel({ keepSource: true });
+  const first = title.getBoundingClientRect();
+  const text = title.textContent || target.textContent || "";
+  rd.morph.from = target;
+  rd.morph.phase = "close";
+  target.style.visibility = "hidden";
+  dlg.setAttribute("data-morphing", "close");
+  // Let the chrome fade before measuring the list title (still under the dialog).
+  const last = target.getBoundingClientRect();
+  if (first.width < 2 || last.width < 2) {
+    morphCancel();
+    done();
+    return;
+  }
+  const clone = morphMakeClone(text, last, morphReadStyles(target));
+  morphInvert(clone, first, last);
+  dlg.appendChild(clone);
+  rd.morph.clone = clone;
+  morphAnimate(clone, MORPH_CLOSE_MS, () => {
+    morphRemoveClone();
+    rd.morph.phase = "";
+    dlg.classList.add("is-morph-snap");
+    done();
+    requestAnimationFrame(() => dlg.classList.remove("is-morph-snap"));
+  });
+}
+
 function openReaderFromTitle(link) {
   const id = String(link.dataset.read || "");
   const fromSaved = !!link.closest("#saved-list");
   const list = fromSaved ? savedSorted().filter((s) => s.url) : visibleQueue();
   const index = list.findIndex((it) => String(it.id) === id);
   if (index < 0) return false;
-  openReader(list, index, fromSaved ? "saved" : "digest");
+  openReader(list, index, fromSaved ? "saved" : "digest", { morphFrom: link });
   return true;
 }
 
@@ -6143,6 +6489,10 @@ function openReaderFromUrl(opts) {
 function openReader(list, index, source, opts) {
   const dlg = document.getElementById("reader");
   if (!list[index]) return;
+  const wasOpen = dlg.open;
+  const morphFrom = opts && opts.morphFrom;
+  morphCancel();
+  const first = !wasOpen ? morphPrepareOpen(morphFrom) : null;
   rd.list = list.slice();
   rd.source = source;
   rd.restore = {};
@@ -6158,12 +6508,86 @@ function openReader(list, index, source, opts) {
   }
   showStory(index, true);
   if (!dlg.open) dlg.showModal();
+  if (first) {
+    void dlg.offsetWidth;
+    morphRunOpen(morphFrom, first);
+  }
   document.getElementById("rd-scroll").focus({ preventScroll: true });
 }
 
-function showStory(index, quiet) {
+function storyStepClear() {
+  if (rd.step.timer) {
+    clearTimeout(rd.step.timer);
+    rd.step.timer = 0;
+  }
+  rd.step.dir = 0;
+  rd.step.gen++;
+  ["rd-article", "rd-card"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.classList.remove("is-step-out");
+    el.style.removeProperty("--rd-step-out");
+  });
+}
+
+function storyStepOut(dir, then) {
+  storyStepClear();
+  const article = document.getElementById("rd-article");
+  const card = document.getElementById("rd-card");
+  const layer = article && !article.hidden ? article : card;
+  if (!layer || prefersReducedMotion()) {
+    then();
+    return;
+  }
+  rd.step.dir = dir;
+  layer.style.setProperty("--rd-step-out", (dir > 0 ? -10 : 10) + "px");
+  layer.classList.add("is-step-out");
+  rd.step.timer = window.setTimeout(() => {
+    rd.step.timer = 0;
+    then();
+  }, STEP_OUT_MS);
+}
+
+function playReaderStepIn(dir) {
+  if (prefersReducedMotion() || !dir) return;
+  const from = dir > 0 ? 12 : -12;
+  const gen = ++rd.step.gen;
+  const parts = [
+    document.getElementById("rd-meta"),
+    document.getElementById("rd-title"),
+    document.getElementById("rd-byline"),
+    document.getElementById("rd-body"),
+  ];
+  parts.forEach((el, i) => {
+    if (!el) return;
+    window.setTimeout(() => {
+      if (gen !== rd.step.gen) return;
+      playStepIn(el, from);
+    }, i * 75);
+  });
+}
+
+function showStory(index, quiet, dir) {
   const item = rd.list[index];
   if (!item) return;
+  // Prev/next (or a rate advance) should not finish a list→reader morph mid-flight.
+  if (rd.morph.phase === "open" && rd.index >= 0 && rd.index !== index) morphCancel();
+  const stepDir = dir || (index > rd.index ? 1 : -1);
+  const stepping = !quiet && readerOpen() && !rd.shut && rd.index >= 0 && rd.index !== index
+    && !prefersReducedMotion();
+  if (stepping) {
+    storyStepOut(stepDir, () => showStoryApply(index, quiet, stepDir));
+    return;
+  }
+  storyStepClear();
+  showStoryApply(index, quiet, 0);
+}
+
+function showStoryApply(index, quiet, stepDir) {
+  const item = rd.list[index];
+  if (!item) return;
+  const article = document.getElementById("rd-article");
+  if (article) article.classList.remove("is-step-out");
   rd.index = index;
   rd.ended = false;
   rd.resp = null;
@@ -6174,6 +6598,7 @@ function showStory(index, quiet) {
   rd.returned = false;
   rd.busy = false;
   rd.away = "";
+  rd.step.dir = stepDir || 0;
   const seq = ++rd.seq;
   if (history.state && history.state.kerningReader) {
     history.replaceState(history.state, "", readerUrl(item.id));
@@ -6186,6 +6611,7 @@ function showStory(index, quiet) {
   document.getElementById("rd-scroll").scrollTop = 0;
   resetReaderBars();
   renderReaderChrome();
+  if (stepDir) playReaderStepIn(stepDir);
   if (!quiet) {
     document.getElementById("rd-live").textContent = (index + 1) + " of " + rd.list.length + ": " + (item.title || "");
   }
@@ -6250,8 +6676,16 @@ function renderReaderArticle(item, article) {
   fillReaderHead(item, article);
   const body = document.getElementById("rd-body");
   body.replaceChildren(KerningReader.rebuildArticle(article.html, document));
-  playNoteIn(document.getElementById("rd-tldr"));
-  playNoteIn(body);
+  const tldr = document.getElementById("rd-tldr");
+  const stepDir = rd.step.dir;
+  if (stepDir) {
+    const from = stepDir > 0 ? 12 : -12;
+    playStepIn(tldr, from);
+    playStepIn(body, from);
+  } else {
+    playNoteIn(tldr);
+    playNoteIn(body);
+  }
   const foot = document.getElementById("rd-foot");
   foot.replaceChildren(readerSiteLink(item, "Read on " + readerSite(item, article)));
   const talk = readerDiscussion(item);
@@ -6297,14 +6731,30 @@ function readerFresh() {
   return visibleQueue().filter((it) => !have.has(String(it.id)));
 }
 
-function showReaderEnd() {
+function showReaderEnd(dir) {
+  const stepDir = dir || 1;
+  const stepping = readerOpen() && !rd.shut && !rd.ended && !prefersReducedMotion();
+  if (stepping) {
+    storyStepOut(stepDir, () => showReaderEndApply(stepDir));
+    return;
+  }
+  storyStepClear();
+  showReaderEndApply(0);
+}
+
+function showReaderEndApply(stepDir) {
   rd.seq++;
   rd.ended = true;
   rd.view = "end";
   rd.busy = false;
   rd.away = "";
+  rd.step.dir = stepDir || 0;
   stopReaderFrame();
+  const article = document.getElementById("rd-article");
+  if (article) article.classList.remove("is-step-out");
   showReaderLayer("card");
+  const card = document.getElementById("rd-card");
+  if (card) card.classList.remove("is-step-out");
   const fresh = readerFresh();
   const title = rd.source === "saved"
     ? "That\u2019s your reading list."
@@ -6323,6 +6773,7 @@ function showReaderEnd() {
   resetReaderBars();
   document.getElementById("rd-live").textContent = title;
   renderReaderChrome();
+  if (stepDir) playStepIn(card, stepDir > 0 ? 12 : -12);
   acts[0].focus();
 }
 
@@ -6380,13 +6831,13 @@ function renderReaderChrome() {
 
 function readerStep(dir) {
   if (rd.ended) {
-    if (dir < 0 && rd.list.length) showStory(rd.list.length - 1);
+    if (dir < 0 && rd.list.length) showStory(rd.list.length - 1, false, dir);
     return;
   }
   const i = rd.index + dir;
   if (i < 0) return;
-  if (i >= rd.list.length) showReaderEnd();
-  else showStory(i);
+  if (i >= rd.list.length) showReaderEnd(dir);
+  else showStory(i, false, dir);
 }
 
 // Saved stories leave the reading list when rated; keep what undo needs to put back.
@@ -6431,8 +6882,8 @@ function readerRate(value) {
     rd.busy = false;
     const ids = rd.list.map((x) => String(x.id));
     const next = KerningReader.nextUnrated(ids, rd.index, (id) => !!profile.ratings[id]);
-    if (next >= 0) showStory(next);
-    else showReaderEnd();
+    if (next >= 0) showStory(next, false, 1);
+    else showReaderEnd(1);
   }, RATE_FLASH_MS);
 }
 
@@ -6443,9 +6894,25 @@ function readerSave() {
 
 function closeReader() {
   const dlg = document.getElementById("reader");
-  if (!dlg.open) return;
-  dlg.close();
-  readerShut();
+  if (!dlg.open || rd.morph.phase === "close") return;
+  if (rd.morph.phase === "open") morphCancel({ keepSource: true });
+  const finish = () => {
+    if (!dlg.open) {
+      morphCancel();
+      readerShut();
+      return;
+    }
+    dlg.close();
+    readerShut();
+  };
+  const item = rd.list[rd.index];
+  const target = morphTitleLink(item && item.id) || rd.morph.from;
+  if (morphCanRun(target) && !rd.ended) {
+    morphRunClose(finish);
+    return;
+  }
+  morphCancel();
+  finish();
 }
 
 // The dialog's close event arrives a task later, possibly after the reader has
@@ -6456,6 +6923,8 @@ function readerShut() {
   rd.seq++;
   rd.busy = false;
   rd.away = "";
+  morphCancel();
+  storyStepClear();
   stopReaderFrame();
   toggleReaderPrefs(false);
   if (history.state && history.state.kerningReader) {
