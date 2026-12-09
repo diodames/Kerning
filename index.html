@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kerning — twelve links a week</title>
 <meta name="description" content="A design and product digest that learns what you like. Twelve links a week.">
 <meta property="og:title" content="Kerning — twelve links a week">
@@ -86,7 +86,12 @@
     --text-micro: 0.6875rem;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--paper); }
+  html, body {
+    margin: 0;
+    width: 100%;
+    background-color: var(--paper);
+    overflow-x: clip;
+  }
   html { color-scheme: light; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
   html[data-theme="dark"] {
     --paper: #151514;
@@ -842,7 +847,6 @@
   .reader[data-morphing="open"] .rd-top { transform: translateY(-8px); }
   .reader[data-morphing="open"] .rd-bottom { transform: translateY(8px); }
   .reader[data-morphing="open"] .rd-meta,
-  .reader[data-morphing="open"] .rd-byline,
   .reader[data-morphing="open"] .rd-tldr,
   .reader[data-morphing="open"] .rd-body,
   .reader[data-morphing="open"] .rd-foot,
@@ -992,7 +996,12 @@
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
     letter-spacing: 0;
   }
-  .rd-stage { position: relative; flex: 1 1 auto; min-height: 0; }
+  .rd-stage {
+    position: relative;
+    flex: 1 1 auto;
+    min-height: 0;
+    background: var(--paper);
+  }
   .rd-scroll {
     position: absolute;
     inset: 0;
@@ -1001,20 +1010,18 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     touch-action: pan-y;
+    /* Never both-edges: reserved gutters paint the UA canvas (white) on iOS. */
     scrollbar-gutter: auto;
-    /* Transparent track: a paper-colored track reads as a white edge on iOS. */
-    scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) transparent;
+    /* Paper fill so any reserved/track pixels match the reader, not white. */
+    background: var(--paper);
+    scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) var(--paper);
     scroll-padding-block: var(--rd-top-h) var(--rd-bottom-h);
     outline: none;
   }
-  /* both-edges keeps classic desktop scrollbars from shifting the column; on
-     phones it paints a white strip because the overlay scrollbar needs no room.
-     Coarse / narrow must win even when a keyboard makes (pointer: fine) true. */
-  @media (hover: hover) and (pointer: fine) {
-    .rd-scroll { scrollbar-gutter: stable both-edges; }
-  }
-  @media (max-width: 640px), (pointer: coarse) {
-    .rd-scroll { scrollbar-gutter: auto; }
+  /* Classic desktop scrollbars only: reserve the right edge so chrome doesn’t jump.
+     JS --rd-sb still insets the top/bottom bars from the measured gutter. */
+  @media (hover: hover) and (pointer: fine) and (min-width: 901px) {
+    .rd-scroll { scrollbar-gutter: stable; }
   }
   .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
   .rd-frame {
@@ -1037,19 +1044,26 @@
     padding: clamp(28px, 6vh, 56px) var(--pad) 72px;
     font-family: var(--rd-font);
     font-size: var(--rd-size);
-    line-height: 1.6;
-    letter-spacing: -0.01em;
+    font-optical-sizing: auto;
+    font-variant-ligatures: common-ligatures;
+    line-height: 1.65;
+    letter-spacing: -0.005em;
     overflow-wrap: break-word;
+    hyphens: auto;
+    hyphenate-limit-chars: 6 3 3;
   }
   .rd-article > header { min-width: 0; max-width: 100%; }
-  .reader[data-font="serif"] .rd-article { letter-spacing: 0; line-height: 1.55; }
+  .reader[data-font="serif"] .rd-article {
+    letter-spacing: 0;
+    line-height: 1.55;
+  }
   .rd-meta {
     display: flex; flex-wrap: wrap; margin: 0;
     font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
     line-height: 1.45; color: var(--mute);
+    hyphens: manual;
   }
   .rd-meta > * + *::before,
-  .rd-byline > * + *::before,
   .rd-tldr-label > * + *::before {
     content: "·";
     margin-inline: 0.45em;
@@ -1063,19 +1077,15 @@
     letter-spacing: -0.045em;
     line-height: 1.08;
     text-wrap: balance;
+    hyphens: manual;
   }
-  .rd-byline {
-    display: flex; flex-wrap: wrap; margin: 14px 0 0;
-    font-family: var(--type); font-size: 15px; letter-spacing: -0.02em;
-    line-height: 1.45; color: var(--mute);
-  }
-  .rd-byline a, .rd-foot a {
+  .rd-foot a {
     color: inherit;
     text-decoration: underline;
     text-underline-offset: 3px;
     text-decoration-thickness: from-font;
   }
-  .rd-byline a:hover, .rd-foot a:hover { color: var(--ink); }
+  .rd-foot a:hover { color: var(--ink); }
   /* Soft wash brief: quiet --sel panel, no accent rule. */
   .rd-tldr {
     display: block;
@@ -1142,15 +1152,27 @@
   .rd-body { margin-top: 36px; }
   .rd-body > :first-child { margin-top: 0; }
   .rd-body p, .rd-body ul, .rd-body ol, .rd-body dl, .rd-body blockquote,
-  .rd-body pre, .rd-body .rd-table { margin: 0 0 1.15em; }
-  .rd-body p { text-wrap: pretty; }
+  .rd-body pre, .rd-body .rd-table { margin: 0 0 1.25em; }
+  .rd-body p {
+    text-wrap: pretty;
+    orphans: 3;
+    widows: 3;
+  }
   .rd-body h2, .rd-body h3, .rd-body h4, .rd-body h5, .rd-body h6 {
-    margin: 1.9em 0 0.6em;
+    margin: 2em 0 0.55em;
     font-family: var(--type);
     font-weight: 500;
     letter-spacing: -0.03em;
     line-height: 1.25;
     text-wrap: balance;
+    orphans: 2;
+    widows: 2;
+    hyphens: manual;
+  }
+  .rd-body h2 + p, .rd-body h3 + p, .rd-body h4 + p,
+  .rd-body h2 + ul, .rd-body h3 + ul, .rd-body h4 + ul,
+  .rd-body h2 + ol, .rd-body h3 + ol, .rd-body h4 + ol {
+    margin-top: -0.15em;
   }
   .rd-body h2 { font-size: 1.4em; }
   .rd-body h3 { font-size: 1.2em; }
@@ -1163,14 +1185,20 @@
     text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   }
   .rd-body a:hover { text-decoration-color: currentColor; }
+  .rd-body a:visited { color: inherit; }
+  .rd-body a:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
   .rd-body img {
     display: block; max-width: 100%; height: auto;
-    margin: 1.6em auto; border-radius: 4px;
+    margin: 1.75em auto; border-radius: 4px;
   }
-  .rd-body figure { margin: 1.6em 0; }
+  .rd-body figure { margin: 1.75em 0; }
   .rd-body figure img { margin: 0 auto; }
   .rd-body figcaption {
-    margin-top: 10px;
+    margin-top: 0.65em;
     font-family: var(--type); font-size: var(--text-meta); letter-spacing: -0.02em;
     line-height: 1.5; color: var(--mute); text-wrap: pretty;
   }
@@ -1178,16 +1206,37 @@
     margin-inline: 0;
     padding-left: 1.1em;
     border-left: 2px solid color-mix(in srgb, var(--ink) 22%, transparent);
+    color: color-mix(in srgb, var(--ink) 88%, var(--mute));
   }
-  .rd-body ul, .rd-body ol { padding-left: 1.3em; }
-  .rd-body li { margin: 0.35em 0; }
+  .rd-body blockquote blockquote {
+    margin-top: 0.85em;
+    margin-bottom: 0.85em;
+    padding-left: 1em;
+  }
+  .reader[data-font="serif"] .rd-body blockquote { font-style: italic; }
+  .reader[data-font="serif"] .rd-body blockquote em,
+  .reader[data-font="serif"] .rd-body blockquote i { font-style: normal; }
+  .rd-body q { quotes: "“" "”" "‘" "’"; }
+  .rd-body q::before { content: open-quote; }
+  .rd-body q::after { content: close-quote; }
+  .rd-body cite {
+    font-style: italic;
+    color: var(--mute);
+  }
+  .rd-body ul, .rd-body ol { padding-left: 1.35em; }
+  .rd-body li { margin: 0.4em 0; }
   .rd-body li::marker { color: var(--faint); }
+  .rd-body li > ul, .rd-body li > ol {
+    margin: 0.35em 0 0.55em;
+    padding-left: 1.2em;
+  }
   .rd-body dt { font-weight: 500; }
   .rd-body dd { margin: 0 0 0.6em 1.3em; }
   .rd-body code, .rd-body kbd, .rd-body samp {
     font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.86em;
     letter-spacing: 0;
+    hyphens: none;
   }
   .rd-body :not(pre) > code {
     padding: 0.12em 0.32em;
@@ -1204,14 +1253,26 @@
     font-size: 0.9em;
     line-height: 1.5;
     tab-size: 2;
+    hyphens: none;
   }
-  .rd-body pre code { font-size: inherit; }
-  .rd-body hr { height: 0; margin: 2.2em 0; border: 0; border-top: 1px solid var(--line); }
+  .rd-body pre code {
+    font-size: inherit;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+  }
+  .rd-body hr {
+    height: 0;
+    margin: 2.5em 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
   .rd-body .rd-table { max-width: 100%; overflow-x: auto; }
   .rd-body table {
     border-collapse: collapse;
     font-family: var(--type); font-size: 0.85em; letter-spacing: -0.01em;
     line-height: 1.45; font-variant-numeric: tabular-nums;
+    hyphens: none;
   }
   .rd-body th, .rd-body td {
     padding: 8px 16px 8px 0;
@@ -1220,7 +1281,17 @@
     vertical-align: top;
   }
   .rd-body th { font-weight: 500; }
-  .rd-body caption { caption-side: bottom; padding-top: 8px; color: var(--mute); text-align: left; }
+  .rd-body caption {
+    caption-side: bottom;
+    padding-top: 8px;
+    color: var(--mute);
+    text-align: left;
+    text-wrap: pretty;
+  }
+  .rd-body small {
+    font-size: 0.875em;
+    color: var(--mute);
+  }
   .rd-body sup, .rd-body sub { font-size: 0.75em; line-height: 0; }
   .rd-body mark { padding: 0 0.1em; background: color-mix(in srgb, #f2d264 45%, transparent); color: inherit; }
   .rd-body abbr[title] { text-decoration: underline dotted; }
@@ -1455,7 +1526,7 @@
     padding: 4px;
     min-width: 100%;
     width: max-content;
-    max-width: min(16rem, calc(100vw - 2 * var(--pad)));
+    max-width: min(16rem, calc(100% - 2 * var(--pad)));
     list-style: none;
     background: var(--sel);
     border: 1px solid var(--line);
@@ -1912,7 +1983,7 @@
     .sel-opt.is-active, .sel-opt:hover { background: Highlight; color: HighlightText; }
     .reader, .rd-top, .rd-bottom, .rd-prefs { background: Canvas; color: CanvasText; border-color: CanvasText; }
     .rd-prefs .chip.on, .rd-bottom .is-chosen, .rd-bottom .saved { outline: 2px solid CanvasText; outline-offset: 2px; }
-    .rd-body a, .rd-byline a, .rd-foot a { color: LinkText; }
+    .rd-body a, .rd-foot a { color: LinkText; }
     .rd-frame.is-loaded { background: Canvas; }
   }
 </style>
@@ -2107,7 +2178,6 @@
         <header>
           <p class="rd-meta" id="rd-meta"></p>
           <h2 class="rd-title" id="rd-title"></h2>
-          <p class="rd-byline" id="rd-byline"></p>
           <aside class="rd-tldr" id="rd-tldr" hidden>
             <p class="rd-tldr-label"><span>TL;DR</span> <span>AI summary</span></p>
             <p class="rd-tldr-text" id="rd-tldr-text"></p>
@@ -6423,11 +6493,10 @@ function morphAnimate(clone, ms, onDone) {
 
 function morphStaggerOpen() {
   playNoteIn(document.getElementById("rd-meta"));
-  window.setTimeout(() => playNoteIn(document.getElementById("rd-byline")), 90);
   const tldr = document.getElementById("rd-tldr");
-  if (tldr && !tldr.hidden) window.setTimeout(() => playNoteIn(tldr), 180);
+  if (tldr && !tldr.hidden) window.setTimeout(() => playNoteIn(tldr), 90);
   const body = document.getElementById("rd-body");
-  if (body && body.childNodes.length) window.setTimeout(() => playNoteIn(body), 180);
+  if (body && body.childNodes.length) window.setTimeout(() => playNoteIn(body), 90);
 }
 
 function morphFinishOpen() {
@@ -6618,7 +6687,6 @@ function playReaderStepIn(dir, swipe) {
   const parts = [
     document.getElementById("rd-meta"),
     document.getElementById("rd-title"),
-    document.getElementById("rd-byline"),
     document.getElementById("rd-body"),
   ];
   parts.forEach((el, i) => {
@@ -6722,15 +6790,14 @@ function showReaderLayer(name) {
 
 function fillReaderHead(item, article) {
   const site = readerSite(item, article);
-  const bits = [site];
+  // Meta row only — original article is already in the top-bar Open control (and footer).
+  const bits = [];
+  if (article && article.byline) bits.push("By " + article.byline);
+  else bits.push(site);
   if (article && article.date) bits.push(readerDate(article.date));
   if (article && article.minutes) bits.push(article.minutes + " min read");
   document.getElementById("rd-meta").replaceChildren(...bits.filter(Boolean).map(readerSpan));
   document.getElementById("rd-title").textContent = item.title || site;
-  const byline = document.getElementById("rd-byline");
-  byline.replaceChildren();
-  if (article && article.byline) byline.appendChild(readerSpan("By " + article.byline));
-  if (article) byline.appendChild(readerSiteLink(item, "Read on " + site));
   const tldr = KerningReader.tldrText(article);
   document.getElementById("rd-tldr-text").textContent = tldr;
   document.getElementById("rd-tldr").hidden = !tldr;
