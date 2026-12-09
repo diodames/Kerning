@@ -948,7 +948,7 @@
     margin: 0;
     padding: 0;
     border: 0;
-    background: color-mix(in srgb, var(--ink) 10%, transparent);
+    background: color-mix(in srgb, var(--ink) 16%, transparent);
     pointer-events: none;
     --rd-progress: 0;
   }
@@ -958,12 +958,7 @@
     display: block;
     width: 100%;
     height: 100%;
-    background: linear-gradient(
-      to right,
-      color-mix(in srgb, var(--ink) 60%, transparent) 0%,
-      color-mix(in srgb, var(--ink) 60%, transparent) calc(100% - 32px),
-      transparent 100%
-    );
+    background: var(--ink);
     transform: scaleX(var(--rd-progress));
     transform-origin: left center;
     transition: transform 120ms var(--ease-out);
