@@ -333,7 +333,10 @@
     animation: note-in 220ms var(--ease-out) both;
   }
   @keyframes note-in {
-    from { opacity: 0; transform: translateY(var(--rd-step-in, 8px)); }
+    from {
+      opacity: 0;
+      transform: translate(var(--rd-step-in-x, 0px), var(--rd-step-in, 8px));
+    }
     to { opacity: 1; transform: none; }
   }
   .rd-step-in {
@@ -344,6 +347,11 @@
     opacity: 0;
     transform: translateY(var(--rd-step-out, -10px));
     transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+    pointer-events: none;
+  }
+  .rd-article.is-swiping,
+  .rd-card.is-swiping {
+    will-change: transform, opacity;
     pointer-events: none;
   }
   .is-leave {
@@ -967,6 +975,7 @@
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
+    touch-action: pan-y;
     scrollbar-gutter: auto;
     /* Transparent track: a paper-colored track reads as a white edge on iOS. */
     scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) transparent;
@@ -4856,10 +4865,12 @@ function playNoteIn(el) {
   el.classList.add("note-in");
 }
 
-function playStepIn(el, fromY) {
+function playStepIn(el, fromY, fromX) {
   if (!el) return;
   el.classList.remove("note-in", "rd-step-in");
   el.style.setProperty("--rd-step-in", (fromY == null ? 10 : fromY) + "px");
+  if (fromX == null) el.style.removeProperty("--rd-step-in-x");
+  else el.style.setProperty("--rd-step-in-x", fromX + "px");
   void el.offsetWidth;
   el.classList.add("rd-step-in");
 }
@@ -6090,11 +6101,15 @@ const rd = {
   restore: {},
   bars: { hidden: false, lastY: 0, travel: 0, end: false, top: 0, bottom: 0 },
   morph: { from: null, clone: null, timer: 0, phase: "" },
-  step: { timer: 0, dir: 0, gen: 0 },
+  step: { timer: 0, dir: 0, gen: 0, fromSwipe: false },
 };
 const MORPH_OPEN_MS = 320;
 const MORPH_CLOSE_MS = 240;
 const STEP_OUT_MS = 180;
+const SWIPE_LOCK_PX = 10;
+const SWIPE_COMMIT = 0.28;
+const SWIPE_FLING_MS = 200;
+const SWIPE_VELOCITY = 0.55;
 const readCache = new Map();
 let readerDeepLinkDone = false;
 let readHoverTimer = 0;
@@ -6536,12 +6551,16 @@ function storyStepClear() {
     rd.step.timer = 0;
   }
   rd.step.dir = 0;
+  rd.step.fromSwipe = false;
   rd.step.gen++;
   ["rd-article", "rd-card"].forEach((id) => {
     const el = document.getElementById(id);
     if (!el) return;
-    el.classList.remove("is-step-out");
+    el.classList.remove("is-step-out", "is-swiping");
     el.style.removeProperty("--rd-step-out");
+    el.style.removeProperty("transition");
+    el.style.removeProperty("transform");
+    el.style.removeProperty("opacity");
   });
 }
 
@@ -6563,9 +6582,10 @@ function storyStepOut(dir, then) {
   }, STEP_OUT_MS);
 }
 
-function playReaderStepIn(dir) {
+function playReaderStepIn(dir, swipe) {
   if (prefersReducedMotion() || !dir) return;
-  const from = dir > 0 ? 12 : -12;
+  const fromY = swipe ? 0 : (dir > 0 ? 12 : -12);
+  const fromX = swipe ? (dir > 0 ? 32 : -32) : null;
   const gen = ++rd.step.gen;
   const parts = [
     document.getElementById("rd-meta"),
@@ -6577,32 +6597,33 @@ function playReaderStepIn(dir) {
     if (!el) return;
     window.setTimeout(() => {
       if (gen !== rd.step.gen) return;
-      playStepIn(el, from);
+      playStepIn(el, fromY, fromX);
     }, i * 75);
   });
 }
 
-function showStory(index, quiet, dir) {
+function showStory(index, quiet, dir, swipe) {
   const item = rd.list[index];
   if (!item) return;
   // Prev/next (or a rate advance) should not finish a list→reader morph mid-flight.
   if (rd.morph.phase === "open" && rd.index >= 0 && rd.index !== index) morphCancel();
   const stepDir = dir || (index > rd.index ? 1 : -1);
-  const stepping = !quiet && readerOpen() && !rd.shut && rd.index >= 0 && rd.index !== index
+  const stepping = !quiet && !swipe && readerOpen() && !rd.shut && rd.index >= 0 && rd.index !== index
     && !prefersReducedMotion();
   if (stepping) {
-    storyStepOut(stepDir, () => showStoryApply(index, quiet, stepDir));
+    storyStepOut(stepDir, () => showStoryApply(index, quiet, stepDir, false));
     return;
   }
   storyStepClear();
-  showStoryApply(index, quiet, 0);
+  const enter = (!quiet && swipe && !prefersReducedMotion()) ? stepDir : 0;
+  showStoryApply(index, quiet, enter, !!swipe && !!enter);
 }
 
-function showStoryApply(index, quiet, stepDir) {
+function showStoryApply(index, quiet, stepDir, swipe) {
   const item = rd.list[index];
   if (!item) return;
   const article = document.getElementById("rd-article");
-  if (article) article.classList.remove("is-step-out");
+  if (article) article.classList.remove("is-step-out", "is-swiping");
   rd.index = index;
   rd.ended = false;
   rd.resp = null;
@@ -6614,6 +6635,7 @@ function showStoryApply(index, quiet, stepDir) {
   rd.busy = false;
   rd.away = "";
   rd.step.dir = stepDir || 0;
+  rd.step.fromSwipe = !!swipe;
   const seq = ++rd.seq;
   if (history.state && history.state.kerningReader) {
     history.replaceState(history.state, "", readerUrl(item.id));
@@ -6626,7 +6648,7 @@ function showStoryApply(index, quiet, stepDir) {
   document.getElementById("rd-scroll").scrollTop = 0;
   resetReaderBars();
   renderReaderChrome();
-  if (stepDir) playReaderStepIn(stepDir);
+  if (stepDir) playReaderStepIn(stepDir, swipe);
   if (!quiet) {
     document.getElementById("rd-live").textContent = (index + 1) + " of " + rd.list.length + ": " + (item.title || "");
   }
@@ -6694,9 +6716,11 @@ function renderReaderArticle(item, article) {
   const tldr = document.getElementById("rd-tldr");
   const stepDir = rd.step.dir;
   if (stepDir) {
-    const from = stepDir > 0 ? 12 : -12;
-    playStepIn(tldr, from);
-    playStepIn(body, from);
+    const swipe = rd.step.fromSwipe;
+    const fromY = swipe ? 0 : (stepDir > 0 ? 12 : -12);
+    const fromX = swipe ? (stepDir > 0 ? 32 : -32) : null;
+    playStepIn(tldr, fromY, fromX);
+    playStepIn(body, fromY, fromX);
   } else {
     playNoteIn(tldr);
     playNoteIn(body);
@@ -6746,30 +6770,32 @@ function readerFresh() {
   return visibleQueue().filter((it) => !have.has(String(it.id)));
 }
 
-function showReaderEnd(dir) {
+function showReaderEnd(dir, swipe) {
   const stepDir = dir || 1;
-  const stepping = readerOpen() && !rd.shut && !rd.ended && !prefersReducedMotion();
+  const stepping = !swipe && readerOpen() && !rd.shut && !rd.ended && !prefersReducedMotion();
   if (stepping) {
-    storyStepOut(stepDir, () => showReaderEndApply(stepDir));
+    storyStepOut(stepDir, () => showReaderEndApply(stepDir, false));
     return;
   }
   storyStepClear();
-  showReaderEndApply(0);
+  const enter = (swipe && !prefersReducedMotion()) ? stepDir : 0;
+  showReaderEndApply(enter, !!swipe && !!enter);
 }
 
-function showReaderEndApply(stepDir) {
+function showReaderEndApply(stepDir, swipe) {
   rd.seq++;
   rd.ended = true;
   rd.view = "end";
   rd.busy = false;
   rd.away = "";
   rd.step.dir = stepDir || 0;
+  rd.step.fromSwipe = !!swipe;
   stopReaderFrame();
   const article = document.getElementById("rd-article");
-  if (article) article.classList.remove("is-step-out");
+  if (article) article.classList.remove("is-step-out", "is-swiping");
   showReaderLayer("card");
   const card = document.getElementById("rd-card");
-  if (card) card.classList.remove("is-step-out");
+  if (card) card.classList.remove("is-step-out", "is-swiping");
   const fresh = readerFresh();
   const title = rd.source === "saved"
     ? "That\u2019s your reading list."
@@ -6788,7 +6814,11 @@ function showReaderEndApply(stepDir) {
   resetReaderBars();
   document.getElementById("rd-live").textContent = title;
   renderReaderChrome();
-  if (stepDir) playStepIn(card, stepDir > 0 ? 12 : -12);
+  if (stepDir) {
+    const fromY = swipe ? 0 : (stepDir > 0 ? 12 : -12);
+    const fromX = swipe ? (stepDir > 0 ? 32 : -32) : null;
+    playStepIn(card, fromY, fromX);
+  }
   acts[0].focus();
 }
 
@@ -6844,15 +6874,16 @@ function renderReaderChrome() {
   save.textContent = saved ? "Saved" : "Save";
 }
 
-function readerStep(dir) {
+function readerStep(dir, opts) {
+  const swipe = !!(opts && opts.swipe);
   if (rd.ended) {
-    if (dir < 0 && rd.list.length) showStory(rd.list.length - 1, false, dir);
+    if (dir < 0 && rd.list.length) showStory(rd.list.length - 1, false, dir, swipe);
     return;
   }
   const i = rd.index + dir;
   if (i < 0) return;
-  if (i >= rd.list.length) showReaderEnd(dir);
-  else showStory(i, false, dir);
+  if (i >= rd.list.length) showReaderEnd(dir, swipe);
+  else showStory(i, false, dir, swipe);
 }
 
 // Saved stories leave the reading list when rated; keep what undo needs to put back.
@@ -7012,6 +7043,10 @@ function readerBarsScrolled() {
   let endWatch = null;
   let endMargin = -1;
   let tapReady = false;
+  const swipe = {
+    id: null, startX: 0, startY: 0, x: 0, raw: 0, t: 0, vx: 0,
+    axis: "", active: false, layer: null, flinging: false, timer: 0,
+  };
 
   scroller.addEventListener("scroll", () => {
     if (!readerBarsFrame) readerBarsFrame = requestAnimationFrame(readerBarsScrolled);
@@ -7059,12 +7094,160 @@ function readerBarsScrolled() {
     if (e.clientY <= rd.bars.top || e.clientY >= dlg.clientHeight - rd.bars.bottom) showReaderBars();
   }, { passive: true });
 
+  function swipeLayer() {
+    const article = document.getElementById("rd-article");
+    const card = document.getElementById("rd-card");
+    if (article && !article.hidden) return article;
+    if (card && !card.hidden) return card;
+    return null;
+  }
+
+  function swipeBlocked(dir) {
+    const btn = dlg.querySelector(dir > 0 ? '[data-rd="next"]' : '[data-rd="prev"]');
+    return !btn || btn.getAttribute("aria-disabled") === "true";
+  }
+
+  function swipeCanArm(e) {
+    if (e.pointerType !== "touch" && e.pointerType !== "pen") return false;
+    if (prefersReducedMotion() || swipe.flinging || rd.step.timer) return false;
+    if (!dlg.open || rd.shut) return false;
+    if (rd.view !== "reader" && rd.view !== "end" && rd.view !== "loading") return false;
+    if (!document.getElementById("rd-prefs").hidden) return false;
+    const sel = window.getSelection();
+    if (sel && !sel.isCollapsed) return false;
+    if (e.target.closest("a, button, input, select, textarea, label, summary, audio, video")) return false;
+    return !!swipeLayer();
+  }
+
+  function swipePaint(x, animate) {
+    const layer = swipe.layer;
+    if (!layer) return;
+    const w = Math.max(1, scroller.clientWidth);
+    const rot = (x / w) * 4;
+    const op = Math.max(0.55, 1 - Math.abs(x) / w * 0.45);
+    layer.style.transition = animate
+      ? "transform " + SWIPE_FLING_MS + "ms var(--ease-out), opacity " + SWIPE_FLING_MS + "ms var(--ease-out)"
+      : "none";
+    layer.style.transform = "translateX(" + x + "px) rotate(" + rot + "deg)";
+    layer.style.opacity = String(op);
+  }
+
+  function swipeClearLayer(layer) {
+    if (!layer) return;
+    layer.classList.remove("is-swiping");
+    layer.style.removeProperty("transition");
+    layer.style.removeProperty("transform");
+    layer.style.removeProperty("opacity");
+  }
+
+  function swipeReset() {
+    if (swipe.timer) {
+      clearTimeout(swipe.timer);
+      swipe.timer = 0;
+    }
+    swipe.id = null;
+    swipe.axis = "";
+    swipe.active = false;
+    swipe.x = 0;
+    swipe.raw = 0;
+    swipe.vx = 0;
+    swipe.layer = null;
+  }
+
+  function swipeFinish(commitDir) {
+    const layer = swipe.layer;
+    swipeClearLayer(layer);
+    swipe.flinging = false;
+    swipeReset();
+    if (commitDir) readerStep(commitDir, { swipe: true });
+  }
+
+  function swipeEnd(e, cancel) {
+    if (swipe.id !== e.pointerId) return;
+    const layer = swipe.layer;
+    const active = swipe.active;
+    const raw = swipe.raw;
+    const vx = swipe.vx;
+    try { scroller.releasePointerCapture(e.pointerId); } catch (err) {}
+    if (!active) {
+      swipeReset();
+      return;
+    }
+    const w = Math.max(1, scroller.clientWidth);
+    const dir = raw < 0 ? 1 : -1;
+    const blocked = swipeBlocked(dir);
+    const far = Math.abs(raw) >= w * SWIPE_COMMIT;
+    const flick = Math.abs(vx) >= SWIPE_VELOCITY && Math.sign(vx || raw) === Math.sign(raw || vx);
+    const commit = !cancel && !blocked && (far || flick) && raw !== 0;
+    swipe.flinging = true;
+    swipe.id = null;
+    let settled = false;
+    const settle = (commitDir) => {
+      if (settled) return;
+      settled = true;
+      swipeFinish(commitDir);
+    };
+    if (!commit) {
+      swipePaint(0, true);
+      if (layer) layer.addEventListener("transitionend", () => settle(0), { once: true });
+      swipe.timer = window.setTimeout(() => settle(0), SWIPE_FLING_MS + 40);
+      return;
+    }
+    const out = (dir > 0 ? -1 : 1) * (w + 48);
+    swipePaint(out, true);
+    if (layer) layer.addEventListener("transitionend", () => settle(dir), { once: true });
+    swipe.timer = window.setTimeout(() => settle(dir), SWIPE_FLING_MS + 40);
+  }
+
   // A tap that clears a selection or closes text settings is only doing that.
   scroller.addEventListener("pointerdown", (e) => {
     const sel = window.getSelection();
     const quiet = (!sel || sel.isCollapsed) && document.getElementById("rd-prefs").hidden;
     tapReady = quiet && (e.pointerType === "touch" || e.pointerType === "pen");
+    if (!swipeCanArm(e)) return;
+    swipe.id = e.pointerId;
+    swipe.startX = e.clientX;
+    swipe.startY = e.clientY;
+    swipe.x = 0;
+    swipe.raw = 0;
+    swipe.vx = 0;
+    swipe.t = performance.now();
+    swipe.axis = "";
+    swipe.active = false;
+    swipe.layer = swipeLayer();
   }, { passive: true });
+
+  scroller.addEventListener("pointermove", (e) => {
+    if (swipe.id !== e.pointerId || swipe.flinging) return;
+    const dx = e.clientX - swipe.startX;
+    const dy = e.clientY - swipe.startY;
+    if (!swipe.axis) {
+      if (Math.hypot(dx, dy) < SWIPE_LOCK_PX) return;
+      swipe.axis = Math.abs(dx) > Math.abs(dy) ? "h" : "v";
+      if (swipe.axis === "v") {
+        swipe.id = null;
+        swipe.layer = null;
+        return;
+      }
+      swipe.active = true;
+      tapReady = false;
+      try { scroller.setPointerCapture(e.pointerId); } catch (err) {}
+      if (swipe.layer) swipe.layer.classList.add("is-swiping");
+    }
+    if (swipe.axis !== "h") return;
+    e.preventDefault();
+    const now = performance.now();
+    const dt = Math.max(1, now - swipe.t);
+    swipe.vx = (dx - swipe.raw) / dt;
+    swipe.t = now;
+    swipe.raw = dx;
+    const dir = dx < 0 ? 1 : -1;
+    swipe.x = swipeBlocked(dir) ? dx * 0.35 : dx;
+    swipePaint(swipe.x, false);
+  }, { passive: false });
+
+  scroller.addEventListener("pointerup", (e) => swipeEnd(e, false));
+  scroller.addEventListener("pointercancel", (e) => swipeEnd(e, true));
 
   scroller.addEventListener("click", (e) => {
     const tapped = tapReady;
