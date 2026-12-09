@@ -4,8 +4,9 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 const {
-  normalizePrefs, nextUnrated, chooseView, tldrText, withRead, barsAfterScroll, rebuildArticle,
-  DEFAULT_PREFS, SIZES, TLDR_MAX, BARS_HIDE_PX, BARS_SHOW_PX,
+  normalizePrefs, nextUnrated, chooseView, tldrText, withRead, barsAfterScroll,
+  progressEligible, scrollProgress, rebuildArticle,
+  DEFAULT_PREFS, SIZES, TLDR_MAX, BARS_HIDE_PX, BARS_SHOW_PX, PROGRESS_MIN_MINUTES,
 } = require("../reader.js");
 
 test("prefs fall back to defaults field by field", () => {
@@ -105,6 +106,30 @@ test("a change of direction starts the count again", () => {
   assert.deepEqual(s, { hidden: true, lastY: 730, travel: -40 });
   s = barsAfterScroll(s, 700, EDGES);
   assert.deepEqual(s, { hidden: false, lastY: 700, travel: -70 });
+});
+
+test("progress shows only for longer reader articles", () => {
+  assert.equal(PROGRESS_MIN_MINUTES, 5);
+  assert.equal(progressEligible({ minutes: 5 }), true);
+  assert.equal(progressEligible({ minutes: 12 }), true);
+  assert.equal(progressEligible({ minutes: 4 }), false);
+  assert.equal(progressEligible({ minutes: 4.9 }), false);
+  assert.equal(progressEligible({ minutes: "5" }), false);
+  assert.equal(progressEligible({ minutes: NaN }), false);
+  assert.equal(progressEligible({ html: "<p>Hi</p>" }), false);
+  assert.equal(progressEligible(null), false);
+  assert.equal(progressEligible("Hi"), false);
+});
+
+test("scroll progress is 0–1 from the scroller metrics", () => {
+  assert.equal(scrollProgress(0, 2000, 800), 0);
+  assert.equal(scrollProgress(600, 2000, 800), 0.5);
+  assert.equal(scrollProgress(1200, 2000, 800), 1);
+  assert.equal(scrollProgress(1500, 2000, 800), 1);
+  assert.equal(scrollProgress(-20, 2000, 800), 0);
+  assert.equal(scrollProgress(100, 800, 800), 0);
+  assert.equal(scrollProgress(100, 700, 800), 0);
+  assert.equal(scrollProgress(NaN, 2000, 800), 0);
 });
 
 class FakeElement {

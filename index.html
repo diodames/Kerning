@@ -938,6 +938,36 @@
     display: block; min-width: 0; padding: 0; line-height: 44px;
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
+  .rd-progress {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: color-mix(in srgb, var(--ink) 10%, transparent);
+    pointer-events: none;
+    --rd-progress: 0;
+  }
+  .rd-progress[hidden] { display: none; }
+  .rd-progress::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      color-mix(in srgb, var(--ink) 60%, transparent) 0%,
+      color-mix(in srgb, var(--ink) 60%, transparent) calc(100% - 32px),
+      transparent 100%
+    );
+    transform: scaleX(var(--rd-progress));
+    transform-origin: left center;
+    transition: transform 120ms var(--ease-out);
+  }
   .rd-prefs {
     position: absolute;
     z-index: 2;
@@ -2073,6 +2103,9 @@
       </div>
     </div>
   </div>
+  <div class="rd-progress" id="rd-progress" hidden
+    role="progressbar" aria-label="Reading progress"
+    aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
   <div class="rd-stage">
     <div class="rd-scroll" id="rd-scroll" tabindex="0">
       <article class="rd-article" id="rd-article">
@@ -6648,6 +6681,7 @@ function showStoryApply(index, quiet, stepDir, swipe) {
   document.getElementById("rd-scroll").scrollTop = 0;
   resetReaderBars();
   renderReaderChrome();
+  syncReaderProgressBar(null);
   if (stepDir) playReaderStepIn(stepDir, swipe);
   if (!quiet) {
     document.getElementById("rd-live").textContent = (index + 1) + " of " + rd.list.length + ": " + (item.title || "");
@@ -6670,6 +6704,7 @@ function renderReaderView() {
   else if (rd.view === "frame") renderReaderFrame(item);
   else renderReaderLink(item);
   renderReaderChrome();
+  syncReaderProgressBar(rd.view === "reader" && rd.resp ? rd.resp.article : null);
 }
 
 // Hiding the article for the original page collapses the scroll area, so its place is kept here.
@@ -6791,6 +6826,7 @@ function showReaderEndApply(stepDir, swipe) {
   rd.step.dir = stepDir || 0;
   rd.step.fromSwipe = !!swipe;
   stopReaderFrame();
+  syncReaderProgressBar(null);
   const article = document.getElementById("rd-article");
   if (article) article.classList.remove("is-step-out", "is-swiping");
   showReaderLayer("card");
@@ -7008,12 +7044,36 @@ function syncReaderBars() {
   if (dlg.dataset.bars !== bars) dlg.dataset.bars = bars;
 }
 
+/** Show or hide the top progress hairline; longer reader articles only. */
+function syncReaderProgressBar(article) {
+  const el = document.getElementById("rd-progress");
+  if (!el) return;
+  const on = rd.view === "reader" && KerningReader.progressEligible(article);
+  el.hidden = !on;
+  if (!on) {
+    el.style.setProperty("--rd-progress", "0");
+    el.setAttribute("aria-valuenow", "0");
+    return;
+  }
+  updateReaderProgress();
+}
+
+function updateReaderProgress() {
+  const el = document.getElementById("rd-progress");
+  if (!el || el.hidden) return;
+  const sc = document.getElementById("rd-scroll");
+  const p = KerningReader.scrollProgress(sc.scrollTop, sc.scrollHeight, sc.clientHeight);
+  el.style.setProperty("--rd-progress", String(p));
+  el.setAttribute("aria-valuenow", String(Math.round(p * 100)));
+}
+
 // Called whenever code moves the article itself, so the jump doesn't count as reading.
 function resetReaderBars() {
   rd.bars.hidden = false;
   rd.bars.lastY = document.getElementById("rd-scroll").scrollTop;
   rd.bars.travel = 0;
   syncReaderBars();
+  updateReaderProgress();
 }
 
 function showReaderBars() {
@@ -7032,6 +7092,7 @@ function readerBarsScrolled() {
   const y = document.getElementById("rd-scroll").scrollTop;
   Object.assign(rd.bars, KerningReader.barsAfterScroll(rd.bars, y, { top: rd.bars.top, end: rd.bars.end }));
   syncReaderBars();
+  updateReaderProgress();
 }
 
 (function bindReader() {
@@ -7077,6 +7138,7 @@ function readerBarsScrolled() {
       endMargin = bottom;
       watchReaderEnd(bottom);
     }
+    updateReaderProgress();
   });
   [topBar, bottomBar, scroller].forEach((el) => sizeBars.observe(el));
 
