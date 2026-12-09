@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-08",
+  "pool": 134,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 73,
+    "lexicon": 28,
+    "already_closed": 2,
+    "prerelease": 1,
+    "no_title": 7
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.allaboutcircuits.com/industry-articles/before-ai-can-design-boards-it-needs-a-spellcheck/",
+      "title": "Before AI Can Design Boards, It Needs a Spellcheck",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
+      "title": "Cognitive Tax of Bad Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "title": "API design note: Avoiding the mutex trap",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/0xca0a/status/2129957800721986041",
+      "title": "Show HN: Automation, chat, code and now design in Pine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://systomic.dev/",
+      "title": "Systomic: Turn your design system into lint rules",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "title": "Design for a Bitcoin Cryptography Upgrade",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mansgreback.com/journal/sans-ai-font-decoded",
+      "title": "Sans AI, decoded: RMIT's anti-AI font reads back without AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://logo.im/",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://testflight.apple.com/join/aTs659p3",
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://antithesis.com/blog/2026/reliable-ui/",
+      "title": "Can we make user interfaces reliable?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/sandover/plasmite",
+      "title": "Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://isoboard.app/",
+      "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/speakrail/speakrail",
+      "title": "Show HN: I turned Qwen into an interactive voice agent",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://theoma.ai",
+      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50796383",
+      "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://peakload.dev",
+      "title": "Show HN: Peakload – Practice system design on a deterministic simulator",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://langfuse.com/blog/2026-11-20-design-system",
+      "title": "Component APIs as guardrails for coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css/",
+      "title": "GeaStack builds native device interfaces in TypeScript, JSX and CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.ondrejkonecny.com/blog/writing-css-how-we-got-to-where-we-are-today/",
+      "title": "Writing CSS: How we got to where we are today",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css/",
+      "title": "You can delete that transitionend listener with CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.cbc.ca/lite/story/9.7444960",
+      "title": "MLB pitchers found guilty of rigging games, laundering money in corruption case",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.prince-webdesign.nl/tk5",
+      "title": "MVS Turnkey 5 Update 6",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://checkmatedetective.com/",
+      "title": "Show HN: Checkmate Detective – A daily chess murder mystery puzzle",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
+      "title": "KDE Plasma 6.9 Will Let You Re-Arrange System Tray Icons",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50779755",
+      "title": "Tell HN: OpenAI, please consider open-sourcing old models",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks/",
+      "title": "Spain's Constitutional Court Won't Hear Challenge to LaLiga's Piracy IP Blocks",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/richardyliu/FloeDB",
+      "title": "Show HN: Floe – Zero-consensus hybrid vector/BM25 search on S3 and R2 (Rust)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/moli-green/moli-sns",
+      "title": "Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getfacets.app",
+      "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kavanah.ai",
+      "title": "Show HN: Kavanah – project management your AI agents can operate",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://onlinecompiler.io/docs",
+      "title": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "title": "Anthropic RCT: Claude Code users started 14% more projects, no more papers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://venturenews.fyi/?=hn",
+      "title": "Show HN: Venture News – free Crunchbase alternative",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991",
+      "title": "Show HN: Widget Remote for Roku",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50802231",
+      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-alpha.30",
+      "title": "Carbon (IBM) — v12.0.0-alpha.30",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/appearance#results_2",
+      "title": "I need to know who at MDN created this unhinged list of ice cream flavors.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://j7l.uk/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+      "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://web.archive.org/web/20230321193540/http://coudal.com/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://github.com/w3c/csswg-drafts/issues/14796",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://nerdy.dev/www-ep263-ai-is-making-developers-10x-faster-at-becoming-obsolete",
+      "title": "WWW Ep263 AI Is Making Developers 10x Faster At Becoming Obsolete",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/you-cant-be-accessible-if-people-cant-understand-you/",
+      "title": "You Can’t be Accessible if People Can’t Understand You",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "title": "EU designates AWS and Azure as \"gatekeepers\"",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DQvijKyWub0",
+      "title": "Programming Fonts Explained",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.quant-ux.com/features/whats_new/",
+      "title": "Quant-UX 6 is out",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://deduktus.com/en/",
+      "title": "Show HN: Deduktus – logic puzzles with hints that explain the deduction",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/hp6/klarish",
+      "title": "Show HN: Klarish – Normalized and Simplified English",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://agentempires.org/",
+      "title": "Show HN: Agent Empires – a strategy game played by AIs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.aol.com/articles/us-banks-face-pushback-efforts-100320000.html",
+      "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "title": "Ask HN: I'm Burned Out",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50810971",
+      "title": "Show HN: Pelboard – Replace hallway cork boards with a screen",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/arnaudsm/Relecture",
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://drawblah.com",
+      "title": "Show HN: Draw Blah, make and share simple diagrams, HTML as I/O",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+      "title": "Playing Whack-a-Mole with Syslinux",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gist.github.com/not-kurt-godel/627db66c681952d4803831602befda25",
+      "title": "Disabling Nova in Firefox 162 with userChrome.css",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "title": "CSS Wrapped 2026",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+      "title": "Analysis of migrating CSS using AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "title": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50806181",
+      "title": "Ask HN: What are you changing in your setup after the NSA PQC advisory?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/blivius/dispach",
+      "title": "Show HN: Self-hosted agent runtime for products without infrastructure overhead",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://publicdomainreview.org/essay/the-forth-bridge-building-an-icon/",
+      "title": "The Forth Bridge: Building an Icon",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://terrarium.mulualem.com/",
+      "title": "Show HN: Terrarium – a tiny world that grows around your Mac desktop icons",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.freep.com/story/sports/nba/pistons/2020/07/19/nba-jam-detroit-pistons-chicago-bulls-mark-turmell/5463655002/",
+      "title": "'NBA Jam' creator explains why iconic game cheats Chicago Bulls",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/draft-matsuda-mcep/",
+      "title": "Mutual Consent Email Protocol (MCEP)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
+      "title": "Megaspeed linked exec charged with conspiring to divert Nvidia chips to China",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aarecords.tech/",
+      "title": "Show HN: For anime lovers – an anime semantic discovery and recommendation API",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.workwing.io/",
+      "title": "Show HN: WorkWing – field service software that talks to your existing systems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kypaku.github.io/pages/ca2026/",
+      "title": "Show HN: A program for researching one-dimensional cellular automata",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
+      "title": "How Americans Use Search Engines to Get News",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/pykul/metaclaude",
+      "title": "Show HN: Metaclaude – Share context across Claude Code sessions and accounts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50807715",
+      "title": "Ask HN: Software is music, what is a live concert?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://open-letter-web-devs.stardustdb.com/",
+      "title": "An open letter to web framework authors",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "title": "Formatting code blocks in HTML",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://opencollective.com/sugarcube",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://letterboxd.com/zeldman/film/top-hat/1/",
+      "title": "A ★★★★★ review of Top Hat (1935)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.dailymail.com/tvshowbiz/article-16349329/David-Dorfman-Ring-investigation-Nvidia-CEO.html",
+      "title": "Child star in The Ring is now leading investigation of Nvidia CEO",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/multimedia/10.1146/annurev-astro-061819-095801",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.avclub.com/hbo-harry-potter-show-features-dolly-parton-prince-easter-eggs",
+      "title": "Dolly Parton and Prince posthumously sentenced to HBO's Azkaban",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://caniviewtransition.com/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+      "title": "Forced Colour Testing",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/8",
+      "title": "A Viewport On The Past - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://macwright.com/2026/12/08/station-identification",
+      "title": "Station Identification",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://javarevisited.substack.com/p/system-design-basics-kafka-vs-rabbitmq",
+      "title": "System Design Basics – Kafka vs. RabbitMQ: Log vs. Queue, and How to Choose?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html",
+      "title": "Pollution Surged at SpaceX Data Center Used by Anthropic",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://env.spwn.gg/",
+      "title": "Show HN: spwn – local preview environments for agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/nisarg1212/StackX",
+      "title": "Show HN: StackX – Local CLI to audit, fix, and sync AI coding configs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/mindbomber/Alignment-Aware-Neural-Architecture--AANA-/blob/834584e7f85e4a2a6ffcf24065026f838a6d3e58/papers/aana-aix-lean.pdf",
+      "title": "Lean Correction surplus and trajectory stability in AANA [pdf]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/1broseidon/hotline",
+      "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://flyrun.aethersummon.com/",
+      "title": "Show HN: Flyrun Slop Racer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50812892",
+      "title": "Ask HN: Will AI open up a realm of new jobs like computing and internet did?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/geometric-intelligence/bispectrum",
+      "title": "Show HN: PyTorch Library for Geometry Invariance",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apnews.com/article/frank-miller-dies-comics-300-sin-city-95ec60928078cc269048ab5b41ad311e",
+      "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apple-icon-composer.vercel.app/",
+      "title": "Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.rnz.co.nz/life/relationships/family/does-your-kid-want-tech-for-christmas-what-to-consider",
+      "title": "Does your kid want tech for Christmas? What to consider",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cassidoo.co/post/constant-website-updates/",
+      "title": "The joy of constantly updating my own website",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.cnn.com/videos/title-2605727",
+      "title": "Constant noise has plagued this town since a data center arrived",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50814983",
+      "title": "Ask HN: Have you given up on privacy to use AI?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://composer.pablostanley.com/",
+      "title": "The life of a composer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.yacnews.com/trump-threatens-pull-troops-europe-cut-ukraine-aid-government-shutdown/",
+      "title": "Trump and Hegseth prepare  to halt Ukraine aid and withdraw U.S. troops from Europe, appease Russia",
+      "reason": "lexicon"
+    }
+  ]
+}

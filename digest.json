@@ -1,155 +1,212 @@
 {
-  "generated_at": "2026-12-08T08:10:16.546883+00:00",
+  "generated_at": "2026-12-09T07:39:21.010706+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "7 December 2026",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-07",
+      "label": "8 December 2026",
+      "period_start": "2026-12-08",
+      "period_end": "2026-12-08",
       "items": [
         {
-          "id": "35949d79f903",
-          "title": "Product design in an AI world",
-          "url": "https://hcokim.com/ai-design",
-          "hn": "https://hcokim.com/ai-design",
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634721,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 3.751,
+          "score": 3.669,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "59664ff87f4a",
-          "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-          "url": "https://news.ycombinator.com/item?id=50796383",
-          "hn": "https://news.ycombinator.com/item?id=50796383",
-          "points": 3,
-          "comments": 11,
-          "created_at_i": 1796657321,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.282,
-          "why": []
-        },
-        {
-          "id": "05f3a1ef9967",
-          "title": "Designing Google for the AI era",
-          "url": "https://design.google/library/google-ai-era-visual-identity",
-          "hn": "https://design.google/library/google-ai-era-visual-identity",
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634652,
+          "created_at_i": 1796755562,
           "sources": [
-            "Sidebar"
+            "Slot Machine"
           ],
           "sharers": 0,
-          "score": 2.751,
+          "score": 3.667,
           "why": [
-            "editor's pick at Sidebar"
+            "editor's pick at Slot Machine"
           ]
         },
         {
-          "id": "f285cbde6311",
-          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796659307,
+          "created_at_i": 1796745189,
           "sources": [
-            "Lenny's Newsletter"
+            "Department of Product"
           ],
           "sharers": 0,
-          "score": 2.589,
+          "score": 3.585,
           "why": [
-            "editor's pick at Lenny's Newsletter"
+            "editor's pick at Department of Product"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "35949d79f903",
-          "title": "Product design in an AI world",
-          "url": "https://hcokim.com/ai-design",
-          "hn": "https://hcokim.com/ai-design",
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634721,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 3.751,
+          "score": 3.669,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "59664ff87f4a",
-          "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-          "url": "https://news.ycombinator.com/item?id=50796383",
-          "hn": "https://news.ycombinator.com/item?id=50796383",
-          "points": 3,
-          "comments": 11,
-          "created_at_i": 1796657321,
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796755562,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 3.667,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796745189,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 3.585,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "eaa7fdd61836",
+          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
+          "url": "https://pqc.wtf/sizes",
+          "hn": "https://news.ycombinator.com/item?id=50814717",
+          "points": 10,
+          "comments": 5,
+          "created_at_i": 1796764639,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.282,
+          "score": 3.482,
           "why": []
         },
         {
-          "id": "05f3a1ef9967",
-          "title": "Designing Google for the AI era",
-          "url": "https://design.google/library/google-ai-era-visual-identity",
-          "hn": "https://design.google/library/google-ai-era-visual-identity",
+          "id": "f84dcc8df76d",
+          "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+          "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634652,
+          "created_at_i": 1796713109,
           "sources": [
-            "Sidebar"
+            "NN/g"
           ],
           "sharers": 0,
-          "score": 2.751,
+          "score": 3.369,
           "why": [
-            "editor's pick at Sidebar"
+            "editor's pick at NN/g"
           ]
         },
         {
-          "id": "f285cbde6311",
-          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "id": "e2941d25b301",
+          "title": "The management training you never got",
+          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "hn": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796659307,
+          "created_at_i": 1796740277,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.589,
+          "score": 2.548,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "9cd3aac79530",
-          "title": "Chs. 14 & 15: Start Small and Iterate",
-          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
-          "hn": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "id": "fd5f0fae60b1",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796652000,
+          "created_at_i": 1796738400,
           "sources": [
             "Product Talk"
           ],
@@ -160,71 +217,88 @@
           ]
         },
         {
-          "id": "6d78b050a551",
-          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "hn": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "id": "91486475ad60",
+          "title": "GTA.js",
+          "url": "https://gtajs.wtf/",
+          "hn": "https://gtajs.wtf/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796648574,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "8e3250f3fe89",
-          "title": "In the spotlight: The winners of Readymag Websites of the Year",
-          "url": "https://bit.ly/side-mag6",
-          "hn": "https://bit.ly/side-mag6",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634780,
+          "created_at_i": 1796707425,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.418,
+          "score": 2.336,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "87a5ce7fb3cd",
-          "title": "Polykatamari",
-          "url": "https://polykatamari.bisks.net/",
-          "hn": "https://polykatamari.bisks.net/",
+          "id": "0c6346425135",
+          "title": "AI and the future of journalism",
+          "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+          "hn": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634684,
+          "created_at_i": 1796707405,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.418,
+          "score": 2.336,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "7ac4e27a9ea1",
-          "title": "Every AI word of 2026",
-          "url": "https://armanckeser.com/writing/ai-words-2026",
-          "hn": "https://armanckeser.com/writing/ai-words-2026",
+          "id": "181d3b18eb11",
+          "title": "Mantras",
+          "url": "https://devouringdetails.com/mantras",
+          "hn": "https://devouringdetails.com/mantras",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634617,
+          "created_at_i": 1796707372,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.417,
+          "score": 2.336,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "3c752921c400",
+          "title": "Why your design conversations with leadership need to be brilliant and short",
+          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796732008,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a03929c81759",
+          "title": "Is the way organisations think the next frontier of design?",
+          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731998,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -239,9 +313,26 @@
             "Dense Discovery"
           ],
           "sharers": 0,
-          "score": 2.32,
+          "score": 1.969,
           "why": [
             "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "21d4043b0c1c",
+          "title": "Designing disagreement, embracing AI, 2026 design awards",
+          "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707669,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.871,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -256,12 +347,66 @@
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 2.08,
+          "score": 1.717,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "7acdc56f17bb",
+          "title": "Why people ignore emergency alerts: writing for the exhausted",
+          "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731974,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.689,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "6bfbcc7cc2a9",
+          "title": "CSS Wrapped 2026",
+          "url": "https://chrome.dev/css-wrapped-2026/",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n45zdne7r22y",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796738687,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.603,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "una.im"
+          ]
+        },
+        {
+          "id": "3e7c5611a372",
+          "title": "The human-centered approach designers bring to AI evals",
+          "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796706993,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.533,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -276,29 +421,69 @@
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.91,
+          "score": 1.37,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "6969b691da06",
-          "title": "Anchored Auto Layout · December 7, 2026",
-          "url": "https://nerdy.dev/anchored-auto-layout",
-          "hn": "https://bsky.app/profile/nerdy.dev/post/3n42ftme34m2p",
+          "id": "d2179e3a5a60",
+          "title": "Blink:  Intent to Ship: CSS color-mix() with one or more colors",
+          "url": "https://groups.google.com/a/chromium.org/d/msgid/blink-dev/6b174487.5788ee7e.56346.01ea.GAE%40google.com",
+          "hn": "https://bsky.app/profile/intenttoship.dev/post/3n44jaes5pi22",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796614565,
+          "created_at_i": 1796687037,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.367,
+          "score": 1.295,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
-            "nerdy.dev"
+            "sarasoueidan.com"
+          ]
+        },
+        {
+          "id": "f95601940f01",
+          "title": "Gecko:  Intent to prototype and ship: Multiple Import Maps",
+          "url": "https://groups.google.com/a/mozilla.org/d/msgid/dev-platform/CAJ5FAhXi_%3D_rrH4kuRFPZmY7XsM-Qc1WAvPFVvJXPg5S%3Dqk4Mw%40mail.gmail.com",
+          "hn": "https://bsky.app/profile/mastrojs.bsky.social/post/3n43wknyxys24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796666982,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.205,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "lea.verou.me"
+          ]
+        },
+        {
+          "id": "b886abf32ea4",
+          "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+          "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3y7timouu2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796539501,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.201,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
           ]
         }
       ]
@@ -313,6 +498,25 @@
       "iso_week": "2026-W50",
       "items": [
         {
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
           "id": "35949d79f903",
           "title": "Product design in an AI world",
           "url": "https://hcokim.com/ai-design",
@@ -327,6 +531,57 @@
           "score": 3.751,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.669,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796755562,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 3.667,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796745189,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 3.585,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -381,6 +636,25 @@
       ],
       "candidates": [
         {
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
           "id": "35949d79f903",
           "title": "Product design in an AI world",
           "url": "https://hcokim.com/ai-design",
@@ -395,6 +669,89 @@
           "score": 3.751,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.669,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796755562,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 3.667,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796745189,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 3.585,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "eaa7fdd61836",
+          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
+          "url": "https://pqc.wtf/sizes",
+          "hn": "https://news.ycombinator.com/item?id=50814717",
+          "points": 10,
+          "comments": 5,
+          "created_at_i": 1796764639,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.482,
+          "why": []
+        },
+        {
+          "id": "f84dcc8df76d",
+          "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+          "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796713109,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.369,
+          "why": [
+            "editor's pick at NN/g"
           ]
         },
         {
@@ -447,6 +804,23 @@
           ]
         },
         {
+          "id": "e2941d25b301",
+          "title": "The management training you never got",
+          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "hn": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796740277,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.548,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "9cd3aac79530",
           "title": "Chs. 14 & 15: Start Small and Iterate",
           "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
@@ -454,6 +828,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796652000,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.535,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "fd5f0fae60b1",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796738400,
           "sources": [
             "Product Talk"
           ],
@@ -532,6 +923,57 @@
           ]
         },
         {
+          "id": "91486475ad60",
+          "title": "GTA.js",
+          "url": "https://gtajs.wtf/",
+          "hn": "https://gtajs.wtf/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707425,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0c6346425135",
+          "title": "AI and the future of journalism",
+          "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+          "hn": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707405,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "181d3b18eb11",
+          "title": "Mantras",
+          "url": "https://devouringdetails.com/mantras",
+          "hn": "https://devouringdetails.com/mantras",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707372,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "f325f1e8973e",
           "title": "DD418 / Blame it on the rectangle",
           "url": "https://www.densediscovery.com/issues/418/",
@@ -569,6 +1011,40 @@
           ]
         },
         {
+          "id": "3c752921c400",
+          "title": "Why your design conversations with leadership need to be brilliant and short",
+          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796732008,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a03929c81759",
+          "title": "Is the way organisations think the next frontier of design?",
+          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731998,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "d72d8973b9b7",
           "title": "Why do we hate greed but love getting rich?",
           "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
@@ -581,6 +1057,77 @@
           ],
           "sharers": 0,
           "score": 1.91,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "21d4043b0c1c",
+          "title": "Designing disagreement, embracing AI, 2026 design awards",
+          "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707669,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.871,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "7acdc56f17bb",
+          "title": "Why people ignore emergency alerts: writing for the exhausted",
+          "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731974,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.689,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "6bfbcc7cc2a9",
+          "title": "CSS Wrapped 2026",
+          "url": "https://chrome.dev/css-wrapped-2026/",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n45zdne7r22y",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796738687,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.603,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "una.im"
+          ]
+        },
+        {
+          "id": "3e7c5611a372",
+          "title": "The human-centered approach designers bring to AI evals",
+          "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796706993,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.533,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -604,6 +1151,66 @@
           "authors": [
             "nerdy.dev"
           ]
+        },
+        {
+          "id": "d2179e3a5a60",
+          "title": "Blink:  Intent to Ship: CSS color-mix() with one or more colors",
+          "url": "https://groups.google.com/a/chromium.org/d/msgid/blink-dev/6b174487.5788ee7e.56346.01ea.GAE%40google.com",
+          "hn": "https://bsky.app/profile/intenttoship.dev/post/3n44jaes5pi22",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796687037,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.295,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "sarasoueidan.com"
+          ]
+        },
+        {
+          "id": "f95601940f01",
+          "title": "Gecko:  Intent to prototype and ship: Multiple Import Maps",
+          "url": "https://groups.google.com/a/mozilla.org/d/msgid/dev-platform/CAJ5FAhXi_%3D_rrH4kuRFPZmY7XsM-Qc1WAvPFVvJXPg5S%3Dqk4Mw%40mail.gmail.com",
+          "hn": "https://bsky.app/profile/mastrojs.bsky.social/post/3n43wknyxys24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796666982,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.205,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "lea.verou.me"
+          ]
+        },
+        {
+          "id": "b886abf32ea4",
+          "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+          "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3y7timouu2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796539501,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.201,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
         }
       ]
     },
@@ -613,6 +1220,25 @@
       "period_end": "2026-12-31",
       "items": [
         {
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
           "id": "04d4cd316e30",
           "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
           "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
@@ -708,6 +1334,40 @@
           ]
         },
         {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.669,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796755562,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 3.667,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
           "id": "d2982bab95f7",
           "title": "UX Research Cheat Sheet",
           "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
@@ -722,6 +1382,23 @@
           "score": 3.644,
           "why": [
             "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796745189,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 3.585,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -755,76 +1432,29 @@
           "why": [
             "editor's pick at Design systems"
           ]
-        },
-        {
-          "id": "1951d3d0aee3",
-          "title": "Declare: a UI language for you and your AI",
-          "url": "https://davidtemkin.github.io/declarelang/",
-          "hn": "https://davidtemkin.github.io/declarelang/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281544,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.371,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "15567aa169e4",
-          "title": "UI SDK",
-          "url": "https://ui-sdk.dev/",
-          "hn": "https://ui-sdk.dev/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796103756,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.342,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "398343941dd9",
-          "title": "Real-time first-person UI",
-          "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
-          "hn": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796188277,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.332,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "59664ff87f4a",
-          "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-          "url": "https://news.ycombinator.com/item?id=50796383",
-          "hn": "https://news.ycombinator.com/item?id=50796383",
-          "points": 3,
-          "comments": 11,
-          "created_at_i": 1796657321,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.282,
-          "why": []
         }
       ],
       "candidates": [
         {
+          "id": "bb2be3c32438",
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796724000,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
           "id": "04d4cd316e30",
           "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
           "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
@@ -920,6 +1550,40 @@
           ]
         },
         {
+          "id": "35f2e4bbb82c",
+          "title": "Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707457,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.669,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6a47744e5323",
+          "title": "Figma's New MCP App Brings the Canvas Into Codex",
+          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796755562,
+          "sources": [
+            "Slot Machine"
+          ],
+          "sharers": 0,
+          "score": 3.667,
+          "why": [
+            "editor's pick at Slot Machine"
+          ]
+        },
+        {
           "id": "d2982bab95f7",
           "title": "UX Research Cheat Sheet",
           "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
@@ -934,6 +1598,23 @@
           "score": 3.644,
           "why": [
             "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "0e8e12669b44",
+          "title": "The UX of Apps Inside AI Assistants",
+          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796745189,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 3.585,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -969,6 +1650,21 @@
           ]
         },
         {
+          "id": "eaa7fdd61836",
+          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
+          "url": "https://pqc.wtf/sizes",
+          "hn": "https://news.ycombinator.com/item?id=50814717",
+          "points": 10,
+          "comments": 5,
+          "created_at_i": 1796764639,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.482,
+          "why": []
+        },
+        {
           "id": "1951d3d0aee3",
           "title": "Declare: a UI language for you and your AI",
           "url": "https://davidtemkin.github.io/declarelang/",
@@ -983,6 +1679,23 @@
           "score": 3.371,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f84dcc8df76d",
+          "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+          "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796713109,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.369,
+          "why": [
+            "editor's pick at NN/g"
           ]
         },
         {
@@ -1235,6 +1948,23 @@
           ]
         },
         {
+          "id": "e2941d25b301",
+          "title": "The management training you never got",
+          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "hn": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796740277,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.548,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "9cd3aac79530",
           "title": "Chs. 14 & 15: Start Small and Iterate",
           "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
@@ -1242,6 +1972,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796652000,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.535,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "fd5f0fae60b1",
+          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796738400,
           "sources": [
             "Product Talk"
           ],
@@ -1383,6 +2130,57 @@
           ],
           "sharers": 0,
           "score": 2.343,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "91486475ad60",
+          "title": "GTA.js",
+          "url": "https://gtajs.wtf/",
+          "hn": "https://gtajs.wtf/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707425,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0c6346425135",
+          "title": "AI and the future of journalism",
+          "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+          "hn": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707405,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "181d3b18eb11",
+          "title": "Mantras",
+          "url": "https://devouringdetails.com/mantras",
+          "hn": "https://devouringdetails.com/mantras",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707372,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.336,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -1748,6 +2546,40 @@
           ]
         },
         {
+          "id": "3c752921c400",
+          "title": "Why your design conversations with leadership need to be brilliant and short",
+          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796732008,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a03929c81759",
+          "title": "Is the way organisations think the next frontier of design?",
+          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731998,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.023,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "06826c36f2db",
           "title": "Soil, seeds and weather",
           "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
@@ -1828,6 +2660,23 @@
           ],
           "sharers": 0,
           "score": 1.91,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "21d4043b0c1c",
+          "title": "Designing disagreement, embracing AI, 2026 design awards",
+          "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796707669,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.871,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -1927,6 +2776,43 @@
           ]
         },
         {
+          "id": "7acdc56f17bb",
+          "title": "Why people ignore emergency alerts: writing for the exhausted",
+          "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796731974,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.689,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "6bfbcc7cc2a9",
+          "title": "CSS Wrapped 2026",
+          "url": "https://chrome.dev/css-wrapped-2026/",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n45zdne7r22y",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796738687,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.603,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "una.im"
+          ]
+        },
+        {
           "id": "c2671ac59f99",
           "title": "Do AI models design apps that look native?",
           "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
@@ -1939,6 +2825,23 @@
           ],
           "sharers": 0,
           "score": 1.585,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "3e7c5611a372",
+          "title": "The human-centered approach designers bring to AI evals",
+          "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796706993,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.533,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -2072,6 +2975,26 @@
           ]
         },
         {
+          "id": "d2179e3a5a60",
+          "title": "Blink:  Intent to Ship: CSS color-mix() with one or more colors",
+          "url": "https://groups.google.com/a/chromium.org/d/msgid/blink-dev/6b174487.5788ee7e.56346.01ea.GAE%40google.com",
+          "hn": "https://bsky.app/profile/intenttoship.dev/post/3n44jaes5pi22",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796687037,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.295,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "sarasoueidan.com"
+          ]
+        },
+        {
           "id": "9d346b445967",
           "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
           "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
@@ -2143,6 +3066,46 @@
           ]
         },
         {
+          "id": "f95601940f01",
+          "title": "Gecko:  Intent to prototype and ship: Multiple Import Maps",
+          "url": "https://groups.google.com/a/mozilla.org/d/msgid/dev-platform/CAJ5FAhXi_%3D_rrH4kuRFPZmY7XsM-Qc1WAvPFVvJXPg5S%3Dqk4Mw%40mail.gmail.com",
+          "hn": "https://bsky.app/profile/mastrojs.bsky.social/post/3n43wknyxys24",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796666982,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.205,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "lea.verou.me"
+          ]
+        },
+        {
+          "id": "b886abf32ea4",
+          "title": "Why (Digital) Accessibility Is Failing: Systemic Ableism",
+          "url": "https://www.24a11y.com/2026/why-digital-accessibility-is-failing-systemic-ableism/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n3y7timouu2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796539501,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.201,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
           "id": "d8ecc5fff3df",
           "title": "CSS Golf ⛳ The Daily Hole in One",
           "url": "https://golf.theadminbar.com/?utm_source=the-index&utm_medium=newsletter",
@@ -2207,6 +3170,25 @@
   },
   "items": [
     {
+      "id": "bb2be3c32438",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796724000,
+      "sources": [
+        "Smashing Magazine",
+        "Bluesky"
+      ],
+      "sharers": 1,
+      "score": 7.17,
+      "why": [],
+      "authors": [
+        "smashingmagazine.com"
+      ]
+    },
+    {
       "id": "35949d79f903",
       "title": "Product design in an AI world",
       "url": "https://hcokim.com/ai-design",
@@ -2221,6 +3203,57 @@
       "score": 3.751,
       "why": [
         "editor's pick at Sidebar"
+      ]
+    },
+    {
+      "id": "35f2e4bbb82c",
+      "title": "Design systems as infrastructure",
+      "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+      "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796707457,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 3.669,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
+    {
+      "id": "6a47744e5323",
+      "title": "Figma's New MCP App Brings the Canvas Into Codex",
+      "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+      "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796755562,
+      "sources": [
+        "Slot Machine"
+      ],
+      "sharers": 0,
+      "score": 3.667,
+      "why": [
+        "editor's pick at Slot Machine"
+      ]
+    },
+    {
+      "id": "0e8e12669b44",
+      "title": "The UX of Apps Inside AI Assistants",
+      "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+      "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1796745189,
+      "sources": [
+        "Department of Product"
+      ],
+      "sharers": 0,
+      "score": 3.585,
+      "why": [
+        "editor's pick at Department of Product"
       ]
     },
     {
