@@ -968,13 +968,19 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-gutter: auto;
-    scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) var(--paper);
+    /* Transparent track: a paper-colored track reads as a white edge on iOS. */
+    scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) transparent;
     scroll-padding-block: var(--rd-top-h) var(--rd-bottom-h);
     outline: none;
   }
-  /* A reserved gutter is a white strip on iOS, where the scrollbar already overlays. */
+  /* both-edges keeps classic desktop scrollbars from shifting the column; on
+     phones it paints a white strip because the overlay scrollbar needs no room.
+     Coarse / narrow must win even when a keyboard makes (pointer: fine) true. */
   @media (hover: hover) and (pointer: fine) {
     .rd-scroll { scrollbar-gutter: stable both-edges; }
+  }
+  @media (max-width: 640px), (pointer: coarse) {
+    .rd-scroll { scrollbar-gutter: auto; }
   }
   .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
   .rd-frame {
@@ -990,7 +996,9 @@
     margin: 0 auto; padding: 0 var(--pad); max-width: calc(var(--measure) + 2 * var(--pad));
   }
   .rd-article {
+    width: 100%;
     max-width: calc(var(--measure) + 2 * var(--pad));
+    min-width: 0;
     margin: 0 auto;
     padding: clamp(28px, 6vh, 56px) var(--pad) 72px;
     font-family: var(--rd-font);
@@ -999,6 +1007,7 @@
     letter-spacing: -0.01em;
     overflow-wrap: break-word;
   }
+  .rd-article > header { min-width: 0; max-width: 100%; }
   .reader[data-font="serif"] .rd-article { letter-spacing: 0; line-height: 1.55; }
   .rd-meta {
     display: flex; flex-wrap: wrap; margin: 0;
@@ -1036,17 +1045,24 @@
   /* Soft wash brief: quiet --sel panel, no accent rule. */
   .rd-tldr {
     display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     margin: 28px 0 0;
     padding: 15px 1.15em;
     border: 0;
     border-radius: 8px;
     background: var(--sel);
     color: var(--ink);
+    overflow-wrap: break-word;
   }
   .rd-tldr[hidden] { display: none; }
   .rd-tldr-label {
     display: flex; flex-wrap: wrap; align-items: baseline;
     margin: 0 0 8px;
+    min-width: 0;
+    max-width: 100%;
     font-family: var(--type);
     font-size: var(--text-micro);
     font-weight: 700;
@@ -1069,10 +1085,12 @@
   .rd-tldr-text {
     display: block;
     margin: 0;
-    max-width: 52ch;
+    max-width: min(52ch, 100%);
+    min-width: 0;
     font-size: 0.95em;
     line-height: 1.55;
     letter-spacing: -0.015em;
+    overflow-wrap: break-word;
     text-wrap: pretty;
   }
   .reader[data-font="serif"] .rd-tldr-text {
@@ -1144,6 +1162,7 @@
     overflow-wrap: anywhere;
   }
   .rd-body pre {
+    max-width: 100%;
     overflow-x: auto;
     padding: 14px 16px;
     border-radius: 6px;
@@ -1154,7 +1173,7 @@
   }
   .rd-body pre code { font-size: inherit; }
   .rd-body hr { height: 0; margin: 2.2em 0; border: 0; border-top: 1px solid var(--line); }
-  .rd-body .rd-table { overflow-x: auto; }
+  .rd-body .rd-table { max-width: 100%; overflow-x: auto; }
   .rd-body table {
     border-collapse: collapse;
     font-family: var(--type); font-size: 0.85em; letter-spacing: -0.01em;
