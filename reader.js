@@ -67,8 +67,6 @@
   const BARS_HIDE_PX = 12;
   // About two lines of text, so going back over a sentence leaves the bars away.
   const BARS_SHOW_PX = 60;
-  // Progress hairline only on longer reader pieces (server minutes at ~230 wpm).
-  const PROGRESS_MIN_MINUTES = 5;
 
   /**
    * The reader bars after the article scrolls to y. state is { hidden, lastY, travel }, where
@@ -88,11 +86,16 @@
     return { hidden: hidden, lastY: y, travel: travel };
   }
 
-  /** True when the article is long enough to show the reading progress hairline. */
-  function progressEligible(article) {
+  /**
+   * True when the reader has article content that actually overflows the scroller.
+   * Minutes alone are not enough — a short viewport may need a bar; a tall one may not.
+   */
+  function progressEligible(article, scrollHeight, clientHeight) {
     if (!article || typeof article !== "object") return false;
-    const minutes = article.minutes;
-    return typeof minutes === "number" && Number.isFinite(minutes) && minutes >= PROGRESS_MIN_MINUTES;
+    const height = Number(scrollHeight);
+    const view = Number(clientHeight);
+    if (!Number.isFinite(height) || !Number.isFinite(view)) return false;
+    return height > view + 1;
   }
 
   /** Fraction of the article scrolled, 0–1. Zero when the page does not scroll. */
@@ -216,7 +219,6 @@
     BARS_HIDE_PX: BARS_HIDE_PX,
     BARS_SHOW_PX: BARS_SHOW_PX,
     barsAfterScroll: barsAfterScroll,
-    PROGRESS_MIN_MINUTES: PROGRESS_MIN_MINUTES,
     progressEligible: progressEligible,
     scrollProgress: scrollProgress,
     rebuildArticle: rebuildArticle,

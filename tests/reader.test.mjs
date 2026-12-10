@@ -6,7 +6,7 @@ const require = createRequire(import.meta.url);
 const {
   normalizePrefs, nextUnrated, chooseView, tldrText, withRead, barsAfterScroll,
   progressEligible, scrollProgress, rebuildArticle,
-  DEFAULT_PREFS, SIZES, TLDR_MAX, BARS_HIDE_PX, BARS_SHOW_PX, PROGRESS_MIN_MINUTES,
+  DEFAULT_PREFS, SIZES, TLDR_MAX, BARS_HIDE_PX, BARS_SHOW_PX,
 } = require("../reader.js");
 
 test("prefs fall back to defaults field by field", () => {
@@ -108,17 +108,16 @@ test("a change of direction starts the count again", () => {
   assert.deepEqual(s, { hidden: false, lastY: 700, travel: -70 });
 });
 
-test("progress shows only for longer reader articles", () => {
-  assert.equal(PROGRESS_MIN_MINUTES, 5);
-  assert.equal(progressEligible({ minutes: 5 }), true);
-  assert.equal(progressEligible({ minutes: 12 }), true);
-  assert.equal(progressEligible({ minutes: 4 }), false);
-  assert.equal(progressEligible({ minutes: 4.9 }), false);
-  assert.equal(progressEligible({ minutes: "5" }), false);
-  assert.equal(progressEligible({ minutes: NaN }), false);
-  assert.equal(progressEligible({ html: "<p>Hi</p>" }), false);
-  assert.equal(progressEligible(null), false);
-  assert.equal(progressEligible("Hi"), false);
+test("progress shows only when article content overflows the scroller", () => {
+  assert.equal(progressEligible({ minutes: 5 }, 2000, 800), true);
+  assert.equal(progressEligible({ minutes: 1 }, 2000, 800), true);
+  assert.equal(progressEligible({ minutes: 12 }, 800, 800), false);
+  assert.equal(progressEligible({ minutes: 12 }, 801, 800), false);
+  assert.equal(progressEligible({ minutes: 12 }, 802, 800), true);
+  assert.equal(progressEligible({ html: "<p>Hi</p>" }, 2000, 800), true);
+  assert.equal(progressEligible(null, 2000, 800), false);
+  assert.equal(progressEligible("Hi", 2000, 800), false);
+  assert.equal(progressEligible({ minutes: 5 }, NaN, 800), false);
 });
 
 test("scroll progress is 0–1 from the scroller metrics", () => {

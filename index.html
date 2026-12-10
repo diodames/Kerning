@@ -774,7 +774,22 @@
     pointer-events: none;
   }
 
-  html:has(#reader[open]) { overflow: hidden; }
+  /* Lock page scroll and match canvas to reader paper so iOS cannot flash white edges. */
+  html:has(#reader[open]) {
+    overflow: hidden;
+    background-color: var(--paper);
+  }
+  html:has(#reader[open]) body { background-color: var(--paper); }
+  html:has(#reader[open][data-theme="light"]),
+  html:has(#reader[open][data-theme="light"]) body {
+    background-color: #f7f5f2;
+    color-scheme: light;
+  }
+  html:has(#reader[open][data-theme="dark"]),
+  html:has(#reader[open][data-theme="dark"]) body {
+    background-color: #151514;
+    color-scheme: dark;
+  }
   .reader {
     --rd-size: 1.125rem;
     --rd-cols: 35;
@@ -1010,18 +1025,25 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     touch-action: pan-y;
-    /* Never both-edges: reserved gutters paint the UA canvas (white) on iOS. */
+    /* Never stable/both-edges: reserved gutters paint white strips on iOS Safari. */
     scrollbar-gutter: auto;
-    /* Paper fill so any reserved/track pixels match the reader, not white. */
     background: var(--paper);
     scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) var(--paper);
     scroll-padding-block: var(--rd-top-h) var(--rd-bottom-h);
     outline: none;
   }
-  /* Classic desktop scrollbars only: reserve the right edge so chrome doesn’t jump.
-     JS --rd-sb still insets the top/bottom bars from the measured gutter. */
-  @media (hover: hover) and (pointer: fine) and (min-width: 901px) {
-    .rd-scroll { scrollbar-gutter: stable; }
+  /* Safari + other mobile: hide scrollbars entirely (overlay tracks still flash white). */
+  @media (pointer: coarse), (max-width: 900px) {
+    .rd-scroll {
+      scrollbar-width: none;
+      scrollbar-color: transparent transparent;
+    }
+    .rd-scroll::-webkit-scrollbar {
+      width: 0 !important;
+      height: 0 !important;
+      display: none !important;
+      background: transparent !important;
+    }
   }
   .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
   .rd-frame {
@@ -1063,6 +1085,13 @@
     line-height: 1.45; color: var(--mute);
     hyphens: manual;
   }
+  .rd-meta a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: from-font;
+  }
+  .rd-meta a:hover { color: var(--ink); }
   .rd-meta > * + *::before,
   .rd-tldr-label > * + *::before {
     content: "·";
@@ -2212,7 +2241,7 @@
 
 <script src="taste.js"></script>
 <script src="merge.js"></script>
-<script src="reader.js"></script>
+<script src="reader.js?v=2ef74f4a59"></script>
 <script>
 "use strict";
 
@@ -6290,6 +6319,12 @@ function applyReaderPrefs() {
       b.setAttribute("aria-checked", on ? "true" : "false");
     });
   });
+  // Size/width/theme can create or remove overflow — refresh the progress hairline.
+  if (dlg.open) {
+    requestAnimationFrame(() => {
+      syncReaderProgressBar(rd.view === "reader" && rd.resp ? rd.resp.article : null);
+    });
+  }
 }
 
 function setReaderPref(key, value) {
@@ -6790,13 +6825,13 @@ function showReaderLayer(name) {
 
 function fillReaderHead(item, article) {
   const site = readerSite(item, article);
-  // Meta row only — original article is already in the top-bar Open control (and footer).
+  // Author (or site) always links out — mobile hides the top-bar Open control.
   const bits = [];
-  if (article && article.byline) bits.push("By " + article.byline);
-  else bits.push(site);
-  if (article && article.date) bits.push(readerDate(article.date));
-  if (article && article.minutes) bits.push(article.minutes + " min read");
-  document.getElementById("rd-meta").replaceChildren(...bits.filter(Boolean).map(readerSpan));
+  if (article && article.byline) bits.push(readerSiteLink(item, "By " + article.byline));
+  else bits.push(readerSiteLink(item, site));
+  if (article && article.date) bits.push(readerSpan(readerDate(article.date)));
+  if (article && article.minutes) bits.push(readerSpan(article.minutes + " min read"));
+  document.getElementById("rd-meta").replaceChildren(...bits.filter(Boolean));
   document.getElementById("rd-title").textContent = item.title || site;
   const tldr = KerningReader.tldrText(article);
   document.getElementById("rd-tldr-text").textContent = tldr;
@@ -7106,11 +7141,14 @@ function syncReaderBars() {
   if (dlg.dataset.bars !== bars) dlg.dataset.bars = bars;
 }
 
-/** Show or hide the top progress hairline; longer reader articles only. */
+/** Show or hide the top progress hairline; only when the article overflows the scroller. */
 function syncReaderProgressBar(article) {
   const el = document.getElementById("rd-progress");
   if (!el) return;
-  const on = rd.view === "reader" && KerningReader.progressEligible(article);
+  const sc = document.getElementById("rd-scroll");
+  const on = rd.view === "reader"
+    && !!sc
+    && KerningReader.progressEligible(article, sc.scrollHeight, sc.clientHeight);
   el.hidden = !on;
   if (!on) {
     el.style.setProperty("--rd-progress", "0");
@@ -7200,7 +7238,8 @@ function readerBarsScrolled() {
       endMargin = bottom;
       watchReaderEnd(bottom);
     }
-    updateReaderProgress();
+    // Overflow can change with chrome size — re-evaluate progress visibility.
+    syncReaderProgressBar(rd.view === "reader" && rd.resp ? rd.resp.article : null);
   });
   [topBar, bottomBar, scroller].forEach((el) => sizeBars.observe(el));
 
