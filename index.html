@@ -1343,6 +1343,112 @@
     margin: 0 auto;
     padding: clamp(40px, 12vh, 112px) var(--pad) 72px;
   }
+  .rd-done {
+    display: grid;
+    place-items: start;
+    margin: 0 0 18px;
+    min-height: 18px;
+  }
+  .rd-done[hidden] { display: none; }
+  .rd-done-dots {
+    display: grid;
+    gap: 2px;
+    pointer-events: none;
+  }
+  .rd-done[data-v="0"] .rd-done-dots,
+  .rd-done[data-v="1"] .rd-done-dots,
+  .rd-done[data-v="5"] .rd-done-dots,
+  .rd-done[data-v="6"] .rd-done-dots {
+    grid-template-columns: repeat(5, 2px);
+    grid-template-rows: repeat(5, 2px);
+  }
+  .rd-done[data-v="2"] .rd-done-dots {
+    grid-template-columns: repeat(4, 2px);
+    grid-template-rows: repeat(4, 2px);
+  }
+  .rd-done[data-v="3"] .rd-done-dots {
+    grid-template-columns: repeat(5, 2px);
+    grid-template-rows: repeat(3, 2px);
+  }
+  .rd-done[data-v="4"] .rd-done-dots {
+    grid-template-columns: repeat(3, 2px);
+    grid-template-rows: repeat(3, 2px);
+  }
+  .rd-done-dot {
+    width: 2px;
+    height: 2px;
+    border-radius: 0;
+    background: var(--ink);
+    opacity: 0.14;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .rd-done[data-v="0"] .rd-done-dot {
+      animation: rd-done-check 2.4s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 70ms);
+    }
+    .rd-done[data-v="1"] .rd-done-dot {
+      animation: rd-done-burst 2.2s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 55ms);
+    }
+    .rd-done[data-v="2"] .rd-done-dot {
+      animation: rd-done-cascade 2.6s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 90ms);
+    }
+    .rd-done[data-v="3"] .rd-done-dot {
+      animation: rd-done-sweep 2s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 80ms);
+    }
+    .rd-done[data-v="4"] .rd-done-dot {
+      animation: rd-done-pulse 2.4s var(--ease-out) infinite;
+      animation-delay: calc(var(--i) * 40ms);
+    }
+    .rd-done[data-v="5"] .rd-done-dot {
+      animation: rd-done-stack 2.5s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 65ms);
+    }
+    .rd-done[data-v="6"] .rd-done-dot {
+      animation: rd-done-spark 2.3s var(--ease-out) infinite;
+      animation-delay: calc(var(--p, var(--i)) * 75ms);
+    }
+  }
+  @keyframes rd-done-check {
+    0%, 6% { opacity: 0.14; }
+    14%, 62% { opacity: 1; }
+    78%, 100% { opacity: 0.14; }
+  }
+  @keyframes rd-done-burst {
+    0%, 4% { opacity: 0.14; }
+    12%, 28% { opacity: 1; }
+    40%, 58% { opacity: 0.85; }
+    72%, 100% { opacity: 0.14; }
+  }
+  @keyframes rd-done-cascade {
+    0%, 5% { opacity: 0.14; }
+    14%, 55% { opacity: 1; }
+    70%, 100% { opacity: 0.14; }
+  }
+  @keyframes rd-done-sweep {
+    0%, 8% { opacity: 0.14; }
+    16%, 34% { opacity: 1; }
+    48%, 100% { opacity: 0.14; }
+  }
+  @keyframes rd-done-pulse {
+    0%, 8% { opacity: 0.14; }
+    16%, 28% { opacity: 1; }
+    36%, 44% { opacity: 0.2; }
+    52%, 64% { opacity: 1; }
+    76%, 100% { opacity: 0.45; }
+  }
+  @keyframes rd-done-stack {
+    0%, 5% { opacity: 0.14; }
+    18%, 58% { opacity: 1; }
+    74%, 100% { opacity: 0.14; }
+  }
+  @keyframes rd-done-spark {
+    0%, 6% { opacity: 0.14; }
+    14%, 55% { opacity: 1; }
+    70%, 100% { opacity: 0.14; }
+  }
   .rd-card h2 {
     margin: 12px 0 0;
     font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem);
@@ -1351,6 +1457,7 @@
     line-height: 1.12;
     text-wrap: balance;
   }
+  .rd-card:has(.rd-done:not([hidden])) h2 { margin-top: 0; }
   .rd-card .note { margin-top: 14px; font-size: 15px; }
   .rd-card .note:empty { display: none; }
   .rd-card-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -1919,6 +2026,10 @@
       animation: none !important;
       opacity: 0.45 !important;
     }
+    .rd-done-dot {
+      animation: none !important;
+      opacity: 0.45 !important;
+    }
     .reader {
       transition-duration: 200ms !important;
     }
@@ -2008,6 +2119,7 @@
     .seed-article { background: Canvas; color: CanvasText; }
     .sel-dot { background: CanvasText; }
     .load-dot { background: CanvasText; }
+    .rd-done-dot { background: CanvasText; }
     .spider-web, .spider-axis, .spider-shape { stroke: CanvasText; }
     .spider-shape { fill: Canvas; }
     .spider-dot { fill: CanvasText; }
@@ -2223,6 +2335,7 @@
         <footer class="rd-foot" id="rd-foot"></footer>
       </article>
       <section class="rd-card" id="rd-card" aria-labelledby="rd-card-title" hidden>
+        <div class="rd-done" id="rd-done" aria-hidden="true" hidden></div>
         <p class="rd-meta" id="rd-card-meta"></p>
         <h2 id="rd-card-title"></h2>
         <p class="note" id="rd-card-note"></p>
@@ -2268,7 +2381,7 @@ const SAVED_SORTS = ["newest", "oldest"];
 const CADENCE_COPY = {
   daily: {
     prefix: "Yesterday",
-    empty: "That\u2019s yesterday\u2019s list.",
+    empty: "That\u2019s all from yesterday\u2019s list.",
     emptyNote: "Saved stories stay here. The next four publish after midnight, on the next rebuild.",
     loading: "Opening yesterday\u2019s digest.",
     vacant: "Nothing in yesterday\u2019s digest.",
@@ -2276,7 +2389,7 @@ const CADENCE_COPY = {
   },
   weekly: {
     prefix: "This week",
-    empty: "That\u2019s this week\u2019s list.",
+    empty: "That\u2019s all from this week\u2019s list.",
     emptyNote: "Saved stories stay here. Last week\u2019s issue stays up Monday.",
     loading: "Opening this week\u2019s digest.",
     vacant: "Nothing in this week\u2019s digest yet.",
@@ -2284,7 +2397,7 @@ const CADENCE_COPY = {
   },
   monthly: {
     prefix: "This month",
-    empty: "That\u2019s this month\u2019s list.",
+    empty: "That\u2019s all from this month\u2019s list.",
     emptyNote: "Saved stories stay here. A new issue lands on the 1st.",
     loading: "Opening this month\u2019s digest.",
     vacant: "Nothing in this month\u2019s digest yet.",
@@ -2300,7 +2413,7 @@ function cadenceCopy(kind, now) {
   if (kind !== "weekly" || !weeklyHoldsLastComplete(now)) return base;
   return {
     prefix: "Last week",
-    empty: "That\u2019s last week\u2019s list.",
+    empty: "That\u2019s all from last week\u2019s list.",
     emptyNote: "Saved stories stay here. This week\u2019s issue starts Tuesday.",
     loading: "Opening last week\u2019s digest.",
     vacant: "Nothing in last week\u2019s digest.",
@@ -4969,6 +5082,57 @@ function loadDotsHTML() {
     + dots + "</span></span>";
 }
 
+const DONE_MARK_COUNT = 7;
+/* Path index --p drives stroke order; --i is grid order. Inactive cells stay dim. */
+const DONE_MARK_PATHS = [
+  /* V0 check: stem then arm (5x5 indices) */
+  [15, 16, 17, 18, 10, 6, 2, 8, 12],
+  /* V1 burst: center, cross, ring, corners */
+  [12, 7, 11, 13, 17, 6, 8, 16, 18, 0, 4, 20, 24],
+  /* V2 cascade: row-major */
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+  /* V3 sweep: by column (5x3) */
+  [0, 5, 10, 1, 6, 11, 2, 7, 12, 3, 8, 13, 4, 9, 14],
+  /* V4 pulse: all cells together-ish */
+  [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  /* V5 stack: scattered then bottom row */
+  [1, 3, 6, 8, 11, 13, 16, 18, 20, 21, 22, 23, 24],
+  /* V6 spark: \ then / */
+  [0, 6, 12, 18, 24, 4, 8, 16, 20],
+];
+const DONE_MARK_SIZES = [25, 25, 16, 15, 9, 25, 25];
+
+function doneMarkHTML(variant) {
+  const v = ((variant % DONE_MARK_COUNT) + DONE_MARK_COUNT) % DONE_MARK_COUNT;
+  const n = DONE_MARK_SIZES[v];
+  const path = DONE_MARK_PATHS[v];
+  const pathAt = {};
+  for (let p = 0; p < path.length; p++) pathAt[path[p]] = p;
+  let dots = "";
+  for (let i = 0; i < n; i++) {
+    const p = pathAt.hasOwnProperty(i) ? pathAt[i] : (path.length + (i % 3));
+    dots += '<span class="rd-done-dot" style="--i:' + i + ";--p:" + p + '"></span>';
+  }
+  return '<span class="rd-done-dots">' + dots + "</span>";
+}
+
+function clearReaderDoneMark() {
+  const el = document.getElementById("rd-done");
+  if (!el) return;
+  el.hidden = true;
+  el.removeAttribute("data-v");
+  el.replaceChildren();
+}
+
+function showReaderDoneMark() {
+  const el = document.getElementById("rd-done");
+  if (!el) return;
+  const v = Math.floor(Math.random() * DONE_MARK_COUNT);
+  el.dataset.v = String(v);
+  el.innerHTML = doneMarkHTML(v);
+  el.hidden = false;
+}
+
 function setAuthSending(btn, on, busyLabel) {
   if (!btn) return;
   btn.classList.toggle("is-sending", on);
@@ -6897,6 +7061,7 @@ function stopReaderFrame() {
 
 function renderReaderLink(item) {
   showReaderLayer("card");
+  clearReaderDoneMark();
   const site = readerSite(item, null);
   const reason = rd.resp && rd.resp.reason;
   document.getElementById("rd-card-meta").replaceChildren(readerSpan(site));
@@ -6944,8 +7109,9 @@ function showReaderEndApply(stepDir, swipe) {
   if (card) card.classList.remove("is-step-out", "is-swiping");
   const fresh = readerFresh();
   const title = rd.source === "saved"
-    ? "That\u2019s your reading list."
-    : (mode === "curated" ? cadenceCopy(cadence).empty : "That\u2019s the list.");
+    ? "That\u2019s all from your reading list."
+    : (mode === "curated" ? cadenceCopy(cadence).empty : "That\u2019s all from the list.");
+  showReaderDoneMark();
   document.getElementById("rd-card-meta").replaceChildren();
   document.getElementById("rd-card-title").textContent = title;
   document.getElementById("rd-card-note").textContent = fresh.length
