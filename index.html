@@ -1123,7 +1123,7 @@
   .rd-tldr {
     display: block;
     box-sizing: border-box;
-    width: 100%;
+    width: fit-content;
     max-width: 100%;
     min-width: 0;
     margin: 28px 0 0;
@@ -1162,7 +1162,10 @@
   .rd-tldr-text {
     display: block;
     margin: 0;
-    max-width: min(52ch, 100%);
+    /* Cap copy in ch; parent fit-content + max-width:100% handles narrow columns.
+       Avoid min(52ch, 100%) here — the % resolves against the article and
+       stretches the wash back to full measure. */
+    max-width: 52ch;
     min-width: 0;
     font-size: 0.95em;
     line-height: 1.55;
