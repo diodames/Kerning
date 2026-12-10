@@ -11,8 +11,9 @@ if _ROOT not in sys.path:
 
 from kerning_lib.digest_source import fetch_digest  # noqa: E402
 
-# The digest changes once a night; collect runs only touch the pool.
-EDGE_CACHE = "public, max-age=60, s-maxage=600, stale-while-revalidate=86400"
+# Digest changes once a night. Keep the shared cache short so a late close
+# is visible within a couple of minutes — not held for a day via SWR.
+EDGE_CACHE = "public, max-age=30, s-maxage=120, stale-while-revalidate=60"
 
 
 class handler(BaseHTTPRequestHandler):

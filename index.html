@@ -3748,10 +3748,16 @@ async function loadDigest() {
     return;
   }
   try {
-    // No cache-buster: the edge cache answers repeat page views.
-    const live = await fetch("/api/digest");
+    // Prefer the edge-cached digest; if that edition is for the wrong
+    // Prague day (late close / stale CDN), bust once so Daily catches up.
+    let live = await fetch("/api/digest");
     if (live.ok) {
-      applyDigestPayload(await live.json());
+      let data = await live.json();
+      if (!cadencesCurrent(data)) {
+        live = await fetch("/api/digest?t=" + Date.now());
+        if (live.ok) data = await live.json();
+      }
+      applyDigestPayload(data);
       return;
     }
   } catch (e) { /* local file, or a host without Blob */ }

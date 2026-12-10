@@ -1,0 +1,72 @@
+name: Digest freshness
+
+# Self-heal when GitHub Actions cron drifts and Daily is still on an older day.
+on:
+  schedule:
+    - cron: "0 8 * * *"
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: kerning-freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Check Daily period vs Prague yesterday
+        id: check
+        env:
+          DIGEST_TZ: Europe/Prague
+          DIGEST_URL: https://raw.githubusercontent.com/diodames/Kerning/data/digest.json
+        run: |
+          set -euo pipefail
+          python3 <<'PY'
+          import json, os, urllib.request
+          from datetime import datetime, timedelta
+          try:
+              from zoneinfo import ZoneInfo
+          except ImportError:
+              from backports.zoneinfo import ZoneInfo
+
+          tz = ZoneInfo(os.environ.get("DIGEST_TZ") or "Europe/Prague")
+          yday = (datetime.now(tz).date() - timedelta(days=1)).isoformat()
+          url = os.environ["DIGEST_URL"]
+          with urllib.request.urlopen(url, timeout=20) as r:
+              digest = json.loads(r.read().decode())
+          daily = ((digest.get("cadences") or {}).get("daily") or {})
+          got = daily.get("period_start") or ""
+          print("expected_daily", yday)
+          print("got_daily", got)
+          print("generated_at", digest.get("generated_at"))
+          stale = got != yday
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write("stale=%s\n" % ("true" if stale else "false"))
+              fh.write("expected=%s\n" % yday)
+              fh.write("got=%s\n" % got)
+          if stale:
+              print("::warning::Daily digest is stale (%s), expected %s" % (got, yday))
+          else:
+              print("Daily digest is current")
+          PY
+
+      - name: Dispatch Close for missing day
+        if: steps.check.outputs.stale == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ steps.check.outputs.expected }}
+        run: |
+          set -euo pipefail
+          echo "Dispatching Close day for $EXPECTED"
+          gh workflow run "Close day" --ref main -f "date=$EXPECTED" -f force=false

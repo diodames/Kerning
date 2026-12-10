@@ -143,15 +143,22 @@ GitHub Actions does the work and commits the results to `data`:
 1. **Collect** every two hours (`.github/workflows/collect.yml`) runs
    `kerning_fetch.py --collect` and upserts public sources (no X) into
    `pool.json`.
-2. **Close** after Prague midnight (`close.yml`, 23:15 UTC with a 05:15 UTC
-   backup) ranks yesterday's pool, writes an immutable `days/YYYY-MM-DD.json`,
-   composes Weekly/Monthly from closed days, and refreshes `digest.json`.
+2. **Close** after Prague midnight (`close.yml`, 23:15 UTC, with 05:15 and
+   09:15 UTC catch-ups — GitHub Actions cron often runs hours late) ranks
+   yesterday's pool, writes an immutable `days/YYYY-MM-DD.json`, composes
+   Weekly/Monthly from closed days, and refreshes `digest.json`.
+3. **Digest freshness** (`digest-freshness.yml`, 08:00 and 12:00 UTC) checks
+   that Daily's `period_start` is Prague yesterday; if not, it dispatches
+   Close for that day so a missed cron self-heals.
 
 Close also backfills any missing day in the Weekly and Monthly windows from
 publish dates, so a fresh pool or a missed run never leaves gaps.
 If Daily comes out empty, it shows the latest closed day from the past
 week. Any edition that is still empty keeps its last non-empty pack.
 A repeat close without `force` changes nothing.
+
+`/api/digest` is edge-cached for a couple of minutes only. The site refetches
+with a cache-buster when the loaded edition is for the wrong Prague day.
 
 Both workflows share one concurrency group, so pushes to `data` never race.
 `vercel.json` turns off deployments for the `data` branch.
