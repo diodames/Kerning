@@ -1045,7 +1045,11 @@
       background: transparent !important;
     }
   }
-  .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
+  /* Desktop keyboard only. iOS treats tap+focus() as :focus-visible, so this inset
+     ring paints light side borders under the top/bottom chrome (the recurring white edge). */
+  @media (hover: hover) and (pointer: fine) {
+    .rd-scroll:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
+  }
   .rd-frame {
     position: absolute; top: var(--rd-top-h); left: 0;
     width: 100%; height: calc(100% - var(--rd-top-h) - var(--rd-bottom-h));
@@ -6675,6 +6679,9 @@ function openReader(list, index, source, opts) {
     morphRunOpen(morphFrom, first);
   }
   document.getElementById("rd-scroll").focus({ preventScroll: true });
+  // #region agent log
+  debugReaderEdge("openReader-focus");
+  // #endregion
 }
 
 function storyStepClear() {
@@ -6953,6 +6960,9 @@ function showReaderEndApply(stepDir, swipe) {
     playStepIn(card, fromY, fromX);
   }
   acts[0].focus();
+  // #region agent log
+  debugReaderEdge("renderCard-focus");
+  // #endregion
 }
 
 function readerKeepGoing() {
@@ -7141,6 +7151,46 @@ function syncReaderBars() {
   if (dlg.dataset.bars !== bars) dlg.dataset.bars = bars;
 }
 
+// #region agent log
+function debugReaderEdge(reason) {
+  try {
+    const sc = document.getElementById("rd-scroll");
+    const dlg = document.getElementById("reader");
+    if (!sc || !dlg) return;
+    const cs = getComputedStyle(sc);
+    const ae = document.activeElement;
+    fetch("http://127.0.0.1:7536/ingest/5fc97800-fa91-48b0-9802-bd001323a6c4", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Debug-Session-Id": "067df6" },
+      body: JSON.stringify({
+        sessionId: "067df6",
+        runId: "post-fix",
+        hypothesisId: "H-focus-ring,H-gutter,H-paper-mismatch",
+        location: "index.html:debugReaderEdge",
+        message: reason,
+        data: {
+          reason: reason,
+          view: dlg.dataset.view || "",
+          theme: dlg.dataset.theme || "",
+          activeTag: ae ? ae.id || ae.tagName : "",
+          activeClass: ae && ae.className ? String(ae.className).slice(0, 80) : "",
+          scrollFocused: ae === sc,
+          focusVisible: !!(sc.matches && sc.matches(":focus-visible")),
+          boxShadow: cs.boxShadow || "",
+          outline: cs.outline || "",
+          scrollbarGutter: cs.scrollbarGutter || "",
+          scrollbarWidth: cs.scrollbarWidth || "",
+          scBg: cs.backgroundColor || "",
+          paper: getComputedStyle(dlg).backgroundColor || "",
+          ink: cs.getPropertyValue("--ink") || getComputedStyle(dlg).getPropertyValue("--ink") || "",
+        },
+        timestamp: Date.now(),
+      }),
+    }).catch(function () {});
+  } catch (e) { /* ignore */ }
+}
+// #endregion
+
 /** Show or hide the top progress hairline; only when the article overflows the scroller. */
 function syncReaderProgressBar(article) {
   const el = document.getElementById("rd-progress");
@@ -7212,6 +7262,10 @@ function readerBarsScrolled() {
   scroller.addEventListener("scroll", () => {
     if (!readerBarsFrame) readerBarsFrame = requestAnimationFrame(readerBarsScrolled);
   }, { passive: true });
+  // #region agent log
+  scroller.addEventListener("focusin", () => debugReaderEdge("scroll-focusin"));
+  scroller.addEventListener("focus", () => debugReaderEdge("scroll-focus"));
+  // #endregion
 
   // The end counts once the article's footer clears the bottom bar, so the bar never covers the last lines.
   function watchReaderEnd(bottom) {
