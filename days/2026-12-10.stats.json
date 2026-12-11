@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "pool": 24,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 8,
+    "lexicon": 9,
+    "no_title": 2
+  },
+  "dropped_items": [
+    {
+      "url": "https://github.com/SidKook/lomenett",
+      "title": "Lomenett: Open-source, offline-by-design USB hardware password manager",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://airandspace.si.edu/collection-objects/rocket-motor-solid-fuel-ullage-also-designated-tx-280/nasm_A19760836000",
+      "title": "Rocket Motor, Solid Fuel, Ullage, Also Designated TX-280",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.wsj.com/world/ukraines-radical-idea-for-arming-its-military-let-soldiers-buy-their-own-weapons-d85d48a4",
+      "title": "Let Soldiers Buy Their Own Weapons",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://collectui.com/",
+      "title": "CollectUI: Daily User Interface Inspiration",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50833546",
+      "title": "Who owns my AI data",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f",
+      "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/",
+      "title": "Education Dept revokes American Bar Association ability to accredit law schools",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/google-research/symmetric-q-stability-lean",
+      "title": "Google's 1.78B-line Lean proof of the symmetric q-stability conjecture",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+      "title": "I'm funding my open source CMS with $300K",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://earthskip.com/?place=starbase&trace=hn",
+      "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tutki.app/",
+      "title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://paavandesign.com/gift-guide",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html",
+      "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/evilmartians/martian-explainer",
+      "title": "",
+      "reason": "no_title"
+    }
+  ]
+}

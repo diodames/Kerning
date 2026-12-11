@@ -1,138 +1,21 @@
 {
-  "generated_at": "2026-12-10T09:30:04.927300+00:00",
+  "generated_at": "2026-12-11T05:27:27.771977+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "9 December 2026",
-      "period_start": "2026-12-09",
-      "period_end": "2026-12-09",
+      "label": "10 December 2026",
+      "period_start": "2026-12-10",
+      "period_end": "2026-12-10",
       "items": [
         {
-          "id": "32e2a65cb58d",
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "hn": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "id": "5dbd80e2ec7a",
+          "title": "A (short) love letter to running",
+          "url": "https://fabs.run/",
+          "hn": "https://fabs.run/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796814000,
-          "sources": [
-            "Smashing Magazine"
-          ],
-          "sharers": 0,
-          "score": 3.793,
-          "why": [
-            "editor's pick at Smashing Magazine"
-          ]
-        },
-        {
-          "id": "eaa7fdd61836",
-          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
-          "url": "https://pqc.wtf/sizes",
-          "hn": "https://news.ycombinator.com/item?id=50814717",
-          "points": 14,
-          "comments": 6,
-          "created_at_i": 1796764639,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.989,
-          "why": []
-        },
-        {
-          "id": "8e85223d587e",
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "hn": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796821364,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "4e954bbb22ad",
-          "title": "Medium's 2026 in Stories",
-          "url": "https://medium.com/go/2026-in-stories/",
-          "hn": "https://medium.com/go/2026-in-stories/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792640,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "32e2a65cb58d",
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "hn": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796814000,
-          "sources": [
-            "Smashing Magazine"
-          ],
-          "sharers": 0,
-          "score": 3.793,
-          "why": [
-            "editor's pick at Smashing Magazine"
-          ]
-        },
-        {
-          "id": "eaa7fdd61836",
-          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
-          "url": "https://pqc.wtf/sizes",
-          "hn": "https://news.ycombinator.com/item?id=50814717",
-          "points": 14,
-          "comments": 6,
-          "created_at_i": 1796764639,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.989,
-          "why": []
-        },
-        {
-          "id": "8e85223d587e",
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "hn": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796821364,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "4e954bbb22ad",
-          "title": "Medium's 2026 in Stories",
-          "url": "https://medium.com/go/2026-in-stories/",
-          "hn": "https://medium.com/go/2026-in-stories/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792640,
+          "created_at_i": 1796879040,
           "sources": [
             "Sidebar"
           ],
@@ -143,13 +26,13 @@
           ]
         },
         {
-          "id": "2dec73285590",
-          "title": "Book of Shapes",
-          "url": "https://bookofshapes.com/",
-          "hn": "https://bookofshapes.com/",
+          "id": "7f23fa8293bb",
+          "title": "What the data center boom looks like from the sky",
+          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796792580,
+          "created_at_i": 1796878920,
           "sources": [
             "Sidebar"
           ],
@@ -160,30 +43,13 @@
           ]
         },
         {
-          "id": "1f71f807255e",
-          "title": "Software is dead, personalized software is not",
-          "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-          "hn": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+          "id": "bb3d53942d34",
+          "title": "State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "hn": "https://openrouter.ai/state-of-ai/2026",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796792520,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "33fbec3cd7e5",
-          "title": "Playgrnd",
-          "url": "https://www.playgrnd.tools/",
-          "hn": "https://www.playgrnd.tools/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792460,
+          "created_at_i": 1796878860,
           "sources": [
             "Sidebar"
           ],
@@ -194,180 +60,105 @@
           ]
         },
         {
-          "id": "0be84551166e",
-          "title": "Why your design system needs a story layer - zeroheight",
-          "url": "https://zeroheight.com/blog/why-your-design-system-needs-a-story-layer/",
-          "hn": "https://bsky.app/profile/janmaarten.com/post/3n4asfjyyvk2j",
+          "id": "2d3d7a218e79",
+          "title": "Temp love: why de-slopping comes too late",
+          "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796827796,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 2.29,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "e307dba19dd7",
-          "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
-          "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-          "hn": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796584408,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.08,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "f626a8c96671",
-          "title": "When did you last watch your agent work?",
-          "url": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
-          "hn": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796623329,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.797,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "1cb75ef50e31",
-          "title": "🔵 Google’s Neon is winning, but its Apps are Under Attack",
-          "url": "https://departmentofproduct.substack.com/p/googles-neon-is-winning-but-its-apps",
-          "hn": "https://departmentofproduct.substack.com/p/googles-neon-is-winning-but-its-apps",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796563871,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.725,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "acb423665f30",
-          "title": "From Overwhelm to Curiosity, and Where That Stops Working",
-          "url": "https://southleft.substack.com/p/from-overwhelm-to-curiosity-and-where",
-          "hn": "https://southleft.substack.com/p/from-overwhelm-to-curiosity-and-where",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796509302,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 1.682,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "6af2c61f202b",
-          "title": "7 CSS Features I Use For Writing Concise Code",
-          "url": "https://css-tricks.com/7-css-features-for-concise-code/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4ana5ea2i5a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796828736,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.63,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "57625185bc0e",
-          "title": "How to run Product Analytics when your Users are Agents",
-          "url": "https://departmentofproduct.substack.com/p/how-to-run-product-analytics-when",
-          "hn": "https://departmentofproduct.substack.com/p/how-to-run-product-analytics-when",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796307446,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.617,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "96b4391f1fbe",
-          "title": "The meaning crisis is also an invitation",
-          "url": "https://blobzine.substack.com/p/psychedelics-identity-and-building",
-          "hn": "https://blobzine.substack.com/p/psychedelics-identity-and-building",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796140108,
-          "sources": [
-            "Blob"
-          ],
-          "sharers": 0,
-          "score": 1.605,
-          "why": [
-            "editor's pick at Blob"
-          ]
-        },
-        {
-          "id": "49fad9425a40",
-          "title": "Why Accessibility Expertise Matters More in an AI World",
-          "url": "https://www.24a11y.com/2026/why-accessibility-expertise-matters-more-in-an-ai-world/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n46gro5zjn25",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796753115,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.538,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "8d51c7048c4d",
-          "title": "Care as a feature",
-          "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796772483,
+          "created_at_i": 1796853688,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.424,
+          "score": 1.4,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "5dbd80e2ec7a",
+          "title": "A (short) love letter to running",
+          "url": "https://fabs.run/",
+          "hn": "https://fabs.run/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796879040,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7f23fa8293bb",
+          "title": "What the data center boom looks like from the sky",
+          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878920,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bb3d53942d34",
+          "title": "State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "hn": "https://openrouter.ai/state-of-ai/2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878860,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "2d3d7a218e79",
+          "title": "Temp love: why de-slopping comes too late",
+          "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796853688,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.4,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "718ea78c5c0a",
+          "title": "AI slop has an author",
+          "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796853358,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.398,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -1011,6 +802,40 @@
           ]
         },
         {
+          "id": "5dbd80e2ec7a",
+          "title": "A (short) love letter to running",
+          "url": "https://fabs.run/",
+          "hn": "https://fabs.run/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796879040,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7f23fa8293bb",
+          "title": "What the data center boom looks like from the sky",
+          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878920,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "33fbec3cd7e5",
           "title": "Playgrnd",
           "url": "https://www.playgrnd.tools/",
@@ -1018,6 +843,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796792460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bb3d53942d34",
+          "title": "State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "hn": "https://openrouter.ai/state-of-ai/2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878860,
           "sources": [
             "Sidebar"
           ],
@@ -1361,6 +1203,40 @@
           ],
           "sharers": 0,
           "score": 1.424,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "2d3d7a218e79",
+          "title": "Temp love: why de-slopping comes too late",
+          "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796853688,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.4,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "718ea78c5c0a",
+          "title": "AI slop has an author",
+          "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796853358,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.398,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -2623,6 +2499,40 @@
           ]
         },
         {
+          "id": "5dbd80e2ec7a",
+          "title": "A (short) love letter to running",
+          "url": "https://fabs.run/",
+          "hn": "https://fabs.run/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796879040,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7f23fa8293bb",
+          "title": "What the data center boom looks like from the sky",
+          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878920,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.329,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "8ead89513810",
           "title": "Every dog in NYC",
           "url": "https://everydog.nyc/",
@@ -2647,6 +2557,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796792460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bb3d53942d34",
+          "title": "State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "hn": "https://openrouter.ai/state-of-ai/2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1796878860,
           "sources": [
             "Sidebar"
           ],
@@ -3339,63 +3266,6 @@
           ],
           "sharers": 0,
           "score": 1.533,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "239e20278281",
-          "title": "24 Accessibility",
-          "url": "https://www.24a11y.com",
-          "hn": "https://bsky.app/profile/sarasoueidan.com/post/3n3oxyd4pf22c",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796221837,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.487,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "ad9394d99ed0",
-          "title": "Testing flashing content for accessibility issues",
-          "url": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n3p5aypef22z",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796213133,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.455,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "8d51c7048c4d",
-          "title": "Care as a feature",
-          "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796772483,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.424,
           "why": [
             "editor's pick at UX Collective"
           ]
