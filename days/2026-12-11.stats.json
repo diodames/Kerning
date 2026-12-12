@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-11",
+  "pool": 115,
+  "kept": 4,
+  "dropped": {
+    "lexicon": 31,
+    "below_threshold": 52,
+    "prerelease": 9,
+    "no_title": 5
+  },
+  "dropped_items": [
+    {
+      "url": "https://pistograph.com",
+      "title": "Show HN: pistograph - Design and 3D print a pyramid relief",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "title": "Sunflower's AI email app is designed to make your inbox a calmer place",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/pryzmatpl/pikachip",
+      "title": "A Pokemon themed chip design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/opentype-transfer-to-unicode",
+      "title": "Transfer of the OpenType Specification to the Unicode Consortium",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50844795",
+      "title": "Show HN: Using Jev to make Christmas cards",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://handfont.hughparry.com/",
+      "title": "Turn a photo of your handwriting into a font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.mixfont.com/experiments/slop-sans",
+      "title": "Slop Sans: AI's favorite font, now available to humans",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://getblazer.neocities.org/",
+      "title": "Show HN: BlaZer, a player for z-machine text games with \"vibe\" emulation",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://monkeyaisland.theagilemonkeys.com/",
+      "title": "Show HN: I made a point-and-click adventure to attract engineers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50836195",
+      "title": "Ask HN: How are you all using Muse?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://muscle.fyi/",
+      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://merrai.co/",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50839357",
+      "title": "BlitzRank and Jev with Collin Prather – Weaivate Podcast #152",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50848785",
+      "title": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+      "title": "Administration revokes American Bar Association's role accrediting law schools",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://samrose.me/blog/ds-harness/",
+      "title": "Teaching agents your design system",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://colorschemer.com/app",
+      "title": "Show HN: I built a desktop app for creating and exporting color systems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://modakmmo.com/",
+      "title": "Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://johnnywon.github.io/palmOS.css/duo/",
+      "title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/telos-heads-up-display/id6821814757?mt=12",
+      "title": "Show HN: Mac menu timer to quiet the web and make your iPhone a dumb phone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kovashikawa.com/design/projects/no-caps-chrome-extension-alternatives/",
+      "title": "No caps alternatives for lowercased web browsing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly",
+      "title": "Show HN: ElixiCAD – Turn a 2D floor plan into a constructible 3D building",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/scrollpods-read-with-airpods/id6833418212",
+      "title": "Show HN: Hands-free PDF and ePub reader with AirPods on iOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://fly.io/region-consolidation",
+      "title": "Fly consolidating 17 datacenters into 6",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://fly.io/changelog/2027-region-consolidation.md",
+      "title": "Fly.io consolidates regions and pulls out of several countries with weeks notice",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "title": "Show HN: I built a retro game console for my kids",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50845138",
+      "title": "Everything is now AI powered",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pgstack.io/?product=access",
+      "title": "Show HN: PgStack – Temporary Postgres access for AI coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://wolvix.tv/",
+      "title": "Show HN: I built an IPTV player for Linux, Mac and windows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.3",
+      "title": "Carbon (IBM) — v12.0.0-beta.3",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.2",
+      "title": "Carbon (IBM) — v12.0.0-beta.2",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.1",
+      "title": "Carbon (IBM) — v12.0.0-beta.1",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://polypane.app/blog/the-intl-api-the-best-browser-api-youre-not-using/?utm_source=the-index&utm_medium=newsletter",
+      "title": "The Intl API: The best browser API you're not using | Polypane",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.mozilla.org/en-US/careers/position/gh/8328169/",
+      "title": "Mozilla Careers — Staff Performance Engineer, JavaScript Engine (SpiderMonkey) — Open Positions",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://open.substack.com/live-stream/310962",
+      "title": "LIVE SOON: Inside Wisconsin's wild gov primary with Dan Shafer",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://theonion.com/class-action-suit-against-god-pays-out-45-extra-seconds-1846964107/",
+      "title": "Class-Action Suit Against God Pays Out 45 Extra Seconds Of Life To Every Creature",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/10/creative-tip-o-the-week/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Creative Tip O’ The Week:",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ms.now/news/mike-johnson-looking-for-exits#openComments",
+      "title": "Mike Johnson privately suggests he’s already looking for the exits",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://automattic.com/river/",
+      "title": "Automattician Feeds",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+      "title": "TIME's Person of the Year Is a Piracy Kingpin",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/orgs/lolaslab/discussions/7",
+      "title": "Public RFC: Support Status Definitions · lolaslab · Discussion #7",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/most-of-what-ive-learned-about-focus-styles/",
+      "title": "Most of What I’ve Learned About Focus Styles",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://AGENTS.md",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://github.com/hplush/slowreader/pull/368",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa",
+      "title": "US regulators to scale back systemic risk designations for non-banks",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Arnob1998/Kavero-Studio",
+      "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
+      "title": "AI agents designed and verified brain-inspired chip in 3 hours, humans in months",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twistly.ai/presentation-template-colors-research/",
+      "title": "We designed 52 templates. People chose blue",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://simoncozens.github.io/wasm-performance/",
+      "title": "WASM Font Shaper Performance",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://glenngillen.com/thoughts/terraform-wrapper-tf/",
+      "title": "Show HN: Tf – DX improvements for Terraform output",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/nikhilshinday/plug",
+      "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11578",
+      "title": "A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2,9]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50853060",
+      "title": "Ask HN: How to Think about Intelligence?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/ramongougis/sublock",
+      "title": "Show HN: Sublock: Concept-Pair Activation Steering for Deception Reduction in AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pdfhound.com/examples/pdf-teardown",
+      "title": "Show HN: An interactive teardown of PDF accessibility remediatio",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://support.insomniac.games/hc/en-us/articles/52228548716819-What-Accessibility-options-does-Marvel-s-Wolverine-feature",
+      "title": "Marvel's Wolverine Wins Innovation in Accessibility Award",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/orhun/molerat",
+      "title": "An accessibility and agentic layer for Rust UI applications, built on AccessKit",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=o37JZt6qj-4",
+      "title": "System design of a coding agent: loop, context, sandbox, 1M-user cost [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "title": "Stop the STOP CSAM Act",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+      "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50855370",
+      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/mirabase/mirabase",
+      "title": "Show HN: Mirabase – Dropbox for Agents is now open source",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/facer-desktop-clock/id6788139573?mt=12",
+      "title": "Show HN: 500k clocks available for your macOS desktop",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.allhands.fun/",
+      "title": "Show HN: Allhands.fun – casual games for remote team breaks (no signup)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/pandra-io/pandra/",
+      "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://harakamail.com",
+      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nsa.tech",
+      "title": "Show HN: CTL, ACL for private P2P meshes",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50851820",
+      "title": "Show HN: Meridian, my personal software factory",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://continuo.fm/benchmark/",
+      "title": "Show HN: Multi-Mic Audio Mixing Benchmark",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50851170",
+      "title": "AI coding: when does it end?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/stoyan-stoyanov/openbotpolice",
+      "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50853800",
+      "title": "Show HN: Finding News before it's a headline",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50849295",
+      "title": "Show HN: Forth Pro – Finding news before it is a headline",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://en.zonneuren.nl/",
+      "title": "Show HN: 3D sun exposure simulation for the Netherlands",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nobbly.uk",
+      "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sunopole.synthegrid.com/",
+      "title": "Show HN: Sunopole – Poland's first independent search engine in 14 years",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/BrianWeiHaoMa/ImageStash",
+      "title": "Show HN: ImageStash – A local image/GIF picker",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+      "title": "Simple Self-Sovereign OpenBadges (V2)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "title": "1.111B Class .xyz domains",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.9",
+      "title": "Carbon (IBM) — v12.0.0-beta.9",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.8",
+      "title": "Carbon (IBM) — v12.0.0-beta.8",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.7",
+      "title": "Carbon (IBM) — v12.0.0-beta.7",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.6",
+      "title": "Carbon (IBM) — v12.0.0-beta.6",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.5",
+      "title": "Carbon (IBM) — v12.0.0-beta.5",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.4",
+      "title": "Carbon (IBM) — v12.0.0-beta.4",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://piccalil.li/the-index/210/",
+      "title": "The Index: Issue #210",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11?s=",
+      "title": "Let's Code Like It's 1995 - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/",
+      "title": "Release Notes for Safari Technology Preview 258",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22875",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://medium.com/@loveshock/apple-music-last-fm-the-comprehensive-scrobbling-guide-38695bdd4deb",
+      "title": "Apple Music + Last.fm: The Comprehensive Scrobbling Guide",
+      "reason": "lexicon"
+    }
+  ]
+}
