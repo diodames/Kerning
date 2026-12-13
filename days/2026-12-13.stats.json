@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-13",
+  "pool": 50,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 33,
+    "lexicon": 8
+  },
+  "dropped_items": [
+    {
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/abird-ai/zerogravity",
+      "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://padluv.com",
+      "title": "Show HN: Padluv – Sound Desensitization for Pets",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+      "title": "Changes to how personality disorders are diagnosed",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://atlaswhiz.app/",
+      "title": "Show HN: I made an app for learning world geography with spaced repetition",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.sachoapp.com/",
+      "title": "Show HN: Sacho – Automatic Musical Recording and Notation",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/",
+      "title": "Cool CSS Features That Turned Baseline in 2026",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://surveil.watch/",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://somereading.com/",
+      "title": "Show HN: SomeReading – Letterboxd for open-web writers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/NemesisHubris/owl",
+      "title": "Show HN: Owl my fork of Proton's Lumo Code",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.reddit.com/r/GIMP/comments/1yjhs6p/rally_car_illustration_in_gimp/",
+      "title": "Rally Car Illustration in GIMP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/rithvik-708/turbo.cpp",
+      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50867372",
+      "title": "Ask HN: What is missing with AI? AI sucks",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50864973",
+      "title": "Tell HN: A warning for fresh graduates entering tech world",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gitlab.com/snipedbywifi/trawminal",
+      "title": "Show HN: Terminal-native prediction-market game, written in Rust with ratatui",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://afonsopaiva.github.io/kanko/",
+      "title": "Show HN: Local Git hook for active code review (Help needed)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22877",
+      "title": "Whamageddoned on December 12th. A good innings. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1GI8Ct13RU8IXKpMRZSdwxxaUWOqe6jus/view",
+      "title": "Josh buttons.mp3",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/accessible-figures-with-figure-and-figcaption/",
+      "title": "Accessible Figures with figure and figcaption",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://internetaesthetics.com/",
+      "title": "Show HN: A collection of niche art styles for design agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50874144",
+      "title": "Show HN: Monoleaf – Yet Another Markdown Viewer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://luc.devroye.org/fonts-34361.html",
+      "title": "Doves Type [Thomas James Cobden-Sanderson]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50874241",
+      "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://canvasbrowser.io",
+      "title": "Show HN: I made a visual Browser because I got sick of tabs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://periodicium.com/en/",
+      "title": "Show HN: Periodicium – an interactive periodic system with verifiable sources",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/osauer/canary/",
+      "title": "Show HN: Canary in the coal mine - local Go daemon, CLI and MCP for IBKR",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "title": "Has anyone written a complex software system with Claude?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://vibealloy.app",
+      "title": "Show HN: OpenBAO vault with DPoP for coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://playground.fredrivett.com/library",
+      "title": "Show HN: The Library – a visual way to explore Wikipedia articles",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://growasengineers.com/system-design/topic/high-level-design",
+      "title": "Show HN: Draw a system design, then run simulated traffic through it",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hackaday.io/list/207587-my-diy-gadgets-software-lab",
+      "title": "I am sigma MY LAB",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://niklasbuschmann.github.io/dark-mode/",
+      "title": "Automatic CSS Dark Mode",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/dominik-meszaros/tuck",
+      "title": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://shi-yan.github.io/yingzaofashi/",
+      "title": "Show HN: 900-year-old Architecture manual turned into a 3D parametric builder",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://berlin-product-people.com/de/taylorismus-ki/",
+      "title": "Taylor passt zu Ihren KI-Agenten and 6 Management-Vordenker zu dessen Anwendung",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.forkrail.com/",
+      "title": "Show HN: Forkrail, Open-source Vercel alternative for hosting websites",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-1/",
+      "title": "CMU Intro to Database Systems Project 1 Buffer Pool Manager",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.painterengine.com/",
+      "title": "PainterEngine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22878",
+      "title": "Terry Gilliam’s Brazil is a Christmas film. I will not be taking questions at this time. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html?unlocked_article_code=1.XlE.HbMK.p7VUaTQJfZrD&smid=url-share",
+      "title": "Tom Bunk Has Died. He Turned Zits, Snot and Pus Into … Eww! … Art. (Gift Article)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://jonkuperman.com/the-sky-is-falling/",
+      "title": "The Sky is Falling",
+      "reason": "lexicon"
+    }
+  ]
+}
