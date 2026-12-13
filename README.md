@@ -409,7 +409,8 @@ Setup:
 4. Run the workflow by hand with `dry_run` on to see the rendered emails in
    the run's artifact, then once with it off.
 
-The Account page shows the weekly email checkbox plus day and time. A
+The Account tab (under Taste | Account) shows sync, the newsletter checkbox
+plus day and time, and sign-out. A
 signed-in reader with no `email_prefs` row is opted in (`weekly` true) on
 Monday morning. An existing row is never overwritten, so turning the
 checkbox off or using the unsubscribe link survives a later sign-in.

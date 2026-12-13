@@ -44,6 +44,7 @@ def empty_jobs():
         "generated_at": "",
         "region": REGION,
         "items": [],
+        "dead_urls": {},
     }
 
 
@@ -58,10 +59,20 @@ def normalize_jobs(data):
         row = normalize_item(raw)
         if row:
             out.append(row)
+    dead = data.get("dead_urls")
+    if not isinstance(dead, dict):
+        dead = {}
+    # Keep string→ISO stamp pairs only.
+    dead_urls = {
+        str(k): str(v)
+        for k, v in dead.items()
+        if k and isinstance(k, str) and isinstance(v, str)
+    }
     return {
         "generated_at": data.get("generated_at") or "",
         "region": data.get("region") or REGION,
         "items": out,
+        "dead_urls": dead_urls,
     }
 
 
@@ -76,6 +87,9 @@ def normalize_item(raw):
     company = str(raw.get("company") or "").strip()
     location = str(raw.get("location") or "").strip()
     source = str(raw.get("source") or "").strip() or "unknown"
+    status = str(raw.get("status") or "open").strip().lower()
+    if status not in ("open", "unverified"):
+        status = "open"
     try:
         posted_at = float(raw.get("posted_at") or 0)
     except (TypeError, ValueError):
@@ -87,6 +101,7 @@ def normalize_item(raw):
         "location": location[:160],
         "url": url,
         "source": source,
+        "status": status,
         "posted_at": posted_at,
         "first_seen": str(raw.get("first_seen") or ""),
         "last_seen": str(raw.get("last_seen") or ""),
@@ -149,6 +164,7 @@ def upsert_jobs(store, incoming, now=None):
     store = normalize_jobs(store)
     stamp = _iso_now(now)
     by_id = {it["id"]: dict(it) for it in store["items"]}
+    dead_map = store.get("dead_urls") or {}
     inserted = updated = 0
     for raw in incoming or []:
         row = normalize_item(raw)
@@ -156,6 +172,12 @@ def upsert_jobs(store, incoming, now=None):
             continue
         if not posted_within_month(row.get("posted_at"), now=now):
             continue
+        # Never re-upsert URLs we already confirmed dead.
+        if dead_map:
+            from kerning_lib.job_validate import is_denylisted
+
+            if is_denylisted(row.get("url") or "", dead_map):
+                continue
         existing = by_id.get(row["id"])
         if existing:
             existing["title"] = row["title"] or existing["title"]
@@ -163,6 +185,9 @@ def upsert_jobs(store, incoming, now=None):
             existing["location"] = row["location"] or existing["location"]
             existing["url"] = row["url"] or existing["url"]
             existing["source"] = row["source"] or existing["source"]
+            # Prefer freshly stamped status from validation; keep prior otherwise.
+            if raw.get("status") in ("open", "unverified"):
+                existing["status"] = raw["status"]
             if row["posted_at"]:
                 existing["posted_at"] = row["posted_at"]
             existing["last_seen"] = stamp
@@ -177,6 +202,7 @@ def upsert_jobs(store, incoming, now=None):
     store["items"] = list(by_id.values())
     store["generated_at"] = stamp
     store["region"] = REGION
+    store.setdefault("dead_urls", {})
     return store, inserted, updated
 
 
@@ -295,6 +321,7 @@ def sort_jobs(store, now=None):
         it["new"] = is_new_job(it, now=now)
     store["items"].sort(
         key=lambda it: (
+            0 if (it.get("status") or "open") != "unverified" else 1,
             0 if it.get("new") else 1,
             -float(it.get("posted_at") or 0),
             it.get("title") or "",
@@ -341,7 +368,7 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
         print("uxjobs: failed (%s)" % e, file=sys.stderr)
 
     try:
-        got = fetch_design_scramble()
+        got = fetch_design_scramble(max_posts=None)
         incoming.extend(got)
     except Exception as e:
         print("design scramble: failed (%s)" % e, file=sys.stderr)
@@ -379,6 +406,26 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
             print("linkedin jobs: failed (%s)" % e, file=sys.stderr)
 
     store = normalize_jobs(get_json(JOBS_PATH) or empty_jobs())
+    try:
+        from kerning_lib.job_validate import filter_incoming
+
+        incoming, skipped, unverified_n, dead_map = filter_incoming(
+            incoming, store.get("dead_urls") or {}
+        )
+        store["dead_urls"] = dead_map
+        if skipped:
+            print(
+                "jobs validate: skipped %s dead incoming URLs" % skipped,
+                file=sys.stderr,
+            )
+        if unverified_n:
+            print(
+                "jobs validate: %s incoming marked unverified" % unverified_n,
+                file=sys.stderr,
+            )
+    except Exception as e:
+        print("jobs validate (incoming): failed (%s)" % e, file=sys.stderr)
+
     store, inserted, updated = upsert_jobs(store, incoming)
     closed = 0
     if ats_ids:

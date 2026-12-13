@@ -84,6 +84,11 @@
     --text-body: 1rem;
     --text-meta: 0.8125rem;
     --text-micro: 0.6875rem;
+    --shadow-ink: #0c0c0c;
+    --shadow-xs: 0 1px 2px color-mix(in srgb, var(--shadow-ink) 6%, transparent);
+    --shadow-overlay:
+      0 1px 2px color-mix(in srgb, var(--shadow-ink) 8%, transparent),
+      0 10px 28px color-mix(in srgb, var(--shadow-ink) 12%, transparent);
   }
   * { box-sizing: border-box; }
   html, body {
@@ -103,7 +108,10 @@
     --line: rgba(236, 235, 231, 0.14);
     --sage: #86bb9d;
     --warm: #e0957a;
-    --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.45);
+    --shadow-overlay:
+      0 1px 2px rgba(0, 0, 0, 0.5),
+      0 12px 32px rgba(0, 0, 0, 0.55);
     color-scheme: dark;
   }
   @media (prefers-color-scheme: dark) {
@@ -117,7 +125,10 @@
       --line: rgba(236, 235, 231, 0.14);
       --sage: #86bb9d;
       --warm: #e0957a;
-      --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.45);
+      --shadow-overlay:
+        0 1px 2px rgba(0, 0, 0, 0.5),
+        0 12px 32px rgba(0, 0, 0, 0.55);
       color-scheme: dark;
     }
   }
@@ -490,14 +501,15 @@
   }
   .jobs-search input:focus-visible { border-bottom-color: var(--ink); }
   .jobs-search input::placeholder { color: var(--faint); }
-  #jobs-loc-field.tfield--sel .sel-trigger { min-width: 10.5rem; max-width: 14rem; }
-  #jobs-loc-field .sel-value {
+  #view-jobs .tfield--sel .sel-trigger { min-width: 10.5rem; max-width: 16rem; }
+  #view-jobs .tfield--sel .sel-value {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-  #jobs-loc-list {
+  #view-jobs .tfield--sel .sel-list {
     max-height: min(20rem, 60vh);
+    max-width: min(18rem, calc(100vw - 2 * var(--pad)));
     overflow: auto;
   }
   /* shadcn Badge (secondary), adapted to Kerning tokens */
@@ -542,16 +554,122 @@
     background: var(--warm);
     color: #fff;
   }
+  #jobs-list .item { position: relative; }
+  #jobs-list .item:hover,
+  #jobs-list .item:focus-within { z-index: 2; }
   #jobs-list .jobs-title-row {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.5rem 0.625rem;
+    align-items: center;
+    gap: 0.375rem 0.5rem;
+    max-width: 100%;
+    overflow: visible;
+  }
+  #jobs-list .jobs-title-name {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.375rem;
+    min-width: 0;
     max-width: 100%;
   }
   #jobs-list .jobs-title-row .title {
     width: auto;
-    max-width: calc(100% - 3.5rem);
+    max-width: 100%;
+  }
+  .job-unverified {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 1.3125rem;
+    height: 1.3125rem;
+    margin: 0;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--ink) 8%, var(--paper));
+    color: var(--ink);
+    cursor: help;
+    overflow: visible;
+    outline: none;
+    transition: color 150ms var(--ease-out), background-color 150ms var(--ease-out),
+      border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+  }
+  .job-unverified svg {
+    display: block;
+    width: 13px;
+    height: 13px;
+  }
+  .job-unverified:hover,
+  .job-unverified:focus,
+  .job-unverified:focus-visible {
+    background: color-mix(in srgb, var(--ink) 14%, var(--paper));
+  }
+  .job-unverified:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink) 18%, transparent);
+  }
+  .job-unverified-tip {
+    position: absolute;
+    left: 50%;
+    top: calc(100% + 6px);
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: min(16rem, calc(100vw - 2 * var(--pad)));
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: var(--text-micro);
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    text-wrap: pretty;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 3;
+    box-shadow: var(--shadow-overlay);
+  }
+  .job-unverified:hover .job-unverified-tip,
+  .job-unverified:focus .job-unverified-tip,
+  .job-unverified:focus-visible .job-unverified-tip {
+    opacity: 1;
+    visibility: visible;
+  }
+  #jobs-list:has(+ #jobs-gate:not([hidden])) .item:last-child {
+    border-bottom: none;
+  }
+  #jobs-gate {
+    margin: 32px 0 8px;
+    max-width: 28rem;
+    padding: 24px 24px 22px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--ink) 6%, var(--paper));
+  }
+  #jobs-gate[hidden] { display: none; }
+  #jobs-gate h2 {
+    font-size: var(--text-title);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.25;
+    margin: 0;
+    text-wrap: balance;
+  }
+  #jobs-gate .note {
+    margin: 8px 0 0;
+    max-width: 36ch;
+    text-wrap: pretty;
+  }
+  #jobs-gate .btn.ui-btn {
+    margin-top: 16px;
+    width: fit-content;
   }
   .primer code { font-size: 0.92em; letter-spacing: 0; }
   .meta {
@@ -839,7 +957,7 @@
     background: var(--paper);
     color: var(--ink);
     border-color: var(--line);
-    box-shadow: 0 1px 2px color-mix(in srgb, var(--ink-deep) 5%, transparent);
+    box-shadow: var(--shadow-xs);
   }
   .btn.ui-btn.ui-btn--outline:hover {
     background: color-mix(in srgb, var(--ink) 6%, var(--paper));
@@ -878,7 +996,6 @@
     --rd-size: 1.125rem;
     --rd-cols: 35;
     --rd-font: var(--type);
-    --rd-shadow: 0 12px 32px rgba(12, 12, 12, 0.12), 0 1px 2px rgba(12, 12, 12, 0.06);
     --measure: calc(var(--rd-cols) * var(--rd-size));
     --rd-top-h: calc(56px + env(safe-area-inset-top, 0px));
     --rd-bottom-h: calc(61px + env(safe-area-inset-bottom, 0px));
@@ -990,7 +1107,10 @@
     --line: rgba(109, 109, 106, 0.18);
     --sage: #3f6d56;
     --warm: #8a3d28;
-    --rd-shadow: 0 12px 32px rgba(12, 12, 12, 0.12), 0 1px 2px rgba(12, 12, 12, 0.06);
+    --shadow-xs: 0 1px 2px color-mix(in srgb, var(--shadow-ink) 6%, transparent);
+    --shadow-overlay:
+      0 1px 2px color-mix(in srgb, var(--shadow-ink) 8%, transparent),
+      0 10px 28px color-mix(in srgb, var(--shadow-ink) 12%, transparent);
     color-scheme: light;
   }
   .reader[data-theme="dark"] {
@@ -1003,7 +1123,10 @@
     --line: rgba(236, 235, 231, 0.14);
     --sage: #86bb9d;
     --warm: #e0957a;
-    --rd-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.45);
+    --shadow-overlay:
+      0 1px 2px rgba(0, 0, 0, 0.5),
+      0 12px 32px rgba(0, 0, 0, 0.55);
     color-scheme: dark;
   }
   .rd-top {
@@ -1076,7 +1199,7 @@
     border: 1px solid var(--line);
     border-radius: 8px;
     background: var(--paper);
-    box-shadow: var(--rd-shadow);
+    box-shadow: var(--shadow-overlay);
     animation: note-in 180ms var(--ease-out) both;
   }
   .rd-pref {
@@ -1585,6 +1708,12 @@
   .dlg .sync-msg:empty { display: none; }
   #view-account .taste-primer strong { color: var(--ink); font-weight: 500; }
   #view-account .note:empty { display: none; }
+  #view-account #account-panes { margin-bottom: 28px; }
+  #view-account #account-taste-h {
+    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+  }
+  #view-account #account-pane-settings .taste-primer { margin-bottom: 20px; }
   .tsec--ruled {
     margin: 0 0 48px; padding-top: 20px; border-top: 1px solid var(--line);
   }
@@ -1759,7 +1888,7 @@
     background: var(--sel);
     border: 1px solid var(--line);
     border-radius: 8px;
-    box-shadow: 0 10px 28px color-mix(in srgb, var(--ink-deep) 12%, transparent);
+    box-shadow: var(--shadow-overlay);
   }
   .sel-opt {
     display: flex;
@@ -2018,7 +2147,7 @@
     width: 32px; height: 20px; padding: 2px;
     border: 0; border-radius: 999px; cursor: pointer;
     background: color-mix(in srgb, var(--ink) 18%, var(--paper));
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    box-shadow: var(--shadow-xs);
     transition: background-color 180ms var(--ease-out);
   }
   .theme-switch::before {
@@ -2030,7 +2159,7 @@
     display: grid; place-items: center;
     width: 16px; height: 16px; border-radius: 999px;
     background: var(--paper); color: var(--ink);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 1px 2px color-mix(in srgb, var(--shadow-ink) 18%, transparent);
     transform: translateX(0);
     transition: transform 180ms var(--ease-out);
   }
@@ -2233,7 +2362,6 @@
     <button type="button" class="tab on" data-tab="digest" aria-current="page">Digest</button>
     <button type="button" class="tab" data-tab="jobs">Jobs</button>
     <button type="button" class="tab" data-tab="saved">Saved</button>
-    <button type="button" class="tab" data-tab="taste">Taste</button>
     <span class="sel-dot" aria-hidden="true"></span>
   </nav>
   <div class="nav-auth hidden" id="auth-slot"></div>
@@ -2295,30 +2423,38 @@
             aria-controls="jobs-list">
         </div>
         <div id="jobs-loc-slot"></div>
+        <div id="jobs-role-slot"></div>
+        <div id="jobs-level-slot"></div>
       </div>
       <div id="jobs-status" role="status"></div>
       <ol class="list" id="jobs-list"></ol>
+      <div id="jobs-gate" hidden></div>
     </section>
   </section>
 
   <section id="view-saved" class="hidden"></section>
-  <section id="view-taste" class="hidden">
-    <div class="controls">
-      <div class="range" id="taste-panes" role="radiogroup" aria-label="Taste">
-        <button type="button" class="chip" role="radio" aria-checked="false" data-taste-pane="sources">Sources</button>
-        <button type="button" class="chip on" role="radio" aria-checked="true" data-taste-pane="taste">Taste</button>
+  <section id="view-account" class="hidden">
+    <div id="account-body"></div>
+    <div class="controls" id="account-panes-wrap" hidden>
+      <div class="range" id="account-panes" role="radiogroup" aria-label="Account">
+        <button type="button" class="chip on" role="radio" aria-checked="true" data-account-pane="taste">Taste</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-account-pane="sources">Sources</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-account-pane="account">Account</button>
         <span class="sel-dot" aria-hidden="true"></span>
       </div>
     </div>
-    <div id="taste-body"></div>
+    <div id="account-pane-taste">
+      <h2 id="account-taste-h">Taste</h2>
+      <div id="taste-body"></div>
+    </div>
+    <div id="account-pane-settings" class="hidden"></div>
   </section>
-  <section id="view-account" class="hidden"></section>
   </main>
 
   <footer class="site-foot">
     <p class="note" id="footer-note">
       A digest from Hacker News, Lobsters, and design and product publications.
-      Everything you add on Taste stays in this&nbsp;browser.
+      Everything you add under Account stays in this&nbsp;browser.
     </p>
     <div class="foot-end">
       <p class="copy">© 2026 Kerning<span class="hero-dot" aria-hidden="true"> · </span>Crafted by <a href="https://martinandrle.com/">Martin&nbsp;Andrle</a></p>
@@ -2468,12 +2604,17 @@
 <script src="taste.js"></script>
 <script src="merge.js"></script>
 <script src="reader.js?v=2ef74f4a59"></script>
+<script src="jobs-filter.js?v=loc"></script>
 <script>
 "use strict";
 
 const {
   LEXICON, domainOf, normalizeArticleUrl, looksLikeWebUrl, canonUrl, lexiconEntryHits, tokensOf, isPackPerson,
 } = KerningTaste;
+const {
+  JOB_ROLE_LABELS, JOB_ROLE_ORDER, JOB_SENIORITY_LABELS, JOB_SENIORITY_ORDER,
+  JOB_LOC_LABELS, JOB_LOC_ORDER, jobRoleKeys, jobSeniorityKey, jobLocationKeys,
+} = KerningJobs;
 
 /* ---------------------------------------------------------------- */
 /* Config                                                            */
@@ -2704,9 +2845,13 @@ let jobsPack = null;
 let jobsStatus = "idle"; // idle | loading | ready | error | missing
 let jobsQuery = "";
 let jobsLocations = []; // empty = all locations
+let jobsRoles = []; // empty = all roles
+let jobsLevels = []; // empty = all seniority
 
 function setTab(name, opts) {
-  const next = name || "digest";
+  // Taste lives under Account; keep #taste as an alias.
+  let next = name || "digest";
+  if (next === "taste") next = "account";
   tab = next;
   if (!opts || opts.hash !== false) {
     const hash = next === "digest" ? "" : "#" + next;
@@ -2720,49 +2865,41 @@ function setTab(name, opts) {
 
 const JOBS_MAX_AGE_MS = 30 * 86400000;
 const JOBS_NEW_MS = 3 * 86400000;
+const JOBS_UNSIGNED_LIMIT = 12;
+const JOB_UNVERIFIED_ICON = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">'
+  + '<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>'
+  + '<path d="M9.2 9.4a2.85 2.85 0 1 1 3.55 2.72c-.78.4-1.25 1.05-1.25 1.88"'
+  + ' stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>'
+  + '<circle cx="12" cy="17.15" r="1.05" fill="currentColor"/></svg>';
 const JOBS_LOC_KEY = "kerning-jobs-location";
-const JOB_LOC_LABELS = {
-  remote: "Remote",
-  uk: "United Kingdom",
-  germany: "Germany",
-  portugal: "Portugal",
-  czechia: "Czechia",
-  denmark: "Denmark",
-  netherlands: "Netherlands",
-  france: "France",
-  ireland: "Ireland",
-  poland: "Poland",
-  sweden: "Sweden",
-  switzerland: "Switzerland",
-  other: "Elsewhere",
-  unspecified: "Unspecified",
-};
+const JOBS_ROLE_KEY = "kerning-jobs-role";
+const JOBS_LEVEL_KEY = "kerning-jobs-seniority";
 
-function normalizeJobsLocations(raw) {
+function normalizeJobsFacet(raw, labels) {
   let list = raw;
   if (typeof list === "string") {
-    try { list = JSON.parse(list); } catch (e) {
-      list = (list && list !== "all" && JOB_LOC_LABELS[list]) ? [list] : [];
-    }
+    try { list = JSON.parse(list); } catch (e) { list = []; }
   }
   if (!Array.isArray(list)) return [];
-  return list.filter(function (v) {
-    return v && v !== "all" && JOB_LOC_LABELS[v];
-  });
+  return list.filter(function (v) { return v && labels[v]; });
 }
 
-function jobsLocationTriggerLabel(selected) {
+function jobsFacetTriggerLabel(selected, labels, allLabel) {
   const sel = selected || [];
-  if (!sel.length) return "All locations";
-  const labels = sel.map(function (v) { return JOB_LOC_LABELS[v] || v; });
-  if (labels.length === 1) return labels[0];
-  if (labels.length === 2) return labels[0] + ", " + labels[1];
-  return labels[0] + " +" + (labels.length - 1);
+  if (!sel.length) return allLabel;
+  const names = sel.map(function (v) { return labels[v] || v; });
+  if (names.length === 1) return names[0];
+  if (names.length === 2) return names[0] + ", " + names[1];
+  return names[0] + " +" + (names.length - 1);
 }
 
 try {
   const savedLoc = localStorage.getItem(JOBS_LOC_KEY);
-  if (savedLoc) jobsLocations = normalizeJobsLocations(savedLoc);
+  if (savedLoc) jobsLocations = normalizeJobsFacet(savedLoc, JOB_LOC_LABELS);
+  const savedRole = localStorage.getItem(JOBS_ROLE_KEY);
+  if (savedRole) jobsRoles = normalizeJobsFacet(savedRole, JOB_ROLE_LABELS);
+  const savedLevel = localStorage.getItem(JOBS_LEVEL_KEY);
+  if (savedLevel) jobsLevels = normalizeJobsFacet(savedLevel, JOB_SENIORITY_LABELS);
 } catch (e) { /* keep all */ }
 
 function jobsItems() {
@@ -2781,115 +2918,132 @@ function jobIsNew(it) {
   return !isNaN(seen) && (Date.now() - seen) <= JOBS_NEW_MS;
 }
 
-// Remote tied to a city/country (Remote · Lisbon, Remote (UK-based), …).
-function jobRemoteIsCountryTied(loc) {
-  const l = String(loc || "").toLowerCase();
-  if (!/\bremote\b/.test(l)) return false;
-  if (/\b(europe|emea|eu|worldwide|global|anywhere)\b/.test(l)
-    && !/\b(lisbon|berlin|london|prague|paris|amsterdam|dublin|warsaw|copenhagen|portugal|germany|france|poland|denmark|sweden|ireland|netherlands|uk-based|us-based)\b/.test(l)) {
-    return false;
-  }
-  return !!(
-    /\b(lisbon|lisboa|porto|aveiro|coimbra|berlin|london|cardiff|prague|praha|pardubice|paris|amsterdam|dublin|warsaw|copenhagen|stockholm|zurich|zürich|magdeburg)\b/.test(l)
-    || /\b(portugal|germany|france|poland|denmark|sweden|ireland|netherlands|czechia|czech|ukraine)\b/.test(l)
-    || /remote\s*\(\s*(uk|us|usa|u\.s\.|canada|germany|france|poland|portugal|spain|netherlands|denmark|sweden|italy|norway|finland)[^)]*\)/.test(l)
-    || /\b(uk|us|usa|canada)-based\b/.test(l)
-    || /all france\s*\(remote\)/.test(l)
-  );
-}
-
-function jobIsTrulyRemote(loc) {
-  const l = String(loc || "").toLowerCase().trim();
-  if (!/\bremote\b/.test(l)) return false;
-  return !jobRemoteIsCountryTied(l);
-}
-
-function jobLocationKey(it) {
-  const loc = String((it && it.location) || "").trim();
-  if (!loc) return "unspecified";
-  const l = loc.toLowerCase();
-  // Truly remote (Europe / worldwide) — not remote-within-one-country.
-  if (jobIsTrulyRemote(loc)) return "remote";
-  if (/prague|praha|czech|czechia|pardubice/.test(l)) return "czechia";
-  if (/lisbon|lisboa|porto|aveiro|portugal|coimbra/.test(l)) return "portugal";
-  if (/berlin|germany|magdeburg/.test(l)) return "germany";
-  if (/london|united kingdom|\buk\b|cardiff|england|scotland|wales/.test(l)) return "uk";
-  if (/copenhagen|denmark|\bdk\b/.test(l)) return "denmark";
-  if (/amsterdam|netherlands|holland/.test(l)) return "netherlands";
-  if (/paris|france/.test(l)) return "france";
-  if (/dublin|ireland/.test(l)) return "ireland";
-  if (/warsaw|wroc(?:law|ław)|poland/.test(l)) return "poland";
-  if (/stockholm|sweden/.test(l)) return "sweden";
-  if (/zurich|zürich|switzerland/.test(l)) return "switzerland";
-  return "other";
-}
-
 function jobsLocationOptions() {
-  const counts = {};
-  jobsItems().forEach((it) => {
-    const key = jobLocationKey(it);
-    counts[key] = (counts[key] || 0) + 1;
+  return jobsCountedOptions(JOB_LOC_ORDER, JOB_LOC_LABELS, function (it) {
+    return jobLocationKeys(it && it.location);
   });
-  const order = [
-    "uk", "germany", "portugal", "czechia", "denmark", "netherlands",
-    "france", "ireland", "poland", "sweden", "switzerland", "other", "unspecified",
-  ];
-  // Always offer Remote (true remote only — not Remote · Lisbon / UK-based).
-  const items = [{ v: "remote", label: JOB_LOC_LABELS.remote }];
-  order.forEach((key) => {
-    if (!counts[key]) return;
-    items.push({ v: key, label: JOB_LOC_LABELS[key] || key });
-  });
-  return items;
 }
 
-function persistJobsLocations() {
+function jobsCountedOptions(order, labels, keyOf) {
+  const counts = {};
+  jobsItems().forEach(function (it) {
+    const keys = keyOf(it);
+    const list = Array.isArray(keys) ? keys : [keys];
+    list.forEach(function (key) {
+      if (!labels[key]) return;
+      counts[key] = (counts[key] || 0) + 1;
+    });
+  });
+  return order.filter(function (key) { return counts[key]; }).map(function (key) {
+    return { v: key, label: labels[key] };
+  });
+}
+
+function persistJobsFacet(key, selected) {
   try {
-    localStorage.setItem(JOBS_LOC_KEY, JSON.stringify(jobsLocations));
+    localStorage.setItem(key, JSON.stringify(selected));
   } catch (e) { /* ignore */ }
 }
 
-function syncJobsLocUI() {
-  const valueEl = document.getElementById("jobs-loc-value");
-  const list = document.getElementById("jobs-loc-list");
-  if (valueEl) valueEl.textContent = jobsLocationTriggerLabel(jobsLocations);
+function jobsLocSpec() {
+  return {
+    id: "jobs-loc",
+    slot: "jobs-loc-slot",
+    label: "Location",
+    allLabel: "All locations",
+    labels: JOB_LOC_LABELS,
+    options: jobsLocationOptions,
+    get: function () { return jobsLocations; },
+    set: function (next) {
+      jobsLocations = next;
+      persistJobsFacet(JOBS_LOC_KEY, jobsLocations);
+    },
+  };
+}
+
+function jobsRoleSpec() {
+  return {
+    id: "jobs-role",
+    slot: "jobs-role-slot",
+    label: "Role",
+    allLabel: "All roles",
+    labels: JOB_ROLE_LABELS,
+    options: function () {
+      return jobsCountedOptions(JOB_ROLE_ORDER, JOB_ROLE_LABELS, function (it) {
+        return jobRoleKeys(it && it.title);
+      });
+    },
+    get: function () { return jobsRoles; },
+    set: function (next) {
+      jobsRoles = next;
+      persistJobsFacet(JOBS_ROLE_KEY, jobsRoles);
+    },
+  };
+}
+
+function jobsLevelSpec() {
+  return {
+    id: "jobs-level",
+    slot: "jobs-level-slot",
+    label: "Seniority",
+    allLabel: "All levels",
+    labels: JOB_SENIORITY_LABELS,
+    options: function () {
+      return jobsCountedOptions(JOB_SENIORITY_ORDER, JOB_SENIORITY_LABELS, function (it) {
+        return jobSeniorityKey(it && it.title);
+      });
+    },
+    get: function () { return jobsLevels; },
+    set: function (next) {
+      jobsLevels = next;
+      persistJobsFacet(JOBS_LEVEL_KEY, jobsLevels);
+    },
+  };
+}
+
+function syncJobsFacetUI(spec) {
+  const selected = spec.get() || [];
+  const valueEl = document.getElementById(spec.id + "-value");
+  const list = document.getElementById(spec.id + "-list");
+  if (valueEl) valueEl.textContent = jobsFacetTriggerLabel(selected, spec.labels, spec.allLabel);
   if (!list) return;
-  const selected = {};
-  jobsLocations.forEach(function (v) { selected[v] = true; });
+  const on = {};
+  selected.forEach(function (v) { on[v] = true; });
   list.querySelectorAll(".sel-opt").forEach(function (opt) {
-    const on = !!selected[opt.getAttribute("data-value")];
-    opt.setAttribute("aria-selected", on ? "true" : "false");
+    const chosen = !!on[opt.getAttribute("data-value")];
+    opt.setAttribute("aria-selected", chosen ? "true" : "false");
     const check = opt.querySelector(".sel-check");
-    if (check) check.innerHTML = on ? SEL_CHECK : "";
+    if (check) check.innerHTML = chosen ? SEL_CHECK : "";
   });
 }
 
-function jobsLocMultiHTML(items, selected) {
+function jobsMultiHTML(spec, items, selected) {
   const sel = selected || [];
   const selectedMap = {};
   sel.forEach(function (v) { selectedMap[v] = true; });
   const opts = items.map(function (it) {
     const on = !!selectedMap[it.v];
-    return '<li role="option" class="sel-opt" id="jobs-loc-opt-' + esc(String(it.v)) + '" data-value="'
+    return '<li role="option" class="sel-opt" id="' + spec.id + "-opt-" + esc(String(it.v)) + '" data-value="'
       + esc(String(it.v)) + '" data-label="' + esc(it.label) + '" aria-selected="'
       + (on ? "true" : "false") + '"><span class="sel-check" aria-hidden="true">'
       + (on ? SEL_CHECK : "") + '</span><span class="sel-opt-label">' + esc(it.label)
       + "</span></li>";
   }).join("");
-  return '<div class="tfield tfield--sel" id="jobs-loc-field">'
-    + '<label id="jobs-loc-label" for="jobs-loc-trigger">Location</label>'
-    + '<button type="button" class="sel-trigger" id="jobs-loc-trigger"'
-    + ' aria-haspopup="listbox" aria-expanded="false" aria-controls="jobs-loc-list"'
-    + ' aria-labelledby="jobs-loc-label jobs-loc-value">'
-    + '<span class="sel-value" id="jobs-loc-value">' + esc(jobsLocationTriggerLabel(sel)) + "</span>"
+  return '<div class="tfield tfield--sel" id="' + spec.id + '-field">'
+    + '<label id="' + spec.id + '-label" for="' + spec.id + '-trigger">' + esc(spec.label) + "</label>"
+    + '<button type="button" class="sel-trigger" id="' + spec.id + '-trigger"'
+    + ' aria-haspopup="listbox" aria-expanded="false" aria-controls="' + spec.id + '-list"'
+    + ' aria-labelledby="' + spec.id + "-label " + spec.id + '-value">'
+    + '<span class="sel-value" id="' + spec.id + '-value">'
+    + esc(jobsFacetTriggerLabel(sel, spec.labels, spec.allLabel)) + "</span>"
     + '<span class="sel-chevron" aria-hidden="true">' + SEL_CHEV + "</span></button>"
-    + '<ul class="sel-list" id="jobs-loc-list" role="listbox" aria-multiselectable="true" hidden'
-    + ' aria-labelledby="jobs-loc-label">' + opts + "</ul></div>";
+    + '<ul class="sel-list" id="' + spec.id + '-list" role="listbox" aria-multiselectable="true" hidden'
+    + ' aria-labelledby="' + spec.id + '-label">' + opts + "</ul></div>";
 }
 
-function bindJobsLocMulti() {
-  const trigger = document.getElementById("jobs-loc-trigger");
-  const list = document.getElementById("jobs-loc-list");
+function bindJobsMulti(spec) {
+  const trigger = document.getElementById(spec.id + "-trigger");
+  const list = document.getElementById(spec.id + "-list");
   if (!trigger || !list || list.dataset.bound) return;
   list.dataset.bound = "1";
 
@@ -2930,12 +3084,12 @@ function bindJobsLocMulti() {
   }
   function toggle(opt) {
     const value = opt.getAttribute("data-value");
-    if (!value || !JOB_LOC_LABELS[value]) return;
-    const idx = jobsLocations.indexOf(value);
-    if (idx >= 0) jobsLocations = jobsLocations.filter(function (v) { return v !== value; });
-    else jobsLocations = jobsLocations.concat([value]);
-    persistJobsLocations();
-    syncJobsLocUI();
+    if (!value || !spec.labels[value]) return;
+    const cur = spec.get() || [];
+    const next = cur.indexOf(value) >= 0
+      ? cur.filter(function (v) { return v !== value; })
+      : cur.concat([value]);
+    spec.set(next);
     if (tab === "jobs") renderJobs();
   }
 
@@ -2972,44 +3126,83 @@ function bindJobsLocMulti() {
   };
 }
 
-function ensureJobsLocationField() {
-  const slot = document.getElementById("jobs-loc-slot");
+function ensureJobsFacet(spec) {
+  const slot = document.getElementById(spec.slot);
   if (!slot || typeof SEL_CHEV === "undefined") return;
-  const items = jobsLocationOptions();
+  const items = spec.options();
   const allowed = {};
   items.forEach(function (it) { allowed[it.v] = true; });
-  jobsLocations = jobsLocations.filter(function (v) { return allowed[v]; });
+  const prev = spec.get() || [];
+  const current = prev.filter(function (v) { return allowed[v]; });
+  if (current.length !== prev.length) spec.set(current);
   const sig = items.map(function (it) { return it.v; }).join("|");
-  const list = document.getElementById("jobs-loc-list");
+  const list = document.getElementById(spec.id + "-list");
   const open = list && !list.hidden;
-  if (slot.dataset.sig !== sig || !document.getElementById("jobs-loc-trigger")) {
+  if (slot.dataset.sig !== sig || !document.getElementById(spec.id + "-trigger")) {
     slot.dataset.sig = sig;
-    slot.innerHTML = jobsLocMultiHTML(items, jobsLocations);
+    slot.innerHTML = jobsMultiHTML(spec, items, current);
     bindSelChrome();
-    bindJobsLocMulti();
+    bindJobsMulti(spec);
     if (open) {
-      const nextList = document.getElementById("jobs-loc-list");
-      const nextTrigger = document.getElementById("jobs-loc-trigger");
+      const nextList = document.getElementById(spec.id + "-list");
+      const nextTrigger = document.getElementById(spec.id + "-trigger");
       if (nextList && nextTrigger) {
         nextList.hidden = false;
         nextTrigger.setAttribute("aria-expanded", "true");
       }
     }
   } else {
-    syncJobsLocUI();
+    syncJobsFacetUI(spec);
+  }
+}
+
+function ensureJobsFilters() {
+  ensureJobsFacet(jobsLocSpec());
+  ensureJobsFacet(jobsRoleSpec());
+  ensureJobsFacet(jobsLevelSpec());
+}
+
+function pruneJobsSelections() {
+  if (jobsStatus !== "ready") return;
+  const presentRole = {};
+  const presentLevel = {};
+  jobsItems().forEach(function (it) {
+    jobRoleKeys(it && it.title).forEach(function (key) { presentRole[key] = true; });
+    presentLevel[jobSeniorityKey(it && it.title)] = true;
+  });
+  const roles = (jobsRoles || []).filter(function (v) { return presentRole[v]; });
+  const levels = (jobsLevels || []).filter(function (v) { return presentLevel[v]; });
+  if (roles.length !== (jobsRoles || []).length) {
+    jobsRoles = roles;
+    persistJobsFacet(JOBS_ROLE_KEY, jobsRoles);
+  }
+  if (levels.length !== (jobsLevels || []).length) {
+    jobsLevels = levels;
+    persistJobsFacet(JOBS_LEVEL_KEY, jobsLevels);
   }
 }
 
 function jobsVisible() {
+  pruneJobsSelections();
   const q = jobsQuery.trim().toLowerCase();
   const locs = jobsLocations || [];
+  const roles = jobsRoles || [];
+  const levels = jobsLevels || [];
   const items = jobsItems().slice().sort((a, b) => {
     const an = jobIsNew(a) ? 0 : 1;
     const bn = jobIsNew(b) ? 0 : 1;
     if (an !== bn) return an - bn;
     return (Number(b.posted_at) || 0) - (Number(a.posted_at) || 0);
   }).filter((it) => {
-    if (locs.length && locs.indexOf(jobLocationKey(it)) < 0) return false;
+    if (locs.length) {
+      const locKeys = jobLocationKeys(it && it.location);
+      if (!locKeys.some(function (key) { return locs.indexOf(key) >= 0; })) return false;
+    }
+    if (roles.length) {
+      const keys = jobRoleKeys(it && it.title);
+      if (!keys.some(function (key) { return roles.indexOf(key) >= 0; })) return false;
+    }
+    if (levels.length && levels.indexOf(jobSeniorityKey(it && it.title)) < 0) return false;
     if (!q) return true;
     const hay = [it.title, it.company, it.location, it.source]
       .map((x) => String(x || "").toLowerCase()).join(" ");
@@ -3044,52 +3237,79 @@ async function loadJobs() {
   if (tab === "jobs") render();
 }
 
+function setJobsGate(html) {
+  const el = document.getElementById("jobs-gate");
+  if (!el) return;
+  el.hidden = !html;
+  el.innerHTML = html || "";
+  if (html) el.setAttribute("aria-labelledby", "jobs-gate-h");
+  else el.removeAttribute("aria-labelledby");
+}
+
 function renderJobs() {
   const statusEl = document.getElementById("jobs-status");
   const listEl = document.getElementById("jobs-list");
   if (!statusEl || !listEl) return;
   const foot = document.getElementById("footer-note");
   if (foot) {
-    foot.innerHTML = "Design roles in Europe from company career pages"
-      + " (and LinkedIn when configured). Opens on the site.";
+    foot.textContent = "Design roles in Europe from company career pages and LinkedIn. Opens on the site.";
   }
   if (jobsStatus === "loading" || jobsStatus === "idle") {
     statusEl.innerHTML = '<p class="note load-copy"><span class="load-copy-text">Opening jobs\u2026</span></p>';
     listEl.innerHTML = "";
+    setJobsGate("");
     return;
   }
   if (jobsStatus === "error") {
     statusEl.innerHTML = '<div class="empty"><h2>Couldn\u2019t load jobs.</h2>'
       + '<p class="note">Check your connection, then try again.</p></div>';
     listEl.innerHTML = "";
+    setJobsGate("");
     return;
   }
   const all = jobsItems();
-  ensureJobsLocationField();
+  ensureJobsFilters();
   const visible = jobsVisible();
+  const jobsBtn = document.querySelector('[data-tab="jobs"]');
+  if (jobsBtn && tab === "jobs" && jobsStatus === "ready") {
+    jobsBtn.textContent = "Jobs" + (visible.length ? " (" + visible.length + ")" : "");
+  }
   if (!all.length) {
     statusEl.innerHTML = '<div class="empty"><h2>No open roles yet.</h2>'
-      + '<p class="note">Jobs appear after collect writes <code>jobs.json</code> '
-      + "from company career boards (and LinkedIn when <code>APIFY_TOKEN</code> is&nbsp;set).</p></div>";
+      + '<p class="note">New roles show up after the next collect from career pages and LinkedIn.</p></div>';
     listEl.innerHTML = "";
+    setJobsGate("");
     return;
   }
+  const gated = !accountUser() && visible.length > JOBS_UNSIGNED_LIMIT;
+  const shown = gated ? visible.slice(0, JOBS_UNSIGNED_LIMIT) : visible;
   const region = (jobsPack && jobsPack.region) || "europe";
   const regionLabel = region === "europe" ? "Europe" : region;
-  const filtered = !!(jobsQuery.trim() || (jobsLocations && jobsLocations.length));
+  const filtered = !!(jobsQuery.trim()
+    || (jobsLocations && jobsLocations.length)
+    || (jobsRoles && jobsRoles.length)
+    || (jobsLevels && jobsLevels.length));
+  const ofCount = gated
+    ? visible.length
+    : (filtered && visible.length !== all.length ? all.length : 0);
   let head = '<p class="primer primer--period">' + esc(regionLabel)
-    + " \u00b7 " + visible.length + " open"
-    + (filtered && visible.length !== all.length ? " of " + all.length : "")
-    + ", sorted by newest.</p>";
+    + " \u00b7 " + (ofCount ? shown.length + " of " + ofCount + " open" : shown.length + " open")
+    + " \u00b7 sorted by newest.</p>";
   if (!visible.length) {
     head = '<div class="empty"><h2>No matches.</h2>'
-      + '<p class="note">Try another location or search, or clear the&nbsp;filters.</p></div>';
+      + '<p class="note">Try another role, seniority, location, or search, or clear the&nbsp;filters.</p></div>';
     statusEl.innerHTML = head;
     listEl.innerHTML = "";
+    setJobsGate("");
     return;
   }
   statusEl.innerHTML = head;
-  listEl.innerHTML = visible.map((it) => {
+  setJobsGate(gated
+    ? '<h2 id="jobs-gate-h">Sign in to see all the&nbsp;jobs</h2>'
+      + '<p class="note">Twelve show without an&nbsp;account.</p>'
+      + '<button type="button" class="btn ui-btn" id="jobs-signin">Sign in</button>'
+    : "");
+  listEl.innerHTML = shown.map((it) => {
     const when = it.posted_at ? timeAgo(Number(it.posted_at)) : "";
     const fresh = jobIsNew(it);
     const meta = [
@@ -3097,20 +3317,79 @@ function renderJobs() {
       it.location ? '<span>' + esc(it.location) + "</span>" : "",
       when ? "<time>" + esc(when) + "</time>" : "",
     ].filter(Boolean).join("");
+    const unverified = (it.status || "") === "unverified"
+      ? ('<button type="button" class="job-unverified"'
+        + ' aria-label="This listing couldn&rsquo;t be verified">'
+        + JOB_UNVERIFIED_ICON
+        + '<span class="job-unverified-tip" aria-hidden="true">This listing couldn&rsquo;t be&nbsp;verified</span>'
+        + "</button>")
+      : "";
+    const freshBadge = fresh
+      ? '<span class="badge badge--secondary" data-slot="badge">New</span>'
+      : "";
     return '<li class="item item--plain">'
       + '<div class="body">'
       + '<div class="jobs-title-row">'
+      + '<span class="jobs-title-name">'
       + '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">'
       + esc(it.title) + "</a>"
-      + (fresh
-        ? '<span class="badge badge--secondary" data-slot="badge">New</span>'
-        : "")
+      + unverified
+      + "</span>"
+      + freshBadge
       + "</div>"
       + '<div class="meta">' + meta + "</div>"
       + "</div></li>";
   }).join("");
+  // #region agent log
+  try {
+    const hrefs = Array.from(listEl.querySelectorAll("a.title")).slice(0, 5).map((a) => ({
+      text: (a.textContent || "").slice(0, 80),
+      href: a.getAttribute("href") || "",
+    }));
+    fetch("http://127.0.0.1:7536/ingest/5fc97800-fa91-48b0-9802-bd001323a6c4", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Debug-Session-Id": "49c8d4" },
+      body: JSON.stringify({
+        sessionId: "49c8d4",
+        hypothesisId: "A",
+        location: "index.html:renderJobs",
+        message: "jobs list first 5 hrefs",
+        data: { hrefs: hrefs },
+        timestamp: Date.now(),
+      }),
+    }).catch(() => {});
+  } catch (err) {}
+  // #endregion
+  if (!listEl.dataset.dbgClick) {
+    listEl.dataset.dbgClick = "1";
+    listEl.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("a.title");
+      if (!a) return;
+      // #region agent log
+      fetch("http://127.0.0.1:7536/ingest/5fc97800-fa91-48b0-9802-bd001323a6c4", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Debug-Session-Id": "49c8d4" },
+        body: JSON.stringify({
+          sessionId: "49c8d4",
+          hypothesisId: "A-E",
+          location: "index.html:jobs-list-click",
+          message: "job title click",
+          data: {
+            href: a.getAttribute("href") || "",
+            text: (a.textContent || "").slice(0, 80),
+            hasDataRead: a.hasAttribute("data-read"),
+            defaultPrevented: e.defaultPrevented,
+          },
+          timestamp: Date.now(),
+        }),
+      }).catch(() => {});
+      // #endregion
+    });
+  }
 }
 let tastePane = "taste";
+let accountPane = "taste"; // sources | taste | account
+let scrollAccountNewsletter = false;
 let spiderOpenId = "";
 let resourceOpen = { rss: false, github: false, substack: false };
 let peopleOpen = { "martin-x": false, x: false, bsky: false, substack: false };
@@ -4600,14 +4879,10 @@ function accountUser() {
 function renderAuthSlot() {
   const slot = document.getElementById("auth-slot");
   if (!slot) return;
-  if ((hostedMode && me) || (syncMode && !hostedMode)) {
-    slot.classList.add("hidden");
-    slot.innerHTML = "";
-    renderAccountTab();
-    return;
-  }
   slot.classList.add("hidden");
   slot.innerHTML = "";
+  // Account always hosts Taste (and sign-in / sync when available).
+  renderAccountTab();
 }
 
 async function signOut(e) {
@@ -4681,14 +4956,18 @@ async function syncLoadClient() {
     if (!changed) return;
     resetAccountState();
     if (!user) {
-      rerenderAccount();
+      if (tab === "jobs") render();
+      else rerenderAccount();
       return;
     }
     // Supabase warns against awaiting its own calls inside this callback.
     setTimeout(() => {
       ensureWeeklyPref()
         .then(() => syncNow())
-        .then(() => { if (tab === "account") rerenderAccount(); });
+        .then(() => {
+          if (tab === "jobs") render();
+          else if (tab === "account") rerenderAccount();
+        });
     }, 0);
   });
   return syncClient;
@@ -4809,6 +5088,7 @@ function resetAccountState() {
   accountBusy = { signin: false, sync: false, weekly: false };
   weeklyPref = null;
   weeklyLoading = false;
+  accountPane = "taste";
 }
 
 function rerenderAccount(focusId) {
@@ -4825,9 +5105,7 @@ function rerenderAccount(focusId) {
 }
 
 function accountSignedOutHTML() {
-  return '<p class="note taste-primer">Keep saved stories, ratings, people, and resources on every device. '
-    + "We&rsquo;ll email you a sign-in link, so there&rsquo;s no&nbsp;password.</p>"
-    + "<p class=\"note\">You&rsquo;ll get the last seven days by email, ranked by your&nbsp;taste. Turn it off anytime.</p>"
+  return '<p class="note taste-primer">Sign in by email&nbsp;&mdash; no password. Saves, ratings, and an optional newsletter stay with this&nbsp;account.</p>'
     + '<section class="tsec tsec--ruled" aria-labelledby="account-signin">'
     + '<h2 id="account-signin">Sign in</h2>'
     + '<form class="tadd" id="account-form" novalidate>'
@@ -4841,40 +5119,47 @@ function accountSignedOutHTML() {
     + "</section>";
 }
 
-function accountSignedInHTML() {
-  const user = accountUser();
-  let weekly = "";
-  if (weeklyEmailVisible()) {
-    const ready = weeklyPref && !weeklyPref.error;
-    const on = ready && weeklyPref.on;
-    const lock = !ready || accountBusy.weekly;
-    let when = "";
-    if (on) {
-      when = '<div class="tadd tadd--when" id="account-weekly-when">'
-        + selFieldHTML("account-weekly-day", "Day", WEEKLY_DAYS, weeklyPref.send_dow, lock)
-        + selFieldHTML("account-weekly-slot", "Time", WEEKLY_SLOTS, weeklyPref.send_slot, lock)
-        + "</div>";
-    }
-    weekly = '<section class="tsec tsec--ruled" aria-labelledby="account-weekly-h">'
-      + '<h2 id="account-weekly-h">Weekly email</h2>'
-      + '<label class="acct-check"><span class="chk-wrap">'
-      + '<input type="checkbox" class="chk-native" id="account-weekly"'
-      + (on ? " checked" : "")
-      + (lock ? " disabled" : "") + ">"
-      + '<span class="chk" aria-hidden="true"><span class="chk-mark">' + CHK_MARK
-      + "</span></span></span>"
-      + "<span>Get the last seven days by email, ranked by your taste.</span></label>"
-      + when
-      + '<p class="note" id="account-weekly-msg" role="status">' + esc(accountMsg.weekly) + "</p>"
-      + "</section>";
+function accountIntroHTML(user) {
+  return '<p class="note taste-primer">Signed in as <strong>'
+    + esc((user && user.email) || "your account") + "</strong>.</p>";
+}
+
+function accountEmailHTML() {
+  if (!weeklyEmailVisible()) return "";
+  const ready = weeklyPref && !weeklyPref.error;
+  const on = ready && weeklyPref.on;
+  const lock = !ready || accountBusy.weekly;
+  let when = "";
+  if (on) {
+    when = '<div class="tadd tadd--when" id="account-weekly-when">'
+      + selFieldHTML("account-weekly-day", "Day", WEEKLY_DAYS, weeklyPref.send_dow, lock)
+      + selFieldHTML("account-weekly-slot", "Time", WEEKLY_SLOTS, weeklyPref.send_slot, lock)
+      + "</div>";
   }
+  return '<section class="tsec" id="account-newsletter" aria-labelledby="account-weekly-h">'
+    + '<h2 id="account-weekly-h">Newsletter</h2>'
+    + '<label class="acct-check"><span class="chk-wrap">'
+    + '<input type="checkbox" class="chk-native" id="account-weekly"'
+    + (on ? " checked" : "")
+    + (lock ? " disabled" : "") + ">"
+    + '<span class="chk" aria-hidden="true"><span class="chk-mark">' + CHK_MARK
+    + "</span></span></span>"
+    + "<span>Weekly newsletter with the last seven days, ranked by your taste.</span></label>"
+    + when
+    + '<p class="note" id="account-weekly-msg" role="status">' + esc(accountMsg.weekly) + "</p>"
+    + "</section>";
+}
+
+function accountSettingsHTML() {
+  const user = accountUser();
+  const intro = user ? accountIntroHTML(user) : "";
   const sync = hostedMode
-    ? '<section class="tsec tsec--ruled" aria-labelledby="account-sync-h">'
+    ? '<section class="tsec" aria-labelledby="account-sync-h">'
       + '<h2 id="account-sync-h">This account</h2>'
       + '<p class="note">' + esc(syncedSummary()) + "</p>"
       + "<p class=\"note\">Ratings and Taste stay with this account as you&nbsp;edit.</p>"
       + "</section>"
-    : '<section class="tsec tsec--ruled" aria-labelledby="account-sync-h">'
+    : '<section class="tsec" aria-labelledby="account-sync-h">'
       + '<h2 id="account-sync-h">Sync</h2>'
       + '<p class="note">' + esc(syncedSummary()) + "</p>"
       + '<div class="acct-sync"><p class="note">' + esc(syncedLabel()) + "</p>"
@@ -4882,21 +5167,86 @@ function accountSignedInHTML() {
       + (accountBusy.sync ? " disabled>Syncing\u2026" : ">Sync now") + "</button></div></div>"
       + '<p class="field-err" id="account-sync-msg" role="status">' + esc(accountMsg.sync) + "</p>"
       + "</section>";
-  return '<p class="note taste-primer">Signed in as <strong>' + esc((user && user.email) || "your account") + "</strong>.</p>"
+  return intro
     + sync
-    + weekly
+    + accountEmailHTML()
     + '<div class="acts">'
     + '<button type="button" class="btn" id="account-sign-out">Sign out</button>'
     + '<button type="button" class="btn down" id="account-delete">Delete synced data</button></div>';
 }
 
+function setAccountPaneChips() {
+  document.querySelectorAll("#account-panes .chip").forEach((c) => {
+    const on = c.dataset.accountPane === accountPane;
+    c.classList.toggle("on", on);
+    c.setAttribute("aria-checked", on ? "true" : "false");
+  });
+}
+
+function showAccountPane(name) {
+  const taste = document.getElementById("account-pane-taste");
+  const settings = document.getElementById("account-pane-settings");
+  // name falsy → hide every pane (signed-out Account is sign-in only).
+  const onTaste = name === "taste" || name === "sources";
+  if (taste) taste.classList.toggle("hidden", !onTaste);
+  if (settings) settings.classList.toggle("hidden", name !== "account");
+}
+
+function applyAccountPane(name) {
+  if (name !== "sources" && name !== "taste" && name !== "account") name = "taste";
+  if (name === "sources" || name === "taste") {
+    if (name !== "taste") spiderOpenId = "";
+    tastePane = name;
+  }
+  accountPane = name;
+  setAccountPaneChips();
+  showAccountPane(accountPane);
+  moveSelDot(document.getElementById("account-panes"), true);
+  if (accountPane === "taste" || accountPane === "sources") {
+    renderTaste();
+    document.querySelectorAll(".net").forEach((g) => moveSelDot(g, false));
+  }
+}
+
 function renderAccount() {
-  const el = document.getElementById("view-account");
-  if (!el) return;
+  const el = document.getElementById("account-body");
+  const panesWrap = document.getElementById("account-panes-wrap");
+  if (!el || !panesWrap) return;
   const user = accountUser();
-  el.innerHTML = user ? accountSignedInHTML() : accountSignedOutHTML();
-  bindAccount();
-  if (user && (!weeklyPref || weeklyPref.error) && !weeklyLoading) ensureWeeklyPref();
+  const showAuth = hostedMode || syncMode || syncConfigured();
+  const settingsPane = document.getElementById("account-pane-settings");
+
+  if (user) {
+    el.innerHTML = "";
+    panesWrap.hidden = false;
+    if (settingsPane) settingsPane.innerHTML = accountSettingsHTML();
+    setAccountPaneChips();
+    showAccountPane(accountPane);
+    bindAccount();
+    if (accountPane === "sources") tastePane = "sources";
+    else if (accountPane === "taste") tastePane = "taste";
+    if (accountPane === "taste" || accountPane === "sources") renderTaste();
+    if ((!weeklyPref || weeklyPref.error) && !weeklyLoading) ensureWeeklyPref();
+  } else if (showAuth) {
+    el.innerHTML = accountSignedOutHTML();
+    panesWrap.hidden = true;
+    if (settingsPane) settingsPane.innerHTML = "";
+    showAccountPane("");
+    bindAccount();
+  } else {
+    el.innerHTML = "";
+    panesWrap.hidden = true;
+    if (settingsPane) settingsPane.innerHTML = "";
+    showAccountPane("");
+  }
+  if (!panesWrap.hidden) moveSelDot(document.getElementById("account-panes"), false);
+  if (scrollAccountNewsletter && user && accountPane === "account") {
+    scrollAccountNewsletter = false;
+    requestAnimationFrame(() => {
+      const anchor = document.getElementById("account-newsletter");
+      if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  }
 }
 
 function bindAccount() {
@@ -4905,7 +5255,6 @@ function bindAccount() {
     const input = document.getElementById("account-email");
     input.oninput = () => { accountDraft = input.value; };
     form.onsubmit = submitSignIn;
-    return;
   }
   const now = document.getElementById("account-sync-now");
   if (now) now.onclick = runSyncNow;
@@ -4918,11 +5267,15 @@ function bindAccount() {
   bindSel("account-weekly-day");
   bindSel("account-weekly-slot");
   bindSelChrome();
-  document.getElementById("account-sign-out").onclick = hostedMode ? signOut : syncSignOut;
-  document.getElementById("account-delete").onclick = () => {
-    document.getElementById("sync-delete-msg").textContent = "";
-    document.getElementById("sync-delete-dialog").showModal();
-  };
+  const signOutBtn = document.getElementById("account-sign-out");
+  if (signOutBtn) signOutBtn.onclick = hostedMode ? signOut : syncSignOut;
+  const deleteBtn = document.getElementById("account-delete");
+  if (deleteBtn) {
+    deleteBtn.onclick = () => {
+      document.getElementById("sync-delete-msg").textContent = "";
+      document.getElementById("sync-delete-dialog").showModal();
+    };
+  }
 }
 
 async function submitSignIn(e) {
@@ -5299,7 +5652,7 @@ async function ensureWeeklyPref() {
   if (res.error) {
     weeklyLoading = false;
     weeklyPref = { error: true };
-    accountMsg.weekly = "The weekly email isn\u2019t set up on the server yet.";
+    accountMsg.weekly = "The newsletter isn\u2019t set up on the server yet.";
     if (tab === "account") rerenderAccount(document.activeElement && document.activeElement.id);
     return;
   }
@@ -5329,10 +5682,10 @@ async function ensureWeeklyPref() {
       const again = await syncClient.from("email_prefs").select(WEEKLY_PREF_COLS).eq("user_id", userId).maybeSingle();
       if (!syncUser || syncUser.id !== userId) return;
       weeklyPref = again.error ? { error: true } : weeklyPrefFromRow(again.data);
-      if (again.error) accountMsg.weekly = "The weekly email isn\u2019t set up on the server yet.";
+      if (again.error) accountMsg.weekly = "The newsletter isn\u2019t set up on the server yet.";
     } else {
       weeklyPref = { error: true };
-      accountMsg.weekly = "The weekly email isn\u2019t set up on the server yet.";
+      accountMsg.weekly = "The newsletter isn\u2019t set up on the server yet.";
     }
   } else {
     weeklyPref = weeklyPrefFromRow({ weekly: true, send_dow: 1, send_slot: "morning", timezone: tz });
@@ -5351,7 +5704,7 @@ async function saveHostedWeekly(fields, focusId, prev) {
     weeklyPref.on = !!me.weekly;
     accountMsg.weekly = weeklyPref.on
       ? "You\u2019ll get it " + weeklyWhenLabel(weeklyPref) + "."
-      : "You won\u2019t get the weekly email anymore.";
+      : "You won\u2019t get the newsletter anymore.";
   } catch (e) {
     weeklyPref = prev;
     accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
@@ -5382,7 +5735,7 @@ async function saveWeeklyOptIn(want) {
     weeklyPref = Object.assign({}, weeklyPrefFromRow(weeklySchedulePayload({ weekly: want })), { on: want });
     accountMsg.weekly = want
       ? "You\u2019ll get it " + weeklyWhenLabel(weeklyPref) + "."
-      : "You won\u2019t get the weekly email anymore.";
+      : "You won\u2019t get the newsletter anymore.";
   }
   rerenderAccount("account-weekly");
 }
@@ -5425,6 +5778,10 @@ async function handleSyncLinks() {
   history.replaceState(null, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
   if (beta === "email") {
     try { localStorage.setItem(BETA_EMAIL_KEY, "1"); } catch (e) { /* private mode */ }
+    accountPane = "account";
+    scrollAccountNewsletter = true;
+    if (tab === "account") rerenderAccount();
+    else setTab("account", { hash: false });
   }
   if (!token) return;
   let ok = false;
@@ -5435,8 +5792,8 @@ async function handleSyncLinks() {
   } catch (e) { /* reported below */ }
   showNotice(
     ok ? "Unsubscribed" : "Couldn\u2019t unsubscribe",
-    ok ? "You won\u2019t get the weekly email anymore. Turn it back on from Account."
-      : "The link didn\u2019t work. Sign in and turn the weekly email off from Account."
+    ok ? "You won\u2019t get the newsletter anymore. Turn it back on from Account."
+      : "The link didn\u2019t work. Sign in and turn the newsletter off from Account."
   );
 }
 
@@ -5564,8 +5921,21 @@ function bindAppearance() {
   }
 }
 
+function handleBetaEmail() {
+  const params = new URLSearchParams(location.search);
+  if (params.get("beta") !== "email") return;
+  params.delete("beta");
+  try { localStorage.setItem(BETA_EMAIL_KEY, "1"); } catch (e) { /* private mode */ }
+  const rest = params.toString();
+  history.replaceState(history.state, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
+  accountPane = "account";
+  scrollAccountNewsletter = true;
+  tab = "account";
+}
+
 async function boot() {
   handleBetaReader();
+  handleBetaEmail();
   loadProfile();
   await resolveViewerTimeZone();
   const kind = await probeHost();
@@ -5585,9 +5955,8 @@ async function boot() {
     renderAuthSlot();
   }
   const hashTab = (location.hash || "").replace(/^#/, "");
-  if (hashTab === "jobs" || hashTab === "saved" || hashTab === "taste" || hashTab === "account") {
-    tab = hashTab;
-  }
+  if (hashTab === "taste" || hashTab === "account") tab = "account";
+  else if (hashTab === "jobs" || hashTab === "saved") tab = hashTab;
   render();
   loadJobs();
   load().then(() => openReaderFromUrl());
@@ -5964,7 +6333,7 @@ function renderDigest() {
 
   if (!rebuildFailed && nRatings === 0 && !hasSeeds() && queue.length && !dates && mode === "live") {
     head = '<p class="primer">This first pass is deliberately broad. Rate a dozen or so '
-      + "stories, or add people and resources on Taste, and the ranking starts "
+      + "stories, or add people and resources under Account, and the ranking starts "
       + "reflecting your taste instead of mine.</p>";
   }
 
@@ -6494,21 +6863,11 @@ function bindSeedForm(formId, inputId, errId, submit, messages) {
 }
 
 function setTastePaneChips() {
-  document.querySelectorAll("#taste-panes .chip").forEach((c) => {
-    const on = c.dataset.tastePane === tastePane;
-    c.classList.toggle("on", on);
-    c.setAttribute("aria-checked", on ? "true" : "false");
-  });
+  setAccountPaneChips();
 }
 
 function applyTastePane(name) {
-  if (name !== "sources" && name !== "taste") name = "taste";
-  if (name !== "taste") spiderOpenId = "";
-  tastePane = name;
-  setTastePaneChips();
-  renderTaste();
-  moveSelDot(document.getElementById("taste-panes"), true);
-  document.querySelectorAll(".net").forEach((g) => moveSelDot(g, false));
+  applyAccountPane(name === "sources" ? "sources" : "taste");
 }
 
 function renderTasteSources() {
@@ -6804,6 +7163,7 @@ function bindTasteRank() {
 
 function renderTaste() {
   const el = document.getElementById("taste-body");
+  if (!el) return;
   setTastePaneChips();
   if (tastePane === "sources") {
     el.innerHTML = renderTasteSources();
@@ -6819,7 +7179,7 @@ function selDotGroups() {
     document.getElementById("tabs"),
     document.getElementById("cadence"),
     document.getElementById("range"),
-    document.getElementById("taste-panes"),
+    document.getElementById("account-panes"),
     document.getElementById("saved-sort"),
   ].concat(Array.from(document.querySelectorAll(".net")));
 }
@@ -6867,7 +7227,6 @@ function render() {
   document.getElementById("view-digest").className = tab === "digest" ? "" : "hidden";
   document.getElementById("view-jobs").className = tab === "jobs" ? "" : "hidden";
   document.getElementById("view-saved").className = tab === "saved" ? "" : "hidden";
-  document.getElementById("view-taste").className = tab === "taste" ? "" : "hidden";
   document.getElementById("view-account").className = tab === "account" ? "" : "hidden";
 
   const q = ranked.filter((it) => !profile.ratings[it.id]).length;
@@ -6883,7 +7242,6 @@ function render() {
   if (tab === "digest") renderDigest();
   else if (tab === "jobs") renderJobs();
   else if (tab === "saved") renderSaved();
-  else if (tab === "taste") renderTaste();
   else if (tab === "account") renderAccount();
   renderAuthSlot();
   syncSelDots(sliding);
@@ -8322,6 +8680,13 @@ if (jobsQ) {
   });
 }
 
+const jobsGate = document.getElementById("jobs-gate");
+if (jobsGate) {
+  jobsGate.addEventListener("click", (e) => {
+    if (e.target.closest("#jobs-signin")) setTab("account");
+  });
+}
+
 document.getElementById("range").onclick = (e) => {
   const b = e.target.closest(".chip");
   if (!b) return;
@@ -8353,19 +8718,20 @@ document.getElementById("cadence").addEventListener("keydown", (e) => {
   e.preventDefault();
 });
 
-document.getElementById("taste-panes").onclick = (e) => {
-  const b = e.target.closest("[data-taste-pane]");
+document.getElementById("account-panes").onclick = (e) => {
+  const b = e.target.closest("[data-account-pane]");
   if (!b) return;
-  applyTastePane(b.dataset.tastePane);
+  applyAccountPane(b.dataset.accountPane);
 };
 
-document.getElementById("taste-panes").addEventListener("keydown", (e) => {
+document.getElementById("account-panes").addEventListener("keydown", (e) => {
   if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-  const chips = Array.from(document.querySelectorAll("#taste-panes [data-taste-pane]"));
+  const chips = Array.from(document.querySelectorAll("#account-panes [data-account-pane]"));
   const i = chips.findIndex((c) => c.classList.contains("on"));
+  if (i < 0 || !chips.length) return;
   const next = chips[(i + (e.key === "ArrowRight" ? 1 : -1) + chips.length) % chips.length];
   next.focus();
-  applyTastePane(next.dataset.tastePane);
+  applyAccountPane(next.dataset.accountPane);
   e.preventDefault();
 });
 

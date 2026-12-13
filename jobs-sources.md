@@ -9,11 +9,16 @@ What Kerning collects automatically vs what to watch by hand.
 | `companies.txt` | Greenhouse / Ashby / Lever public JSON | Europe / remote filter; expand the list freely |
 | StartupJobs.cz | Offers sitemap → JobPosting on detail pages | Czech startup board; robots allow `/` on www |
 | **UX Jobs Weekly** | Substack RSS → Europe-tagged design links | Country editions only (not the US-heavy Remote Jobs Weekly) |
-| **Design Scramble** | beehiiv archive → recent posts’ job links | Europe / DK roles; US-labeled roles dropped |
+| **Design Scramble** | beehiiv sitemap → full archive of `/p/` posts | Europe / DK roles; US-labeled roles dropped |
 | **Hard Problems** | [hardproblems.com/jobs](https://www.hardproblems.com/jobs) embedded JSON | Design roles that are **Remote** and Europe-eligible (drops US-only remote + hybrid) |
 | **Cherrydock** | [cherrydock.com/jobs](https://cherrydock.com/jobs) public `allJobs` payload | Europe board (Lisbon / Berlin markets); design specializations |
 | Bluesky / X | ATS + LinkedIn URLs in followed feeds | Same accounts as the digest |
 | LinkedIn (optional) | Apify search | Needs `APIFY_TOKEN`; Europe product/UX |
+
+Apply URLs are probed on collect: dead links go to a denylist and are dropped;
+bot walls / SPA shells that can’t be confirmed stay listed with an **Unverified**
+badge. When `APIFY_TOKEN` is set, stubborn hosts are rechecked via Apify
+(`website-content-crawler`).
 
 Company Bearer API (`api.startupjobs.cz`) and `back.startupjobs.cz` are out of
 scope — auth-only or robots Disallow. Jobs.cz is HTML-heavy and agency-noisy;

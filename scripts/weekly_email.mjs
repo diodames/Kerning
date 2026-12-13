@@ -461,7 +461,7 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
           </tr>`;
 
   const footer = unsubUrl
-    ? `You get this because you turned on the weekly email in your Kerning account.<br>
+    ? `You get this because you turned on the newsletter in your Kerning account.<br>
               <a href="${esc(unsubUrl)}" style="color:#8a8a8a;">Unsubscribe</a> &middot; <a href="${esc(SITE_URL)}" style="color:#8a8a8a;">${esc(SITE_URL.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`
     : `Preview. <a href="${esc(SITE_URL)}" style="color:#8a8a8a;">${esc(SITE_URL)}</a>`;
 

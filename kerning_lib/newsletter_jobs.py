@@ -20,6 +20,7 @@ from kerning_lib.social_jobs import parse_job_url
 
 UXJOBS_FEED = "https://uxjobs.substack.com/feed"
 DESIGN_SCRAMBLE_HOME = "https://design-scramble.beehiiv.com/"
+DESIGN_SCRAMBLE_SITEMAP = "https://design-scramble.beehiiv.com/sitemap.xml"
 
 _UXJOBS_WEEKLY = re.compile(r"UX Jobs Weekly", re.I)
 _CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}encoded"
@@ -311,6 +312,7 @@ def fetch_uxjobs(max_issues=3):
 
 
 def list_design_scramble_posts(home_html, limit=4):
+    """Legacy homepage scrape — kept for tests / fallback."""
     paths = []
     seen = set()
     for m in _POST_PATH.finditer(home_html or ""):
@@ -319,7 +321,26 @@ def list_design_scramble_posts(home_html, limit=4):
             continue
         seen.add(path)
         paths.append("https://design-scramble.beehiiv.com" + path)
-        if len(paths) >= limit:
+        if limit is not None and len(paths) >= limit:
+            break
+    return paths
+
+
+def list_design_scramble_sitemap(xml_text, limit=None):
+    """All /p/ post URLs from the beehiiv sitemap (full archive)."""
+    paths, seen = [], set()
+    for m in re.finditer(
+        r"https://design-scramble\.beehiiv\.com/p/[^\s<>\"']+",
+        xml_text or "",
+        re.I,
+    ):
+        url = m.group(0).rstrip(").,;]'\"")
+        key = url.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        paths.append(url)
+        if limit is not None and len(paths) >= limit:
             break
     return paths
 
@@ -371,25 +392,47 @@ def _fetch_scramble_post(url):
         return []
 
 
-def fetch_design_scramble(max_posts=4):
-    """Scrape recent Design Scramble beehiiv posts for design job links."""
+def fetch_design_scramble(max_posts=None):
+    """Scrape Design Scramble posts for design job links.
+
+    Default max_posts=None uses the full beehiiv sitemap (~all archive).
+    Pass a small int to limit (tests / quick runs). Falls back to the
+    homepage listing when the sitemap is unavailable.
+    """
+    posts = []
     try:
         r = HTTP.get(
-            DESIGN_SCRAMBLE_HOME,
+            DESIGN_SCRAMBLE_SITEMAP,
             timeout=45,
-            headers={"User-Agent": UA, "Accept": "text/html"},
+            headers={"User-Agent": UA, "Accept": "application/xml, text/xml"},
         )
         r.raise_for_status()
-        posts = list_design_scramble_posts(r.text, limit=max_posts)
+        posts = list_design_scramble_sitemap(r.text, limit=max_posts)
     except Exception as e:
-        print("design scramble home failed (%s)" % e, file=sys.stderr)
-        return []
+        print("design scramble sitemap failed (%s)" % e, file=sys.stderr)
+
+    if not posts:
+        try:
+            r = HTTP.get(
+                DESIGN_SCRAMBLE_HOME,
+                timeout=45,
+                headers={"User-Agent": UA, "Accept": "text/html"},
+            )
+            r.raise_for_status()
+            posts = list_design_scramble_posts(
+                r.text, limit=max_posts if max_posts is not None else 12
+            )
+        except Exception as e:
+            print("design scramble home failed (%s)" % e, file=sys.stderr)
+            return []
+
     if not posts:
         print("design scramble: no posts found", file=sys.stderr)
         return []
 
     rows, seen = [], set()
-    with ThreadPoolExecutor(max_workers=3) as ex:
+    workers = 6 if (max_posts is None or max_posts > 8) else 3
+    with ThreadPoolExecutor(max_workers=workers) as ex:
         for got in ex.map(_fetch_scramble_post, posts):
             for item in got:
                 if item["id"] in seen:

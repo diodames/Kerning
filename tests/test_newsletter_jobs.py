@@ -6,6 +6,7 @@ from kerning_lib.newsletter_jobs import (
     extract_design_scramble_jobs,
     extract_uxjobs_entries,
     list_design_scramble_posts,
+    list_design_scramble_sitemap,
 )
 
 
@@ -60,6 +61,21 @@ class NewsletterJobsTests(unittest.TestCase):
         posts = list_design_scramble_posts(home, limit=2)
         self.assertEqual(len(posts), 2)
         self.assertTrue(posts[0].endswith("/p/76-lego"))
+
+    def test_list_sitemap_archive(self):
+        xml = """
+        <urlset>
+          <url><loc>https://design-scramble.beehiiv.com/p/76-lego</loc></url>
+          <url><loc>https://design-scramble.beehiiv.com/</loc></url>
+          <url><loc>https://design-scramble.beehiiv.com/p/11-jobs-at-paypal</loc></url>
+          <url><loc>https://design-scramble.beehiiv.com/p/76-lego</loc></url>
+        </urlset>
+        """
+        posts = list_design_scramble_sitemap(xml)
+        self.assertEqual(len(posts), 2)
+        self.assertTrue(any(p.endswith("/p/76-lego") for p in posts))
+        limited = list_design_scramble_sitemap(xml, limit=1)
+        self.assertEqual(len(limited), 1)
 
 
 if __name__ == "__main__":
