@@ -76,15 +76,27 @@ class AppTests(unittest.TestCase):
         self.assertTrue(me["weekly"])
         self.assertEqual(me["send_dow"], 1)
         self.assertEqual(me["send_slot"], "morning")
+        self.assertTrue(me["jobs"])
+        self.assertEqual(me["jobs_locations"], [])
+        self.assertEqual(me["jobs_roles"], [])
+        self.assertEqual(me["jobs_seniority"], [])
         r = self.client.put("/me", json={
             "weekly": True,
             "send_dow": 3,
             "send_slot": "evening",
             "timezone": "Europe/Prague",
+            "jobs": False,
+            "jobs_locations": ["germany"],
+            "jobs_roles": ["software"],
+            "jobs_seniority": ["senior"],
         })
         self.assertEqual(r.status_code, 200)
         self.assertEqual(r.json()["send_dow"], 3)
         self.assertEqual(r.json()["send_slot"], "evening")
+        self.assertFalse(r.json()["jobs"])
+        self.assertEqual(r.json()["jobs_locations"], ["germany"])
+        self.assertEqual(r.json()["jobs_roles"], ["software"])
+        self.assertEqual(r.json()["jobs_seniority"], ["senior"])
         r = self.client.delete("/me")
         self.assertEqual(r.status_code, 200)
         self.assertEqual(self.client.get("/me").status_code, 401)

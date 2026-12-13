@@ -368,6 +368,10 @@ Setup:
      send_dow smallint not null default 1,
      send_slot text not null default 'morning',
      timezone text not null default 'Europe/Prague',
+     jobs boolean not null default true,
+     jobs_locations jsonb not null default '[]'::jsonb,
+     jobs_roles jsonb not null default '[]'::jsonb,
+     jobs_seniority jsonb not null default '[]'::jsonb,
      unsub_token uuid not null unique default gen_random_uuid(),
      last_sent_week text,
      updated_at timestamptz not null default now()
@@ -394,6 +398,13 @@ Setup:
      add column if not exists send_dow smallint not null default 1,
      add column if not exists send_slot text not null default 'morning',
      add column if not exists timezone text not null default 'Europe/Prague';
+
+   -- Existing projects: newsletter job preferences (include by default; empty = all).
+   alter table public.email_prefs
+     add column if not exists jobs boolean not null default true,
+     add column if not exists jobs_locations jsonb not null default '[]'::jsonb,
+     add column if not exists jobs_roles jsonb not null default '[]'::jsonb,
+     add column if not exists jobs_seniority jsonb not null default '[]'::jsonb;
    ```
 
 2. Create a Resend account and an API key (Sending access).

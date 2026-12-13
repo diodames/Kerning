@@ -7,7 +7,7 @@ import time
 from collections import defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Optional
+from typing import List, Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
@@ -98,9 +98,41 @@ class MeIn(BaseModel):
     weekly: Optional[bool] = None
     send_dow: Optional[int] = None
     send_slot: Optional[str] = None
+    jobs: Optional[bool] = None
+    jobs_locations: Optional[List[str]] = None
+    jobs_roles: Optional[List[str]] = None
+    jobs_seniority: Optional[List[str]] = None
 
 
 _SEND_SLOTS = {"morning", "afternoon", "evening"}
+_JOB_LOC = {
+    "remote", "europe",
+    "austria", "belgium", "bulgaria", "croatia", "czechia", "denmark",
+    "estonia", "finland", "france", "germany", "greece", "hungary",
+    "ireland", "italy", "latvia", "lithuania", "luxembourg", "netherlands",
+    "norway", "poland", "portugal", "romania", "slovakia", "slovenia",
+    "spain", "sweden", "switzerland", "ukraine", "united-kingdom",
+}
+_JOB_ROLES = {"software", "brand", "research", "content", "other"}
+_JOB_LEVELS = {"junior", "mid", "senior", "staff", "director"}
+
+
+def _clean_job_keys(values, allowed):
+    if values is None:
+        return None
+    out = []
+    seen = set()
+    for raw in values:
+        key = str(raw or "").strip()
+        if key in allowed and key not in seen:
+            seen.add(key)
+            out.append(key)
+    return out
+
+
+def _job_list(user, attr):
+    raw = getattr(user, attr, None)
+    return list(raw) if isinstance(raw, list) else []
 
 
 def _me_payload(user):
@@ -111,6 +143,10 @@ def _me_payload(user):
         "weekly": bool(getattr(user, "weekly", 1)),
         "send_dow": int(getattr(user, "send_dow", 1) or 1),
         "send_slot": getattr(user, "send_slot", None) or "morning",
+        "jobs": bool(getattr(user, "jobs", 1)),
+        "jobs_locations": _job_list(user, "jobs_locations"),
+        "jobs_roles": _job_list(user, "jobs_roles"),
+        "jobs_seniority": _job_list(user, "jobs_seniority"),
     }
 
 
@@ -233,6 +269,20 @@ def me_update(body: MeIn, user: User = Depends(current_user), db: Session = Depe
         if body.send_slot not in _SEND_SLOTS:
             raise HTTPException(400, "invalid send slot")
         user.send_slot = body.send_slot
+    if body.jobs is not None:
+        user.jobs = 1 if body.jobs else 0
+    if body.jobs_locations is not None:
+        if any(str(v or "").strip() and str(v).strip() not in _JOB_LOC for v in body.jobs_locations):
+            raise HTTPException(400, "invalid jobs location")
+        user.jobs_locations = _clean_job_keys(body.jobs_locations, _JOB_LOC) or []
+    if body.jobs_roles is not None:
+        if any(str(v or "").strip() and str(v).strip() not in _JOB_ROLES for v in body.jobs_roles):
+            raise HTTPException(400, "invalid jobs role")
+        user.jobs_roles = _clean_job_keys(body.jobs_roles, _JOB_ROLES) or []
+    if body.jobs_seniority is not None:
+        if any(str(v or "").strip() and str(v).strip() not in _JOB_LEVELS for v in body.jobs_seniority):
+            raise HTTPException(400, "invalid jobs seniority")
+        user.jobs_seniority = _clean_job_keys(body.jobs_seniority, _JOB_LEVELS) or []
     db.commit()
     return _me_payload(user)
 

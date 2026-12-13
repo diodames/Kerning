@@ -27,6 +27,10 @@ class User(Base):
     weekly: Mapped[int] = mapped_column(Integer, default=1)
     send_dow: Mapped[int] = mapped_column(Integer, default=1)
     send_slot: Mapped[str] = mapped_column(String(16), default="morning")
+    jobs: Mapped[int] = mapped_column(Integer, default=1)
+    jobs_locations: Mapped[list] = mapped_column(JSON, default=list)
+    jobs_roles: Mapped[list] = mapped_column(JSON, default=list)
+    jobs_seniority: Mapped[list] = mapped_column(JSON, default=list)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
 

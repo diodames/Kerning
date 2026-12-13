@@ -11,24 +11,25 @@ const {
 test("every group has a label, in menu order", () => {
   JOB_ROLE_ORDER.forEach((key) => assert.equal(typeof JOB_ROLE_LABELS[key], "string"));
   JOB_SENIORITY_ORDER.forEach((key) => assert.equal(typeof JOB_SENIORITY_LABELS[key], "string"));
-  assert.deepEqual(JOB_SENIORITY_ORDER, ["junior", "general", "senior", "director"]);
+  assert.deepEqual(JOB_ROLE_ORDER, ["software", "brand", "research", "content", "other"]);
+  assert.deepEqual(JOB_SENIORITY_ORDER, ["junior", "mid", "senior", "staff", "director"]);
 });
 
 test("a title can match more than one role, in menu order", () => {
-  assert.deepEqual(jobRoleKeys("Senior UX / Product Designer"), ["product", "ux"]);
-  assert.deepEqual(jobRoleKeys("Senior Visual Product Designer"), ["product", "brand"]);
+  assert.deepEqual(jobRoleKeys("Senior UX / Product Designer"), ["software"]);
+  assert.deepEqual(jobRoleKeys("Senior Visual Product Designer"), ["software", "brand"]);
   assert.deepEqual(jobRoleKeys("Content Designer (Graphic & Motion)"), ["brand", "content"]);
-  assert.deepEqual(jobRoleKeys("Product Designer confirmé(e) UX/UI H/F"), ["product", "ux"]);
+  assert.deepEqual(jobRoleKeys("Product Designer confirmé(e) UX/UI H/F"), ["software"]);
 });
 
 test("role groups follow the titles", () => {
-  assert.deepEqual(jobRoleKeys("Senior Product Designer"), ["product"]);
-  assert.deepEqual(jobRoleKeys("Produktový designér"), ["product"]);
-  assert.deepEqual(jobRoleKeys("Design System Lead"), ["product"]);
-  assert.deepEqual(jobRoleKeys("UX/UI Designer"), ["ux"]);
-  assert.deepEqual(jobRoleKeys("UIUX Designer"), ["ux"]);
-  assert.deepEqual(jobRoleKeys("Conversational UX Designer"), ["ux"]);
-  assert.deepEqual(jobRoleKeys("Junior UX/UI Designer"), ["ux"]);
+  assert.deepEqual(jobRoleKeys("Senior Product Designer"), ["software"]);
+  assert.deepEqual(jobRoleKeys("Produktový designér"), ["software"]);
+  assert.deepEqual(jobRoleKeys("Design System Lead"), ["software"]);
+  assert.deepEqual(jobRoleKeys("UX/UI Designer"), ["software"]);
+  assert.deepEqual(jobRoleKeys("UIUX Designer"), ["software"]);
+  assert.deepEqual(jobRoleKeys("Conversational UX Designer"), ["software"]);
+  assert.deepEqual(jobRoleKeys("Junior UX/UI Designer"), ["software"]);
   assert.deepEqual(jobRoleKeys("Brand Designer"), ["brand"]);
   assert.deepEqual(jobRoleKeys("Graphic Designer (presentations, print and events)"), ["brand"]);
   assert.deepEqual(jobRoleKeys("Digital Designer"), ["brand"]);
@@ -56,22 +57,23 @@ test("a higher seniority wins", () => {
   assert.equal(jobSeniorityKey("Lead Art Director"), "director");
   assert.equal(jobSeniorityKey("Creative Director"), "director");
   assert.equal(jobSeniorityKey("Product Designer (Confirmed/Senior)"), "senior");
-  assert.equal(jobSeniorityKey("Staff/Principal Product Designer"), "senior");
-  assert.equal(jobSeniorityKey("Sr Staff Product Designer"), "senior");
-  assert.equal(jobSeniorityKey("Product Design Manager"), "senior");
-  assert.equal(jobSeniorityKey("Design System Lead"), "senior");
-  assert.equal(jobSeniorityKey("Expert Product Designer"), "senior");
+  assert.equal(jobSeniorityKey("Staff/Principal Product Designer"), "staff");
+  assert.equal(jobSeniorityKey("Sr Staff Product Designer"), "staff");
+  assert.equal(jobSeniorityKey("Product Design Manager"), "staff");
+  assert.equal(jobSeniorityKey("Design System Lead"), "staff");
+  assert.equal(jobSeniorityKey("Expert Product Designer"), "staff");
+  assert.equal(jobSeniorityKey("Senior Product Designer"), "senior");
   assert.equal(jobSeniorityKey("Junior UX/UI Designer"), "junior");
   assert.equal(jobSeniorityKey("UX Design Intern"), "junior");
   assert.equal(jobSeniorityKey("User Research Trainee"), "junior");
   assert.equal(jobSeniorityKey("Student Assistant, UX Designer"), "junior");
   assert.equal(jobSeniorityKey("Industrial Product Design - Working Student"), "junior");
-  assert.equal(jobSeniorityKey("Product Designer"), "general");
-  assert.equal(jobSeniorityKey("Middle Product Designer"), "general");
-  assert.equal(jobSeniorityKey("Midweight Brand Designer"), "general");
-  assert.equal(jobSeniorityKey("Product Designer confirmé(e) UX/UI"), "general");
-  assert.equal(jobSeniorityKey(""), "general");
-  assert.equal(jobSeniorityKey(null), "general");
+  assert.equal(jobSeniorityKey("Product Designer"), "mid");
+  assert.equal(jobSeniorityKey("Middle Product Designer"), "mid");
+  assert.equal(jobSeniorityKey("Midweight Brand Designer"), "mid");
+  assert.equal(jobSeniorityKey("Product Designer confirmé(e) UX/UI"), "mid");
+  assert.equal(jobSeniorityKey(""), "mid");
+  assert.equal(jobSeniorityKey(null), "mid");
 });
 
 test("location groups are labeled, remote first then countries", () => {

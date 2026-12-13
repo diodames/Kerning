@@ -4,7 +4,8 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import {
   readerDue, SLOT_HOURS, lastClosedDates, packFromDays, weekLabel, isoWeekId,
-  render, recentJobs, resolveJobsPath, loadJobs, WEEKLY_LIMIT, JOBS_LIMIT,
+  render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
+  WEEKLY_LIMIT, JOBS_LIMIT,
 } from "../scripts/weekly_email.mjs";
 
 const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
@@ -340,4 +341,44 @@ test("weekly email jobs validation (load → render)", () => {
   const noJobs = render(pack, ranked, "", null, missing);
   assert.doesNotMatch(noJobs.html, /Jobs this week/);
   assert.doesNotMatch(noJobs.text, /Jobs this week/);
+});
+
+test("filterJobsForPref opts out, filters facets, empty means all", () => {
+  const pool = [
+    sampleJob(1, 1e9, { title: "Senior Product Designer", location: "Amsterdam, Netherlands" }),
+    sampleJob(2, 1e9, { title: "Brand Designer", location: "Berlin, Germany" }),
+    sampleJob(3, 1e9, { title: "Junior UX Researcher", location: "Remote" }),
+    sampleJob(4, 1e9, { title: "Content Designer", location: "London, United Kingdom" }),
+  ];
+
+  assert.deepEqual(filterJobsForPref(pool, { jobs: false }), []);
+
+  const all = filterJobsForPref(pool, {
+    jobs: true,
+    jobs_locations: [],
+    jobs_roles: [],
+    jobs_seniority: [],
+  });
+  assert.equal(all.length, 4);
+
+  const roles = filterJobsForPref(pool, { jobs: true, jobs_roles: ["research"] });
+  assert.deepEqual(roles.map((j) => j.id), ["job-3"]);
+
+  const locs = filterJobsForPref(pool, { jobs: true, jobs_locations: ["germany", "remote"] });
+  assert.deepEqual(locs.map((j) => j.id).sort(), ["job-2", "job-3"]);
+
+  const levels = filterJobsForPref(pool, { jobs: true, jobs_seniority: ["senior"] });
+  assert.deepEqual(levels.map((j) => j.id), ["job-1"]);
+
+  const combined = filterJobsForPref(pool, {
+    jobs: true,
+    jobs_roles: ["software", "brand"],
+    jobs_locations: ["netherlands", "germany"],
+    jobs_seniority: ["senior", "mid"],
+  });
+  assert.deepEqual(combined.map((j) => j.id).sort(), ["job-1", "job-2"]);
+
+  const many = Array.from({ length: JOBS_LIMIT + 5 }, (_, i) =>
+    sampleJob(200 + i, 1e9, { title: "Product Designer", location: "Remote" }));
+  assert.equal(filterJobsForPref(many, { jobs: true }).length, JOBS_LIMIT);
 });

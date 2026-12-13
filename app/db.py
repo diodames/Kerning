@@ -31,6 +31,20 @@ def init_db():
             conn.exec_driver_sql(
                 "ALTER TABLE users ADD COLUMN send_slot VARCHAR(16) NOT NULL DEFAULT 'morning'"
             )
+        if "jobs" not in cols:
+            conn.exec_driver_sql("ALTER TABLE users ADD COLUMN jobs INTEGER NOT NULL DEFAULT 1")
+        if "jobs_locations" not in cols:
+            conn.exec_driver_sql(
+                "ALTER TABLE users ADD COLUMN jobs_locations JSON NOT NULL DEFAULT '[]'"
+            )
+        if "jobs_roles" not in cols:
+            conn.exec_driver_sql(
+                "ALTER TABLE users ADD COLUMN jobs_roles JSON NOT NULL DEFAULT '[]'"
+            )
+        if "jobs_seniority" not in cols:
+            conn.exec_driver_sql(
+                "ALTER TABLE users ADD COLUMN jobs_seniority JSON NOT NULL DEFAULT '[]'"
+            )
 
 
 def get_db():

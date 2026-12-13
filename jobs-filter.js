@@ -6,20 +6,20 @@
 (function (root) {
   "use strict";
 
-  const JOB_ROLE_ORDER = ["product", "ux", "brand", "research", "content", "other"];
+  const JOB_ROLE_ORDER = ["software", "brand", "research", "content", "other"];
   const JOB_ROLE_LABELS = {
-    product: "Product design",
-    ux: "UX and UI",
+    software: "Software design",
     brand: "Brand and graphic",
     research: "User research",
     content: "Content design",
     other: "Other",
   };
-  const JOB_SENIORITY_ORDER = ["junior", "general", "senior", "director"];
+  const JOB_SENIORITY_ORDER = ["junior", "mid", "senior", "staff", "director"];
   const JOB_SENIORITY_LABELS = {
     junior: "Junior",
-    general: "General",
-    senior: "Senior, staff, or lead",
+    mid: "Mid",
+    senior: "Senior",
+    staff: "Staff",
     director: "Director and above",
   };
   // Remote first, then countries that show up on the Europe board, then a
@@ -115,23 +115,24 @@
     if (/\bcontent\s+design/.test(l) || /\bux\s+writ/.test(l) || /\bcopywrit/.test(l)) {
       hit.content = true;
     }
-    // Too rare for its own group. Keep it out of product design so it lands in Other.
+    // Too rare for its own group. Keep it out of software design so it lands in Other.
     const industrial = /\bindustrial\b/.test(l) && /\bdesign/.test(l);
-    if (!industrial && (
+    const product = !industrial && (
       /\bproduct\s+design/.test(l)
       || /\bproduktov/.test(l)
       || /\bdesign\s+systems?\b/.test(l)
-    )) hit.product = true;
+    );
     const uxText = l
       .replace(/\bux\s+research\w*/g, " ")
       .replace(/\bux\s+writ\w*/g, " ");
-    if (
+    const ux = (
       /\bux\b/.test(uxText)
       || /\bui\b/.test(uxText)
       || /\buiux\b/.test(uxText)
       || /\binteraction\b/.test(l)
       || /\bconversational\b/.test(l)
-    ) hit.ux = true;
+    );
+    if (product || ux) hit.software = true;
     if (
       /\bbrand\b/.test(l)
       || /\bgraphic\b/.test(l)
@@ -145,7 +146,7 @@
     return keys;
   }
 
-  /** One seniority bucket. Director beats senior, senior beats junior. */
+  /** One seniority bucket. Director > staff > senior > junior > mid. */
   function jobSeniorityKey(title) {
     const l = fold(title);
     if (
@@ -156,14 +157,13 @@
       || /\bchief\b/.test(l)
     ) return "director";
     if (
-      /\bsenior\b/.test(l)
-      || /\bsr\b/.test(l)
-      || /\bstaff\b/.test(l)
+      /\bstaff\b/.test(l)
       || /\bprincipal\b/.test(l)
       || /\blead\b/.test(l)
       || /\bexpert\b/.test(l)
       || /\bmanager\b/.test(l)
-    ) return "senior";
+    ) return "staff";
+    if (/\bsenior\b/.test(l) || /\bsr\b/.test(l)) return "senior";
     if (
       /\bjunior\b/.test(l)
       || /\bintern(ship)?\b/.test(l)
@@ -172,7 +172,7 @@
       || /\bworking student\b/.test(l)
       || /\bassistant\b/.test(l)
     ) return "junior";
-    return "general";
+    return "mid";
   }
 
   /** Location keys for a posting: remote and/or countries. Empty string → none. */

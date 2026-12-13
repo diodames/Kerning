@@ -302,6 +302,16 @@
     justify-content: space-between;
     gap: 16px;
   }
+  #view-saved #saved-panes-wrap {
+    margin: 0 0 20px;
+    justify-content: flex-start;
+  }
+  /* Heading + acts on one row so Digest/Jobs lists share the same offset. */
+  #view-saved .saved-head { min-height: 44px; }
+  #view-saved .saved-head > h2 { margin: 0; }
+  /* Keep chip width stable so the sel-dot can slide without a reflow. */
+  #saved-panes .chip { font-weight: 500; }
+  #saved-jobs-list .meta time { font-variant-numeric: tabular-nums; }
   .saved-acts {
     display: flex; flex-wrap: wrap; gap: 4px 22px;
     margin-inline-start: auto;
@@ -481,12 +491,24 @@
   #main { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px)); }
   #digest-list { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) + 12px); }
   #jobs-list { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) + 12px); }
+  /* Search above; three facets always one equal row — never wrap one alone. */
   #view-jobs .controls {
-    align-items: flex-end;
-    gap: 16px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
     margin-bottom: 16px;
   }
-  .jobs-search { flex: 1 1 16rem; max-width: 28rem; margin: 0; }
+  #jobs-status .primer {
+    font-size: var(--text-meta);
+  }
+  .jobs-search {
+    flex: none;
+    width: 100%;
+    max-width: 28rem;
+    margin: 0;
+    min-width: 0;
+  }
   .jobs-search input {
     width: 100%;
     font: inherit;
@@ -501,7 +523,26 @@
   }
   .jobs-search input:focus-visible { border-bottom-color: var(--ink); }
   .jobs-search input::placeholder { color: var(--faint); }
-  #view-jobs .tfield--sel .sel-trigger { min-width: 10.5rem; max-width: 16rem; }
+  .jobs-facets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 16px;
+    width: 100%;
+    max-width: 36rem;
+    min-width: 0;
+  }
+  #view-jobs .jobs-facets > [id$="-slot"] {
+    min-width: 0;
+    width: 100%;
+  }
+  #view-jobs .jobs-facets .tfield--sel {
+    width: 100%;
+  }
+  #view-jobs .tfield--sel .sel-trigger {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
   #view-jobs .tfield--sel .sel-value {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -511,6 +552,232 @@
     max-height: min(20rem, 60vh);
     max-width: min(18rem, calc(100vw - 2 * var(--pad)));
     overflow: auto;
+  }
+  @media (max-width: 640px) {
+    #view-jobs .jobs-search { max-width: none; }
+    #view-jobs .jobs-facets {
+      max-width: none;
+      gap: 8px;
+    }
+    #view-jobs .tfield--sel .sel-trigger {
+      min-height: 44px;
+      padding-inline: 10px;
+      gap: 10px;
+    }
+    #view-jobs .tfield--sel .sel-list {
+      max-width: min(18rem, calc(100vw - 2 * var(--pad)));
+    }
+  }
+  .jobs-filter-dock {
+    position: fixed;
+    z-index: 19;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    padding: 0 var(--pad) calc(12px + env(safe-area-inset-bottom, 0px));
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+  }
+  .jobs-filter-dock.is-visible {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+  .jobs-filter-dock[hidden] { display: none !important; }
+  #view-jobs:has(.jobs-filter-dock.is-visible) .tsec {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
+  .jobs-filter-dock-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    width: min(100%, 22rem);
+    padding: 10px 18px;
+    margin: 0;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--shadow-overlay);
+    cursor: pointer;
+    transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+  }
+  .jobs-filter-dock-btn:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
+  .jobs-filter-dock-btn:active { transform: scale(0.98); }
+  .jobs-filter-dock-chev {
+    display: flex;
+    color: var(--mute);
+  }
+  .jobs-filter-dock-label { min-width: 0; }
+  .jobs-filter-dock-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.35rem;
+    height: 1.35rem;
+    padding: 0 0.35rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1;
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .jobs-filter-dock-badge[hidden] { display: none !important; }
+  .jobs-sheet {
+    position: fixed;
+    inset: auto 0 0;
+    width: min(28rem, 100%);
+    max-width: 100%;
+    height: auto;
+    max-height: min(92dvh, 100%);
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 16px 16px 0 0;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    letter-spacing: -0.02em;
+    overflow: visible;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out),
+      overlay 240ms var(--ease-out) allow-discrete,
+      display 240ms var(--ease-out) allow-discrete;
+  }
+  .jobs-sheet[open] {
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    transform: none;
+  }
+  @starting-style {
+    .jobs-sheet[open] {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+  .jobs-sheet::backdrop {
+    background: color-mix(in srgb, var(--ink-deep) 42%, transparent);
+    opacity: 0;
+    transition: opacity 240ms var(--ease-out),
+      overlay 240ms var(--ease-out) allow-discrete,
+      display 240ms var(--ease-out) allow-discrete;
+  }
+  .jobs-sheet[open]::backdrop { opacity: 1; }
+  @starting-style {
+    .jobs-sheet[open]::backdrop { opacity: 0; }
+  }
+  .jobs-sheet-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    flex: 1;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-bottom: 0;
+    border-radius: 16px 16px 0 0;
+    box-shadow: var(--shadow-overlay);
+    overflow: hidden;
+  }
+  .jobs-sheet-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 16px var(--pad) 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .jobs-sheet-head h2 {
+    margin: 0;
+    font-size: var(--text-title);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+  .jobs-sheet-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+  }
+  .jobs-sheet-head #jobs-sheet-reset {
+    height: 32px;
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .jobs-sheet-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--mute);
+    cursor: pointer;
+  }
+  .jobs-sheet-close:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+  .jobs-sheet-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 16px var(--pad) 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .jobs-sheet-body .jobs-search {
+    max-width: none;
+    width: 100%;
+    flex: none;
+  }
+  #view-jobs .jobs-facets--sheet,
+  .jobs-facets--sheet {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    width: 100%;
+  }
+  .jobs-facets--sheet > [id$="-slot"] {
+    width: 100%;
+    max-width: none;
+  }
+  .jobs-sheet .tfield--sel .sel-list {
+    max-height: min(16rem, 40vh);
+    max-width: calc(100vw - 2 * var(--pad));
+  }
+  .jobs-sheet-foot {
+    display: flex;
+    padding: 12px var(--pad) calc(14px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .jobs-sheet-foot .ui-btn {
+    width: 100%;
+    height: 44px;
+  }
+  @media (min-width: 641px) {
+    #view-jobs .jobs-facets--sheet,
+    .jobs-facets--sheet {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
   }
   /* shadcn Badge (secondary), adapted to Kerning tokens */
   .badge {
@@ -715,7 +982,9 @@
   .acts .up:hover { color: var(--sage); }
   .acts .down:hover { color: var(--warm); }
   #digest-list .acts,
-  #saved-list .acts { gap: 4px 32px; align-items: center; margin-top: 16px; }
+  #saved-list .acts,
+  #saved-jobs-list .acts { gap: 4px 32px; align-items: center; margin-top: 16px; }
+  #jobs-list .acts { margin-top: 10px; }
   #digest-list .acts-vote,
   #saved-list .acts-vote { display: flex; flex-wrap: wrap; gap: 4px 14px; }
   #digest-list .acts .up:hover,
@@ -728,13 +997,21 @@
   #saved-list .acts .down:focus-visible { color: var(--warm); }
   #digest-list .acts [data-act="save"]:hover,
   #digest-list .acts [data-act="save"]:focus-visible,
+  #jobs-list .acts [data-act="save"]:hover,
+  #jobs-list .acts [data-act="save"]:focus-visible,
   #saved-list .acts [data-act="unsave"]:hover,
-  #saved-list .acts [data-act="unsave"]:focus-visible { color: var(--ink); }
+  #saved-list .acts [data-act="unsave"]:focus-visible,
+  #saved-jobs-list .acts [data-act="unsave"]:hover,
+  #saved-jobs-list .acts [data-act="unsave"]:focus-visible { color: var(--ink); }
   #digest-list .acts .text-act,
+  #jobs-list .acts .text-act,
   #saved-list .acts .text-act,
+  #saved-jobs-list .acts .text-act,
   .rd-bottom .text-act { position: relative; }
   #digest-list .acts .text-act::after,
+  #jobs-list .acts .text-act::after,
   #saved-list .acts .text-act::after,
+  #saved-jobs-list .acts .text-act::after,
   .rd-bottom .text-act::after {
     content: "";
     position: absolute;
@@ -1793,7 +2070,7 @@
   }
   .chk-native:disabled + .chk { opacity: 0.4; }
   .tsec { margin: 8px 0 48px; }
-  .tsec > h2 {
+  .tsec h2 {
     font-size: var(--text-title); font-weight: 500;
     letter-spacing: -0.03em; margin: 0 0 8px;
   }
@@ -2201,8 +2478,12 @@
     a.title:focus-visible::after,
     #digest-list .acts .text-act:hover::after,
     #digest-list .acts .text-act:focus-visible::after,
+    #jobs-list .acts .text-act:hover::after,
+    #jobs-list .acts .text-act:focus-visible::after,
     #saved-list .acts .text-act:hover::after,
     #saved-list .acts .text-act:focus-visible::after,
+    #saved-jobs-list .acts .text-act:hover::after,
+    #saved-jobs-list .acts .text-act:focus-visible::after,
     .rd-bottom .text-act:hover::after,
     .rd-bottom .text-act:focus-visible::after { transform: scaleX(1); }
     .seeds:hover .seed-resource { opacity: 0.32; }
@@ -2236,6 +2517,14 @@
     .btn:active, .chip:active, .tab:active, .text-act:active, .link:active, .seed-x:active {
       transform: none;
     }
+    .jobs-filter-dock,
+    .jobs-filter-dock-btn,
+    .jobs-sheet,
+    .jobs-sheet::backdrop {
+      transition-duration: 0.01ms !important;
+    }
+    .jobs-filter-dock { transform: none !important; }
+    .jobs-sheet { transform: none !important; }
     .load-dot {
       animation: none !important;
       opacity: 0.45 !important;
@@ -2416,20 +2705,60 @@
   <section id="view-jobs" class="hidden">
     <section class="tsec" aria-labelledby="jobs-list-h">
       <h2 id="jobs-list-h">Jobs</h2>
-      <div class="controls">
+      <div class="controls" id="jobs-controls">
         <div class="tfield jobs-search">
           <label class="sr-only" for="jobs-q">Search jobs</label>
           <input id="jobs-q" type="search" autocomplete="off" placeholder="Search title, company, location"
             aria-controls="jobs-list">
         </div>
-        <div id="jobs-loc-slot"></div>
-        <div id="jobs-role-slot"></div>
-        <div id="jobs-level-slot"></div>
+        <div class="jobs-facets">
+          <div id="jobs-loc-slot"></div>
+          <div id="jobs-role-slot"></div>
+          <div id="jobs-level-slot"></div>
+        </div>
       </div>
       <div id="jobs-status" role="status"></div>
       <ol class="list" id="jobs-list"></ol>
       <div id="jobs-gate" hidden></div>
     </section>
+    <div id="jobs-filter-dock" class="jobs-filter-dock" hidden>
+      <button type="button" class="jobs-filter-dock-btn" id="jobs-filter-dock-btn" aria-haspopup="dialog" aria-controls="jobs-filter-sheet">
+        <span class="jobs-filter-dock-chev" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 12 12" fill="none"><path d="M3 7.5 6 4.5 9 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="jobs-filter-dock-label">Filters</span>
+        <span class="jobs-filter-dock-badge" id="jobs-filter-dock-badge" hidden>0</span>
+      </button>
+    </div>
+    <dialog id="jobs-filter-sheet" class="jobs-sheet" aria-labelledby="jobs-sheet-title">
+      <div class="jobs-sheet-panel">
+        <header class="jobs-sheet-head">
+          <h2 id="jobs-sheet-title">Filters</h2>
+          <span class="jobs-filter-dock-badge" id="jobs-sheet-badge" hidden>0</span>
+          <div class="jobs-sheet-head-actions">
+            <button type="button" class="btn ui-btn ui-btn--outline" id="jobs-sheet-reset">Reset</button>
+            <button type="button" class="jobs-sheet-close" id="jobs-sheet-close" aria-label="Close filters">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </header>
+        <div class="jobs-sheet-body">
+          <div class="tfield jobs-search">
+            <label class="sr-only" for="jobs-sheet-q">Search jobs</label>
+            <input id="jobs-sheet-q" type="search" autocomplete="off" placeholder="Search title, company, location"
+              aria-controls="jobs-list">
+          </div>
+          <div class="jobs-facets jobs-facets--sheet">
+            <div id="jobs-sheet-loc-slot"></div>
+            <div id="jobs-sheet-role-slot"></div>
+            <div id="jobs-sheet-level-slot"></div>
+          </div>
+        </div>
+        <footer class="jobs-sheet-foot">
+          <button type="button" class="btn ui-btn" id="jobs-sheet-done">Show results</button>
+        </footer>
+      </div>
+    </dialog>
   </section>
 
   <section id="view-saved" class="hidden"></section>
@@ -2476,7 +2805,7 @@
 <dialog id="reset-dialog" class="dlg" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-body">
   <form method="dialog">
     <h2 id="reset-dialog-title">Start over?</h2>
-    <p id="reset-dialog-body">This clears people, resources, articles, ratings, saved stories, and the learned profile. People and resources return to the defaults.</p>
+    <p id="reset-dialog-body">This clears people, resources, articles, ratings, saved stories and jobs, and the learned profile. People and resources return to the defaults.</p>
     <div class="dlg-acts">
       <button type="submit" class="btn ui-btn ui-btn--outline" value="cancel" autofocus>Cancel</button>
       <button type="submit" class="btn ui-btn ui-btn--destructive" value="confirm">Start over</button>
@@ -2604,7 +2933,7 @@
 <script src="taste.js"></script>
 <script src="merge.js"></script>
 <script src="reader.js?v=2ef74f4a59"></script>
-<script src="jobs-filter.js?v=loc"></script>
+<script src="jobs-filter.js?v=software"></script>
 <script>
 "use strict";
 
@@ -2622,9 +2951,9 @@ const {
 
 const KEY = "kerning:profile:v1";
 const CADENCE_KEY = "kerning:cadence";
-const SAVED_SORT_KEY = "kerning:saved-sort";
+const SAVED_PANE_KEY = "kerning:saved-pane";
 const CADENCES = ["daily", "weekly", "monthly"];
-const SAVED_SORTS = ["newest", "oldest"];
+const SAVED_PANES = ["digest", "jobs"];
 const CADENCE_COPY = {
   daily: {
     prefix: "Yesterday",
@@ -2852,6 +3181,7 @@ function setTab(name, opts) {
   // Taste lives under Account; keep #taste as an alias.
   let next = name || "digest";
   if (next === "taste") next = "account";
+  const prev = tab;
   tab = next;
   if (!opts || opts.hash !== false) {
     const hash = next === "digest" ? "" : "#" + next;
@@ -2860,6 +3190,14 @@ function setTab(name, opts) {
     }
   }
   if (next === "jobs" && jobsStatus === "idle") loadJobs();
+  if (prev === "jobs" && next !== "jobs") {
+    closeJobsFilterSheet();
+    setJobsFilterDockVisible(false);
+  }
+  if (next === "jobs") {
+    watchJobsFilterControls();
+    setJobsFilterDockVisible(!jobsControlsVisible);
+  }
   render();
 }
 
@@ -2874,6 +3212,78 @@ const JOB_UNVERIFIED_ICON = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="t
 const JOBS_LOC_KEY = "kerning-jobs-location";
 const JOBS_ROLE_KEY = "kerning-jobs-role";
 const JOBS_LEVEL_KEY = "kerning-jobs-seniority";
+const JOBS_SEEN_KEY = "kerning-jobs-seen";
+
+function loadJobsSeen() {
+  try {
+    const raw = localStorage.getItem(JOBS_SEEN_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    const out = {};
+    Object.keys(parsed).forEach(function (id) {
+      const t = Number(parsed[id]);
+      if (id && t > 0) out[id] = t;
+    });
+    return out;
+  } catch (e) {
+    return {};
+  }
+}
+
+let jobsSeen = loadJobsSeen();
+
+function saveJobsSeen() {
+  try {
+    localStorage.setItem(JOBS_SEEN_KEY, JSON.stringify(jobsSeen));
+  } catch (e) { /* private mode */ }
+}
+
+function pruneJobsSeen() {
+  const now = Date.now();
+  const live = {};
+  if (jobsStatus === "ready") {
+    jobsItems().forEach(function (it) {
+      if (it && it.id) live[String(it.id)] = true;
+    });
+  }
+  const next = {};
+  let changed = false;
+  Object.keys(jobsSeen).forEach(function (id) {
+    const t = Number(jobsSeen[id]) || 0;
+    if (t <= 0 || (now - t) > JOBS_NEW_MS) {
+      changed = true;
+      return;
+    }
+    if (jobsStatus === "ready" && !live[id]) {
+      changed = true;
+      return;
+    }
+    next[id] = t;
+  });
+  if (!changed) return;
+  jobsSeen = next;
+  saveJobsSeen();
+}
+
+function jobWasOpened(id) {
+  if (!id) return false;
+  return !!jobsSeen[String(id)];
+}
+
+function markJobOpened(id) {
+  if (!id) return false;
+  const key = String(id);
+  if (jobsSeen[key]) {
+    pruneJobsSeen();
+    return false;
+  }
+  jobsSeen[key] = Date.now();
+  pruneJobsSeen();
+  if (!jobsSeen[key]) jobsSeen[key] = Date.now();
+  saveJobsSeen();
+  return true;
+}
 
 function normalizeJobsFacet(raw, labels) {
   let list = raw;
@@ -2897,10 +3307,30 @@ try {
   const savedLoc = localStorage.getItem(JOBS_LOC_KEY);
   if (savedLoc) jobsLocations = normalizeJobsFacet(savedLoc, JOB_LOC_LABELS);
   const savedRole = localStorage.getItem(JOBS_ROLE_KEY);
-  if (savedRole) jobsRoles = normalizeJobsFacet(savedRole, JOB_ROLE_LABELS);
+  if (savedRole) {
+    let raw = savedRole;
+    try { raw = JSON.parse(savedRole); } catch (e) { raw = []; }
+    if (!Array.isArray(raw)) raw = [];
+    // product / ux → software after the role merge.
+    jobsRoles = normalizeJobsFacet(
+      raw.map(function (v) { return (v === "product" || v === "ux") ? "software" : v; }),
+      JOB_ROLE_LABELS
+    );
+  }
   const savedLevel = localStorage.getItem(JOBS_LEVEL_KEY);
-  if (savedLevel) jobsLevels = normalizeJobsFacet(savedLevel, JOB_SENIORITY_LABELS);
+  if (savedLevel) {
+    let raw = savedLevel;
+    try { raw = JSON.parse(savedLevel); } catch (e) { raw = []; }
+    if (!Array.isArray(raw)) raw = [];
+    // general → mid after the seniority rename.
+    jobsLevels = normalizeJobsFacet(
+      raw.map(function (v) { return v === "general" ? "mid" : v; }),
+      JOB_SENIORITY_LABELS
+    );
+  }
 } catch (e) { /* keep all */ }
+
+pruneJobsSeen();
 
 function jobsItems() {
   const now = Date.now();
@@ -2914,6 +3344,7 @@ function jobsItems() {
 
 function jobIsNew(it) {
   if (!it) return false;
+  if (jobWasOpened(it.id)) return false;
   const seen = Date.parse(it.first_seen || "");
   return !isNaN(seen) && (Date.now() - seen) <= JOBS_NEW_MS;
 }
@@ -2999,6 +3430,18 @@ function jobsLevelSpec() {
       persistJobsFacet(JOBS_LEVEL_KEY, jobsLevels);
     },
   };
+}
+
+function jobsSheetLocSpec() {
+  return Object.assign({}, jobsLocSpec(), { id: "jobs-sheet-loc", slot: "jobs-sheet-loc-slot" });
+}
+
+function jobsSheetRoleSpec() {
+  return Object.assign({}, jobsRoleSpec(), { id: "jobs-sheet-role", slot: "jobs-sheet-role-slot" });
+}
+
+function jobsSheetLevelSpec() {
+  return Object.assign({}, jobsLevelSpec(), { id: "jobs-sheet-level", slot: "jobs-sheet-level-slot" });
 }
 
 function syncJobsFacetUI(spec) {
@@ -3162,6 +3605,123 @@ function ensureJobsFilters() {
   ensureJobsFacet(jobsLevelSpec());
 }
 
+function ensureJobsSheetFilters() {
+  const sheet = document.getElementById("jobs-filter-sheet");
+  if (!sheet || !sheet.open) return;
+  ensureJobsFacet(jobsSheetLocSpec());
+  ensureJobsFacet(jobsSheetRoleSpec());
+  ensureJobsFacet(jobsSheetLevelSpec());
+}
+
+function jobsFilterActiveCount() {
+  let n = 0;
+  if (jobsQuery.trim()) n += 1;
+  if (jobsLocations && jobsLocations.length) n += 1;
+  if (jobsRoles && jobsRoles.length) n += 1;
+  if (jobsLevels && jobsLevels.length) n += 1;
+  return n;
+}
+
+function syncJobsFilterBadges(visibleCount) {
+  const count = jobsFilterActiveCount();
+  ["jobs-filter-dock-badge", "jobs-sheet-badge"].forEach(function (id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (count > 0) {
+      el.hidden = false;
+      el.textContent = String(count);
+    } else {
+      el.hidden = true;
+      el.textContent = "0";
+    }
+  });
+  const done = document.getElementById("jobs-sheet-done");
+  if (done) {
+    let n = visibleCount;
+    if (n == null) n = jobsStatus === "ready" ? jobsVisible().length : 0;
+    done.textContent = n === 1 ? "Show 1 result" : ("Show " + n + " results");
+  }
+}
+
+function syncJobsSearchInputs(sourceId) {
+  const main = document.getElementById("jobs-q");
+  const sheet = document.getElementById("jobs-sheet-q");
+  if (main && sourceId !== "jobs-q") main.value = jobsQuery;
+  if (sheet && sourceId !== "jobs-sheet-q") sheet.value = jobsQuery;
+}
+
+let jobsFilterObserver = null;
+let jobsControlsVisible = true;
+
+function setJobsFilterDockVisible(want) {
+  const dock = document.getElementById("jobs-filter-dock");
+  if (!dock) return;
+  const show = !!(want && tab === "jobs");
+  if (show) {
+    dock.hidden = false;
+    requestAnimationFrame(function () {
+      dock.classList.add("is-visible");
+    });
+  } else {
+    dock.classList.remove("is-visible");
+    const hide = function () {
+      if (!dock.classList.contains("is-visible")) dock.hidden = true;
+    };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) hide();
+    else setTimeout(hide, 240);
+  }
+}
+
+function closeJobsFilterSheet() {
+  const sheet = document.getElementById("jobs-filter-sheet");
+  if (sheet && sheet.open) sheet.close();
+}
+
+function openJobsFilterSheet() {
+  const sheet = document.getElementById("jobs-filter-sheet");
+  if (!sheet) return;
+  syncJobsSearchInputs();
+  if (!sheet.open) sheet.showModal();
+  ensureJobsSheetFilters();
+  syncJobsFilterBadges();
+  const q = document.getElementById("jobs-sheet-q");
+  if (q) q.focus();
+}
+
+function resetJobsFilters() {
+  jobsQuery = "";
+  jobsLocations = [];
+  jobsRoles = [];
+  jobsLevels = [];
+  persistJobsFacet(JOBS_LOC_KEY, jobsLocations);
+  persistJobsFacet(JOBS_ROLE_KEY, jobsRoles);
+  persistJobsFacet(JOBS_LEVEL_KEY, jobsLevels);
+  syncJobsSearchInputs();
+  if (tab === "jobs") renderJobs();
+  else {
+    ensureJobsFilters();
+    ensureJobsSheetFilters();
+    syncJobsFilterBadges();
+  }
+}
+
+function watchJobsFilterControls() {
+  const controls = document.getElementById("jobs-controls");
+  if (!controls) return;
+  if (jobsFilterObserver) jobsFilterObserver.disconnect();
+  const nav = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-h")) || 62;
+  jobsFilterObserver = new IntersectionObserver(function (entries) {
+    const entry = entries[entries.length - 1];
+    jobsControlsVisible = !!(entry && entry.isIntersecting);
+    setJobsFilterDockVisible(!jobsControlsVisible);
+  }, {
+    root: null,
+    threshold: 0,
+    rootMargin: "-" + Math.round(nav + 8) + "px 0px 0px 0px",
+  });
+  jobsFilterObserver.observe(controls);
+}
+
 function pruneJobsSelections() {
   if (jobsStatus !== "ready") return;
   const presentRole = {};
@@ -3234,6 +3794,7 @@ async function loadJobs() {
   } catch (e) {
     jobsStatus = "error";
   }
+  if (jobsStatus === "ready") pruneJobsSeen();
   if (tab === "jobs") render();
 }
 
@@ -3269,7 +3830,9 @@ function renderJobs() {
   }
   const all = jobsItems();
   ensureJobsFilters();
+  ensureJobsSheetFilters();
   const visible = jobsVisible();
+  syncJobsFilterBadges(visible.length);
   const jobsBtn = document.querySelector('[data-tab="jobs"]');
   if (jobsBtn && tab === "jobs" && jobsStatus === "ready") {
     jobsBtn.textContent = "Jobs" + (visible.length ? " (" + visible.length + ")" : "");
@@ -3293,8 +3856,8 @@ function renderJobs() {
     ? visible.length
     : (filtered && visible.length !== all.length ? all.length : 0);
   let head = '<p class="primer primer--period">' + esc(regionLabel)
-    + " \u00b7 " + (ofCount ? shown.length + " of " + ofCount + " open" : shown.length + " open")
-    + " \u00b7 sorted by newest.</p>";
+    + " \u00b7 " + (ofCount ? shown.length + "/" + ofCount + " jobs" : shown.length + " jobs")
+    + " \u00b7 Sorted by newest.</p>";
   if (!visible.length) {
     head = '<div class="empty"><h2>No matches.</h2>'
       + '<p class="note">Try another role, seniority, location, or search, or clear the&nbsp;filters.</p></div>';
@@ -3312,11 +3875,14 @@ function renderJobs() {
   listEl.innerHTML = shown.map((it) => {
     const when = it.posted_at ? timeAgo(Number(it.posted_at)) : "";
     const fresh = jobIsNew(it);
-    const meta = [
-      it.company ? '<span>' + esc(it.company) + "</span>" : "",
-      it.location ? '<span>' + esc(it.location) + "</span>" : "",
-      when ? "<time>" + esc(when) + "</time>" : "",
-    ].filter(Boolean).join("");
+    const run = [
+      it.company ? "<span>" + esc(it.company) + "</span>" : "",
+      it.location ? "<span>" + esc(it.location) + "</span>" : "",
+      when ? "<span><time>" + esc(when) + "</time></span>" : "",
+    ].filter(Boolean);
+    const meta = run.length
+      ? '<span class="meta-run">' + run.join("") + "</span>"
+      : "";
     const unverified = (it.status || "") === "unverified"
       ? ('<button type="button" class="job-unverified"'
         + ' aria-label="This listing couldn&rsquo;t be verified">'
@@ -3327,17 +3893,24 @@ function renderJobs() {
     const freshBadge = fresh
       ? '<span class="badge badge--secondary" data-slot="badge">New</span>'
       : "";
+    const saved = isSaved(it);
     return '<li class="item item--plain">'
       + '<div class="body">'
       + '<div class="jobs-title-row">'
       + '<span class="jobs-title-name">'
-      + '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">'
+      + '<a class="title" href="' + esc(it.url) + '" data-id="' + esc(String(it.id))
+      + '" target="_blank" rel="noopener">'
       + esc(it.title) + "</a>"
       + unverified
       + "</span>"
       + freshBadge
       + "</div>"
-      + '<div class="meta">' + meta + "</div>"
+      + (meta ? '<div class="meta">' + meta + "</div>" : "")
+      + '<div class="acts">'
+      + '<button type="button" class="text-act' + (saved ? " saved" : "")
+      + '" data-act="save" data-id="' + esc(String(it.id)) + '">'
+      + (saved ? "Saved" : "Save") + "</button>"
+      + "</div>"
       + "</div></li>";
   }).join("");
   // #region agent log
@@ -3360,31 +3933,18 @@ function renderJobs() {
     }).catch(() => {});
   } catch (err) {}
   // #endregion
-  if (!listEl.dataset.dbgClick) {
-    listEl.dataset.dbgClick = "1";
-    listEl.addEventListener("click", (e) => {
+  if (!listEl.dataset.openHook) {
+    listEl.dataset.openHook = "1";
+    function onJobTitleOpen(e) {
       const a = e.target.closest && e.target.closest("a.title");
-      if (!a) return;
-      // #region agent log
-      fetch("http://127.0.0.1:7536/ingest/5fc97800-fa91-48b0-9802-bd001323a6c4", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "X-Debug-Session-Id": "49c8d4" },
-        body: JSON.stringify({
-          sessionId: "49c8d4",
-          hypothesisId: "A-E",
-          location: "index.html:jobs-list-click",
-          message: "job title click",
-          data: {
-            href: a.getAttribute("href") || "",
-            text: (a.textContent || "").slice(0, 80),
-            hasDataRead: a.hasAttribute("data-read"),
-            defaultPrevented: e.defaultPrevented,
-          },
-          timestamp: Date.now(),
-        }),
-      }).catch(() => {});
-      // #endregion
-    });
+      if (!a || !listEl.contains(a)) return;
+      if (e.type === "auxclick" && e.button !== 1) return;
+      const id = a.getAttribute("data-id") || "";
+      if (!markJobOpened(id)) return;
+      renderJobs();
+    }
+    listEl.addEventListener("click", onJobTitleOpen);
+    listEl.addEventListener("auxclick", onJobTitleOpen);
   }
 }
 let tastePane = "taste";
@@ -3404,7 +3964,7 @@ let digestMeta = null;
 let digestPack = null;
 let packItems = [];
 let cadence = "weekly";
-let savedSort = "newest";
+let savedPane = "digest";
 let savedAddOpen = false;
 let hostedMode = false;
 let me = null;
@@ -3427,9 +3987,9 @@ function loadProfile() {
     if (CADENCES.indexOf(c) >= 0) cadence = c;
   } catch (e) { /* keep weekly */ }
   try {
-    const sort = localStorage.getItem(SAVED_SORT_KEY);
-    if (SAVED_SORTS.indexOf(sort) >= 0) savedSort = sort;
-  } catch (e) { /* keep newest */ }
+    const pane = localStorage.getItem(SAVED_PANE_KEY);
+    if (SAVED_PANES.indexOf(pane) >= 0) savedPane = pane;
+  } catch (e) { /* keep digest */ }
   const seeded = ensureResourcesCatalog();
   rebuildWeights();
   if (seeded) saveProfile();
@@ -3440,8 +4000,8 @@ function saveCadence() {
   try { localStorage.setItem(CADENCE_KEY, cadence); }
   catch (e) { /* private mode */ }
 }
-function saveSavedSort() {
-  try { localStorage.setItem(SAVED_SORT_KEY, savedSort); }
+function saveSavedPane() {
+  try { localStorage.setItem(SAVED_PANE_KEY, savedPane); }
   catch (e) { /* private mode */ }
 }
 // Last saved copy; saveProfileLocal diffs against it to stamp mt and tombstones.
@@ -3729,14 +4289,24 @@ function savedWhenTitle(ms) {
   });
 }
 
-function savedSorted() {
-  const rows = (profile.saved || []).slice();
-  rows.sort(function (a, b) {
-    const da = Number(a && a.at) || 0;
-    const db = Number(b && b.at) || 0;
-    return savedSort === "oldest" ? da - db : db - da;
+function isSavedJob(entry) {
+  return !!(entry && entry.kind === "job");
+}
+
+function savedStories() {
+  return (profile.saved || []).filter(function (s) { return !isSavedJob(s); });
+}
+
+function savedJobs() {
+  return (profile.saved || []).filter(isSavedJob);
+}
+
+function savedSorted(rows) {
+  const list = (rows || profile.saved || []).slice();
+  list.sort(function (a, b) {
+    return (Number(b && b.at) || 0) - (Number(a && a.at) || 0);
   });
-  return rows;
+  return list;
 }
 
 function itemWhen(unix) {
@@ -4555,7 +5125,19 @@ function findActItem(id) {
   const fromRanked = ranked.find((x) => String(x.id) === sid);
   const fromSaved = (profile.saved || []).find((x) => String(x.id) === sid);
   if (fromRanked && fromSaved) return Object.assign({}, fromSaved, fromRanked);
-  return fromRanked || fromSaved || null;
+  if (fromRanked || fromSaved) return fromRanked || fromSaved;
+  const fromJob = jobsItems().find((x) => String(x.id) === sid);
+  if (fromJob) {
+    return {
+      id: fromJob.id,
+      title: fromJob.title,
+      url: fromJob.url,
+      company: fromJob.company || "",
+      location: fromJob.location || "",
+      kind: "job",
+    };
+  }
+  return null;
 }
 
 function rate(item, r) {
@@ -4591,12 +5173,26 @@ function isSaved(item) {
 }
 
 function toggleSave(item) {
+  if (!item) return;
   const i = savedIndex(item);
-  if (i >= 0) profile.saved.splice(i, 1);
-  else profile.saved.unshift({
-    id: item.id, title: item.title, url: item.url,
-    hn: item.hn || "", points: item.points || 0, at: Date.now(),
-  });
+  if (i >= 0) {
+    profile.saved.splice(i, 1);
+  } else if (isSavedJob(item)) {
+    profile.saved.unshift({
+      id: item.id,
+      title: item.title || "",
+      url: item.url || "",
+      company: item.company || "",
+      location: item.location || "",
+      kind: "job",
+      at: Date.now(),
+    });
+  } else {
+    profile.saved.unshift({
+      id: item.id, title: item.title, url: item.url,
+      hn: item.hn || "", points: item.points || 0, at: Date.now(),
+    });
+  }
   saveProfile(); render();
 }
 
@@ -5124,10 +5720,73 @@ function accountIntroHTML(user) {
     + esc((user && user.email) || "your account") + "</strong>.</p>";
 }
 
+function accountJobsFacetOptions(order, labels) {
+  return order.map(function (key) { return { v: key, label: labels[key] }; });
+}
+
+function accountJobsMultiHTML(spec, lock) {
+  const items = accountJobsFacetOptions(spec.order, spec.labels);
+  const html = jobsMultiHTML(spec, items, spec.get());
+  if (!lock) return html;
+  return html.replace('class="sel-trigger"', 'class="sel-trigger" disabled');
+}
+
+function accountJobsLocSpec() {
+  return {
+    id: "account-jobs-loc",
+    order: JOB_LOC_ORDER,
+    label: "Location",
+    allLabel: "All locations",
+    labels: JOB_LOC_LABELS,
+    get: function () { return (weeklyPref && weeklyPref.jobs_locations) || []; },
+    set: function (next) {
+      if (!weeklyPref || weeklyPref.error || accountBusy.weekly) return;
+      weeklyPref = Object.assign({}, weeklyPref, { jobs_locations: next || [] });
+      syncJobsFacetUI(accountJobsLocSpec());
+      saveWeeklyJobsPrefs("account-jobs-loc-trigger");
+    },
+  };
+}
+
+function accountJobsRoleSpec() {
+  return {
+    id: "account-jobs-role",
+    order: JOB_ROLE_ORDER,
+    label: "Role",
+    allLabel: "All roles",
+    labels: JOB_ROLE_LABELS,
+    get: function () { return (weeklyPref && weeklyPref.jobs_roles) || []; },
+    set: function (next) {
+      if (!weeklyPref || weeklyPref.error || accountBusy.weekly) return;
+      weeklyPref = Object.assign({}, weeklyPref, { jobs_roles: next || [] });
+      syncJobsFacetUI(accountJobsRoleSpec());
+      saveWeeklyJobsPrefs("account-jobs-role-trigger");
+    },
+  };
+}
+
+function accountJobsLevelSpec() {
+  return {
+    id: "account-jobs-level",
+    order: JOB_SENIORITY_ORDER,
+    label: "Seniority",
+    allLabel: "All levels",
+    labels: JOB_SENIORITY_LABELS,
+    get: function () { return (weeklyPref && weeklyPref.jobs_seniority) || []; },
+    set: function (next) {
+      if (!weeklyPref || weeklyPref.error || accountBusy.weekly) return;
+      weeklyPref = Object.assign({}, weeklyPref, { jobs_seniority: next || [] });
+      syncJobsFacetUI(accountJobsLevelSpec());
+      saveWeeklyJobsPrefs("account-jobs-level-trigger");
+    },
+  };
+}
+
 function accountEmailHTML() {
   if (!weeklyEmailVisible()) return "";
   const ready = weeklyPref && !weeklyPref.error;
   const on = ready && weeklyPref.on;
+  const jobsOn = on && weeklyPref.jobs !== false;
   const lock = !ready || accountBusy.weekly;
   let when = "";
   if (on) {
@@ -5135,6 +5794,20 @@ function accountEmailHTML() {
       + selFieldHTML("account-weekly-day", "Day", WEEKLY_DAYS, weeklyPref.send_dow, lock)
       + selFieldHTML("account-weekly-slot", "Time", WEEKLY_SLOTS, weeklyPref.send_slot, lock)
       + "</div>";
+    when += '<label class="acct-check"><span class="chk-wrap">'
+      + '<input type="checkbox" class="chk-native" id="account-jobs"'
+      + (jobsOn ? " checked" : "")
+      + (lock ? " disabled" : "") + ">"
+      + '<span class="chk" aria-hidden="true"><span class="chk-mark">' + CHK_MARK
+      + "</span></span></span>"
+      + "<span>Include design jobs in the newsletter.</span></label>";
+    if (jobsOn) {
+      when += '<div class="tadd tadd--when" id="account-jobs-when">'
+        + accountJobsMultiHTML(accountJobsLocSpec(), lock)
+        + accountJobsMultiHTML(accountJobsRoleSpec(), lock)
+        + accountJobsMultiHTML(accountJobsLevelSpec(), lock)
+        + "</div>";
+    }
   }
   return '<section class="tsec" id="account-newsletter" aria-labelledby="account-weekly-h">'
     + '<h2 id="account-weekly-h">Newsletter</h2>'
@@ -5260,12 +5933,19 @@ function bindAccount() {
   if (now) now.onclick = runSyncNow;
   const weekly = document.getElementById("account-weekly");
   if (weekly) weekly.onchange = function () { return saveWeeklyOptIn(this.checked); };
+  const jobs = document.getElementById("account-jobs");
+  if (jobs) jobs.onchange = function () { return saveWeeklyJobsOptIn(this.checked); };
   const day = document.getElementById("account-weekly-day");
   const slot = document.getElementById("account-weekly-slot");
   if (day) day.onchange = function () { return saveWeeklySchedule("account-weekly-day"); };
   if (slot) slot.onchange = function () { return saveWeeklySchedule("account-weekly-slot"); };
   bindSel("account-weekly-day");
   bindSel("account-weekly-slot");
+  if (document.getElementById("account-jobs-when")) {
+    bindJobsMulti(accountJobsLocSpec());
+    bindJobsMulti(accountJobsRoleSpec());
+    bindJobsMulti(accountJobsLevelSpec());
+  }
   bindSelChrome();
   const signOutBtn = document.getElementById("account-sign-out");
   if (signOutBtn) signOutBtn.onclick = hostedMode ? signOut : syncSignOut;
@@ -5440,6 +6120,10 @@ function weeklyPrefFromRow(data) {
     send_dow: data && data.send_dow != null ? Number(data.send_dow) : 1,
     send_slot: (data && data.send_slot) || "morning",
     timezone: tz,
+    jobs: !(data && data.jobs === false),
+    jobs_locations: normalizeJobsFacet(data && data.jobs_locations, JOB_LOC_LABELS),
+    jobs_roles: normalizeJobsFacet(data && data.jobs_roles, JOB_ROLE_LABELS),
+    jobs_seniority: normalizeJobsFacet(data && data.jobs_seniority, JOB_SENIORITY_LABELS),
   };
 }
 
@@ -5602,18 +6286,27 @@ function bindSel(selectId) {
   };
 }
 
+function weeklyJobsPayloadFields() {
+  return {
+    jobs: !(weeklyPref && weeklyPref.jobs === false),
+    jobs_locations: (weeklyPref && weeklyPref.jobs_locations) || [],
+    jobs_roles: (weeklyPref && weeklyPref.jobs_roles) || [],
+    jobs_seniority: (weeklyPref && weeklyPref.jobs_seniority) || [],
+  };
+}
+
 function weeklySchedulePayload(extra) {
   const dowEl = document.getElementById("account-weekly-day");
   const slotEl = document.getElementById("account-weekly-slot");
   const send_dow = dowEl ? Number(dowEl.value) : (weeklyPref && weeklyPref.send_dow != null ? weeklyPref.send_dow : 1);
   const send_slot = slotEl ? slotEl.value : ((weeklyPref && weeklyPref.send_slot) || "morning");
   const timezone = viewerTimezone() || (weeklyPref && weeklyPref.timezone) || "Europe/Prague";
-  const body = {
+  const body = Object.assign({
     weekly: true,
     send_dow: send_dow,
     send_slot: send_slot,
     timezone: timezone,
-  };
+  }, weeklyJobsPayloadFields());
   if (syncUser) {
     body.user_id = syncUser.id;
     body.email = syncUser.email;
@@ -5622,7 +6315,7 @@ function weeklySchedulePayload(extra) {
   return Object.assign(body, extra || {});
 }
 
-const WEEKLY_PREF_COLS = "weekly,send_dow,send_slot,timezone";
+const WEEKLY_PREF_COLS = "weekly,send_dow,send_slot,timezone,jobs,jobs_locations,jobs_roles,jobs_seniority";
 
 async function ensureWeeklyPref() {
   if (hostedMode && me) {
@@ -5632,6 +6325,10 @@ async function ensureWeeklyPref() {
       send_dow: me.send_dow,
       send_slot: me.send_slot,
       timezone: me.timezone,
+      jobs: me.jobs !== false,
+      jobs_locations: me.jobs_locations,
+      jobs_roles: me.jobs_roles,
+      jobs_seniority: me.jobs_seniority,
     });
     if (tab === "account") rerenderAccount(document.activeElement && document.activeElement.id);
     return;
@@ -5670,6 +6367,10 @@ async function ensureWeeklyPref() {
     send_dow: 1,
     send_slot: "morning",
     timezone: tz,
+    jobs: true,
+    jobs_locations: [],
+    jobs_roles: [],
+    jobs_seniority: [],
     updated_at: new Date().toISOString(),
   });
   if (!syncUser || syncUser.id !== userId) {
@@ -5688,9 +6389,27 @@ async function ensureWeeklyPref() {
       accountMsg.weekly = "The newsletter isn\u2019t set up on the server yet.";
     }
   } else {
-    weeklyPref = weeklyPrefFromRow({ weekly: true, send_dow: 1, send_slot: "morning", timezone: tz });
+    weeklyPref = weeklyPrefFromRow({
+      weekly: true, send_dow: 1, send_slot: "morning", timezone: tz,
+      jobs: true, jobs_locations: [], jobs_roles: [], jobs_seniority: [],
+    });
   }
   if (tab === "account") rerenderAccount(document.activeElement && document.activeElement.id);
+}
+
+function weeklyJobsSavedMessage(pref) {
+  if (!pref || !pref.on) return "You won\u2019t get the newsletter anymore.";
+  if (pref.jobs === false) {
+    return "You\u2019ll get it " + weeklyWhenLabel(pref) + ", without jobs.";
+  }
+  const bits = [];
+  if ((pref.jobs_locations || []).length) bits.push("location");
+  if ((pref.jobs_roles || []).length) bits.push("role");
+  if ((pref.jobs_seniority || []).length) bits.push("seniority");
+  if (bits.length) {
+    return "You\u2019ll get it " + weeklyWhenLabel(pref) + ", with filtered jobs.";
+  }
+  return "You\u2019ll get it " + weeklyWhenLabel(pref) + ".";
 }
 
 async function saveHostedWeekly(fields, focusId, prev) {
@@ -5702,9 +6421,7 @@ async function saveHostedWeekly(fields, focusId, prev) {
     me = await res.json();
     weeklyPref = weeklyPrefFromRow(me);
     weeklyPref.on = !!me.weekly;
-    accountMsg.weekly = weeklyPref.on
-      ? "You\u2019ll get it " + weeklyWhenLabel(weeklyPref) + "."
-      : "You won\u2019t get the newsletter anymore.";
+    accountMsg.weekly = weeklyJobsSavedMessage(weeklyPref);
   } catch (e) {
     weeklyPref = prev;
     accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
@@ -5733,11 +6450,64 @@ async function saveWeeklyOptIn(want) {
     accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
   } else {
     weeklyPref = Object.assign({}, weeklyPrefFromRow(weeklySchedulePayload({ weekly: want })), { on: want });
-    accountMsg.weekly = want
-      ? "You\u2019ll get it " + weeklyWhenLabel(weeklyPref) + "."
-      : "You won\u2019t get the newsletter anymore.";
+    accountMsg.weekly = weeklyJobsSavedMessage(weeklyPref);
   }
   rerenderAccount("account-weekly");
+}
+
+async function saveWeeklyJobsOptIn(want) {
+  if (!weeklyPref || !weeklyPref.on) return;
+  const prev = weeklyPref;
+  weeklyPref = Object.assign({}, prev, { jobs: !!want });
+  if (hostedMode && me) {
+    await saveHostedWeekly(weeklySchedulePayload({ weekly: true, jobs: !!want }), "account-jobs", prev);
+    return;
+  }
+  if (!syncClient || !syncUser) return;
+  accountBusy.weekly = true;
+  accountMsg.weekly = "";
+  rerenderAccount("account-jobs");
+  const { error } = await syncClient.from("email_prefs").upsert(
+    weeklySchedulePayload({ weekly: true, jobs: !!want })
+  );
+  accountBusy.weekly = false;
+  if (error) {
+    weeklyPref = prev;
+    accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
+  } else {
+    weeklyPref = weeklyPrefFromRow(weeklySchedulePayload({ weekly: true, jobs: !!want }));
+    weeklyPref.on = true;
+    accountMsg.weekly = weeklyJobsSavedMessage(weeklyPref);
+  }
+  rerenderAccount("account-jobs");
+}
+
+async function saveWeeklyJobsPrefs(focusId) {
+  if (!weeklyPref || !weeklyPref.on || weeklyPref.jobs === false) return;
+  const prev = weeklyPref;
+  if (hostedMode && me) {
+    await saveHostedWeekly(weeklySchedulePayload({ weekly: true }), focusId, prev);
+    return;
+  }
+  if (!syncClient || !syncUser) return;
+  accountBusy.weekly = true;
+  accountMsg.weekly = "";
+  const { error } = await syncClient.from("email_prefs").upsert(weeklySchedulePayload({ weekly: true }));
+  accountBusy.weekly = false;
+  if (error) {
+    weeklyPref = prev;
+    accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
+    rerenderAccount(focusId);
+  } else {
+    weeklyPref = weeklyPrefFromRow(weeklySchedulePayload({ weekly: true }));
+    weeklyPref.on = true;
+    accountMsg.weekly = weeklyJobsSavedMessage(weeklyPref);
+    syncJobsFacetUI(accountJobsLocSpec());
+    syncJobsFacetUI(accountJobsRoleSpec());
+    syncJobsFacetUI(accountJobsLevelSpec());
+    const note = document.getElementById("account-weekly-msg");
+    if (note) note.textContent = accountMsg.weekly;
+  }
 }
 
 async function saveWeeklySchedule(focusId) {
@@ -5761,7 +6531,7 @@ async function saveWeeklySchedule(focusId) {
     weeklyPref = prev;
     accountMsg.weekly = "Couldn\u2019t save that. Check your connection and try again.";
   } else {
-    accountMsg.weekly = "You\u2019ll get it " + weeklyWhenLabel(weeklyPref) + ".";
+    accountMsg.weekly = weeklyJobsSavedMessage(weeklyPref);
   }
   rerenderAccount(focusId);
 }
@@ -6430,56 +7200,128 @@ function savedFormHTML() {
     + '<p class="field-err" id="saved-err" role="status"></p></div>';
 }
 
-function bindSavedSort() {
-  const sortEl = document.getElementById("saved-sort");
-  if (!sortEl) return;
-  sortEl.onclick = function (e) {
-    const b = e.target.closest("[data-saved-sort]");
+function savedPanesHTML() {
+  return '<div class="controls" id="saved-panes-wrap">'
+    + '<div class="range" id="saved-panes" role="radiogroup" aria-label="Saved">'
+    + '<button type="button" class="chip' + (savedPane === "digest" ? " on" : "")
+    + '" role="radio" aria-checked="' + (savedPane === "digest" ? "true" : "false")
+    + '" data-saved-pane="digest">Digest</button>'
+    + '<button type="button" class="chip' + (savedPane === "jobs" ? " on" : "")
+    + '" role="radio" aria-checked="' + (savedPane === "jobs" ? "true" : "false")
+    + '" data-saved-pane="jobs">Jobs</button>'
+    + '<span class="sel-dot" aria-hidden="true"></span></div></div>'
+    + '<div id="saved-pane-body"></div>';
+}
+
+function setSavedPaneChips() {
+  document.querySelectorAll("#saved-panes .chip").forEach(function (c) {
+    const on = c.dataset.savedPane === savedPane;
+    c.classList.toggle("on", on);
+    c.setAttribute("aria-checked", on ? "true" : "false");
+  });
+}
+
+function applySavedPane(pane) {
+  if (SAVED_PANES.indexOf(pane) < 0 || pane === savedPane) return;
+  savedPane = pane;
+  saveSavedPane();
+  setSavedPaneChips();
+  // Slide the dot while the chip row’s layout is still stable (same as account-panes).
+  moveSelDot(document.getElementById("saved-panes"), true);
+  const bodyEl = document.getElementById("saved-pane-body");
+  if (bodyEl) {
+    bodyEl.innerHTML = savedPane === "jobs" ? renderSavedJobsPane() : renderSavedDigestPane();
+    bindSavedBodyActions();
+  }
+}
+
+function bindSavedPanes() {
+  const panes = document.getElementById("saved-panes");
+  if (!panes || panes.dataset.bound) return;
+  panes.dataset.bound = "1";
+  panes.onclick = function (e) {
+    const b = e.target.closest("[data-saved-pane]");
     if (!b) return;
-    const next = b.dataset.savedSort;
-    if (SAVED_SORTS.indexOf(next) < 0 || next === savedSort) return;
-    slideGroup = sortEl;
-    savedSort = next;
-    saveSavedSort();
-    render();
+    applySavedPane(b.dataset.savedPane);
   };
-  sortEl.addEventListener("keydown", function (e) {
+  panes.addEventListener("keydown", function (e) {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    const chips = Array.from(sortEl.querySelectorAll("[data-saved-sort]"));
+    const chips = Array.from(panes.querySelectorAll("[data-saved-pane]"));
     const i = chips.findIndex((c) => c.classList.contains("on"));
+    if (i < 0 || !chips.length) return;
     const next = chips[(i + (e.key === "ArrowRight" ? 1 : -1) + chips.length) % chips.length];
     next.focus();
-    slideGroup = sortEl;
-    savedSort = next.dataset.savedSort;
-    saveSavedSort();
-    render();
+    applySavedPane(next.dataset.savedPane);
     e.preventDefault();
   });
 }
 
-function renderSaved() {
-  const el = document.getElementById("view-saved");
-  if (!profile.saved.length) {
-    el.innerHTML = '<section class="tsec" aria-labelledby="saved-list-h">'
+function bindSavedBodyActions() {
+  bindSavedForm();
+  const addToggle = document.getElementById("saved-add-toggle");
+  if (addToggle) {
+    addToggle.onclick = function () {
+      savedAddOpen = !savedAddOpen;
+      render();
+      const target = document.getElementById(savedAddOpen ? "saved-input" : "saved-add-toggle");
+      if (target) target.focus();
+    };
+  }
+  const copyMd = document.getElementById("copy-md");
+  if (copyMd) {
+    copyMd.onclick = function () {
+      const md = savedSorted(savedStories()).map(function (s) {
+        return "- [" + s.title + "](" + s.url + ")";
+      }).join("\n");
+      navigator.clipboard.writeText(md).then(function () {
+        copyMd.textContent = "Copied";
+        setTimeout(function () { copyMd.textContent = "Copy as markdown"; }, 1800);
+      });
+    };
+  }
+}
+
+function savedJobItemHTML(job) {
+  const when = savedWhenLabel(job.at);
+  const whenFull = savedWhenTitle(job.at);
+  const iso = Number(job.at) ? new Date(Number(job.at)).toISOString() : "";
+  const run = [];
+  if (job.company) run.push("<span>" + esc(job.company) + "</span>");
+  if (job.location) run.push("<span>" + esc(job.location) + "</span>");
+  if (when) {
+    run.push("<span><time datetime=\"" + esc(iso) + "\""
+      + (whenFull && whenFull !== when ? " title=\"" + esc(whenFull) + "\"" : "")
+      + ">" + esc(when) + "</time></span>");
+  }
+  const meta = run.length
+    ? '<span class="meta-run">' + run.join("") + "</span>"
+    : "";
+  const href = job.url || "";
+  return '<li class="item item--plain">'
+    + '<div class="body">'
+    + (href
+      ? '<a class="title" href="' + esc(href) + '" target="_blank" rel="noopener">'
+        + esc(job.title || href) + "</a>"
+      : '<span class="title">' + esc(job.title || "Untitled") + "</span>")
+    + (meta ? '<div class="meta">' + meta + "</div>" : "")
+    + '<div class="acts">'
+    + '<button type="button" class="text-act" data-act="unsave" data-id="'
+    + esc(String(job.id)) + '">Remove</button>'
+    + "</div></div></li>";
+}
+
+function renderSavedDigestPane() {
+  const stories = savedStories();
+  if (!stories.length) {
+    return '<section class="tsec" aria-labelledby="saved-list-h">'
       + '<h2 id="saved-list-h">Reading list</h2>'
       + '<p class="note">Nothing saved yet. Save a story from the digest, or add a link&nbsp;below.</p>'
       + savedFormHTML() + "</section>";
-    bindSavedForm();
-    return;
   }
-  const rows = savedSorted();
-  const sort = '<div class="range" id="saved-sort" role="radiogroup" aria-label="Sort saved">'
-    + '<button type="button" class="chip' + (savedSort === "newest" ? " on" : "")
-    + '" role="radio" aria-checked="' + (savedSort === "newest" ? "true" : "false")
-    + '" data-saved-sort="newest">Newest</button>'
-    + '<button type="button" class="chip' + (savedSort === "oldest" ? " on" : "")
-    + '" role="radio" aria-checked="' + (savedSort === "oldest" ? "true" : "false")
-    + '" data-saved-sort="oldest">Oldest</button>'
-    + '<span class="sel-dot" aria-hidden="true"></span></div>';
-  el.innerHTML = '<section class="tsec" aria-labelledby="saved-list-h">'
+  const rows = savedSorted(stories);
+  return '<section class="tsec" aria-labelledby="saved-list-h">'
+    + '<div class="controls saved-head">'
     + '<h2 id="saved-list-h">Reading list</h2>'
-    + '<div class="controls">'
-    + (profile.saved.length > 1 ? sort : "")
     + '<div class="saved-acts">'
     + '<button type="button" class="btn" id="saved-add-toggle" aria-controls="saved-add" aria-expanded="'
     + (savedAddOpen ? "true" : "false") + '">Add link</button>'
@@ -6487,22 +7329,45 @@ function renderSaved() {
     + (savedAddOpen ? savedFormHTML() : "")
     + '<ul class="list" id="saved-list">'
     + rows.map((s) => savedItemHTML(s)).join("") + "</ul></section>";
+}
 
-  bindSavedForm();
-  bindSavedSort();
-  document.getElementById("saved-add-toggle").onclick = function () {
-    savedAddOpen = !savedAddOpen;
-    render();
-    const target = document.getElementById(savedAddOpen ? "saved-input" : "saved-add-toggle");
-    if (target) target.focus();
-  };
-  document.getElementById("copy-md").onclick = function () {
-    const md = savedSorted().map((s) => "- [" + s.title + "](" + s.url + ")").join("\n");
-    navigator.clipboard.writeText(md).then(() => {
-      this.textContent = "Copied";
-      setTimeout(() => { this.textContent = "Copy as markdown"; }, 1800);
-    });
-  };
+function renderSavedJobsPane() {
+  const jobs = savedJobs();
+  if (!jobs.length) {
+    return '<section class="tsec" aria-labelledby="saved-jobs-h">'
+      + '<h2 id="saved-jobs-h">Saved jobs</h2>'
+      + '<p class="note">Nothing saved yet. Save a role from&nbsp;Jobs.</p></section>';
+  }
+  const rows = savedSorted(jobs);
+  return '<section class="tsec" aria-labelledby="saved-jobs-h">'
+    + '<div class="controls saved-head">'
+    + '<h2 id="saved-jobs-h">Saved jobs</h2></div>'
+    + '<ul class="list" id="saved-jobs-list">'
+    + rows.map((j) => savedJobItemHTML(j)).join("") + "</ul></section>";
+}
+
+function renderSaved() {
+  const el = document.getElementById("view-saved");
+  const foot = document.getElementById("footer-note");
+  if (foot) {
+    foot.textContent = hostedMode
+      ? "Saved stories and jobs stay with your account."
+      : "Saved stories and jobs stay in this browser.";
+  }
+  let wrap = document.getElementById("saved-panes-wrap");
+  let bodyEl = document.getElementById("saved-pane-body");
+  // Keep the Digest/Jobs chips mounted so the sel-dot can animate between them.
+  if (!wrap || !bodyEl || !el.contains(wrap) || !el.contains(bodyEl)) {
+    el.innerHTML = savedPanesHTML();
+    bindSavedPanes();
+    wrap = document.getElementById("saved-panes-wrap");
+    bodyEl = document.getElementById("saved-pane-body");
+  }
+  setSavedPaneChips();
+  bodyEl.innerHTML = savedPane === "jobs" ? renderSavedJobsPane() : renderSavedDigestPane();
+  bindSavedBodyActions();
+  // Initial snap only; clicks animate via applySavedPane → moveSelDot(..., true).
+  moveSelDot(document.getElementById("saved-panes"), false);
 }
 
 function tasteRowMax(rows) {
@@ -7180,7 +8045,7 @@ function selDotGroups() {
     document.getElementById("cadence"),
     document.getElementById("range"),
     document.getElementById("account-panes"),
-    document.getElementById("saved-sort"),
+    document.getElementById("saved-panes"),
   ].concat(Array.from(document.querySelectorAll(".net")));
 }
 
@@ -7476,7 +8341,7 @@ function readerFind(id) {
   const queue = visibleQueue();
   let i = queue.findIndex((it) => String(it.id) === id);
   if (i >= 0) return { list: queue, index: i, source: "digest" };
-  const saved = savedSorted().filter((s) => s.url);
+  const saved = savedSorted(savedStories()).filter((s) => s.url);
   i = saved.findIndex((s) => String(s.id) === id);
   if (i >= 0) return { list: saved, index: i, source: "saved" };
   const any = ranked.find((it) => String(it.id) === id) || raw.find((it) => String(it.id) === id);
@@ -7680,7 +8545,7 @@ function morphRunClose(done) {
 function openReaderFromTitle(link) {
   const id = String(link.dataset.read || "");
   const fromSaved = !!link.closest("#saved-list");
-  const list = fromSaved ? savedSorted().filter((s) => s.url) : visibleQueue();
+  const list = fromSaved ? savedSorted(savedStories()).filter((s) => s.url) : visibleQueue();
   const index = list.findIndex((it) => String(it.id) === id);
   if (index < 0) return false;
   openReader(list, index, fromSaved ? "saved" : "digest", { morphFrom: link });
@@ -8672,13 +9537,40 @@ document.getElementById("tabs").onclick = (e) => {
   }
 };
 
+function onJobsQueryInput(e) {
+  const el = e.target;
+  jobsQuery = el.value || "";
+  syncJobsSearchInputs(el.id);
+  if (tab === "jobs") renderJobs();
+  else syncJobsFilterBadges();
+}
+
 const jobsQ = document.getElementById("jobs-q");
-if (jobsQ) {
-  jobsQ.addEventListener("input", () => {
-    jobsQuery = jobsQ.value || "";
-    if (tab === "jobs") renderJobs();
+if (jobsQ) jobsQ.addEventListener("input", onJobsQueryInput);
+const jobsSheetQ = document.getElementById("jobs-sheet-q");
+if (jobsSheetQ) jobsSheetQ.addEventListener("input", onJobsQueryInput);
+
+const jobsDockBtn = document.getElementById("jobs-filter-dock-btn");
+if (jobsDockBtn) jobsDockBtn.addEventListener("click", openJobsFilterSheet);
+
+const jobsSheet = document.getElementById("jobs-filter-sheet");
+if (jobsSheet) {
+  const closeBtn = document.getElementById("jobs-sheet-close");
+  const doneBtn = document.getElementById("jobs-sheet-done");
+  const resetBtn = document.getElementById("jobs-sheet-reset");
+  if (closeBtn) closeBtn.addEventListener("click", closeJobsFilterSheet);
+  if (doneBtn) doneBtn.addEventListener("click", closeJobsFilterSheet);
+  if (resetBtn) resetBtn.addEventListener("click", resetJobsFilters);
+  jobsSheet.addEventListener("close", function () {
+    syncJobsFilterBadges();
+  });
+  jobsSheet.addEventListener("click", function (e) {
+    if (e.target === jobsSheet) closeJobsFilterSheet();
   });
 }
+
+watchJobsFilterControls();
+syncJobsFilterBadges();
 
 const jobsGate = document.getElementById("jobs-gate");
 if (jobsGate) {

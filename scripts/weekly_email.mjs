@@ -24,6 +24,10 @@ const require = createRequire(import.meta.url);
 const {
   buildWeights, personalize, hasLearnedTaste, domainOf, diversifyItems,
 } = require("../taste.js");
+const {
+  jobRoleKeys, jobSeniorityKey, jobLocationKeys,
+  JOB_LOC_LABELS, JOB_ROLE_LABELS, JOB_SENIORITY_LABELS,
+} = require("../jobs-filter.js");
 
 const SUPABASE_URL = process.env.SUPABASE_URL || "https://qypugamdqsykhkqwtmxi.supabase.co";
 const SITE_URL = (process.env.KERNING_SITE_URL || "https://www.kerningdigest.com/").replace(/\/?$/, "/");
@@ -231,8 +235,8 @@ function loadRollingPack(daysDir, now) {
 
 export {
   SLOT_HOURS, readerDue, lastClosedDates, packFromDays, weekLabel, isoWeekId,
-  readerWeekId, render, recentJobs, resolveJobsPath, loadJobs, WEEKLY_LIMIT,
-  CANDIDATE_LIMIT, JOBS_LIMIT, JOBS_DAYS,
+  readerWeekId, render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
+  WEEKLY_LIMIT, CANDIDATE_LIMIT, JOBS_LIMIT, JOBS_DAYS,
 };
 
 function parseArgs(argv) {
@@ -257,12 +261,38 @@ function resolveJobsPath(args) {
   return join(ROOT, "data", "jobs.json");
 }
 
-function recentJobs(items, now) {
+function recentJobs(items, now, limit) {
   const cutoff = ((now && now.getTime ? now.getTime() : Date.now()) / 1000) - JOBS_DAYS * 86400;
-  return (items || [])
+  const list = (items || [])
     .filter((j) => Number(j.posted_at || 0) >= cutoff && j.title && j.url)
-    .sort((a, b) => Number(b.posted_at || 0) - Number(a.posted_at || 0))
-    .slice(0, JOBS_LIMIT);
+    .sort((a, b) => Number(b.posted_at || 0) - Number(a.posted_at || 0));
+  const cap = limit === undefined ? JOBS_LIMIT : limit;
+  return cap == null ? list : list.slice(0, cap);
+}
+
+function normalizePrefFacet(raw, labels) {
+  if (!Array.isArray(raw)) return [];
+  return raw.filter((v) => v && labels[v]);
+}
+
+function filterJobsForPref(items, pref) {
+  if (pref && pref.jobs === false) return [];
+  const locs = normalizePrefFacet(pref && pref.jobs_locations, JOB_LOC_LABELS);
+  const roles = normalizePrefFacet(pref && pref.jobs_roles, JOB_ROLE_LABELS);
+  const levels = normalizePrefFacet(pref && pref.jobs_seniority, JOB_SENIORITY_LABELS);
+  const filtered = (items || []).filter((it) => {
+    if (locs.length) {
+      const locKeys = jobLocationKeys(it && it.location);
+      if (!locKeys.some((key) => locs.indexOf(key) >= 0)) return false;
+    }
+    if (roles.length) {
+      const keys = jobRoleKeys(it && it.title);
+      if (!keys.some((key) => roles.indexOf(key) >= 0)) return false;
+    }
+    if (levels.length && levels.indexOf(jobSeniorityKey(it && it.title)) < 0) return false;
+    return true;
+  });
+  return filtered.slice(0, JOBS_LIMIT);
 }
 
 function loadJobs(args, now) {
@@ -270,7 +300,8 @@ function loadJobs(args, now) {
   if (!existsSync(path)) return [];
   try {
     const data = JSON.parse(readFileSync(path, "utf8"));
-    return recentJobs((data && data.items) || [], now);
+    // Uncapped pool; filterJobsForPref applies the per-reader cap.
+    return recentJobs((data && data.items) || [], now, null);
   } catch (e) {
     console.error("jobs: could not read " + path);
     return [];
@@ -543,11 +574,23 @@ async function supabase(path, init) {
 
 async function loadPrefs() {
   try {
-    return await supabase("email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone");
+    return await supabase(
+      "email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone,jobs,jobs_locations,jobs_roles,jobs_seniority"
+    );
   } catch (err) {
     const msg = String(err.message || err);
-    if (!/send_dow|send_slot|timezone|42703|PGRST204/i.test(msg)) throw err;
-    return await supabase("email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week");
+    if (!/jobs|jobs_locations|jobs_roles|jobs_seniority|send_dow|send_slot|timezone|42703|PGRST204/i.test(msg)) {
+      throw err;
+    }
+    try {
+      return await supabase(
+        "email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone"
+      );
+    } catch (err2) {
+      const msg2 = String(err2.message || err2);
+      if (!/send_dow|send_slot|timezone|42703|PGRST204/i.test(msg2)) throw err2;
+      return await supabase("email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week");
+    }
   }
 }
 
@@ -565,6 +608,10 @@ async function loadReaders(now) {
     timezone: r.timezone,
     unsubUrl: SITE_URL + "?unsubscribe=" + encodeURIComponent(r.unsub_token),
     profile: byId[r.user_id] || {},
+    jobs: r.jobs !== false,
+    jobs_locations: normalizePrefFacet(r.jobs_locations, JOB_LOC_LABELS),
+    jobs_roles: normalizePrefFacet(r.jobs_roles, JOB_ROLE_LABELS),
+    jobs_seniority: normalizePrefFacet(r.jobs_seniority, JOB_SENIORITY_LABELS),
   }));
 }
 
@@ -651,13 +698,22 @@ async function main() {
   console.log("Issue " + (pack.period_start || "?") + " \u2013 " + (pack.period_end || "")
     + " (" + (pack.label || "") + "), " + pack.items.length + " picks");
 
-  const jobs = loadJobs(args, now);
-  console.log(jobs.length + " job(s) posted in the last " + JOBS_DAYS + " days");
+  const jobPool = loadJobs(args, now);
+  console.log(jobPool.length + " job(s) posted in the last " + JOBS_DAYS + " days");
 
   let readers;
   if (args.profile || args.to) {
     const profile = args.profile ? JSON.parse(readFileSync(args.profile, "utf8")) : {};
-    readers = [{ userId: "local", email: args.to || "you@example.com", unsubUrl: "", profile: profile }];
+    readers = [{
+      userId: "local",
+      email: args.to || "you@example.com",
+      unsubUrl: "",
+      profile: profile,
+      jobs: true,
+      jobs_locations: [],
+      jobs_roles: [],
+      jobs_seniority: [],
+    }];
   } else {
     readers = await loadReaders(now);
   }
@@ -681,6 +737,7 @@ async function main() {
     // Previews can land in a public artifact, so they never carry a real token.
     const unsubUrl = args.dryRun && reader.unsubUrl ? SITE_URL + "?unsubscribe=preview" : reader.unsubUrl;
     const letter = letterFor(letters, String(i));
+    const jobs = filterJobsForPref(jobPool, reader);
     const mail = render(pack, ranked[i], unsubUrl, letter, jobs);
     const tag = "reader " + (i + 1) + (ranked[i].personal ? " (personal)" : " (published picks)")
       + (letter ? ", letter" : ", list");
