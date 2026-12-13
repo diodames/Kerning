@@ -1,0 +1,420 @@
+"""Design jobs store: LinkedIn (optional Apify) + company ATS boards.
+
+Separate from the article pool. Upserts by id, prunes stale openings, and
+dedupes LinkedIn against ATS rows that share company + title.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import sys
+from datetime import datetime, timezone
+
+from kerning_lib.store import get_json, put_json
+
+JOBS_PATH = "kerning/jobs.json"
+JOBS_PRUNE_DAYS = 14          # drop if not seen in collect for this long
+JOBS_MAX_AGE_DAYS = 30        # drop if posted_at older than a month
+JOBS_NEW_DAYS = 3             # first_seen within this → "new" in the UI
+REGION = "europe"
+
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+_TITLE_NORM = re.compile(r"[^a-z0-9]+")
+_DESIGN_TITLE = re.compile(
+    r"\b("
+    r"product\s+design(?:er|s)?|ux\s+design(?:er|s)?|ui\s+design(?:er|s)?|"
+    r"ui/?ux|ux/?ui|brand\s+design(?:er|s)?|graphic\s+design(?:er|s)?|"
+    r"design\s+system|visual\s+design(?:er|s)?|interaction\s+design(?:er|s)?|"
+    r"web\s*design(?:er|s)?|service\s+design(?:er|s)?|content\s+design(?:er|s)?|"
+    r"creative\s+director|creative\s+lead|art\s+director|design\s+manager|"
+    r"ux\s+research(?:er|s)?|user\s+(?:experience\s+)?research(?:er|s)?|"
+    r"produktov[yý]\s+design(?:ér|er)?|grafick[yý]\s+design(?:ér|er)?|"
+    r"head\s+of\s+(?:product\s+)?design|director.*design|"
+    r"design\s+director|design\s+lead|lead\s+.*design|"
+    r"staff\s+.*design|principal\s+.*design"
+    r")\b",
+    re.I,
+)
+
+
+def empty_jobs():
+    return {
+        "generated_at": "",
+        "region": REGION,
+        "items": [],
+    }
+
+
+def normalize_jobs(data):
+    if not isinstance(data, dict):
+        return empty_jobs()
+    items = data.get("items")
+    if not isinstance(items, list):
+        items = []
+    out = []
+    for raw in items:
+        row = normalize_item(raw)
+        if row:
+            out.append(row)
+    return {
+        "generated_at": data.get("generated_at") or "",
+        "region": data.get("region") or REGION,
+        "items": out,
+    }
+
+
+def normalize_item(raw):
+    if not isinstance(raw, dict):
+        return None
+    job_id = str(raw.get("id") or "").strip()
+    title = str(raw.get("title") or "").strip()
+    url = str(raw.get("url") or "").strip()
+    if not job_id or not title or not url:
+        return None
+    company = str(raw.get("company") or "").strip()
+    location = str(raw.get("location") or "").strip()
+    source = str(raw.get("source") or "").strip() or "unknown"
+    try:
+        posted_at = float(raw.get("posted_at") or 0)
+    except (TypeError, ValueError):
+        posted_at = 0.0
+    return {
+        "id": job_id,
+        "title": title[:180],
+        "company": company[:120],
+        "location": location[:160],
+        "url": url,
+        "source": source,
+        "posted_at": posted_at,
+        "first_seen": str(raw.get("first_seen") or ""),
+        "last_seen": str(raw.get("last_seen") or ""),
+    }
+
+
+def design_title(title):
+    return bool(_DESIGN_TITLE.search(title or ""))
+
+
+def dedupe_key(company, title):
+    c = _TITLE_NORM.sub(" ", (company or "").lower()).strip()
+    t = _TITLE_NORM.sub(" ", (title or "").lower()).strip()
+    if not c or not t:
+        return ""
+    return "%s|%s" % (c, t)
+
+
+def _iso_now(now=None):
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    return now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _now_ts(now=None):
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    return now.timestamp()
+
+
+def posted_within_month(posted_at, now=None, days=JOBS_MAX_AGE_DAYS):
+    """True when posted_at is unknown or within the last `days`."""
+    try:
+        ts = float(posted_at or 0)
+    except (TypeError, ValueError):
+        ts = 0.0
+    if ts <= 0:
+        return True
+    return ts >= (_now_ts(now) - float(days) * 86400)
+
+
+def is_new_job(item, now=None, days=JOBS_NEW_DAYS):
+    """True when Kerning first saw this role within the last `days`."""
+    if not isinstance(item, dict):
+        return False
+    seen = item.get("first_seen") or ""
+    try:
+        ts = datetime.strptime(seen, "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc
+        ).timestamp()
+    except ValueError:
+        return False
+    return ts >= (_now_ts(now) - float(days) * 86400)
+
+
+def upsert_jobs(store, incoming, now=None):
+    """Merge incoming job items into store. Returns (store, inserted, updated)."""
+    store = normalize_jobs(store)
+    stamp = _iso_now(now)
+    by_id = {it["id"]: dict(it) for it in store["items"]}
+    inserted = updated = 0
+    for raw in incoming or []:
+        row = normalize_item(raw)
+        if not row:
+            continue
+        if not posted_within_month(row.get("posted_at"), now=now):
+            continue
+        existing = by_id.get(row["id"])
+        if existing:
+            existing["title"] = row["title"] or existing["title"]
+            existing["company"] = row["company"] or existing["company"]
+            existing["location"] = row["location"] or existing["location"]
+            existing["url"] = row["url"] or existing["url"]
+            existing["source"] = row["source"] or existing["source"]
+            if row["posted_at"]:
+                existing["posted_at"] = row["posted_at"]
+            existing["last_seen"] = stamp
+            if not existing.get("first_seen"):
+                existing["first_seen"] = stamp
+            updated += 1
+        else:
+            row["first_seen"] = stamp
+            row["last_seen"] = stamp
+            by_id[row["id"]] = row
+            inserted += 1
+    store["items"] = list(by_id.values())
+    store["generated_at"] = stamp
+    store["region"] = REGION
+    return store, inserted, updated
+
+
+def prune_jobs(
+    store,
+    now=None,
+    days=JOBS_PRUNE_DAYS,
+    max_age_days=JOBS_MAX_AGE_DAYS,
+):
+    """Drop jobs not seen recently, or posted more than a month ago."""
+    store = normalize_jobs(store)
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now_ts = now.timestamp()
+    seen_cutoff = now_ts - float(days) * 86400
+    kept = []
+    pruned = 0
+    for it in store["items"]:
+        if not posted_within_month(it.get("posted_at"), now=now, days=max_age_days):
+            pruned += 1
+            continue
+        seen = it.get("last_seen") or ""
+        try:
+            ts = datetime.strptime(seen, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=timezone.utc
+            ).timestamp()
+        except ValueError:
+            ts = it.get("posted_at") or 0
+        if ts >= seen_cutoff:
+            kept.append(it)
+        else:
+            pruned += 1
+    store["items"] = kept
+    return store, pruned
+
+
+def dedupe_linkedin_against_ats(store):
+    """When ATS and LinkedIn share company+title, keep the ATS row."""
+    store = normalize_jobs(store)
+    ats_keys = set()
+    for it in store["items"]:
+        if it["source"] != "linkedin":
+            key = dedupe_key(it["company"], it["title"])
+            if key:
+                ats_keys.add(key)
+    if not ats_keys:
+        return store, 0
+    kept, dropped = [], 0
+    for it in store["items"]:
+        if it["source"] == "linkedin":
+            key = dedupe_key(it["company"], it["title"])
+            if key and key in ats_keys:
+                dropped += 1
+                continue
+        kept.append(it)
+    store["items"] = kept
+    return store, dropped
+
+
+def _board_prefix(job_id):
+    """greenhouse:figma:123 → greenhouse:figma (social finds boards we don't list)."""
+    parts = str(job_id or "").split(":")
+    if len(parts) >= 2 and parts[0] in ("greenhouse", "ashby", "lever"):
+        return "%s:%s" % (parts[0], parts[1])
+    return ""
+
+
+def drop_absent_ats(store, seen_ids, board_prefixes=None):
+    """Remove board rows missing from this collect's ATS fetch.
+
+    Only touches boards we actually queried. Openings discovered via Bluesky/X
+    for other companies are left for age / last_seen pruning.
+    """
+    store = normalize_jobs(store)
+    seen = set(seen_ids or [])
+    prefixes = set(board_prefixes or [])
+    kept, dropped = [], 0
+    for it in store["items"]:
+        if it["source"] not in ("greenhouse", "ashby", "lever"):
+            kept.append(it)
+            continue
+        prefix = _board_prefix(it["id"])
+        if prefixes and prefix not in prefixes:
+            kept.append(it)
+            continue
+        if it["id"] not in seen:
+            dropped += 1
+            continue
+        kept.append(it)
+    store["items"] = kept
+    return store, dropped
+
+
+def drop_absent_source(store, source, seen_ids):
+    """Remove rows for `source` whose ids were not in this collect."""
+    store = normalize_jobs(store)
+    seen = set(seen_ids or [])
+    kept, dropped = [], 0
+    for it in store["items"]:
+        if it["source"] != source:
+            kept.append(it)
+            continue
+        if it["id"] not in seen:
+            dropped += 1
+            continue
+        kept.append(it)
+    store["items"] = kept
+    return store, dropped
+
+
+def sort_jobs(store, now=None):
+    store = normalize_jobs(store)
+    now = now or datetime.now(timezone.utc)
+    for it in store["items"]:
+        it["new"] = is_new_job(it, now=now)
+    store["items"].sort(
+        key=lambda it: (
+            0 if it.get("new") else 1,
+            -float(it.get("posted_at") or 0),
+            it.get("title") or "",
+        )
+    )
+    return store
+
+
+def run_collect_jobs(no_linkedin=False, no_x=False):
+    """Fetch ATS, social job links, optional LinkedIn; upsert, dedupe, prune."""
+    from kerning_lib.ats import fetch_ats_jobs, load_companies
+    from kerning_lib.social_jobs import fetch_bluesky_jobs, fetch_x_jobs
+    from kerning_lib.startupjobs import fetch_startupjobs
+    from kerning_lib.newsletter_jobs import fetch_uxjobs, fetch_design_scramble
+    from kerning_lib.hardproblems import fetch_hardproblems
+    from kerning_lib.cherrydock import fetch_cherrydock
+    from kerning_fetch import fetch_linkedin_jobs
+
+    incoming = []
+    ats_ids = []
+    board_prefixes = set()
+    startup_ids = []
+    try:
+        companies = load_companies()
+        board_prefixes = {"%s:%s" % (k, s.lower()) for k, s in companies}
+        got = fetch_ats_jobs(companies)
+        incoming.extend(got)
+        ats_ids = [r["id"] for r in got if r.get("id")]
+        print("jobs ats: %s" % len(got), file=sys.stderr)
+    except Exception as e:
+        print("jobs ats: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_startupjobs()
+        incoming.extend(got)
+        startup_ids = [r["id"] for r in got if r.get("id")]
+    except Exception as e:
+        print("startupjobs: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_uxjobs()
+        incoming.extend(got)
+    except Exception as e:
+        print("uxjobs: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_design_scramble()
+        incoming.extend(got)
+    except Exception as e:
+        print("design scramble: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_hardproblems()
+        incoming.extend(got)
+    except Exception as e:
+        print("hardproblems: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_cherrydock()
+        incoming.extend(got)
+    except Exception as e:
+        print("cherrydock: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_bluesky_jobs(days=3)
+        incoming.extend(got)
+    except Exception as e:
+        print("bluesky jobs: failed (%s)" % e, file=sys.stderr)
+
+    if not no_x:
+        try:
+            got = fetch_x_jobs(days=3)
+            incoming.extend(got)
+        except Exception as e:
+            print("x jobs: failed (%s)" % e, file=sys.stderr)
+
+    if not no_linkedin:
+        try:
+            got = fetch_linkedin_jobs(1)
+            incoming.extend(got)
+        except Exception as e:
+            print("linkedin jobs: failed (%s)" % e, file=sys.stderr)
+
+    store = normalize_jobs(get_json(JOBS_PATH) or empty_jobs())
+    store, inserted, updated = upsert_jobs(store, incoming)
+    closed = 0
+    if ats_ids:
+        store, n = drop_absent_ats(
+            store, ats_ids, board_prefixes=board_prefixes or None
+        )
+        closed += n
+    if startup_ids:
+        store, n = drop_absent_source(store, "startupjobs", startup_ids)
+        closed += n
+    store, dropped = dedupe_linkedin_against_ats(store)
+    validated = 0
+    try:
+        from kerning_lib.job_validate import validate_job_urls
+
+        store, validated = validate_job_urls(store)
+        closed += validated
+    except Exception as e:
+        print("jobs validate: failed (%s)" % e, file=sys.stderr)
+    store, pruned = prune_jobs(store)
+    store = sort_jobs(store)
+    put_json(JOBS_PATH, store)
+    print(
+        "jobs: upserted %s new, %s updated, closed %s, deduped %s, pruned %s, open %s"
+        % (inserted, updated, closed, dropped, pruned, len(store["items"])),
+        file=sys.stderr,
+    )
+    return {
+        "ok": True,
+        "jobs": True,
+        "fetched": len(incoming),
+        "inserted": inserted,
+        "updated": updated,
+        "closed": closed,
+        "deduped": dropped,
+        "pruned": pruned,
+        "validated": validated,
+        "open": len(store["items"]),
+    }

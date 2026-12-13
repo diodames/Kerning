@@ -11,6 +11,8 @@ The reader does not call that on open; it only loads digest.json.
 
 GET /api/read?id=<12 hex> answers the in-site reader from the local
 digest.json, like the Vercel function.
+
+GET /api/jobs serves local data/jobs.json (or jobs.json beside the script).
 """
 
 import argparse
@@ -25,6 +27,10 @@ from urllib.parse import parse_qs, urlparse
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _FETCH = os.path.join(_HERE, "kerning_fetch.py")
 _DIGEST = os.path.join(_HERE, "digest.json")
+_JOBS_CANDIDATES = (
+    os.path.join(_HERE, "jobs.json"),
+    os.path.join(_HERE, "data", "jobs.json"),
+)
 
 from kerning_fetch import digest_current  # noqa: E402
 
@@ -35,10 +41,31 @@ def _is_loopback(host):
 
 class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
-        if self.path.split("?", 1)[0].rstrip("/") == "/api/read":
+        path = self.path.split("?", 1)[0].rstrip("/")
+        if path == "/api/read":
             self._read()
             return
+        if path == "/api/jobs":
+            self._jobs()
+            return
         super().do_GET()
+
+    def _jobs(self):
+        for path in _JOBS_CANDIDATES:
+            if not os.path.isfile(path):
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    data = json.load(fh)
+            except (OSError, ValueError):
+                self._json(500, {"error": "jobs-unreadable"})
+                return
+            if not isinstance(data, dict):
+                self._json(500, {"error": "jobs-bad-shape"})
+                return
+            self._json(200, data)
+            return
+        self._json(404, {"error": "jobs-missing"})
 
     def _read(self):
         try:

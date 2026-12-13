@@ -333,13 +333,15 @@ Authentication → Users if asked.
 ### Weekly email
 
 An opt-in email of the last seven closed days, ranked by the reader's
-synced taste (the same `taste.js` the site uses). Readers pick a weekday
-and Morning, Afternoon, or Evening in their timezone (default Monday
-morning). A GitHub Action (`.github/workflows/weekly-email.yml`, hourly at
-:25) runs `scripts/weekly_email.mjs`, which cuts those seven days from
-`days/` on the `data` branch, loads opted-in readers due at that local
-time, and sends through [Resend](https://resend.com) (free: 3,000 emails a
-month, 100 a day). Each reader gets at most one email per ISO week
+synced taste (the same `taste.js` the site uses), plus design jobs with
+`posted_at` in that same window (from `jobs.json` on the `data` branch,
+capped at twelve). Readers pick a weekday and Morning, Afternoon, or
+Evening in their timezone (default Monday morning). A GitHub Action
+(`.github/workflows/weekly-email.yml`, hourly at :25) runs
+`scripts/weekly_email.mjs`, which cuts those seven days from `days/` on
+the `data` branch, loads opted-in readers due at that local time, and
+sends through [Resend](https://resend.com) (free: 3,000 emails a month,
+100 a day). Each reader gets at most one email per ISO week
 (`last_sent_week` is the reader's week at send time). The in-app Weekly
 tab stays a Monday–Sunday magazine week.
 
@@ -428,8 +430,11 @@ Preview locally without sending:
 
 ```bash
 node scripts/weekly_email.mjs --dry-run --days path/to/days \
-  --profile kerning-profile.json --to you@example.com
+  --jobs path/to/jobs.json --profile kerning-profile.json --to you@example.com
 ```
+
+Without `--jobs`, the script looks next to `--days` (`…/jobs.json`) or falls
+back to `data/jobs.json`.
 
 A dry run with the key in the environment writes the letter; without it, the
 list. The preview says which one each file is.
@@ -466,7 +471,7 @@ watches anyone and any feed you added, on top of the curated lists.
 | `taste.js` | Tokens, learned weights, and the personal rerank; shared with the weekly email. |
 | `merge.js` | Per-entry profile merge for sync across devices. |
 | `reader.js` | In-site reader helpers: text settings, next unrated story, view choice, TL;DR text, when the bars hide, and the allowlist rebuild of article HTML. |
-| `scripts/weekly_email.mjs` | Weekly email: last seven closed days, ranked per opted-in reader, sent through Resend. A letter when the key is set, the list otherwise. |
+| `scripts/weekly_email.mjs` | Weekly email: last seven closed days, ranked per opted-in reader, plus jobs posted in that window; sent through Resend. A letter when the key is set, the list otherwise. |
 | `app/` | Hosted FastAPI, magic-link auth, Postgres models, crawl + cut jobs. |
 | `kerning_lib/` | Windows, pool, quality gate, collect/close, Blob/local store. |
 | `kerning_lib/quality.json` | Close-time thresholds, GitHub pre-release rules, domain lists, `reader_skip`. |
@@ -483,6 +488,9 @@ watches anyone and any feed you added, on top of the curated lists.
 | `accounts.txt` | X handles used as a Taste watchlist / ranking hints. Hosted fetch does not scrape X for these. |
 | `bsky-accounts.txt` | Bluesky handles to watch. Custom domains work. |
 | `substack.txt` | Substack publications to watch. Slug, host, or URL. |
+| `companies.txt` | ATS boards for the Jobs tab (`greenhouse:`, `ashby:`, `lever:`). |
+| `jobs-sources.md` | Curated / local job boards (Cherrydock, FirstSeen, CZ portals, …). |
+| `api/jobs.py` | `GET /api/jobs` from the `data` branch `jobs.json`. |
 | `x-following.js` | Paste into the browser console to export your X following list. |
 | `digest.json` | Generated locally. Fallback snapshot when `/api/digest` fails. |
 | `digest.md` | Generated locally. The digest as plain text. |
@@ -557,6 +565,46 @@ Free plans only return 10 tweets (demo mode) — that’s why a first run looks 
 
 Scraping X is against its terms of service. That's your call to make knowingly;
 for a personal reading list the practical risk is negligible.
+
+## Jobs tab (Europe)
+
+The **Jobs** tab reads `jobs.json` (via `GET /api/jobs`), separate from the
+article digest. Collect fills it from:
+
+1. **Company career boards** in `companies.txt` (`greenhouse:slug`,
+   `ashby:slug`, `lever:slug`) — free public JSON, runs on every collect
+   including GitHub Actions. Includes CEE boards (Kiwi.com, Rohlik, Wolt,
+   JetBrains, Docplanner, …).
+2. **StartupJobs.cz** — design-looking offers from the public sitemap +
+   JobPosting JSON-LD on each detail page (Czech startups; robots allow www).
+3. **UX Jobs Weekly** — Substack RSS; Europe-tagged design links from the
+   country editions (skips the US-heavy Remote Jobs Weekly).
+4. **Design Scramble** — recent beehiiv posts; job links with Europe/DK
+   context (US-labeled roles dropped).
+5. **Hard Problems** — [hardproblems.com/jobs](https://www.hardproblems.com/jobs);
+   design roles that are Remote and Europe-eligible (not US-only remote).
+6. **Cherrydock** — [cherrydock.com/jobs](https://cherrydock.com/jobs); Europe
+   design board (Lisbon / Berlin markets).
+7. **Bluesky** — job-board links shared by accounts in `bsky-accounts.txt`
+   (Greenhouse / Ashby / Lever / LinkedIn URLs the article digest ignores).
+8. **X** when `APIFY_TOKEN` is set — same link harvest from `accounts.txt`
+   (small Apify pass). Skip with care; it spends the same token as the X
+   digest source.
+9. **LinkedIn search** when `APIFY_TOKEN` is set — Product / UX roles across
+   European countries, past day, capped at 80. Skip with `--no-linkedin`.
+   Do not put the token on Actions unless you want the cost every two hours.
+
+LinkedIn rows that match an ATS opening (same company + title) are dropped in
+favour of the career-page link. Newsletter / portal apply links (Design Scramble,
+UX Jobs Weekly, Cherrydock, …) are HTTP-checked each collect; clear 404/closed
+pages are removed (bot walls like 403 are kept). Roles older than 30 days, or
+not seen for 14 days, are pruned. New openings (first seen within 3 days) get a
+badge.
+Override the LinkedIn actor with `APIFY_LINKEDIN_ACTOR`. Scraping LinkedIn / X
+is against their terms; same knowingly-personal tradeoff as the digest X source.
+
+HTML boards still watched by hand (FirstSeen UI, Matcha, …) are listed in
+[`jobs-sources.md`](jobs-sources.md).
 
 ## Known rough edges
 

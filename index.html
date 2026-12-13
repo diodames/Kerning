@@ -469,6 +469,90 @@
   }
   #main { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px)); }
   #digest-list { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) + 12px); }
+  #jobs-list { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) + 12px); }
+  #view-jobs .controls {
+    align-items: flex-end;
+    gap: 16px 24px;
+    margin-bottom: 16px;
+  }
+  .jobs-search { flex: 1 1 16rem; max-width: 28rem; margin: 0; }
+  .jobs-search input {
+    width: 100%;
+    font: inherit;
+    font-size: 15px;
+    color: var(--ink);
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    padding: 8px 0;
+    outline: none;
+  }
+  .jobs-search input:focus-visible { border-bottom-color: var(--ink); }
+  .jobs-search input::placeholder { color: var(--faint); }
+  #jobs-loc-field.tfield--sel .sel-trigger { min-width: 10.5rem; max-width: 14rem; }
+  #jobs-loc-field .sel-value {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #jobs-loc-list {
+    max-height: min(20rem, 60vh);
+    overflow: auto;
+  }
+  /* shadcn Badge (secondary), adapted to Kerning tokens */
+  .badge {
+    display: inline-flex;
+    width: fit-content;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    overflow: hidden;
+    white-space: nowrap;
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    padding: 0.125rem 0.5rem;
+    font-family: var(--type);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    transition: color 150ms var(--ease-out), background-color 150ms var(--ease-out),
+      border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+  }
+  .badge:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink) 18%, transparent);
+  }
+  .badge--default {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .badge--secondary {
+    background: color-mix(in srgb, var(--ink) 8%, var(--paper));
+    color: var(--ink);
+  }
+  .badge--outline {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--ink);
+  }
+  .badge--destructive {
+    background: var(--warm);
+    color: #fff;
+  }
+  #jobs-list .jobs-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 0.625rem;
+    max-width: 100%;
+  }
+  #jobs-list .jobs-title-row .title {
+    width: auto;
+    max-width: calc(100% - 3.5rem);
+  }
   .primer code { font-size: 0.92em; letter-spacing: 0; }
   .meta {
     display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 8px 0 0;
@@ -1485,16 +1569,17 @@
   .rd-bottom .down.is-chosen { color: var(--warm); font-weight: 500; }
   .rd-bottom .saved { font-weight: 500; }
   .rd-top, .rd-bottom { transition: transform 220ms var(--ease-out), opacity 220ms var(--ease-out); }
-  /* Keyboard focus keeps a bar on screen; a mouse click on a button doesn't. */
+  /* Keyboard focus keeps the top bar on screen; a mouse click on a button doesn't.
+     Bottom actions stay pinned while reading so vote/save/share remain reachable. */
   .reader[data-view="reader"][data-bars="hidden"] .rd-top:not(:has(:focus-visible)) {
     transform: translateY(-100%);
     transition-duration: 180ms;
   }
-  .reader[data-view="reader"][data-bars="hidden"] .rd-bottom:not(:has(:focus-visible)) {
-    transform: translateY(100%);
-    transition-duration: 180ms;
-  }
   .rd-top:has(:focus-visible), .rd-bottom:has(:focus-visible) { transition-duration: 0s; }
+  .rd-bottom .acts-tools {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px;
+    justify-content: flex-end; min-width: 0;
+  }
 
   .dlg .sync-msg { margin-top: 12px; }
   .dlg .sync-msg:empty { display: none; }
@@ -2050,7 +2135,7 @@
       transform: none !important;
       transition: opacity 150ms var(--ease-out) !important;
     }
-    .reader[data-view="reader"][data-bars="hidden"] :is(.rd-top, .rd-bottom):not(:has(:focus-visible)) {
+    .reader[data-view="reader"][data-bars="hidden"] .rd-top:not(:has(:focus-visible)) {
       opacity: 0;
       pointer-events: none;
     }
@@ -2066,7 +2151,8 @@
       overflow: hidden; clip-path: inset(50%); white-space: nowrap;
     }
     .reader[data-view="reader"] .rd-open { display: none; }
-    .rd-bottom .acts-vote { gap: 4px 16px; }
+    .rd-bottom .acts-vote,
+    .rd-bottom .acts-tools { gap: 4px 16px; }
     .rd-bottom .text-act { font-size: 14px; }
     .rd-body img { border-radius: 2px; }
     :root { --nav-h: 56px; }
@@ -2145,6 +2231,7 @@
   <a class="nav-logo" href="./" aria-label="Kerning"><span class="nav-k">K</span><span class="nav-logo-rest"><span class="nav-dash" aria-hidden="true">⎯</span>©’26</span></a>
   <nav class="tabs" id="tabs" aria-label="Primary">
     <button type="button" class="tab on" data-tab="digest" aria-current="page">Digest</button>
+    <button type="button" class="tab" data-tab="jobs">Jobs</button>
     <button type="button" class="tab" data-tab="saved">Saved</button>
     <button type="button" class="tab" data-tab="taste">Taste</button>
     <span class="sel-dot" aria-hidden="true"></span>
@@ -2196,6 +2283,22 @@
     <div id="digest-status" role="status"></div>
     <ol class="list" id="digest-list"></ol>
     <div class="strips hidden" id="strips"></div>
+  </section>
+
+  <section id="view-jobs" class="hidden">
+    <section class="tsec" aria-labelledby="jobs-list-h">
+      <h2 id="jobs-list-h">Jobs</h2>
+      <div class="controls">
+        <div class="tfield jobs-search">
+          <label class="sr-only" for="jobs-q">Search jobs</label>
+          <input id="jobs-q" type="search" autocomplete="off" placeholder="Search title, company, location"
+            aria-controls="jobs-list">
+        </div>
+        <div id="jobs-loc-slot"></div>
+      </div>
+      <div id="jobs-status" role="status"></div>
+      <ol class="list" id="jobs-list"></ol>
+    </section>
   </section>
 
   <section id="view-saved" class="hidden"></section>
@@ -2353,7 +2456,10 @@
         <button type="button" class="text-act up" data-rd="up" aria-pressed="false">More like this</button>
         <button type="button" class="text-act down" data-rd="down" aria-pressed="false">Less like this</button>
       </div>
-      <button type="button" class="text-act" data-rd="save" aria-pressed="false">Save</button>
+      <div class="acts-tools">
+        <button type="button" class="text-act" data-rd="share">Share</button>
+        <button type="button" class="text-act" data-rd="save" aria-pressed="false">Save</button>
+      </div>
     </div>
   </footer>
   <p class="sr-only" id="rd-live" aria-live="polite"></p>
@@ -2594,6 +2700,416 @@ let ranked = [];
 let justRated = {};
 let days = 7;
 let tab = "digest";
+let jobsPack = null;
+let jobsStatus = "idle"; // idle | loading | ready | error | missing
+let jobsQuery = "";
+let jobsLocations = []; // empty = all locations
+
+function setTab(name, opts) {
+  const next = name || "digest";
+  tab = next;
+  if (!opts || opts.hash !== false) {
+    const hash = next === "digest" ? "" : "#" + next;
+    if (location.hash !== hash) {
+      history.replaceState(history.state, "", location.pathname + location.search + hash);
+    }
+  }
+  if (next === "jobs" && jobsStatus === "idle") loadJobs();
+  render();
+}
+
+const JOBS_MAX_AGE_MS = 30 * 86400000;
+const JOBS_NEW_MS = 3 * 86400000;
+const JOBS_LOC_KEY = "kerning-jobs-location";
+const JOB_LOC_LABELS = {
+  remote: "Remote",
+  uk: "United Kingdom",
+  germany: "Germany",
+  portugal: "Portugal",
+  czechia: "Czechia",
+  denmark: "Denmark",
+  netherlands: "Netherlands",
+  france: "France",
+  ireland: "Ireland",
+  poland: "Poland",
+  sweden: "Sweden",
+  switzerland: "Switzerland",
+  other: "Elsewhere",
+  unspecified: "Unspecified",
+};
+
+function normalizeJobsLocations(raw) {
+  let list = raw;
+  if (typeof list === "string") {
+    try { list = JSON.parse(list); } catch (e) {
+      list = (list && list !== "all" && JOB_LOC_LABELS[list]) ? [list] : [];
+    }
+  }
+  if (!Array.isArray(list)) return [];
+  return list.filter(function (v) {
+    return v && v !== "all" && JOB_LOC_LABELS[v];
+  });
+}
+
+function jobsLocationTriggerLabel(selected) {
+  const sel = selected || [];
+  if (!sel.length) return "All locations";
+  const labels = sel.map(function (v) { return JOB_LOC_LABELS[v] || v; });
+  if (labels.length === 1) return labels[0];
+  if (labels.length === 2) return labels[0] + ", " + labels[1];
+  return labels[0] + " +" + (labels.length - 1);
+}
+
+try {
+  const savedLoc = localStorage.getItem(JOBS_LOC_KEY);
+  if (savedLoc) jobsLocations = normalizeJobsLocations(savedLoc);
+} catch (e) { /* keep all */ }
+
+function jobsItems() {
+  const now = Date.now();
+  const items = (jobsPack && Array.isArray(jobsPack.items)) ? jobsPack.items : [];
+  return items.filter((it) => {
+    const posted = Number(it.posted_at) || 0;
+    if (posted > 0 && (now - posted * 1000) > JOBS_MAX_AGE_MS) return false;
+    return true;
+  });
+}
+
+function jobIsNew(it) {
+  if (!it) return false;
+  const seen = Date.parse(it.first_seen || "");
+  return !isNaN(seen) && (Date.now() - seen) <= JOBS_NEW_MS;
+}
+
+// Remote tied to a city/country (Remote · Lisbon, Remote (UK-based), …).
+function jobRemoteIsCountryTied(loc) {
+  const l = String(loc || "").toLowerCase();
+  if (!/\bremote\b/.test(l)) return false;
+  if (/\b(europe|emea|eu|worldwide|global|anywhere)\b/.test(l)
+    && !/\b(lisbon|berlin|london|prague|paris|amsterdam|dublin|warsaw|copenhagen|portugal|germany|france|poland|denmark|sweden|ireland|netherlands|uk-based|us-based)\b/.test(l)) {
+    return false;
+  }
+  return !!(
+    /\b(lisbon|lisboa|porto|aveiro|coimbra|berlin|london|cardiff|prague|praha|pardubice|paris|amsterdam|dublin|warsaw|copenhagen|stockholm|zurich|zürich|magdeburg)\b/.test(l)
+    || /\b(portugal|germany|france|poland|denmark|sweden|ireland|netherlands|czechia|czech|ukraine)\b/.test(l)
+    || /remote\s*\(\s*(uk|us|usa|u\.s\.|canada|germany|france|poland|portugal|spain|netherlands|denmark|sweden|italy|norway|finland)[^)]*\)/.test(l)
+    || /\b(uk|us|usa|canada)-based\b/.test(l)
+    || /all france\s*\(remote\)/.test(l)
+  );
+}
+
+function jobIsTrulyRemote(loc) {
+  const l = String(loc || "").toLowerCase().trim();
+  if (!/\bremote\b/.test(l)) return false;
+  return !jobRemoteIsCountryTied(l);
+}
+
+function jobLocationKey(it) {
+  const loc = String((it && it.location) || "").trim();
+  if (!loc) return "unspecified";
+  const l = loc.toLowerCase();
+  // Truly remote (Europe / worldwide) — not remote-within-one-country.
+  if (jobIsTrulyRemote(loc)) return "remote";
+  if (/prague|praha|czech|czechia|pardubice/.test(l)) return "czechia";
+  if (/lisbon|lisboa|porto|aveiro|portugal|coimbra/.test(l)) return "portugal";
+  if (/berlin|germany|magdeburg/.test(l)) return "germany";
+  if (/london|united kingdom|\buk\b|cardiff|england|scotland|wales/.test(l)) return "uk";
+  if (/copenhagen|denmark|\bdk\b/.test(l)) return "denmark";
+  if (/amsterdam|netherlands|holland/.test(l)) return "netherlands";
+  if (/paris|france/.test(l)) return "france";
+  if (/dublin|ireland/.test(l)) return "ireland";
+  if (/warsaw|wroc(?:law|ław)|poland/.test(l)) return "poland";
+  if (/stockholm|sweden/.test(l)) return "sweden";
+  if (/zurich|zürich|switzerland/.test(l)) return "switzerland";
+  return "other";
+}
+
+function jobsLocationOptions() {
+  const counts = {};
+  jobsItems().forEach((it) => {
+    const key = jobLocationKey(it);
+    counts[key] = (counts[key] || 0) + 1;
+  });
+  const order = [
+    "uk", "germany", "portugal", "czechia", "denmark", "netherlands",
+    "france", "ireland", "poland", "sweden", "switzerland", "other", "unspecified",
+  ];
+  // Always offer Remote (true remote only — not Remote · Lisbon / UK-based).
+  const items = [{ v: "remote", label: JOB_LOC_LABELS.remote }];
+  order.forEach((key) => {
+    if (!counts[key]) return;
+    items.push({ v: key, label: JOB_LOC_LABELS[key] || key });
+  });
+  return items;
+}
+
+function persistJobsLocations() {
+  try {
+    localStorage.setItem(JOBS_LOC_KEY, JSON.stringify(jobsLocations));
+  } catch (e) { /* ignore */ }
+}
+
+function syncJobsLocUI() {
+  const valueEl = document.getElementById("jobs-loc-value");
+  const list = document.getElementById("jobs-loc-list");
+  if (valueEl) valueEl.textContent = jobsLocationTriggerLabel(jobsLocations);
+  if (!list) return;
+  const selected = {};
+  jobsLocations.forEach(function (v) { selected[v] = true; });
+  list.querySelectorAll(".sel-opt").forEach(function (opt) {
+    const on = !!selected[opt.getAttribute("data-value")];
+    opt.setAttribute("aria-selected", on ? "true" : "false");
+    const check = opt.querySelector(".sel-check");
+    if (check) check.innerHTML = on ? SEL_CHECK : "";
+  });
+}
+
+function jobsLocMultiHTML(items, selected) {
+  const sel = selected || [];
+  const selectedMap = {};
+  sel.forEach(function (v) { selectedMap[v] = true; });
+  const opts = items.map(function (it) {
+    const on = !!selectedMap[it.v];
+    return '<li role="option" class="sel-opt" id="jobs-loc-opt-' + esc(String(it.v)) + '" data-value="'
+      + esc(String(it.v)) + '" data-label="' + esc(it.label) + '" aria-selected="'
+      + (on ? "true" : "false") + '"><span class="sel-check" aria-hidden="true">'
+      + (on ? SEL_CHECK : "") + '</span><span class="sel-opt-label">' + esc(it.label)
+      + "</span></li>";
+  }).join("");
+  return '<div class="tfield tfield--sel" id="jobs-loc-field">'
+    + '<label id="jobs-loc-label" for="jobs-loc-trigger">Location</label>'
+    + '<button type="button" class="sel-trigger" id="jobs-loc-trigger"'
+    + ' aria-haspopup="listbox" aria-expanded="false" aria-controls="jobs-loc-list"'
+    + ' aria-labelledby="jobs-loc-label jobs-loc-value">'
+    + '<span class="sel-value" id="jobs-loc-value">' + esc(jobsLocationTriggerLabel(sel)) + "</span>"
+    + '<span class="sel-chevron" aria-hidden="true">' + SEL_CHEV + "</span></button>"
+    + '<ul class="sel-list" id="jobs-loc-list" role="listbox" aria-multiselectable="true" hidden'
+    + ' aria-labelledby="jobs-loc-label">' + opts + "</ul></div>";
+}
+
+function bindJobsLocMulti() {
+  const trigger = document.getElementById("jobs-loc-trigger");
+  const list = document.getElementById("jobs-loc-list");
+  if (!trigger || !list || list.dataset.bound) return;
+  list.dataset.bound = "1";
+
+  function opts() {
+    return Array.prototype.slice.call(list.querySelectorAll(".sel-opt"));
+  }
+  function selectedIndex() {
+    const all = opts();
+    const on = list.querySelector('.sel-opt[aria-selected="true"]') || all[0];
+    const i = all.indexOf(on);
+    return i < 0 ? 0 : i;
+  }
+  function activeIndex() {
+    const all = opts();
+    const on = list.querySelector(".sel-opt.is-active");
+    const i = all.indexOf(on);
+    return i < 0 ? selectedIndex() : i;
+  }
+  function setActive(i) {
+    const all = opts();
+    if (!all.length) return;
+    i = (i + all.length) % all.length;
+    all.forEach(function (o, n) { o.classList.toggle("is-active", n === i); });
+    trigger.setAttribute("aria-activedescendant", all[i].id);
+    all[i].scrollIntoView({ block: "nearest" });
+  }
+  function open() {
+    closeAllSels(list.id);
+    list.hidden = false;
+    trigger.setAttribute("aria-expanded", "true");
+    setActive(selectedIndex());
+  }
+  function close() {
+    list.hidden = true;
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.removeAttribute("aria-activedescendant");
+    opts().forEach(function (o) { o.classList.remove("is-active"); });
+  }
+  function toggle(opt) {
+    const value = opt.getAttribute("data-value");
+    if (!value || !JOB_LOC_LABELS[value]) return;
+    const idx = jobsLocations.indexOf(value);
+    if (idx >= 0) jobsLocations = jobsLocations.filter(function (v) { return v !== value; });
+    else jobsLocations = jobsLocations.concat([value]);
+    persistJobsLocations();
+    syncJobsLocUI();
+    if (tab === "jobs") renderJobs();
+  }
+
+  trigger.onclick = function (e) {
+    e.stopPropagation();
+    if (list.hidden) open();
+    else close();
+  };
+  trigger.onkeydown = function (e) {
+    const openNow = trigger.getAttribute("aria-expanded") === "true";
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!openNow) open();
+      else setActive(activeIndex() + (e.key === "ArrowDown" ? 1 : -1));
+    } else if (e.key === "Home" && openNow) {
+      e.preventDefault();
+      setActive(0);
+    } else if (e.key === "End" && openNow) {
+      e.preventDefault();
+      setActive(opts().length - 1);
+    } else if ((e.key === "Enter" || e.key === " ") && openNow) {
+      e.preventDefault();
+      const active = list.querySelector(".sel-opt.is-active") || list.querySelector('.sel-opt[aria-selected="true"]');
+      if (active) toggle(active);
+    } else if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      open();
+    }
+  };
+  list.onmousedown = function (e) { e.preventDefault(); };
+  list.onclick = function (e) {
+    const opt = e.target.closest(".sel-opt");
+    if (opt) toggle(opt);
+  };
+}
+
+function ensureJobsLocationField() {
+  const slot = document.getElementById("jobs-loc-slot");
+  if (!slot || typeof SEL_CHEV === "undefined") return;
+  const items = jobsLocationOptions();
+  const allowed = {};
+  items.forEach(function (it) { allowed[it.v] = true; });
+  jobsLocations = jobsLocations.filter(function (v) { return allowed[v]; });
+  const sig = items.map(function (it) { return it.v; }).join("|");
+  const list = document.getElementById("jobs-loc-list");
+  const open = list && !list.hidden;
+  if (slot.dataset.sig !== sig || !document.getElementById("jobs-loc-trigger")) {
+    slot.dataset.sig = sig;
+    slot.innerHTML = jobsLocMultiHTML(items, jobsLocations);
+    bindSelChrome();
+    bindJobsLocMulti();
+    if (open) {
+      const nextList = document.getElementById("jobs-loc-list");
+      const nextTrigger = document.getElementById("jobs-loc-trigger");
+      if (nextList && nextTrigger) {
+        nextList.hidden = false;
+        nextTrigger.setAttribute("aria-expanded", "true");
+      }
+    }
+  } else {
+    syncJobsLocUI();
+  }
+}
+
+function jobsVisible() {
+  const q = jobsQuery.trim().toLowerCase();
+  const locs = jobsLocations || [];
+  const items = jobsItems().slice().sort((a, b) => {
+    const an = jobIsNew(a) ? 0 : 1;
+    const bn = jobIsNew(b) ? 0 : 1;
+    if (an !== bn) return an - bn;
+    return (Number(b.posted_at) || 0) - (Number(a.posted_at) || 0);
+  }).filter((it) => {
+    if (locs.length && locs.indexOf(jobLocationKey(it)) < 0) return false;
+    if (!q) return true;
+    const hay = [it.title, it.company, it.location, it.source]
+      .map((x) => String(x || "").toLowerCase()).join(" ");
+    return hay.indexOf(q) >= 0;
+  });
+  return items;
+}
+
+async function loadJobs() {
+  if (jobsStatus === "loading") return;
+  jobsStatus = "loading";
+  if (tab === "jobs") renderJobs();
+  try {
+    let res = await fetch("/api/jobs");
+    if (!res.ok) {
+      res = await fetch("jobs.json?t=" + Date.now());
+    }
+    if (res.status === 404) {
+      jobsPack = { region: "europe", items: [] };
+      jobsStatus = "missing";
+    } else if (!res.ok) {
+      jobsStatus = "error";
+    } else {
+      const data = await res.json();
+      jobsPack = data && typeof data === "object" ? data : { items: [] };
+      if (!Array.isArray(jobsPack.items)) jobsPack.items = [];
+      jobsStatus = jobsPack.items.length ? "ready" : "missing";
+    }
+  } catch (e) {
+    jobsStatus = "error";
+  }
+  if (tab === "jobs") render();
+}
+
+function renderJobs() {
+  const statusEl = document.getElementById("jobs-status");
+  const listEl = document.getElementById("jobs-list");
+  if (!statusEl || !listEl) return;
+  const foot = document.getElementById("footer-note");
+  if (foot) {
+    foot.innerHTML = "Design roles in Europe from company career pages"
+      + " (and LinkedIn when configured). Opens on the site.";
+  }
+  if (jobsStatus === "loading" || jobsStatus === "idle") {
+    statusEl.innerHTML = '<p class="note load-copy"><span class="load-copy-text">Opening jobs\u2026</span></p>';
+    listEl.innerHTML = "";
+    return;
+  }
+  if (jobsStatus === "error") {
+    statusEl.innerHTML = '<div class="empty"><h2>Couldn\u2019t load jobs.</h2>'
+      + '<p class="note">Check your connection, then try again.</p></div>';
+    listEl.innerHTML = "";
+    return;
+  }
+  const all = jobsItems();
+  ensureJobsLocationField();
+  const visible = jobsVisible();
+  if (!all.length) {
+    statusEl.innerHTML = '<div class="empty"><h2>No open roles yet.</h2>'
+      + '<p class="note">Jobs appear after collect writes <code>jobs.json</code> '
+      + "from company career boards (and LinkedIn when <code>APIFY_TOKEN</code> is&nbsp;set).</p></div>";
+    listEl.innerHTML = "";
+    return;
+  }
+  const region = (jobsPack && jobsPack.region) || "europe";
+  const regionLabel = region === "europe" ? "Europe" : region;
+  const filtered = !!(jobsQuery.trim() || (jobsLocations && jobsLocations.length));
+  let head = '<p class="primer primer--period">' + esc(regionLabel)
+    + " \u00b7 " + visible.length + " open"
+    + (filtered && visible.length !== all.length ? " of " + all.length : "")
+    + ", sorted by newest.</p>";
+  if (!visible.length) {
+    head = '<div class="empty"><h2>No matches.</h2>'
+      + '<p class="note">Try another location or search, or clear the&nbsp;filters.</p></div>';
+    statusEl.innerHTML = head;
+    listEl.innerHTML = "";
+    return;
+  }
+  statusEl.innerHTML = head;
+  listEl.innerHTML = visible.map((it) => {
+    const when = it.posted_at ? timeAgo(Number(it.posted_at)) : "";
+    const fresh = jobIsNew(it);
+    const meta = [
+      it.company ? '<span>' + esc(it.company) + "</span>" : "",
+      it.location ? '<span>' + esc(it.location) + "</span>" : "",
+      when ? "<time>" + esc(when) + "</time>" : "",
+    ].filter(Boolean).join("");
+    return '<li class="item item--plain">'
+      + '<div class="body">'
+      + '<div class="jobs-title-row">'
+      + '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">'
+      + esc(it.title) + "</a>"
+      + (fresh
+        ? '<span class="badge badge--secondary" data-slot="badge">New</span>'
+        : "")
+      + "</div>"
+      + '<div class="meta">' + meta + "</div>"
+      + "</div></li>";
+  }).join("");
+}
 let tastePane = "taste";
 let spiderOpenId = "";
 let resourceOpen = { rss: false, github: false, substack: false };
@@ -4195,7 +4711,7 @@ async function syncInit() {
     syncUser = (data && data.session && data.session.user) || null;
     if (callback) {
       history.replaceState(null, "", location.pathname + location.search);
-      tab = "account";
+      setTab("account", { hash: false });
     }
     if (syncUser) {
       await ensureWeeklyPref();
@@ -5068,7 +5584,12 @@ async function boot() {
     await persistTimezone();
     renderAuthSlot();
   }
+  const hashTab = (location.hash || "").replace(/^#/, "");
+  if (hashTab === "jobs" || hashTab === "saved" || hashTab === "taste" || hashTab === "account") {
+    tab = hashTab;
+  }
   render();
+  loadJobs();
   load().then(() => openReaderFromUrl());
   if (kind === "local") syncInit();
 }
@@ -6344,16 +6865,23 @@ function render() {
   if (hero) hero.classList.toggle("hidden", tab !== "digest");
   if (appH1) appH1.hidden = tab === "digest";
   document.getElementById("view-digest").className = tab === "digest" ? "" : "hidden";
+  document.getElementById("view-jobs").className = tab === "jobs" ? "" : "hidden";
   document.getElementById("view-saved").className = tab === "saved" ? "" : "hidden";
   document.getElementById("view-taste").className = tab === "taste" ? "" : "hidden";
   document.getElementById("view-account").className = tab === "account" ? "" : "hidden";
 
   const q = ranked.filter((it) => !profile.ratings[it.id]).length;
   document.querySelector('[data-tab="digest"]').textContent = "Digest" + (q ? " (" + q + ")" : "");
+  const jobsBtn = document.querySelector('[data-tab="jobs"]');
+  if (jobsBtn) {
+    const n = jobsVisible().length;
+    jobsBtn.textContent = "Jobs" + (jobsStatus === "ready" && n ? " (" + n + ")" : "");
+  }
   document.querySelector('[data-tab="saved"]').textContent =
     "Saved" + (profile.saved.length ? " (" + profile.saved.length + ")" : "");
 
   if (tab === "digest") renderDigest();
+  else if (tab === "jobs") renderJobs();
   else if (tab === "saved") renderSaved();
   else if (tab === "taste") renderTaste();
   else if (tab === "account") renderAccount();
@@ -6819,8 +7347,7 @@ function openReaderFromUrl(opts) {
   }
   if (!fromHistory) history.replaceState(null, "", clean);
   if (found.source === "saved" && tab !== "saved") {
-    tab = "saved";
-    render();
+    setTab("saved");
   }
   openReader(found.list, found.index, found.source, { fromHistory: fromHistory });
 }
@@ -7179,6 +7706,12 @@ function renderReaderChrome() {
   down.classList.toggle("is-chosen", disliked);
   down.setAttribute("aria-pressed", disliked ? "true" : "false");
   down.textContent = disliked ? "Disliked" : "Less like this";
+  const share = dlg.querySelector('[data-rd="share"]');
+  if (share) {
+    clearTimeout(shareFlashTimer);
+    share.textContent = "Share";
+    delete share.dataset.idleLabel;
+  }
   const save = dlg.querySelector('[data-rd="save"]');
   const saved = isSaved(item);
   save.classList.toggle("saved", saved);
@@ -7248,6 +7781,66 @@ function readerRate(value) {
 function readerSave() {
   const item = readerItem();
   if (item) toggleSave(item);
+}
+
+function readerShareUrl(item) {
+  if (!item || !item.id) return "";
+  return location.origin + readerUrl(item.id);
+}
+
+let shareFlashTimer = 0;
+function readerShare() {
+  const item = readerItem();
+  if (!item) return;
+  const url = readerShareUrl(item);
+  if (!url) return;
+  const btn = document.querySelector('#reader [data-rd="share"]');
+  const title = item.title || "Kerning";
+  const flash = function (label) {
+    if (!btn) return;
+    clearTimeout(shareFlashTimer);
+    if (!btn.dataset.idleLabel) btn.dataset.idleLabel = btn.textContent || "Share";
+    btn.textContent = label;
+    const live = document.getElementById("rd-live");
+    if (live) live.textContent = label;
+    shareFlashTimer = setTimeout(function () {
+      btn.textContent = btn.dataset.idleLabel || "Share";
+      delete btn.dataset.idleLabel;
+    }, 1500);
+  };
+  const copyViaTextarea = function () {
+    const ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;left:-9999px;top:0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  };
+  const copyFallback = function () {
+    const done = function () { flash("Link copied"); };
+    const fail = function () { flash("Can\u2019t share"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () {
+        if (copyViaTextarea()) done();
+        else fail();
+      });
+      return;
+    }
+    if (copyViaTextarea()) done();
+    else fail();
+  };
+  if (typeof navigator.share === "function") {
+    navigator.share({ title: title, url: url }).catch(function (err) {
+      if (err && err.name === "AbortError") return;
+      copyFallback();
+    });
+    return;
+  }
+  copyFallback();
 }
 
 function closeReader() {
@@ -7618,6 +8211,7 @@ function readerBarsScrolled() {
     else if (act === "mode") toggleReaderOriginal();
     else if (act === "up") readerRate(1);
     else if (act === "down") readerRate(-1);
+    else if (act === "share") readerShare();
     else if (act === "save") readerSave();
     else if (act === "keep") readerKeepGoing();
     else if (act === "pref") setReaderPref(b.closest("[data-pref]").dataset.pref, b.dataset.v);
@@ -7716,10 +8310,17 @@ document.getElementById("tabs").onclick = (e) => {
   const b = e.target.closest(".tab");
   if (b) {
     slideGroup = document.getElementById("tabs");
-    tab = b.dataset.tab;
-    render();
+    setTab(b.dataset.tab);
   }
 };
+
+const jobsQ = document.getElementById("jobs-q");
+if (jobsQ) {
+  jobsQ.addEventListener("input", () => {
+    jobsQuery = jobsQ.value || "";
+    if (tab === "jobs") renderJobs();
+  });
+}
 
 document.getElementById("range").onclick = (e) => {
   const b = e.target.closest(".chip");

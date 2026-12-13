@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Weekly email: the last seven closed days, ranked by each opted-in reader's
-// taste, sent on their chosen weekday and Morning / Afternoon / Evening.
+// taste, plus design jobs posted in that window, sent on their chosen weekday
+// and Morning / Afternoon / Evening.
 //
-//   node scripts/weekly_email.mjs [--dry-run] [--days state/days] [--out out]
-//   node scripts/weekly_email.mjs --dry-run --digest state/digest.json --profile kerning-profile.json --to you@example.com
+//   node scripts/weekly_email.mjs [--dry-run] [--days state/days] [--jobs state/jobs.json] [--out out]
+//   node scripts/weekly_email.mjs --dry-run --digest state/digest.json --jobs data/jobs.json --profile kerning-profile.json --to you@example.com
 //
 // With ANTHROPIC_API_KEY set, each reader gets a one-page letter about their
 // own stories. Without it, or when the letter fails, the email is the list.
@@ -14,7 +15,7 @@
 
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 
@@ -38,6 +39,8 @@ const MONTHS = [
 ];
 const WEEKLY_LIMIT = 12;
 const CANDIDATE_LIMIT = 60;
+const JOBS_LIMIT = 12;
+const JOBS_DAYS = 7;
 
 function zonedParts(date, tz) {
   const fmt = new Intl.DateTimeFormat("en-US", {
@@ -228,22 +231,50 @@ function loadRollingPack(daysDir, now) {
 
 export {
   SLOT_HOURS, readerDue, lastClosedDates, packFromDays, weekLabel, isoWeekId,
-  readerWeekId, render, WEEKLY_LIMIT, CANDIDATE_LIMIT,
+  readerWeekId, render, recentJobs, resolveJobsPath, loadJobs, WEEKLY_LIMIT,
+  CANDIDATE_LIMIT, JOBS_LIMIT, JOBS_DAYS,
 };
 
 function parseArgs(argv) {
-  const args = { dryRun: false, digest: "", days: "", out: "out", profile: "", to: "" };
+  const args = { dryRun: false, digest: "", days: "", jobs: "", out: "out", profile: "", to: "" };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--dry-run") args.dryRun = true;
     else if (a === "--digest") args.digest = argv[++i];
     else if (a === "--days") args.days = argv[++i];
+    else if (a === "--jobs") args.jobs = argv[++i];
     else if (a === "--out") args.out = argv[++i];
     else if (a === "--profile") args.profile = argv[++i];
     else if (a === "--to") args.to = argv[++i];
     else throw new Error("Unknown argument: " + a);
   }
   return args;
+}
+
+function resolveJobsPath(args) {
+  if (args.jobs) return args.jobs;
+  if (args.days) return join(dirname(resolve(args.days)), "jobs.json");
+  return join(ROOT, "data", "jobs.json");
+}
+
+function recentJobs(items, now) {
+  const cutoff = ((now && now.getTime ? now.getTime() : Date.now()) / 1000) - JOBS_DAYS * 86400;
+  return (items || [])
+    .filter((j) => Number(j.posted_at || 0) >= cutoff && j.title && j.url)
+    .sort((a, b) => Number(b.posted_at || 0) - Number(a.posted_at || 0))
+    .slice(0, JOBS_LIMIT);
+}
+
+function loadJobs(args, now) {
+  const path = resolveJobsPath(args);
+  if (!existsSync(path)) return [];
+  try {
+    const data = JSON.parse(readFileSync(path, "utf8"));
+    return recentJobs((data && data.items) || [], now);
+  } catch (e) {
+    console.error("jobs: could not read " + path);
+    return [];
+  }
 }
 
 function redact(s) {
@@ -351,7 +382,57 @@ function letterRows(items, notes) {
   }).join("");
 }
 
-function render(pack, ranked, unsubUrl, letter) {
+function jobMeta(job) {
+  return [job.company, job.location].map((s) => String(s || "").trim()).filter(Boolean).join(" \u00b7 ");
+}
+
+function jobMetaHtml(job) {
+  return [job.company, job.location]
+    .map((s) => esc(String(s || "").trim()))
+    .filter(Boolean)
+    .join(" &middot; ");
+}
+
+function jobsRows(jobs) {
+  if (!jobs || !jobs.length) return "";
+  const jobsUrl = SITE_URL + "#jobs";
+  const heading = `
+          <tr>
+            <td colspan="2" style="padding:10px 0 16px;border-top:1px solid #dcdad5;">
+              <span style="font-size:14px;font-weight:600;letter-spacing:-0.01em;color:#1a1a1a;">Jobs this week</span>
+              <span style="font-size:13px;color:#8a8a8a;"> &middot; </span>
+              <a href="${esc(jobsUrl)}" style="font-size:13px;color:#8a8a8a;text-decoration:none;">See all</a>
+            </td>
+          </tr>`;
+  const rows = jobs.map((job) => {
+    const meta = jobMetaHtml(job);
+    const metaDiv = meta
+      ? `\n              <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${meta}</div>`
+      : "";
+    return `
+          <tr>
+            <td colspan="2" style="vertical-align:top;padding:0 0 16px;">
+              <a href="${esc(job.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(job.title)}</a>${metaDiv}
+            </td>
+          </tr>`;
+  }).join("");
+  return heading + rows;
+}
+
+function jobsText(jobs) {
+  if (!jobs || !jobs.length) return [];
+  const lines = ["Jobs this week", "See all: " + SITE_URL + "#jobs", ""];
+  jobs.forEach((job) => {
+    lines.push(job.title);
+    const meta = jobMeta(job);
+    if (meta) lines.push(meta);
+    lines.push(job.url);
+    lines.push("");
+  });
+  return lines;
+}
+
+function render(pack, ranked, unsubUrl, letter, jobs) {
   const label = pack.label || pack.week_label || "The last seven days";
   const intro = ranked.personal
     ? "The last seven days, ranked by your taste."
@@ -362,8 +443,10 @@ function render(pack, ranked, unsubUrl, letter) {
   const useLetter = !!(opening && notes);
   const kicker = LETTER_KICKER[ranked.personal ? "personal" : "published"];
   const subject = "Kerning \u00b7 " + label;
+  const jobList = jobs || [];
 
   const rows = useLetter ? letterRows(ranked.items, notes) : listRows(ranked.items);
+  const jobsBlock = jobsRows(jobList);
   const lead = useLetter
     ? `
           <tr>
@@ -401,7 +484,7 @@ function render(pack, ranked, unsubUrl, letter) {
           </tr>
           <tr>
             <td colspan="2" style="font-size:14px;color:#6b6b6b;padding:0 0 20px;">${esc(label)}</td>
-          </tr>${lead}${rows}
+          </tr>${lead}${rows}${jobsBlock}
           <tr>
             <td colspan="2" style="padding:14px 0 32px;">
               <a href="${esc(SITE_URL)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">Open Kerning</a>
@@ -435,7 +518,9 @@ function render(pack, ranked, unsubUrl, letter) {
     "Kerning", label, "", useLetter ? kicker : intro, "",
     ...(useLetter ? [opening, ""] : []),
     ...textItems,
-    "", "Open Kerning: " + SITE_URL,
+    "",
+    ...jobsText(jobList),
+    "Open Kerning: " + SITE_URL,
     unsubUrl ? "Unsubscribe: " + unsubUrl : "",
   ].join("\n");
 
@@ -566,6 +651,9 @@ async function main() {
   console.log("Issue " + (pack.period_start || "?") + " \u2013 " + (pack.period_end || "")
     + " (" + (pack.label || "") + "), " + pack.items.length + " picks");
 
+  const jobs = loadJobs(args, now);
+  console.log(jobs.length + " job(s) posted in the last " + JOBS_DAYS + " days");
+
   let readers;
   if (args.profile || args.to) {
     const profile = args.profile ? JSON.parse(readFileSync(args.profile, "utf8")) : {};
@@ -593,7 +681,7 @@ async function main() {
     // Previews can land in a public artifact, so they never carry a real token.
     const unsubUrl = args.dryRun && reader.unsubUrl ? SITE_URL + "?unsubscribe=preview" : reader.unsubUrl;
     const letter = letterFor(letters, String(i));
-    const mail = render(pack, ranked[i], unsubUrl, letter);
+    const mail = render(pack, ranked[i], unsubUrl, letter, jobs);
     const tag = "reader " + (i + 1) + (ranked[i].personal ? " (personal)" : " (published picks)")
       + (letter ? ", letter" : ", list");
     if (args.dryRun) {

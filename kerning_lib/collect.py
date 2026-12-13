@@ -19,6 +19,7 @@ from kerning_fetch import (
     load_substack_pubs,
     merge,
 )
+from kerning_lib.jobs import run_collect_jobs
 from kerning_lib.pool import empty_pool, normalize_pool, prune_pool, upsert_rows
 from kerning_lib.store import POOL_PATH, get_json, put_json
 from kerning_lib.windows import this_month, to_prague
@@ -39,7 +40,11 @@ def _profile_data(path="kerning-profile.json"):
     return data if isinstance(data, dict) else {}
 
 
-def fetch_source_rows(days=COLLECT_DAYS, no_bluesky=False, no_substack=False):
+def fetch_source_rows(
+    days=COLLECT_DAYS,
+    no_bluesky=False,
+    no_substack=False,
+):
     """Download current snapshots. Does not filter or rank."""
     profile_data = _profile_data()
     bsky_accounts = []
@@ -93,8 +98,8 @@ def fetch_source_rows(days=COLLECT_DAYS, no_bluesky=False, no_substack=False):
     return rows
 
 
-def run_collect(days=None, now=None):
-    """Fetch, merge, upsert. Idempotent. Returns a JSON-serializable dict."""
+def run_collect(days=None, now=None, no_linkedin=False):
+    """Fetch articles into the pool, then refresh jobs.json. Idempotent."""
     now_dt = to_prague()
     month_start, _ = this_month(now_dt)
     if days is None:
@@ -112,6 +117,14 @@ def run_collect(days=None, now=None):
         % (inserted, updated, pruned, len(pool["items"])),
         file=sys.stderr,
     )
+
+    jobs_payload = {}
+    try:
+        jobs_payload = run_collect_jobs(no_linkedin=no_linkedin)
+    except Exception as e:
+        print("jobs collect: failed (%s)" % e, file=sys.stderr)
+        jobs_payload = {"ok": False, "error": str(e)}
+
     return {
         "ok": True,
         "collected": True,
@@ -121,4 +134,5 @@ def run_collect(days=None, now=None):
         "updated": updated,
         "pruned": pruned,
         "pool": len(pool["items"]),
+        "jobs": jobs_payload,
     }

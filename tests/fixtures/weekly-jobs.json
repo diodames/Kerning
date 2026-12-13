@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-13T12:00:00Z",
+  "region": "europe",
+  "items": [
+    {
+      "id": "greenhouse:adyen:1",
+      "title": "Senior Product Designer",
+      "company": "Adyen",
+      "location": "Amsterdam",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/1",
+      "source": "greenhouse",
+      "posted_at": 1797076800,
+      "first_seen": "2026-12-12T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "ashby:linear:2",
+      "title": "Product Designer",
+      "company": "Linear",
+      "location": "",
+      "url": "https://jobs.ashbyhq.com/linear/2",
+      "source": "ashby",
+      "posted_at": 1796904000,
+      "first_seen": "2026-12-10T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "startupjobs:3",
+      "title": "UX Designer",
+      "company": "",
+      "location": "Praha",
+      "url": "https://www.startupjobs.cz/nabidka/3",
+      "source": "startupjobs",
+      "posted_at": 1796731200,
+      "first_seen": "2026-12-08T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "greenhouse:escape:4",
+      "title": "Design Lead <Remote>",
+      "company": "Foo & Bar",
+      "location": "Berlin",
+      "url": "https://example.com/jobs/escape?a=1&b=2",
+      "source": "greenhouse",
+      "posted_at": 1796644800,
+      "first_seen": "2026-12-07T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "greenhouse:old:5",
+      "title": "Staff Designer",
+      "company": "OldCo",
+      "location": "London",
+      "url": "https://example.com/jobs/old",
+      "source": "greenhouse",
+      "posted_at": 1796472000,
+      "first_seen": "2026-12-01T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "greenhouse:unknown:6",
+      "title": "Unknown Date Designer",
+      "company": "NoDate",
+      "location": "Paris",
+      "url": "https://example.com/jobs/unknown",
+      "source": "greenhouse",
+      "posted_at": 0,
+      "first_seen": "2026-12-12T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "greenhouse:nourl:7",
+      "title": "Missing URL Designer",
+      "company": "NoUrl",
+      "location": "Madrid",
+      "url": "",
+      "source": "greenhouse",
+      "posted_at": 1797076800,
+      "first_seen": "2026-12-12T12:00:00Z",
+      "last_seen": "2026-12-13T12:00:00Z"
+    }
+  ]
+}

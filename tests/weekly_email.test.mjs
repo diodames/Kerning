@@ -1,9 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 import {
   readerDue, SLOT_HOURS, lastClosedDates, packFromDays, weekLabel, isoWeekId,
-  render, WEEKLY_LIMIT,
+  render, recentJobs, resolveJobsPath, loadJobs, WEEKLY_LIMIT, JOBS_LIMIT,
 } from "../scripts/weekly_email.mjs";
+
+const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
 
 const ISO = "2026-W46";
 const mondayMorningPrague = new Date("2026-11-09T07:00:00Z"); // 08:00 Europe/Prague (CET)
@@ -210,4 +214,130 @@ test("a letter opens the email and keeps every title linked", () => {
   assert.match(list.html, />01</);
   assert.match(list.text, /ranked by your taste/);
   assert.doesNotMatch(list.html, /in your order/);
+});
+
+function sampleJob(n, postedAt, extra) {
+  return Object.assign({
+    id: "job-" + n,
+    title: "Role " + n,
+    company: "Company " + n,
+    location: "City " + n,
+    url: "https://example.com/jobs/" + n,
+    posted_at: postedAt,
+  }, extra || {});
+}
+
+test("recentJobs keeps last seven days, newest first, capped", () => {
+  const now = new Date("2026-12-13T12:00:00Z");
+  const day = 86400;
+  const base = now.getTime() / 1000;
+  const items = [
+    sampleJob(1, base - 1 * day),
+    sampleJob(2, base - 3 * day),
+    sampleJob(3, base - 8 * day),
+    sampleJob(4, 0),
+    sampleJob(5, base - 0.5 * day),
+    ...Array.from({ length: JOBS_LIMIT }, (_, i) =>
+      sampleJob(100 + i, base - (0.1 * i) * day)),
+  ];
+  const recent = recentJobs(items, now);
+  assert.equal(recent.length, JOBS_LIMIT);
+  assert.ok(recent.every((j) => Number(j.posted_at) >= base - 7 * day));
+  assert.doesNotMatch(recent.map((j) => j.id).join(","), /job-3|job-4/);
+  for (let i = 1; i < recent.length; i++) {
+    assert.ok(Number(recent[i - 1].posted_at) >= Number(recent[i].posted_at));
+  }
+});
+
+test("resolveJobsPath prefers --jobs, then sibling of --days, else data/jobs.json", () => {
+  assert.equal(resolveJobsPath({ jobs: "custom/jobs.json" }), "custom/jobs.json");
+  assert.match(resolveJobsPath({ days: "state/days" }), /state[/\\]jobs\.json$/);
+  assert.match(resolveJobsPath({}), /data[/\\]jobs\.json$/);
+});
+
+test("jobs section follows stories and is omitted when empty", () => {
+  const pack = { label: "5–11 November 2026", items: [dayItem(1)] };
+  const ranked = { items: [dayItem(1)], personal: false };
+  const jobs = [
+    sampleJob(1, 1e9, { title: "Product Designer", company: "Adyen", location: "Amsterdam" }),
+  ];
+  const withJobs = render(pack, ranked, "", null, jobs);
+  assert.match(withJobs.html, /Jobs this week/);
+  assert.match(withJobs.html, /See all/);
+  assert.match(withJobs.html, /#jobs/);
+  assert.match(withJobs.html, /Product Designer/);
+  assert.match(withJobs.html, /Adyen &middot; Amsterdam/);
+  assert.match(withJobs.text, /Jobs this week/);
+  assert.match(withJobs.text, /Product Designer/);
+  assert.match(withJobs.text, /Adyen · Amsterdam/);
+  const storiesBeforeJobs = withJobs.html.indexOf("Story 1");
+  const jobsHeading = withJobs.html.indexOf("Jobs this week");
+  const cta = withJobs.html.indexOf("Open Kerning");
+  assert.ok(storiesBeforeJobs >= 0 && jobsHeading > storiesBeforeJobs && cta > jobsHeading);
+
+  const empty = render(pack, ranked, "", null, []);
+  assert.doesNotMatch(empty.html, /Jobs this week/);
+  assert.doesNotMatch(empty.text, /Jobs this week/);
+  const omitted = render(pack, ranked, "");
+  assert.doesNotMatch(omitted.html, /Jobs this week/);
+});
+
+test("weekly email jobs validation (load → render)", () => {
+  const frozenNow = new Date("2026-12-13T12:00:00Z");
+  const fixturePath = join(FIXTURES, "weekly-jobs.json");
+  const jobs = loadJobs({ jobs: fixturePath }, frozenNow);
+
+  assert.equal(jobs.length, 4);
+  assert.deepEqual(jobs.map((j) => j.id), [
+    "greenhouse:adyen:1",
+    "ashby:linear:2",
+    "startupjobs:3",
+    "greenhouse:escape:4",
+  ]);
+  for (let i = 1; i < jobs.length; i++) {
+    assert.ok(Number(jobs[i - 1].posted_at) >= Number(jobs[i].posted_at));
+  }
+  assert.ok(!jobs.some((j) => /old|unknown|nourl/.test(j.id)));
+
+  const pack = { label: "5–11 December 2026", items: [dayItem(1)] };
+  const ranked = { items: [dayItem(1)], personal: false };
+  const mail = render(pack, ranked, "", null, jobs);
+
+  assert.match(mail.html, /Jobs this week/);
+  assert.match(mail.html, /See all/);
+  assert.match(mail.html, /#jobs/);
+  assert.match(mail.html, /Senior Product Designer/);
+  assert.match(mail.html, /href="https:\/\/job-boards\.greenhouse\.io\/adyen\/jobs\/1"/);
+  assert.match(mail.html, /Adyen &middot; Amsterdam/);
+  assert.match(mail.html, /Product Designer/);
+  assert.match(mail.html, /href="https:\/\/jobs\.ashbyhq\.com\/linear\/2"/);
+  assert.match(mail.html, />Linear</);
+  assert.doesNotMatch(mail.html, /Linear &middot;/);
+  assert.match(mail.html, /UX Designer/);
+  assert.match(mail.html, /href="https:\/\/www\.startupjobs\.cz\/nabidka\/3"/);
+  assert.match(mail.html, />Praha</);
+  assert.match(mail.html, /Design Lead &lt;Remote&gt;/);
+  assert.match(mail.html, /Foo &amp; Bar &middot; Berlin/);
+  assert.match(mail.html, /href="https:\/\/example\.com\/jobs\/escape\?a=1&amp;b=2"/);
+  assert.doesNotMatch(mail.html, /Staff Designer|OldCo|Unknown Date|Missing URL/);
+
+  const storyAt = mail.html.indexOf("Story 1");
+  const jobsAt = mail.html.indexOf("Jobs this week");
+  const ctaAt = mail.html.indexOf("Open Kerning");
+  assert.ok(storyAt >= 0 && jobsAt > storyAt && ctaAt > jobsAt);
+
+  assert.match(mail.text, /Jobs this week/);
+  assert.match(mail.text, /Senior Product Designer/);
+  assert.match(mail.text, /Adyen · Amsterdam/);
+  assert.match(mail.text, /Linear/);
+  assert.match(mail.text, /Praha/);
+  assert.match(mail.text, /Design Lead <Remote>/);
+  assert.match(mail.text, /Foo & Bar · Berlin/);
+  assert.match(mail.text, /https:\/\/example\.com\/jobs\/escape\?a=1&b=2/);
+
+  const missing = loadJobs({ jobs: join(FIXTURES, "missing-jobs.json") }, frozenNow);
+  assert.deepEqual(missing, []);
+  const noJobs = render(pack, ranked, "", null, missing);
+  assert.doesNotMatch(noJobs.html, /Jobs this week/);
+  assert.doesNotMatch(noJobs.text, /Jobs this week/);
 });

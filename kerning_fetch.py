@@ -133,6 +133,29 @@ X_MIN_SHARERS_FOR_LOOKUP = 2            # only chase titles for corroborated lin
 BSKY_FEED_PAGES = 3                     # 50 posts each; stop once older than --days
 BSKY_MIN_SHARERS_FOR_LOOKUP = 2
 
+# LinkedIn design jobs via Apify (Europe first). Needs APIFY_TOKEN; override actor
+# with APIFY_LINKEDIN_ACTOR. Hosted/Actions collect skips this unless the token
+# is set as a secret — same practical line as X.
+APIFY_LINKEDIN_ACTOR = "cheap_scraper~linkedin-job-scraper"
+LINKEDIN_JOB_MAX = 80                   # hard cost ceiling per run
+LINKEDIN_JOB_KEYWORDS = [
+    "Product Designer",
+    "UX Designer",
+]
+LINKEDIN_JOB_TITLE_INCLUDE = [
+    "Product Designer", "UX Designer", "UI Designer",
+    "Product Design", "Design System", "Brand Designer",
+]
+# Explicit countries beat LinkedIn's "European Union" (misses UK/CH/NO).
+LINKEDIN_JOB_LOCATIONS = [
+    "Germany", "Netherlands", "France", "United Kingdom",
+    "Sweden", "Denmark", "Norway", "Finland", "Switzerland",
+    "Spain", "Portugal", "Belgium", "Austria", "Ireland", "Italy",
+    "Czech Republic", "Poland", "Romania", "Croatia",
+    "Hungary", "Slovakia", "Slovenia", "Greece", "Bulgaria",
+    "Estonia", "Latvia", "Lithuania",
+]
+
 LEXICON = [
     ("typography", 3, ("typographic",)),
     ("typeface", 3), ("typesetting", 3), ("kerning", 3),
@@ -672,7 +695,7 @@ def _tweet_ts(tweet):
 
 
 def run_apify(queries, days, max_items):
-    """One batched actor run. Separate runs would multiply the start fee."""
+    """One batched X actor run. Separate runs would multiply the start fee."""
     token = os.environ.get("APIFY_TOKEN")
     if not token:
         return None
@@ -688,9 +711,17 @@ def run_apify(queries, days, max_items):
         "maxItems": max_items,
         "sort": "Latest",
     }
+    return run_apify_actor(actor, payload)
+
+
+def run_apify_actor(actor, payload, timeout=300):
+    """POST an Apify actor and return dataset items. Raises on HTTP errors."""
+    token = os.environ.get("APIFY_TOKEN")
+    if not token:
+        return None
     r = HTTP.post(
         f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items",
-        params={"token": token}, json=payload, timeout=300,
+        params={"token": token}, json=payload, timeout=timeout,
     )
     r.raise_for_status()
     data = r.json()
@@ -787,6 +818,136 @@ def fetch_x(days, accounts=None, verify=False):
     print(f"x: {len(tweets)} tweets, {len(rows)} distinct links "
           f"({sum(1 for r in rows if r['sharers'] > 1)} shared by 2+ accounts)",
           file=sys.stderr)
+    return rows
+
+
+# --------------------------------------------------------------------------
+# LinkedIn design jobs (Europe), via Apify. Optional; needs APIFY_TOKEN.
+# --------------------------------------------------------------------------
+
+def _linkedin_published_at(days):
+    """Map a fetch window to LinkedIn's publishedAt filter values."""
+    if days <= 1.5:
+        return "r86400"       # past day
+    if days <= 8:
+        return "r604800"      # past week
+    return "r2592000"         # past month
+
+
+def _linkedin_job_ts(job):
+    raw = _first(job, "publishedAt", "postedAt", "postedDate", "postedTime")
+    if isinstance(raw, (int, float)):
+        return float(raw if raw < 1e12 else raw / 1000)
+    if isinstance(raw, str) and raw.strip():
+        text = raw.strip()
+        m = re.match(r"(\d+)\s+(hour|day|week|minute)s?\s+ago", text, re.I)
+        if m:
+            n = int(m.group(1))
+            unit = m.group(2).lower()
+            secs = {"minute": 60, "hour": 3600, "day": 86400, "week": 604800}[unit]
+            return time.time() - n * secs
+        for fmt in ("%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%SZ",
+                    "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d"):
+            try:
+                dt = datetime.strptime(text.replace("+00:00", "Z"), fmt)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                return dt.timestamp()
+            except ValueError:
+                continue
+    return time.time()
+
+
+def _linkedin_job_url(job):
+    """Stable job URL from id when possible; drop tracking query otherwise."""
+    job_id = str(_first(job, "jobId", "id", default="") or "").strip()
+    if job_id.isdigit():
+        return "https://www.linkedin.com/jobs/view/%s" % job_id
+    raw = _first(job, "jobUrl", "url", "applyUrl", default="") or ""
+    if not raw:
+        return ""
+    try:
+        p = urlparse(raw.strip())
+    except ValueError:
+        return raw.strip()
+    host = (p.netloc or "www.linkedin.com").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = re.sub(r"/+$", "", p.path) or "/"
+    return urlunparse(("https", host, path, "", "", ""))
+
+
+def linkedin_job_row(job):
+    """Map one Apify LinkedIn job object to a jobs-store item. Skips junk."""
+    title = (_first(job, "jobTitle", "title", default="") or "").strip()
+    company = (_first(job, "companyName", "company", default="") or "").strip()
+    location = (_first(job, "location", default="") or "").strip()
+    url = _linkedin_job_url(job)
+    if not title or not url:
+        return None
+    # Staffing noise that slipped past the actor filter.
+    company_l = company.lower()
+    if any(w in company_l for w in ("recruit", "staffing", "talent partner")):
+        return None
+    job_id = str(_first(job, "jobId", "id", default="") or "").strip()
+    if not job_id.isdigit():
+        m = re.search(r"/(\d{6,})\s*$", urlparse(url).path)
+        job_id = m.group(1) if m else ""
+    if not job_id:
+        return None
+    return {
+        "id": "linkedin:%s" % job_id,
+        "title": title[:180],
+        "company": company[:120],
+        "location": location[:160],
+        "url": url,
+        "source": "linkedin",
+        "posted_at": _linkedin_job_ts(job),
+    }
+
+
+def fetch_linkedin_jobs(days, locations=None, max_items=None):
+    """Europe design roles from LinkedIn via Apify. Soft-fails without a token."""
+    if not os.environ.get("APIFY_TOKEN"):
+        print("linkedin jobs: no APIFY_TOKEN set, skipping", file=sys.stderr)
+        return []
+
+    actor = os.environ.get("APIFY_LINKEDIN_ACTOR", APIFY_LINKEDIN_ACTOR)
+    locations = locations or LINKEDIN_JOB_LOCATIONS
+    max_items = int(max_items or LINKEDIN_JOB_MAX)
+    payload = {
+        "keyword": list(LINKEDIN_JOB_KEYWORDS),
+        "locations": list(locations),
+        "publishedAt": _linkedin_published_at(days),
+        "maxItems": max_items,
+        "saveOnlyUniqueItems": True,
+        "excludeRecruitingAgencies": True,
+        "enrichCompanyData": False,
+        "jobTitleInclude": list(LINKEDIN_JOB_TITLE_INCLUDE),
+    }
+    try:
+        jobs = run_apify_actor(actor, payload, timeout=300)
+    except Exception as e:
+        print("linkedin jobs: apify run failed (%s)" % e, file=sys.stderr)
+        return []
+    if not jobs:
+        print("linkedin jobs: actor returned nothing", file=sys.stderr)
+        return []
+
+    rows, seen = [], set()
+    for job in jobs:
+        row = linkedin_job_row(job)
+        if not row:
+            continue
+        if row["id"] in seen:
+            continue
+        seen.add(row["id"])
+        rows.append(row)
+    print(
+        "linkedin jobs: %s listings, %s kept (Europe design filter)"
+        % (len(jobs), len(rows)),
+        file=sys.stderr,
+    )
     return rows
 
 
@@ -1672,6 +1833,8 @@ def main():
                     help="skip authenticated Bluesky search (feed buzz still applies)")
     ap.add_argument("--no-x", action="store_true",
                     help="skip the Apify X source even if APIFY_TOKEN is set")
+    ap.add_argument("--no-linkedin", action="store_true",
+                    help="skip LinkedIn Jobs even if APIFY_TOKEN is set")
     ap.add_argument("--no-bluesky", action="store_true",
                     help="skip the Bluesky author-feed source")
     ap.add_argument("--no-substack", action="store_true",
@@ -1706,7 +1869,7 @@ def main():
 
     if args.collect:
         from kerning_lib.collect import run_collect
-        payload = run_collect()
+        payload = run_collect(no_linkedin=args.no_linkedin)
         print(payload, file=sys.stderr)
         return 0 if payload.get("ok") else 1
     if args.close:
@@ -1738,7 +1901,7 @@ def main():
             if args.if_stale and digest_current(args.out + ".json"):
                 print("digest current, skipping fetch", file=sys.stderr)
                 return 0
-            collected = run_collect()
+            collected = run_collect(no_linkedin=args.no_linkedin)
             if not collected.get("ok"):
                 return 1
             closed = run_close(date=args.date or None, force=args.force)
