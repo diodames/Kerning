@@ -36,6 +36,8 @@ jobs:
         env:
           KERNING_DATA_DIR: ${{ github.workspace }}/state
           DIGEST_TZ: Europe/Prague
+          # Optional: LinkedIn Jobs + X job-link harvest (costs Apify credits each run).
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python kerning_fetch.py --collect
 
       - name: Commit
