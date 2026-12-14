@@ -2482,8 +2482,8 @@
 
   @media (hover: hover) and (pointer: fine) {
     .sel-opt:hover { background: color-mix(in srgb, var(--ink) 6%, var(--sel)); }
-    .list:hover .item { opacity: 0.32; }
-    .list:hover .item:hover { opacity: 1; }
+    .list:not(#jobs-list):hover .item { opacity: 0.32; }
+    .list:not(#jobs-list):hover .item:hover { opacity: 1; }
     a.title:hover::after,
     a.title:focus-visible::after,
     #digest-list .acts .text-act:hover::after,
