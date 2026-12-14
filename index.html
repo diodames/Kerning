@@ -3576,9 +3576,11 @@ function bindJobsMulti(spec) {
     list.hidden = false;
     trigger.setAttribute("aria-expanded", "true");
     setActive(selectedIndex());
+    fitSelList(trigger, list);
   }
   function close() {
     list.hidden = true;
+    clearSelListFit(list);
     trigger.setAttribute("aria-expanded", "false");
     trigger.removeAttribute("aria-activedescendant");
     opts().forEach(function (o) { o.classList.remove("is-active"); });
@@ -6291,10 +6293,43 @@ function selFieldHTML(id, label, items, selected, lock) {
     + id + '-label">' + opts + "</ul></div>";
 }
 
+function clearSelListFit(list) {
+  if (!list || !list.style) return;
+  list.style.insetInlineStart = "";
+  list.style.insetInlineEnd = "";
+  list.style.maxWidth = "";
+}
+
+/** Keep an absolutely positioned .sel-list inside the viewport (rightmost triggers overflow). */
+function fitSelList(trigger, list) {
+  if (!trigger || !list || list.hidden) return;
+  clearSelListFit(list);
+  const margin = 8;
+  const vw = window.innerWidth;
+  let lr = list.getBoundingClientRect();
+  if (lr.right <= vw - margin && lr.left >= margin) return;
+  if (lr.right > vw - margin) {
+    list.style.insetInlineStart = "auto";
+    list.style.insetInlineEnd = "0";
+    lr = list.getBoundingClientRect();
+  }
+  if (lr.left < margin || lr.right > vw - margin) {
+    const tr = trigger.getBoundingClientRect();
+    const maxW = Math.max(tr.width, Math.min(lr.width, vw - 2 * margin));
+    list.style.maxWidth = Math.floor(maxW) + "px";
+    lr = list.getBoundingClientRect();
+    if (lr.right > vw - margin) {
+      list.style.insetInlineStart = "auto";
+      list.style.insetInlineEnd = "0";
+    }
+  }
+}
+
 function closeAllSels(exceptId) {
   document.querySelectorAll(".sel-list").forEach(function (list) {
     if (exceptId && list.id === exceptId) return;
     list.hidden = true;
+    clearSelListFit(list);
     const trigger = document.getElementById(list.id.replace(/-list$/, "-trigger"));
     if (trigger) {
       trigger.setAttribute("aria-expanded", "false");
@@ -6352,9 +6387,11 @@ function bindSel(selectId) {
     list.hidden = false;
     trigger.setAttribute("aria-expanded", "true");
     setActive(selectedIndex());
+    fitSelList(trigger, list);
   }
   function close() {
     list.hidden = true;
+    clearSelListFit(list);
     trigger.setAttribute("aria-expanded", "false");
     trigger.removeAttribute("aria-activedescendant");
     opts().forEach(function (o) { o.classList.remove("is-active"); });
