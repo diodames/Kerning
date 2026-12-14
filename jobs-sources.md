@@ -12,6 +12,13 @@ What Kerning collects automatically vs what to watch by hand.
 | **Design Scramble** | beehiiv sitemap → full archive of `/p/` posts | Europe / DK roles; US-labeled roles dropped |
 | **Hard Problems** | [hardproblems.com/jobs](https://www.hardproblems.com/jobs) embedded JSON | Design roles that are **Remote** and Europe-eligible (drops US-only remote + hybrid) |
 | **Cherrydock** | [cherrydock.com/jobs](https://cherrydock.com/jobs) public `allJobs` payload | Europe board (Lisbon / Berlin markets); design specializations |
+| **We Work Remotely** | Design category RSS | Keep EMEA / Europe / worldwide; drop US-homed “anywhere” roles |
+| **Himalayas** | Public search JSON (`/jobs/api/search`) | Product/UX/UI/brand queries across EU country codes |
+| **Jobicy** | `api/jobs?geo=europe&industry=design-multimedia` | Credit Jobicy; apply URL is their job page |
+| **Arbeitnow** | Job-board JSON API (paginated) | Title regex only; DACH-heavy; dedupe vs ATS by apply URL |
+| **Just Join IT** | Candidate offers API `categories=ux` | Poland (+ remote); unofficial endpoint — light polling |
+| **DOU Jobs** | Design category RSS | Ukraine (+ remote); mixed UA/EN titles |
+| **JobTech / Arbetsförmedlingen** | Open JobSearch API | Sweden; keyword queries for UX / product design |
 | Bluesky / X | ATS + LinkedIn URLs in followed feeds | Same accounts as the digest |
 | LinkedIn (optional) | Apify search | Needs `APIFY_TOKEN`; Europe product/UX |
 
@@ -26,8 +33,8 @@ skip for now.
 
 ## Curated lists (manual / subscribe)
 
-Still useful by hand — not auto-fetched (invite-only, paywall, or HTML board
-we have not wired yet).
+Still useful by hand — not auto-fetched (invite-only, paywall, HTML-only, or
+terms-sensitive). P2/P3 from the Kerning sources sheet stay here until wired.
 
 | Name | URL | What it is |
 |------|-----|------------|
@@ -35,6 +42,8 @@ we have not wired yet).
 | **UI UX Jobs Board** | [uiuxjobsboard.com](https://uiuxjobsboard.com/design-jobs/remote-europe) | Remote Europe UX/UI/product listings. |
 | **The UI Index** | [theuiindex.com/jobs](https://theuiindex.com/jobs) | Large design-role index from company pages. |
 | **Matcha** | [matcha.fm/jobs](https://matcha.fm/jobs/ux-ui-designer/eu) | Remote Europe UX/UI focus. |
+| **Welcome to the Jungle** | [welcometothejungle.com](https://www.welcometothejungle.com/en/jobs) | Strong EU product-design board; no public API (Algolia). |
+| **MMC / Getro boards** | [jobs.mmc.vc](https://jobs.mmc.vc/jobs?job_functions=Design) | VC portfolio Design filter; Next.js HTML — wire when stable. |
 
 ## Local / CEE portals (not auto-fetched yet)
 

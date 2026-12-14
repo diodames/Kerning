@@ -955,6 +955,15 @@
     margin-inline: 0.35em;
     color: var(--faint);
   }
+  .meta-when {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .meta-run + .meta-when::before {
+    content: "·";
+    margin-inline: 0.35em;
+    color: var(--faint);
+  }
   .meta a {
     color: var(--mute); text-decoration: none;
     text-underline-offset: 3px; text-decoration-thickness: from-font;
@@ -2582,9 +2591,10 @@
     li.item--plain { grid-template-columns: minmax(0, 1fr); }
     a.title { font-size: 1.0625rem; }
     .meta {
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       gap: 4px 12px;
       min-width: 0;
+      max-width: 100%;
     }
     .meta > span:first-child {
       min-width: 0;
@@ -2593,6 +2603,9 @@
       white-space: nowrap;
     }
     .meta-run { flex-shrink: 0; }
+    .meta > .meta-run:first-child {
+      flex-shrink: 1;
+    }
     .hero { padding: 24px 0 48px; }
     .hero.hidden + main { padding-top: 20px; }
     .trow { grid-template-columns: minmax(0, 46%) 1fr; }
@@ -3876,14 +3889,14 @@ function renderJobs() {
   listEl.innerHTML = shown.map((it) => {
     const when = it.posted_at ? timeAgo(Number(it.posted_at)) : "";
     const fresh = jobIsNew(it);
-    const run = [
+    const lead = [
       it.company ? "<span>" + esc(it.company) + "</span>" : "",
       it.location ? "<span>" + esc(it.location) + "</span>" : "",
-      when ? "<span><time>" + esc(when) + "</time></span>" : "",
     ].filter(Boolean);
-    const meta = run.length
-      ? '<span class="meta-run">' + run.join("") + "</span>"
-      : "";
+    const metaParts = [];
+    if (lead.length) metaParts.push('<span class="meta-run">' + lead.join("") + "</span>");
+    if (when) metaParts.push('<span class="meta-when"><time>' + esc(when) + "</time></span>");
+    const meta = metaParts.join("");
     const unverified = (it.status || "") === "unverified"
       ? ('<button type="button" class="job-unverified"'
         + ' aria-label="This listing couldn&rsquo;t be verified">'
@@ -7286,17 +7299,17 @@ function savedJobItemHTML(job) {
   const when = savedWhenLabel(job.at);
   const whenFull = savedWhenTitle(job.at);
   const iso = Number(job.at) ? new Date(Number(job.at)).toISOString() : "";
-  const run = [];
-  if (job.company) run.push("<span>" + esc(job.company) + "</span>");
-  if (job.location) run.push("<span>" + esc(job.location) + "</span>");
+  const lead = [];
+  if (job.company) lead.push("<span>" + esc(job.company) + "</span>");
+  if (job.location) lead.push("<span>" + esc(job.location) + "</span>");
+  const metaParts = [];
+  if (lead.length) metaParts.push('<span class="meta-run">' + lead.join("") + "</span>");
   if (when) {
-    run.push("<span><time datetime=\"" + esc(iso) + "\""
+    metaParts.push("<span class=\"meta-when\"><time datetime=\"" + esc(iso) + "\""
       + (whenFull && whenFull !== when ? " title=\"" + esc(whenFull) + "\"" : "")
       + ">" + esc(when) + "</time></span>");
   }
-  const meta = run.length
-    ? '<span class="meta-run">' + run.join("") + "</span>"
-    : "";
+  const meta = metaParts.join("");
   const href = job.url || "";
   return '<li class="item item--plain">'
     + '<div class="body">'

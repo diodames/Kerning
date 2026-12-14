@@ -338,6 +338,7 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
     from kerning_lib.newsletter_jobs import fetch_uxjobs, fetch_design_scramble
     from kerning_lib.hardproblems import fetch_hardproblems
     from kerning_lib.cherrydock import fetch_cherrydock
+    from kerning_lib.board_feeds import fetch_board_feeds
     from kerning_fetch import fetch_linkedin_jobs
 
     incoming = []
@@ -384,6 +385,13 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
         incoming.extend(got)
     except Exception as e:
         print("cherrydock: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_board_feeds()
+        incoming.extend(got)
+        print("jobs board feeds: %s" % len(got), file=sys.stderr)
+    except Exception as e:
+        print("board feeds: failed (%s)" % e, file=sys.stderr)
 
     try:
         got = fetch_bluesky_jobs(days=3)
