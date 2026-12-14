@@ -31,6 +31,7 @@ const {
 
 const SUPABASE_URL = process.env.SUPABASE_URL || "https://qypugamdqsykhkqwtmxi.supabase.co";
 const SITE_URL = (process.env.KERNING_SITE_URL || "https://www.kerningdigest.com/").replace(/\/?$/, "/");
+const JOBS_URL = SITE_URL.replace(/\/$/, "") + "/jobs";
 const FROM = process.env.KERNING_MAIL_FROM || "Kerning <onboarding@resend.dev>";
 const ONLY = (process.env.KERNING_MAIL_ONLY || "").trim().toLowerCase();
 const DIGEST_TZ = process.env.DIGEST_TZ || "Europe/Prague";
@@ -43,7 +44,7 @@ const MONTHS = [
 ];
 const WEEKLY_LIMIT = 12;
 const CANDIDATE_LIMIT = 60;
-const JOBS_LIMIT = 12;
+const JOBS_LIMIT = 5;
 const JOBS_DAYS = 7;
 
 function zonedParts(date, tz) {
@@ -389,9 +390,11 @@ const LETTER_KICKER = {
 function listRows(items) {
   return items.map((it, i) => `
           <tr>
-            <td style="width:32px;vertical-align:top;font-size:13px;color:#8a8a8a;padding:0 0 18px;font-variant-numeric:tabular-nums;">${String(i + 1).padStart(2, "0")}</td>
+            <td style="width:32px;vertical-align:top;padding:0 0 18px;font-variant-numeric:tabular-nums;">
+              <span style="font-size:16px;line-height:22px;color:#8a8a8a;">${String(i + 1).padStart(2, "0")}</span>
+            </td>
             <td style="vertical-align:top;padding:0 0 18px;">
-              <a href="${esc(it.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>
+              <a href="${esc(it.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:22px;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>
               <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${itemMetaHtml(it)}</div>
             </td>
           </tr>`).join("");
@@ -426,11 +429,11 @@ function jobMetaHtml(job) {
 
 function jobsRows(jobs) {
   if (!jobs || !jobs.length) return "";
-  const jobsUrl = SITE_URL + "#jobs";
+  const jobsUrl = JOBS_URL;
   const heading = `
           <tr>
-            <td colspan="2" style="padding:10px 0 16px;border-top:1px solid #dcdad5;">
-              <span style="font-size:14px;font-weight:600;letter-spacing:-0.01em;color:#1a1a1a;">Jobs this week</span>
+            <td colspan="2" style="padding:32px 0 16px;border-top:1px solid #dcdad5;">
+              <span style="font-size:14px;font-weight:600;letter-spacing:-0.01em;color:#1a1a1a;">Jobs last seven days</span>
               <span style="font-size:13px;color:#8a8a8a;"> &middot; </span>
               <a href="${esc(jobsUrl)}" style="font-size:13px;color:#8a8a8a;text-decoration:none;">See all</a>
             </td>
@@ -452,7 +455,7 @@ function jobsRows(jobs) {
 
 function jobsText(jobs) {
   if (!jobs || !jobs.length) return [];
-  const lines = ["Jobs this week", "See all: " + SITE_URL + "#jobs", ""];
+  const lines = ["Jobs last seven days", "See all: " + JOBS_URL, ""];
   jobs.forEach((job) => {
     lines.push(job.title);
     const meta = jobMeta(job);
@@ -478,6 +481,14 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
 
   const rows = useLetter ? letterRows(ranked.items, notes) : listRows(ranked.items);
   const jobsBlock = jobsRows(jobList);
+  const ctaBtn = (href, pad, label) => `
+          <tr>
+            <td colspan="2" style="padding:${pad};">
+              <a href="${esc(href)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">${esc(label)}</a>
+            </td>
+          </tr>`;
+  const digestCta = ctaBtn(SITE_URL, "14px 0 48px", "Open Kerning");
+  const jobsCta = ctaBtn(JOBS_URL, "14px 0 32px", "See more jobs");
   const lead = useLetter
     ? `
           <tr>
@@ -515,12 +526,7 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
           </tr>
           <tr>
             <td colspan="2" style="font-size:14px;color:#6b6b6b;padding:0 0 20px;">${esc(label)}</td>
-          </tr>${lead}${rows}${jobsBlock}
-          <tr>
-            <td colspan="2" style="padding:14px 0 32px;">
-              <a href="${esc(SITE_URL)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">Open Kerning</a>
-            </td>
-          </tr>
+          </tr>${lead}${rows}${digestCta}${jobsBlock}${jobsCta}
           <tr>
             <td colspan="2" style="font-size:13px;line-height:1.55;color:#8a8a8a;border-top:1px solid #dcdad5;padding:20px 0 0;">
               ${footer}
@@ -550,8 +556,10 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
     ...(useLetter ? [opening, ""] : []),
     ...textItems,
     "",
-    ...jobsText(jobList),
     "Open Kerning: " + SITE_URL,
+    "",
+    ...jobsText(jobList),
+    "See more jobs: " + JOBS_URL,
     unsubUrl ? "Unsubscribe: " + unsubUrl : "",
   ].join("\n");
 

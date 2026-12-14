@@ -3213,18 +3213,39 @@ let jobsLevels = []; // empty = all seniority
 let jobsPage = 1;
 let jobsPageFilterKey = "";
 
+function isJobsPath(pathname) {
+  return /\/jobs\/?$/.test(pathname || "");
+}
+
+// Jobs is a path (/jobs). Other tabs stay on the hash.
+function syncTabUrl(next, opts) {
+  const writeHash = !opts || opts.hash !== false;
+  const onJobs = isJobsPath(location.pathname);
+  let pathname = location.pathname || "/";
+  let hash = location.hash || "";
+  if (next === "jobs") {
+    let base = pathname.replace(/\/index\.html$/, "").replace(/\/jobs\/?$/, "");
+    pathname = !base || base === "/" ? "/jobs" : base.replace(/\/$/, "") + "/jobs";
+    hash = "";
+  } else if (onJobs) {
+    pathname = pathname.replace(/\/jobs\/?$/, "") || "/";
+    if (writeHash) hash = next === "digest" ? "" : "#" + next;
+  } else if (writeHash) {
+    hash = next === "digest" ? "" : "#" + next;
+  }
+  const url = pathname + (location.search || "") + hash;
+  if (location.pathname + location.search + location.hash !== url) {
+    history.replaceState(history.state, "", url);
+  }
+}
+
 function setTab(name, opts) {
   // Taste lives under Account; keep #taste as an alias.
   let next = name || "digest";
   if (next === "taste") next = "account";
   const prev = tab;
   tab = next;
-  if (!opts || opts.hash !== false) {
-    const hash = next === "digest" ? "" : "#" + next;
-    if (location.hash !== hash) {
-      history.replaceState(history.state, "", location.pathname + location.search + hash);
-    }
-  }
+  syncTabUrl(next, opts);
   if (next === "jobs" && jobsStatus === "idle") loadJobs();
   if (prev === "jobs" && next !== "jobs") {
     closeJobsFilterSheet();
@@ -6827,7 +6848,12 @@ async function boot() {
   }
   const hashTab = (location.hash || "").replace(/^#/, "");
   if (hashTab === "taste" || hashTab === "account") tab = "account";
-  else if (hashTab === "jobs" || hashTab === "saved") tab = hashTab;
+  else if (hashTab === "saved") tab = "saved";
+  else if (!syncCallbackInUrl() && (hashTab === "jobs" || (tab !== "account" && isJobsPath(location.pathname)))) {
+    tab = "jobs";
+  }
+  if (tab === "jobs") syncTabUrl("jobs");
+  else if (isJobsPath(location.pathname)) syncTabUrl(tab, { hash: false });
   render();
   loadJobs();
   load().then(() => openReaderFromUrl());

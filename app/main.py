@@ -375,5 +375,6 @@ def job_status(job_id: str, user: User = Depends(current_user), db: Session = De
 
 
 @app.get("/")
+@app.get("/jobs")
 def index():
     return FileResponse(ROOT / "index.html")

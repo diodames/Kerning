@@ -204,6 +204,13 @@ test("a letter opens the email and keeps every title linked", () => {
   assert.match(mail.html, /example\.com/);
   assert.doesNotMatch(mail.html, />01</);
   assert.match(mail.html, /Open Kerning/);
+  assert.match(mail.html, /See more jobs/);
+  assert.match(mail.html, /href="https:\/\/www\.kerningdigest\.com\/"[^>]*>Open Kerning</);
+  assert.match(mail.html, /href="https:\/\/www\.kerningdigest\.com\/jobs"[^>]*>See more jobs</);
+  assert.match(mail.text, /Open Kerning: https:\/\/www\.kerningdigest\.com\/\n/);
+  assert.match(mail.text, /See more jobs: https:\/\/www\.kerningdigest\.com\/jobs/);
+  assert.doesNotMatch(mail.html, /#jobs/);
+  assert.doesNotMatch(mail.text, /#jobs/);
   assert.match(mail.html, /Unsubscribe/);
   assert.match(mail.text, /https:\/\/example.com\/s2/);
 
@@ -263,24 +270,28 @@ test("jobs section follows stories and is omitted when empty", () => {
     sampleJob(1, 1e9, { title: "Product Designer", company: "Adyen", location: "Amsterdam" }),
   ];
   const withJobs = render(pack, ranked, "", null, jobs);
-  assert.match(withJobs.html, /Jobs this week/);
+  assert.match(withJobs.html, /Jobs last seven days/);
   assert.match(withJobs.html, /See all/);
-  assert.match(withJobs.html, /#jobs/);
+  assert.match(withJobs.html, /href="https:\/\/www\.kerningdigest\.com\/jobs"/);
+  assert.doesNotMatch(withJobs.html, /#jobs/);
+  assert.doesNotMatch(withJobs.text, /#jobs/);
   assert.match(withJobs.html, /Product Designer/);
   assert.match(withJobs.html, /Adyen &middot; Amsterdam/);
-  assert.match(withJobs.text, /Jobs this week/);
+  assert.match(withJobs.text, /Jobs last seven days/);
   assert.match(withJobs.text, /Product Designer/);
   assert.match(withJobs.text, /Adyen · Amsterdam/);
   const storiesBeforeJobs = withJobs.html.indexOf("Story 1");
-  const jobsHeading = withJobs.html.indexOf("Jobs this week");
-  const cta = withJobs.html.indexOf("Open Kerning");
-  assert.ok(storiesBeforeJobs >= 0 && jobsHeading > storiesBeforeJobs && cta > jobsHeading);
+  const digestCta = withJobs.html.search(/href="https:\/\/www\.kerningdigest\.com\/"[^>]*>Open Kerning</);
+  const jobsHeading = withJobs.html.indexOf("Jobs last seven days");
+  const jobsCta = withJobs.html.search(/href="https:\/\/www\.kerningdigest\.com\/jobs"[^>]*>See more jobs</);
+  assert.ok(storiesBeforeJobs >= 0);
+  assert.ok(digestCta > storiesBeforeJobs && jobsHeading > digestCta && jobsCta > jobsHeading);
 
   const empty = render(pack, ranked, "", null, []);
-  assert.doesNotMatch(empty.html, /Jobs this week/);
-  assert.doesNotMatch(empty.text, /Jobs this week/);
+  assert.doesNotMatch(empty.html, /Jobs last seven days/);
+  assert.doesNotMatch(empty.text, /Jobs last seven days/);
   const omitted = render(pack, ranked, "");
-  assert.doesNotMatch(omitted.html, /Jobs this week/);
+  assert.doesNotMatch(omitted.html, /Jobs last seven days/);
 });
 
 test("weekly email jobs validation (load → render)", () => {
@@ -304,9 +315,10 @@ test("weekly email jobs validation (load → render)", () => {
   const ranked = { items: [dayItem(1)], personal: false };
   const mail = render(pack, ranked, "", null, jobs);
 
-  assert.match(mail.html, /Jobs this week/);
+  assert.match(mail.html, /Jobs last seven days/);
   assert.match(mail.html, /See all/);
-  assert.match(mail.html, /#jobs/);
+  assert.match(mail.html, /href="https:\/\/www\.kerningdigest\.com\/jobs"/);
+  assert.doesNotMatch(mail.html, /#jobs/);
   assert.match(mail.html, /Senior Product Designer/);
   assert.match(mail.html, /href="https:\/\/job-boards\.greenhouse\.io\/adyen\/jobs\/1"/);
   assert.match(mail.html, /Adyen &middot; Amsterdam/);
@@ -323,11 +335,12 @@ test("weekly email jobs validation (load → render)", () => {
   assert.doesNotMatch(mail.html, /Staff Designer|OldCo|Unknown Date|Missing URL/);
 
   const storyAt = mail.html.indexOf("Story 1");
-  const jobsAt = mail.html.indexOf("Jobs this week");
-  const ctaAt = mail.html.indexOf("Open Kerning");
-  assert.ok(storyAt >= 0 && jobsAt > storyAt && ctaAt > jobsAt);
+  const digestCtaAt = mail.html.search(/href="https:\/\/www\.kerningdigest\.com\/"[^>]*>Open Kerning</);
+  const jobsAt = mail.html.indexOf("Jobs last seven days");
+  const jobsCtaAt = mail.html.search(/href="https:\/\/www\.kerningdigest\.com\/jobs"[^>]*>See more jobs</);
+  assert.ok(storyAt >= 0 && digestCtaAt > storyAt && jobsAt > digestCtaAt && jobsCtaAt > jobsAt);
 
-  assert.match(mail.text, /Jobs this week/);
+  assert.match(mail.text, /Jobs last seven days/);
   assert.match(mail.text, /Senior Product Designer/);
   assert.match(mail.text, /Adyen · Amsterdam/);
   assert.match(mail.text, /Linear/);
@@ -339,8 +352,8 @@ test("weekly email jobs validation (load → render)", () => {
   const missing = loadJobs({ jobs: join(FIXTURES, "missing-jobs.json") }, frozenNow);
   assert.deepEqual(missing, []);
   const noJobs = render(pack, ranked, "", null, missing);
-  assert.doesNotMatch(noJobs.html, /Jobs this week/);
-  assert.doesNotMatch(noJobs.text, /Jobs this week/);
+  assert.doesNotMatch(noJobs.html, /Jobs last seven days/);
+  assert.doesNotMatch(noJobs.text, /Jobs last seven days/);
 });
 
 test("filterJobsForPref opts out, filters facets, empty means all", () => {

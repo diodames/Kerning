@@ -40,6 +40,18 @@ def _is_loopback(host):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def _serve_jobs_page(self):
+        path = self.path.split("?", 1)[0].rstrip("/") or "/"
+        if path != "/jobs":
+            return False
+        query = self.path.split("?", 1)[1] if "?" in self.path else ""
+        self.path = "/index.html" + (("?" + query) if query else "")
+        return True
+
+    def do_HEAD(self):
+        self._serve_jobs_page()
+        super().do_HEAD()
+
     def do_GET(self):
         path = self.path.split("?", 1)[0].rstrip("/")
         if path == "/api/read":
@@ -48,6 +60,7 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/jobs":
             self._jobs()
             return
+        self._serve_jobs_page()
         super().do_GET()
 
     def _jobs(self):

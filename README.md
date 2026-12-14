@@ -335,7 +335,7 @@ Authentication → Users if asked.
 An opt-in email of the last seven closed days, ranked by the reader's
 synced taste (the same `taste.js` the site uses), plus design jobs with
 `posted_at` in that same window (from `jobs.json` on the `data` branch,
-capped at twelve). Readers pick a weekday and Morning, Afternoon, or
+capped at five, after the reader’s job prefs). Readers pick a weekday and Morning, Afternoon, or
 Evening in their timezone (default Monday morning). A GitHub Action
 (`.github/workflows/weekly-email.yml`, hourly at :25) runs
 `scripts/weekly_email.mjs`, which cuts those seven days from `days/` on
