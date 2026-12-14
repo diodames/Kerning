@@ -910,8 +910,27 @@
     opacity: 1;
     visibility: visible;
   }
-  #jobs-list:has(+ #jobs-gate:not([hidden])) .item:last-child {
+  #jobs-list:has(~ #jobs-gate:not([hidden])) .item:last-child {
     border-bottom: none;
+  }
+  .jobs-pager {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 28px;
+    margin: 28px 0 8px;
+    font-size: var(--text-meta);
+    color: var(--mute);
+  }
+  .jobs-pager[hidden] { display: none; }
+  .jobs-pager .jobs-pager-label {
+    font-variant-numeric: tabular-nums;
+  }
+  .jobs-pager .text-act[disabled],
+  .jobs-pager .text-act[aria-disabled="true"] {
+    opacity: 0.35;
+    pointer-events: none;
+    cursor: default;
   }
   #jobs-gate {
     margin: 32px 0 8px;
@@ -2733,6 +2752,7 @@
       </div>
       <div id="jobs-status" role="status"></div>
       <ol class="list" id="jobs-list"></ol>
+      <nav id="jobs-pager" class="jobs-pager" hidden aria-label="Jobs pages"></nav>
       <div id="jobs-gate" hidden></div>
     </section>
     <div id="jobs-filter-dock" class="jobs-filter-dock" hidden>
@@ -3190,6 +3210,8 @@ let jobsQuery = "";
 let jobsLocations = []; // empty = all locations
 let jobsRoles = []; // empty = all roles
 let jobsLevels = []; // empty = all seniority
+let jobsPage = 1;
+let jobsPageFilterKey = "";
 
 function setTab(name, opts) {
   // Taste lives under Account; keep #taste as an alias.
@@ -3218,6 +3240,7 @@ function setTab(name, opts) {
 const JOBS_MAX_AGE_MS = 30 * 86400000;
 const JOBS_NEW_MS = 3 * 86400000;
 const JOBS_UNSIGNED_LIMIT = 12;
+const JOBS_PAGE_SIZE = 20;
 const JOB_UNVERIFIED_ICON = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">'
   + '<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>'
   + '<path d="M9.2 9.4a2.85 2.85 0 1 1 3.55 2.72c-.78.4-1.25 1.05-1.25 1.88"'
@@ -3707,6 +3730,8 @@ function resetJobsFilters() {
   jobsLocations = [];
   jobsRoles = [];
   jobsLevels = [];
+  jobsPage = 1;
+  jobsPageFilterKey = "";
   persistJobsFacet(JOBS_LOC_KEY, jobsLocations);
   persistJobsFacet(JOBS_ROLE_KEY, jobsRoles);
   persistJobsFacet(JOBS_LEVEL_KEY, jobsLevels);
@@ -3821,6 +3846,22 @@ function setJobsGate(html) {
   else el.removeAttribute("aria-labelledby");
 }
 
+function setJobsPager(html) {
+  const el = document.getElementById("jobs-pager");
+  if (!el) return;
+  el.innerHTML = html || "";
+  el.hidden = !html;
+}
+
+function jobsFilterKey() {
+  return [
+    jobsQuery.trim().toLowerCase(),
+    (jobsLocations || []).slice().sort().join(","),
+    (jobsRoles || []).slice().sort().join(","),
+    (jobsLevels || []).slice().sort().join(","),
+  ].join("|");
+}
+
 function renderJobs() {
   const statusEl = document.getElementById("jobs-status");
   const listEl = document.getElementById("jobs-list");
@@ -3833,6 +3874,7 @@ function renderJobs() {
     statusEl.innerHTML = '<p class="note load-copy"><span class="load-copy-text">Opening jobs\u2026</span></p>';
     listEl.innerHTML = "";
     setJobsGate("");
+    setJobsPager("");
     return;
   }
   if (jobsStatus === "error") {
@@ -3840,6 +3882,7 @@ function renderJobs() {
       + '<p class="note">Check your connection, then try again.</p></div>';
     listEl.innerHTML = "";
     setJobsGate("");
+    setJobsPager("");
     return;
   }
   const all = jobsItems();
@@ -3856,21 +3899,64 @@ function renderJobs() {
       + '<p class="note">New roles show up after the next collect from career pages and LinkedIn.</p></div>';
     listEl.innerHTML = "";
     setJobsGate("");
+    setJobsPager("");
     return;
   }
+  const filterKey = jobsFilterKey();
+  if (filterKey !== jobsPageFilterKey) {
+    jobsPageFilterKey = filterKey;
+    jobsPage = 1;
+  }
   const gated = !accountUser() && visible.length > JOBS_UNSIGNED_LIMIT;
-  const shown = gated ? visible.slice(0, JOBS_UNSIGNED_LIMIT) : visible;
+  let shown;
+  let pageCount = 1;
+  let rangeFrom = 0;
+  let rangeTo = 0;
+  if (gated) {
+    shown = visible.slice(0, JOBS_UNSIGNED_LIMIT);
+    setJobsPager("");
+  } else {
+    pageCount = Math.max(1, Math.ceil(visible.length / JOBS_PAGE_SIZE));
+    if (jobsPage > pageCount) jobsPage = pageCount;
+    if (jobsPage < 1) jobsPage = 1;
+    rangeFrom = visible.length ? (jobsPage - 1) * JOBS_PAGE_SIZE + 1 : 0;
+    rangeTo = Math.min(jobsPage * JOBS_PAGE_SIZE, visible.length);
+    shown = visible.slice((jobsPage - 1) * JOBS_PAGE_SIZE, jobsPage * JOBS_PAGE_SIZE);
+    if (pageCount > 1) {
+      const prevDisabled = jobsPage <= 1;
+      const nextDisabled = jobsPage >= pageCount;
+      setJobsPager(
+        '<button type="button" class="text-act" data-jobs-page="prev"'
+        + (prevDisabled ? ' aria-disabled="true" disabled' : "")
+        + ">Previous</button>"
+        + '<span class="jobs-pager-label" aria-live="polite">Page '
+        + jobsPage + " of " + pageCount + "</span>"
+        + '<button type="button" class="text-act" data-jobs-page="next"'
+        + (nextDisabled ? ' aria-disabled="true" disabled' : "")
+        + ">Next</button>"
+      );
+    } else {
+      setJobsPager("");
+    }
+  }
   const region = (jobsPack && jobsPack.region) || "europe";
   const regionLabel = region === "europe" ? "Europe" : region;
   const filtered = !!(jobsQuery.trim()
     || (jobsLocations && jobsLocations.length)
     || (jobsRoles && jobsRoles.length)
     || (jobsLevels && jobsLevels.length));
-  const ofCount = gated
-    ? visible.length
-    : (filtered && visible.length !== all.length ? all.length : 0);
+  let countLabel;
+  if (gated) {
+    countLabel = shown.length + "/" + visible.length + " jobs";
+  } else if (pageCount > 1) {
+    countLabel = rangeFrom + "\u2013" + rangeTo + " of " + visible.length + " jobs";
+  } else if (filtered && visible.length !== all.length) {
+    countLabel = shown.length + "/" + all.length + " jobs";
+  } else {
+    countLabel = shown.length + " jobs";
+  }
   let head = '<p class="primer primer--period">' + esc(regionLabel)
-    + " \u00b7 " + (ofCount ? shown.length + "/" + ofCount + " jobs" : shown.length + " jobs")
+    + " \u00b7 " + countLabel
     + " \u00b7 Sorted by newest.</p>";
   if (!visible.length) {
     head = '<div class="empty"><h2>No matches.</h2>'
@@ -3878,6 +3964,7 @@ function renderJobs() {
     statusEl.innerHTML = head;
     listEl.innerHTML = "";
     setJobsGate("");
+    setJobsPager("");
     return;
   }
   statusEl.innerHTML = head;
@@ -9590,6 +9677,21 @@ const jobsGate = document.getElementById("jobs-gate");
 if (jobsGate) {
   jobsGate.addEventListener("click", (e) => {
     if (e.target.closest("#jobs-signin")) setTab("account");
+  });
+}
+
+const jobsPager = document.getElementById("jobs-pager");
+if (jobsPager) {
+  jobsPager.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-jobs-page]");
+    if (!btn || btn.disabled || btn.getAttribute("aria-disabled") === "true") return;
+    const dir = btn.getAttribute("data-jobs-page");
+    if (dir === "prev") jobsPage -= 1;
+    else if (dir === "next") jobsPage += 1;
+    else return;
+    renderJobs();
+    const list = document.getElementById("jobs-list");
+    if (list) list.scrollIntoView({ block: "start", behavior: "smooth" });
   });
 }
 
