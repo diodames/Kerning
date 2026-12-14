@@ -3811,9 +3811,6 @@ function jobsVisible() {
   const roles = jobsRoles || [];
   const levels = jobsLevels || [];
   const items = jobsItems().slice().sort((a, b) => {
-    const an = jobIsNew(a) ? 0 : 1;
-    const bn = jobIsNew(b) ? 0 : 1;
-    if (an !== bn) return an - bn;
     return (Number(b.posted_at) || 0) - (Number(a.posted_at) || 0);
   }).filter((it) => {
     if (locs.length) {
@@ -4037,26 +4034,6 @@ function renderJobs() {
       + "</div>"
       + "</div></li>";
   }).join("");
-  // #region agent log
-  try {
-    const hrefs = Array.from(listEl.querySelectorAll("a.title")).slice(0, 5).map((a) => ({
-      text: (a.textContent || "").slice(0, 80),
-      href: a.getAttribute("href") || "",
-    }));
-    fetch("http://127.0.0.1:7536/ingest/5fc97800-fa91-48b0-9802-bd001323a6c4", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "X-Debug-Session-Id": "49c8d4" },
-      body: JSON.stringify({
-        sessionId: "49c8d4",
-        hypothesisId: "A",
-        location: "index.html:renderJobs",
-        message: "jobs list first 5 hrefs",
-        data: { hrefs: hrefs },
-        timestamp: Date.now(),
-      }),
-    }).catch(() => {});
-  } catch (err) {}
-  // #endregion
   if (!listEl.dataset.openHook) {
     listEl.dataset.openHook = "1";
     function onJobTitleOpen(e) {
