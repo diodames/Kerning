@@ -111,7 +111,10 @@
   function jobRoleKeys(title) {
     const l = fold(title);
     const hit = {};
-    if (/\b(user|ux)\s+research/.test(l)) hit.research = true;
+    if (
+      /\b(user|ux)[\s\W]*?(?:market\s+)?research/.test(l)
+      || /\bmarket\s+research(?:er|s)?[\s\W]*ux\b/.test(l)
+    ) hit.research = true;
     if (/\bcontent\s+design/.test(l) || /\bux\s+writ/.test(l) || /\bcopywrit/.test(l)) {
       hit.content = true;
     }
@@ -123,7 +126,8 @@
       || /\bdesign\s+systems?\b/.test(l)
     );
     const uxText = l
-      .replace(/\bux\s+research\w*/g, " ")
+      .replace(/\bux[\s\W]*?(?:market\s+)?research\w*/g, " ")
+      .replace(/\bmarket\s+research(?:er|s)?[\s\W]*ux\b/g, " ")
       .replace(/\bux\s+writ\w*/g, " ");
     const ux = (
       /\bux\b/.test(uxText)

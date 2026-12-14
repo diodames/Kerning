@@ -38,6 +38,9 @@ test("role groups follow the titles", () => {
   assert.deepEqual(jobRoleKeys("Senior User Researcher"), ["research"]);
   assert.deepEqual(jobRoleKeys("Senior UX Researcher"), ["research"]);
   assert.deepEqual(jobRoleKeys("Principal User Researcher"), ["research"]);
+  assert.deepEqual(jobRoleKeys("UX & Market Researcher"), ["research"]);
+  assert.deepEqual(jobRoleKeys("UX Market Researcher"), ["research"]);
+  assert.deepEqual(jobRoleKeys("Market Researcher, UX"), ["research"]);
   assert.deepEqual(jobRoleKeys("Senior UX Writer"), ["content"]);
   assert.deepEqual(jobRoleKeys("Industrial Product Design - Working Student"), ["other"]);
   assert.deepEqual(jobRoleKeys("Director of Design"), ["other"]);

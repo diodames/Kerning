@@ -178,8 +178,13 @@ class JobsStoreTests(unittest.TestCase):
         self.assertTrue(design_title("Senior Product Designer"))
         self.assertTrue(design_title("UX Designer"))
         self.assertTrue(design_title("Brand Designer, Web"))
+        self.assertTrue(design_title("UX Researcher"))
+        self.assertTrue(design_title("UX & Market Researcher"))
+        self.assertTrue(design_title("UX Market Researcher"))
+        self.assertTrue(design_title("Market Researcher, UX"))
         self.assertFalse(design_title("Software Engineer"))
         self.assertFalse(design_title("Interior Designer"))
+        self.assertFalse(design_title("Market Researcher"))
 
 
 class AtsParseTests(unittest.TestCase):
