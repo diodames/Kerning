@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-14",
+  "pool": 83,
+  "kept": 4,
+  "dropped": {
+    "lexicon": 22,
+    "below_threshold": 39,
+    "no_title": 4,
+    "prerelease": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+      "title": "Domain-Driven Design (DDD) Demystified",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://shipsite.sh/",
+      "title": "Show HN: ShipSite – agentic, headless web hosting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50878820",
+      "title": "Ask HN: Do you use agentic rewrites?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://superglass.dev/",
+      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+      "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/private-vault-hidden-safe/id6842833018",
+      "title": "Show HN: Hidden Safe – The weirdest ways to lock photos on an iPhone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://no-bullshit-agile.com/understanding-agile/",
+      "title": "Show HN: Understanding Agile – a scrolling explainer built around one loop",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50881090",
+      "title": "Ask HN: Should I switch Cursor plans?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://trypointy.online",
+      "title": "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/13/the-tears-of-my-tracks/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "The Tears of my Tracks",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/socioeconomic-barriers-to-web-access/",
+      "title": "Socioeconomic Barriers to Web Access",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences",
+      "title": "TBM 456: Making Sense of Our Differences at Work (Post + Free Community Event)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jQNDOvz_lv4",
+      "title": "How to get interviews as a UX designer in 2027 (new portfolio rules) [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html",
+      "title": "Australian researchers create font to frustrate AI bots",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50886730",
+      "title": "Ask HN: Is there something going on with Meta's Prove You're Human?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=info.oleksandr.utilitymeter&hl=en",
+      "title": "Show HN: UtilityMeter 2 – Revived my 9y-old local-first Android app",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50883707",
+      "title": "Ask HN: What do you trust coding agents to do unattended?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://1vcian.me/ForwardTree/",
+      "title": "Show HN: Forward Tree – a Forward button that remembers every branch",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/priyankavergadia/fde-cookbook",
+      "title": "30 days FDE Roadmap: System design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bGJqFEiZBCA",
+      "title": "The rise and fall of Figma [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Crux-xurC/mict",
+      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iQ7a0AVU1cw",
+      "title": "Today we released TestGuru to democratize hardware design [video]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://iconvert.ca/",
+      "title": "iConvert.ca – Quick, multi-modal data transformation",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/sortforge/ttsort",
+      "title": "Show HN: ttsort – fastest constant-time SIMD sort",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://magazine.raspberrypi.com/articles/clockworkpi-uconsole-kit-review?mc_cid=9de23cd1c0&mc_eid=86b3d5ee87",
+      "title": "ClockworkPi UConsole Kit Review – Raspberry Pi Official Magazine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kcorehypervisor.com/blog/bare-metal-platform-how-we-test.html",
+      "title": "From a Proxmox replacement to a bare-metal platform",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50886027",
+      "title": "Ask HN: Where's Rosie? Is she worth finding?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://scitechdaily.com/researchers-build-a-living-computer-that-uses-bacteria-instead-of-silicon-chips/",
+      "title": "Researchers Build a Living Computer That Uses Bacteria Instead of Silicon Chips",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://silicon.artfish.ai/",
+      "title": "Show HN: An interactive guide to how GPUs are made",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hitchhikersguidetodesign.com/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-datalist-element/",
+      "title": "The datalist element",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://bit.ly/4tLfsm1",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "title": "Selected design of future euro banknotes",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171481/",
+      "title": "A stable coin-sized helicopter design with sufficient lift for autonomy",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://disein.app/",
+      "title": "Show HN: Dis – Design alongside your coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15697",
+      "title": "Harness/Model Co-Design at the Architectural Level",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dynomight.net/feed-readers/",
+      "title": "Feed readers have screaming design issues",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://al9000.com/blog/4029/",
+      "title": "Sans AI – An Attempting to Prevent AI Scraping with a Font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/uncooks/unc",
+      "title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://athanortools.com/",
+      "title": "Show HN: Biology Software Online",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://bbodi.github.io/pomarlang/",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://agentjam.com",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/runtypelabs/rsim",
+      "title": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://houselightapp.online",
+      "title": "Show HN: I built an app to make parenting less overwhelming",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://iq-stream.dev/blog/iq-stream-1-0-release/",
+      "title": "Show HN: IQ-Stream – Resumable LLM token streams held only in memory",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50895254",
+      "title": "Ask HN: Why do or don't you encrypt local Markdown notes and journals at rest?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=tech.ula.apkstudio&hl=en_US",
+      "title": "Show HN: ApkStudio – Android Studio running on an Android phone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.potatotimer.com/",
+      "title": "Show HN: The time tracker I spent 3.1k hours on",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Mischou01/penultimate",
+      "title": "Show HN: Penultimate, a FOSS note-taking app",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0-rc.0",
+      "title": "Carbon (IBM) — v11.123.0-rc.0",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.positive.news/lifestyle/body-mind/the-artist-helping-palliative-care-patients-find-their-voice/",
+      "title": "This is lovely. www.positive.news/lifestyle/bo...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/journal/22881",
+      "title": "Journal: Eden’s Shore by Oisín Fagan Vivid, intense, and somewhat gory prose but don’t expect a straightforward narrative. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22880",
+      "title": "Trying to decide what to read next. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://politifact.com/article/2026/dec/14/domestic-terrorist-renee-good-pretti-miller-noem/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.typetogether.com/blog/the-typetogether-story-chapter-2026",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://hyperblam.how/examples/06-tibet-your-sweet-ass/",
+      "title": "Tibet Your Sweet Ass",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.kickstarter.com/projects/srbilyon/breeze-game",
+      "title": "If y'all can get that number on the bottom to like 500 or more I'd appreciate it! www.kickstarter.com/projects/srb...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://patreon.com/lubchansky",
+      "title": "new job | patreon.com/lubchansky",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/14/",
+      "title": "I added the `crossoriginstorage` attribute to my `script` tags, and you won't believe what happened next - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/accessible-web-development-an-escape-room-challenge/",
+      "title": "Accessible Web Development: An Escape Room Challenge",
+      "reason": "lexicon"
+    }
+  ]
+}

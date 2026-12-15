@@ -1,54 +1,6 @@
 {
-  "updated_at": "2026-12-13T23:32:30.667213+00:00",
+  "updated_at": "2026-12-15T04:36:44.070762+00:00",
   "days": {
-    "2026-10-05": {
-      "items": [
-        {
-          "id": "9dba5aa935dd",
-          "title": "A font recreated from photographs of classic Commodore 64 keycaps",
-          "url": "https://github.com/szabadkai/c64-keyboard-font/",
-          "hn": "https://news.ycombinator.com/item?id=49990224",
-          "points": 406,
-          "comments": 66,
-          "created_at_i": 1791234351,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 4.649,
-          "why": [
-            "406 points"
-          ]
-        },
-        {
-          "id": "cd4614a74b17",
-          "title": "shadcn/ui — @shadcn/registry@0.1.1",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.1.1",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.1.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791211099,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.578,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        }
-      ],
-      "pool": 50,
-      "kept": 2,
-      "dropped": {
-        "below_threshold": 24,
-        "lexicon": 19,
-        "prerelease": 1,
-        "patch": 1,
-        "no_title": 3
-      },
-      "backfill": true
-    },
     "2026-10-06": {
       "items": [
         {
@@ -15380,6 +15332,389 @@
       "dropped": {
         "below_threshold": 33,
         "lexicon": 8
+      }
+    },
+    "2026-12-14": {
+      "items": [
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
+        },
+        {
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
+        },
+        {
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "801a07f6d8d1",
+          "title": "Look harder",
+          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239116,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "dfbf127b40ed",
+          "title": "Visualizing code helps a lot",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239066,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a267d5245b94",
+          "title": "Lost Memories",
+          "url": "https://www.lostmemories.space/",
+          "hn": "https://www.lostmemories.space/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239034,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f2fd91665f2c",
+          "title": "DD419 / Best read unsummarised",
+          "url": "https://www.densediscovery.com/issues/419/",
+          "hn": "https://www.densediscovery.com/issues/419/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797223715,
+          "sources": [
+            "Dense Discovery"
+          ],
+          "sharers": 0,
+          "score": 2.324,
+          "why": [
+            "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "e36c4261b5f4",
+          "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+          "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282966,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.277,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0fda0d966888",
+          "title": "Worldbuilding",
+          "url": "https://www.proofofconcept.pub/p/worldbuilding",
+          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183614,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.131,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "109ee9eaab5f",
+          "title": "SpotCheck: an accessibility toolkit",
+          "url": "https://SpotCheck.tools",
+          "hn": "https://bsky.app/profile/xirclebox.com/post/3n4n5cicilc2m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797258339,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.946,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "0c70009d9d32",
+          "title": "Behind the curtain: the importance of transparency in gamification and AI",
+          "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282993,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.944,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "abc8a125f656",
+          "title": "Stop answering me. Show me where I am.",
+          "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282943,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.943,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "fdbc7f1f904d",
+          "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797250216,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.688,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0877aa903a1c",
+          "title": "AI displaces accessibility",
+          "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
+          "hn": "https://bsky.app/profile/spavel.bsky.social/post/3n4ljhjs6nc2k",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797202674,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.616,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "e2b6a22a4a60",
+          "title": "Accessible interactive SVG maps - HTMHell",
+          "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
+          "hn": "https://bsky.app/profile/matuzo.at/post/3n4kxdjlna22b",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.196,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "55c893ae0c91",
+          "title": "The best new CSS of 2026",
+          "url": "https://www.youtube.com/watch?v=4tChe14slMs",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n4ipnu5usp2m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797106249,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 0.959,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
+          ]
+        }
+      ],
+      "pool": 83,
+      "kept": 4,
+      "dropped": {
+        "lexicon": 22,
+        "below_threshold": 39,
+        "no_title": 4,
+        "prerelease": 1
       }
     }
   }

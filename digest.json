@@ -1,725 +1,55 @@
 {
-  "generated_at": "2026-12-13T23:32:30.684126+00:00",
+  "generated_at": "2026-12-15T04:36:44.080017+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "13 December 2026",
-      "period_start": "2026-12-13",
-      "period_end": "2026-12-13",
+      "label": "14 December 2026",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-14",
       "items": [
         {
-          "id": "665f118c448d",
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "hn": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797168719,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.523,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "1cf45ca607ab",
-          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797094481,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.12,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "2927acb10d87",
-          "title": "How learning about code changed the way I design with AI",
-          "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797122017,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.777,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "3ed2fa22232a",
-          "title": "The Most Impactful Cognitive Shifts in WCAG 2.2 (and 3.0)",
-          "url": "https://www.24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4jqmhrfe72l",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797141635,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.749,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "665f118c448d",
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "hn": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797168719,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.523,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "1cf45ca607ab",
-          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797094481,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.12,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "2927acb10d87",
-          "title": "How learning about code changed the way I design with AI",
-          "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797122017,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.777,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "3ed2fa22232a",
-          "title": "The Most Impactful Cognitive Shifts in WCAG 2.2 (and 3.0)",
-          "url": "https://www.24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4jqmhrfe72l",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797141635,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.749,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "c8357ec9cdc3",
-          "title": "How to lose a streak of loyal users",
-          "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797160683,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.667,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "0879f16a2b33",
-          "title": "Every blocker is a tool you haven’t built yet",
-          "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797122037,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.443,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "8c6503e03e34",
-          "title": "An ever sharper tool",
-          "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797121622,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.441,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "83dba5ed31d9",
-          "title": "AI won’t tell you what you need to hear. Your idea sucks.",
-          "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797121572,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.441,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "927d58e4e688",
-          "title": "Displaying structured data: HTML table vs. CSS grid - HTMHell",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/12/",
-          "hn": "https://bsky.app/profile/matuzo.at/post/3n4ht5eodzc23",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797075631,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.116,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        }
-      ]
-    },
-    "weekly": {
-      "label": "7–13 December 2026",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "week_start": "2026-12-07",
-      "week_end": "2026-12-13",
-      "week_label": "7–13 December 2026",
-      "iso_week": "2026-W50",
-      "items": [
-        {
-          "id": "bb2be3c32438",
-          "title": "How To Make Your Design System Documentation AI-Ready",
-          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796724000,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 7.17,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "bf519799a2a7",
-          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-          "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4fs77xvbc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796976000,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.124,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "35949d79f903",
-          "title": "Product design in an AI world",
-          "url": "https://hcokim.com/ai-design",
-          "hn": "https://hcokim.com/ai-design",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634721,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "35f2e4bbb82c",
-          "title": "Design systems as infrastructure",
-          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707457,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.669,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6a47744e5323",
-          "title": "Figma's New MCP App Brings the Canvas Into Codex",
-          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796755562,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 3.667,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "8aa4f3ca0f7e",
-          "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797012000,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "898756586a09",
-          "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
-          "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797012000,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "0e8e12669b44",
-          "title": "The UX of Apps Inside AI Assistants",
-          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796745189,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 3.585,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "59664ff87f4a",
-          "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-          "url": "https://news.ycombinator.com/item?id=50796383",
-          "hn": "https://news.ycombinator.com/item?id=50796383",
-          "points": 3,
-          "comments": 11,
-          "created_at_i": 1796657321,
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.282,
-          "why": []
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
         },
         {
-          "id": "73b47a9bdb83",
-          "title": "Do readability scores actually measure readability?",
-          "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
-          "hn": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796982203,
+          "created_at_i": 1797238993,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 3.097,
+          "score": 2.748,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "eaa7fdd61836",
-          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
-          "url": "https://pqc.wtf/sizes",
-          "hn": "https://news.ycombinator.com/item?id=50814717",
-          "points": 14,
-          "comments": 6,
-          "created_at_i": 1796764639,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.989,
-          "why": []
-        },
-        {
-          "id": "05f3a1ef9967",
-          "title": "Designing Google for the AI era",
-          "url": "https://design.google/library/google-ai-era-visual-identity",
-          "hn": "https://design.google/library/google-ai-era-visual-identity",
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634652,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "bb2be3c32438",
-          "title": "How To Make Your Design System Documentation AI-Ready",
-          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796724000,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 7.17,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "bf519799a2a7",
-          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-          "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4fs77xvbc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796976000,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.124,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "32e2a65cb58d",
-          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "hn": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796814000,
-          "sources": [
-            "Smashing Magazine"
-          ],
-          "sharers": 0,
-          "score": 3.793,
-          "why": [
-            "editor's pick at Smashing Magazine"
-          ]
-        },
-        {
-          "id": "35949d79f903",
-          "title": "Product design in an AI world",
-          "url": "https://hcokim.com/ai-design",
-          "hn": "https://hcokim.com/ai-design",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634721,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "35f2e4bbb82c",
-          "title": "Design systems as infrastructure",
-          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707457,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.669,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6a47744e5323",
-          "title": "Figma's New MCP App Brings the Canvas Into Codex",
-          "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-          "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796755562,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 3.667,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "8aa4f3ca0f7e",
-          "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797012000,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "898756586a09",
-          "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
-          "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797012000,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "0e8e12669b44",
-          "title": "The UX of Apps Inside AI Assistants",
-          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796745189,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 3.585,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "eaa7fdd61836",
-          "title": "With the death of ECC, we lost the beauty and UX of cryptography",
-          "url": "https://pqc.wtf/sizes",
-          "hn": "https://news.ycombinator.com/item?id=50814717",
-          "points": 10,
-          "comments": 5,
-          "created_at_i": 1796764639,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.482,
-          "why": []
-        },
-        {
-          "id": "f84dcc8df76d",
-          "title": "UX Conference March Announced (Mar 15 - Mar 26)",
-          "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796713109,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.369,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "59664ff87f4a",
-          "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-          "url": "https://news.ycombinator.com/item?id=50796383",
-          "hn": "https://news.ycombinator.com/item?id=50796383",
-          "points": 3,
-          "comments": 11,
-          "created_at_i": 1796657321,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.282,
-          "why": []
-        },
-        {
-          "id": "73b47a9bdb83",
-          "title": "Do readability scores actually measure readability?",
-          "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
-          "hn": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796982203,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.097,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "05f3a1ef9967",
-          "title": "Designing Google for the AI era",
-          "url": "https://design.google/library/google-ai-era-visual-identity",
-          "hn": "https://design.google/library/google-ai-era-visual-identity",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634652,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "2b1ac00e63ad",
-          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-          "hn": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797016538,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.682,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "f285cbde6311",
-          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796659307,
+          "created_at_i": 1797264117,
           "sources": [
             "Lenny's Newsletter"
           ],
@@ -730,409 +60,207 @@
           ]
         },
         {
-          "id": "e2941d25b301",
-          "title": "The management training you never got",
-          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-          "hn": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796740277,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
+        },
+        {
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.548,
+          "score": 2.589,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "9cd3aac79530",
-          "title": "Chs. 14 & 15: Start Small and Iterate",
-          "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
-          "hn": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796652000,
-          "sources": [
-            "Product Talk"
-          ],
-          "sharers": 0,
-          "score": 2.535,
-          "why": [
-            "editor's pick at Product Talk"
-          ]
-        },
-        {
-          "id": "fd5f0fae60b1",
-          "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
-          "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
-          "hn": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796738400,
-          "sources": [
-            "Product Talk"
-          ],
-          "sharers": 0,
-          "score": 2.535,
-          "why": [
-            "editor's pick at Product Talk"
-          ]
-        },
-        {
-          "id": "665f118c448d",
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "hn": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797168719,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.523,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "6d78b050a551",
-          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "hn": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796648574,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "8e85223d587e",
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "hn": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796821364,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "330e1633055e",
-          "title": "Watching users is how you make products better",
-          "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-          "hn": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796982491,
+          "created_at_i": 1797239180,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.432,
+          "score": 2.416,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "1c6b9ce27f0c",
-          "title": "So all software is free as in money now?",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-          "hn": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "id": "801a07f6d8d1",
+          "title": "Look harder",
+          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796982392,
+          "created_at_i": 1797239116,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.431,
+          "score": 2.415,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "8e3250f3fe89",
-          "title": "In the spotlight: The winners of Readymag Websites of the Year",
-          "url": "https://bit.ly/side-mag6",
-          "hn": "https://bit.ly/side-mag6",
+          "id": "dfbf127b40ed",
+          "title": "Visualizing code helps a lot",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634780,
+          "created_at_i": 1797239066,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.418,
+          "score": 2.415,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "87a5ce7fb3cd",
-          "title": "Polykatamari",
-          "url": "https://polykatamari.bisks.net/",
-          "hn": "https://polykatamari.bisks.net/",
+          "id": "a267d5245b94",
+          "title": "Lost Memories",
+          "url": "https://www.lostmemories.space/",
+          "hn": "https://www.lostmemories.space/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634684,
+          "created_at_i": 1797239034,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.418,
+          "score": 2.415,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "7ac4e27a9ea1",
-          "title": "Every AI word of 2026",
-          "url": "https://armanckeser.com/writing/ai-words-2026",
-          "hn": "https://armanckeser.com/writing/ai-words-2026",
+          "id": "f2fd91665f2c",
+          "title": "DD419 / Best read unsummarised",
+          "url": "https://www.densediscovery.com/issues/419/",
+          "hn": "https://www.densediscovery.com/issues/419/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796634617,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.417,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0f296174d25b",
-          "title": "Everybody is a sh*t designer: why design is being overlooked",
-          "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796935034,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.377,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "91486475ad60",
-          "title": "GTA.js",
-          "url": "https://gtajs.wtf/",
-          "hn": "https://gtajs.wtf/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707425,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.336,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0c6346425135",
-          "title": "AI and the future of journalism",
-          "url": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
-          "hn": "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707405,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.336,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "181d3b18eb11",
-          "title": "Mantras",
-          "url": "https://devouringdetails.com/mantras",
-          "hn": "https://devouringdetails.com/mantras",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707372,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.336,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "4e954bbb22ad",
-          "title": "Medium's 2026 in Stories",
-          "url": "https://medium.com/go/2026-in-stories/",
-          "hn": "https://medium.com/go/2026-in-stories/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792640,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "2dec73285590",
-          "title": "Book of Shapes",
-          "url": "https://bookofshapes.com/",
-          "hn": "https://bookofshapes.com/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792580,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "1f71f807255e",
-          "title": "Software is dead, personalized software is not",
-          "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-          "hn": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792520,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "5dbd80e2ec7a",
-          "title": "A (short) love letter to running",
-          "url": "https://fabs.run/",
-          "hn": "https://fabs.run/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796879040,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "7f23fa8293bb",
-          "title": "What the data center boom looks like from the sky",
-          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
-          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796878920,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "33fbec3cd7e5",
-          "title": "Playgrnd",
-          "url": "https://www.playgrnd.tools/",
-          "hn": "https://www.playgrnd.tools/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "bb3d53942d34",
-          "title": "State of AI 2026",
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "hn": "https://openrouter.ai/state-of-ai/2026",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796878860,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "f325f1e8973e",
-          "title": "DD418 / Blame it on the rectangle",
-          "url": "https://www.densediscovery.com/issues/418/",
-          "hn": "https://www.densediscovery.com/issues/418/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796618113,
+          "created_at_i": 1797223715,
           "sources": [
             "Dense Discovery"
           ],
           "sharers": 0,
-          "score": 2.32,
+          "score": 2.324,
           "why": [
             "editor's pick at Dense Discovery"
           ]
         },
         {
-          "id": "0be84551166e",
-          "title": "Why your design system needs a story layer - zeroheight",
-          "url": "https://zeroheight.com/blog/why-your-design-system-needs-a-story-layer/",
-          "hn": "https://bsky.app/profile/janmaarten.com/post/3n4asfjyyvk2j",
+          "id": "e36c4261b5f4",
+          "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+          "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796827796,
+          "created_at_i": 1797282966,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.277,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0fda0d966888",
+          "title": "Worldbuilding",
+          "url": "https://www.proofofconcept.pub/p/worldbuilding",
+          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183614,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.131,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "109ee9eaab5f",
+          "title": "SpotCheck: an accessibility toolkit",
+          "url": "https://SpotCheck.tools",
+          "hn": "https://bsky.app/profile/xirclebox.com/post/3n4n5cicilc2m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797258339,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 2.29,
+          "score": 1.946,
           "why": [
             "spotted on Bluesky"
           ],
@@ -1141,35 +269,69 @@
           ]
         },
         {
-          "id": "1cf45ca607ab",
-          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+          "id": "0c70009d9d32",
+          "title": "Behind the curtain: the importance of transparency in gamification and AI",
+          "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797094481,
+          "created_at_i": 1797282993,
           "sources": [
-            "Lenny's Newsletter"
+            "UX Collective"
           ],
           "sharers": 0,
-          "score": 2.12,
+          "score": 1.944,
           "why": [
-            "editor's pick at Lenny's Newsletter"
+            "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "b3027820bce4",
-          "title": "Build an Accessible Responsive Header Navigation with HTML and CSS - HTMHell",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/7",
-          "hn": "https://bsky.app/profile/matuzo.at/post/3n42nk63st22q",
+          "id": "abc8a125f656",
+          "title": "Stop answering me. Show me where I am.",
+          "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796622942,
+          "created_at_i": 1797282943,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.943,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "fdbc7f1f904d",
+          "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797250216,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.688,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0877aa903a1c",
+          "title": "AI displaces accessibility",
+          "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
+          "hn": "https://bsky.app/profile/spavel.bsky.social/post/3n4ljhjs6nc2k",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797202674,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 2.08,
+          "score": 1.616,
           "why": [
             "spotted on Bluesky"
           ],
@@ -1178,321 +340,425 @@
           ]
         },
         {
-          "id": "e307dba19dd7",
-          "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
-          "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-          "hn": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
+          "id": "e2b6a22a4a60",
+          "title": "Accessible interactive SVG maps - HTMHell",
+          "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
+          "hn": "https://bsky.app/profile/matuzo.at/post/3n4kxdjlna22b",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796584408,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.08,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "ee765885953e",
-          "title": "Primer (GitHub) — @primer/react@38.49.0",
-          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.49.0",
-          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.49.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796903840,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.053,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "3c752921c400",
-          "title": "Why your design conversations with leadership need to be brilliant and short",
-          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796732008,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.023,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "a03929c81759",
-          "title": "Is the way organisations think the next frontier of design?",
-          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796731998,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.023,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "d72d8973b9b7",
-          "title": "Why do we hate greed but love getting rich?",
-          "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796674354,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.91,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "21d4043b0c1c",
-          "title": "Designing disagreement, embracing AI, 2026 design awards",
-          "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707669,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.871,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "dba91fce0187",
-          "title": "Your plane is built to withstand the worst. Why isn’t your product?",
-          "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797015105,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.87,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "7b58c6732bb9",
-          "title": "Cross-Boundary CSS Features for Theming and Layout in Shadow DOM | Modern CSS for Shadow DOM",
-          "url": "https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/",
-          "hn": "https://bsky.app/profile/5t3ph.bsky.social/post/3n4d6fh4t322y",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796915915,
+          "created_at_i": 1797183212,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.831,
+          "score": 1.196,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
-            "rachelandrew.co.uk"
+            "ericwbailey.website"
           ]
         },
         {
-          "id": "f626a8c96671",
-          "title": "When did you last watch your agent work?",
-          "url": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
-          "hn": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
+          "id": "55c893ae0c91",
+          "title": "The best new CSS of 2026",
+          "url": "https://www.youtube.com/watch?v=4tChe14slMs",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n4ipnu5usp2m",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796623329,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.797,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "2927acb10d87",
-          "title": "How learning about code changed the way I design with AI",
-          "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797122017,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.777,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "3ed2fa22232a",
-          "title": "The Most Impactful Cognitive Shifts in WCAG 2.2 (and 3.0)",
-          "url": "https://www.24a11y.com/2026/the-most-impactful-cognitive-shifts-in-wcag-2-2-and-3-0/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4jqmhrfe72l",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797141635,
+          "created_at_i": 1797106249,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.749,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "sarasoueidan.com"
-          ]
-        },
-        {
-          "id": "1cb75ef50e31",
-          "title": "🔵 Google’s Neon is winning, but its Apps are Under Attack",
-          "url": "https://departmentofproduct.substack.com/p/googles-neon-is-winning-but-its-apps",
-          "hn": "https://departmentofproduct.substack.com/p/googles-neon-is-winning-but-its-apps",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796563871,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.725,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "4cd95525e3e1",
-          "title": "Design, meet the lawyers",
-          "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796934942,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.71,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "7acdc56f17bb",
-          "title": "Why people ignore emergency alerts: writing for the exhausted",
-          "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796731974,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.689,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "acb423665f30",
-          "title": "From Overwhelm to Curiosity, and Where That Stops Working",
-          "url": "https://southleft.substack.com/p/from-overwhelm-to-curiosity-and-where",
-          "hn": "https://southleft.substack.com/p/from-overwhelm-to-curiosity-and-where",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796509302,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 1.682,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "c8357ec9cdc3",
-          "title": "How to lose a streak of loyal users",
-          "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797160683,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.667,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "6af2c61f202b",
-          "title": "7 CSS Features I Use For Writing Concise Code",
-          "url": "https://css-tricks.com/7-css-features-for-concise-code/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4ana5ea2i5a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796828736,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.63,
+          "score": 0.959,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "piccalil.li"
           ]
+        }
+      ]
+    },
+    "weekly": {
+      "label": "14–20 December 2026",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "week_label": "14–20 December 2026",
+      "iso_week": "2026-W51",
+      "items": [
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
         },
         {
-          "id": "6a3293dbde2b",
-          "title": "Styling <audio> and <video> with CSS | CSS-Tricks",
-          "url": "https://css-tricks.com/styling-audio-video-css/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4fmwgghms2l",
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797000236,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
+          ]
+        },
+        {
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "801a07f6d8d1",
+          "title": "Look harder",
+          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239116,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "dfbf127b40ed",
+          "title": "Visualizing code helps a lot",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239066,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a267d5245b94",
+          "title": "Lost Memories",
+          "url": "https://www.lostmemories.space/",
+          "hn": "https://www.lostmemories.space/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239034,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f2fd91665f2c",
+          "title": "DD419 / Best read unsummarised",
+          "url": "https://www.densediscovery.com/issues/419/",
+          "hn": "https://www.densediscovery.com/issues/419/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797223715,
+          "sources": [
+            "Dense Discovery"
+          ],
+          "sharers": 0,
+          "score": 2.324,
+          "why": [
+            "editor's pick at Dense Discovery"
+          ]
+        },
+        {
+          "id": "e36c4261b5f4",
+          "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+          "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282966,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.277,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0fda0d966888",
+          "title": "Worldbuilding",
+          "url": "https://www.proofofconcept.pub/p/worldbuilding",
+          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183614,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.131,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "109ee9eaab5f",
+          "title": "SpotCheck: an accessibility toolkit",
+          "url": "https://SpotCheck.tools",
+          "hn": "https://bsky.app/profile/xirclebox.com/post/3n4n5cicilc2m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797258339,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.62,
+          "score": 1.946,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "0c70009d9d32",
+          "title": "Behind the curtain: the importance of transparency in gamification and AI",
+          "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282993,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.944,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "abc8a125f656",
+          "title": "Stop answering me. Show me where I am.",
+          "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282943,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.943,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "fdbc7f1f904d",
+          "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797250216,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.688,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0877aa903a1c",
+          "title": "AI displaces accessibility",
+          "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
+          "hn": "https://bsky.app/profile/spavel.bsky.social/post/3n4ljhjs6nc2k",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797202674,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.616,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "e2b6a22a4a60",
+          "title": "Accessible interactive SVG maps - HTMHell",
+          "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
+          "hn": "https://bsky.app/profile/matuzo.at/post/3n4kxdjlna22b",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.196,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "55c893ae0c91",
+          "title": "The best new CSS of 2026",
+          "url": "https://www.youtube.com/watch?v=4tChe14slMs",
+          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n4ipnu5usp2m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797106249,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 0.959,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
           ]
         }
       ]
@@ -1580,6 +846,23 @@
           "authors": [
             "ericwbailey.website",
             "piccalil.li"
+          ]
+        },
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
           ]
         },
         {
@@ -1698,23 +981,6 @@
           "sharers": 0,
           "score": 3.573,
           "why": []
-        },
-        {
-          "id": "8aa1efa70956",
-          "title": "shadcn/ui — @shadcn/registry@0.3.1",
-          "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "hn": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796386038,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.487,
-          "why": [
-            "editor's pick at Design systems"
-          ]
         }
       ],
       "candidates": [
@@ -1815,6 +1081,23 @@
           "authors": [
             "ericwbailey.website",
             "piccalil.li"
+          ]
+        },
+        {
+          "id": "92b9de710ffb",
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
+          "hn": "https://news.ycombinator.com/item?id=50889875",
+          "points": 35,
+          "comments": 31,
+          "created_at_i": 1797256034,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 4.038,
+          "why": [
+            "heavily argued"
           ]
         },
         {
@@ -2250,6 +1533,23 @@
           ]
         },
         {
+          "id": "f1112cff8726",
+          "title": "AI design process",
+          "url": "https://vanjek.co/bits/design-process",
+          "hn": "https://vanjek.co/bits/design-process",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797238993,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "2b1ac00e63ad",
           "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -2325,6 +1625,23 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796659307,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "7e2cf4b85226",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797264117,
           "sources": [
             "Lenny's Newsletter"
           ],
@@ -2534,6 +1851,74 @@
           ],
           "sharers": 0,
           "score": 2.417,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "5fc83fbe22ba",
+          "title": "Everything that hasn’t changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239180,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.416,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "801a07f6d8d1",
+          "title": "Look harder",
+          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239116,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "dfbf127b40ed",
+          "title": "Visualizing code helps a lot",
+          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239066,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "a267d5245b94",
+          "title": "Lost Memories",
+          "url": "https://www.lostmemories.space/",
+          "hn": "https://www.lostmemories.space/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797239034,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.415,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -2913,6 +2298,23 @@
           ]
         },
         {
+          "id": "f2fd91665f2c",
+          "title": "DD419 / Best read unsummarised",
+          "url": "https://www.densediscovery.com/issues/419/",
+          "hn": "https://www.densediscovery.com/issues/419/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797223715,
+          "sources": [
+            "Dense Discovery"
+          ],
+          "sharers": 0,
+          "score": 2.324,
+          "why": [
+            "editor's pick at Dense Discovery"
+          ]
+        },
+        {
           "id": "f325f1e8973e",
           "title": "DD418 / Blame it on the rectangle",
           "url": "https://www.densediscovery.com/issues/418/",
@@ -2964,6 +2366,23 @@
           ],
           "authors": [
             "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "e36c4261b5f4",
+          "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+          "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797282966,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.277,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -3049,6 +2468,23 @@
           "score": 2.249,
           "why": [
             "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "0fda0d966888",
+          "title": "Worldbuilding",
+          "url": "https://www.proofofconcept.pub/p/worldbuilding",
+          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797183614,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.131,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         },
         {
@@ -3257,391 +2693,82 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "0aa5413f300e",
-          "title": "I tracked down all 60 birds in GTA 6",
-          "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-          "hn": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281722,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 1.997,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "e7dcc41efa1f",
-          "title": "To write better, break the rules",
-          "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796422965,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.979,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "23c75f965750",
-          "title": "DD417 / Here comes the corporate pivot",
-          "url": "https://www.densediscovery.com/issues/417/",
-          "hn": "https://www.densediscovery.com/issues/417/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796014143,
-          "sources": [
-            "Dense Discovery"
-          ],
-          "sharers": 0,
-          "score": 1.972,
-          "why": [
-            "editor's pick at Dense Discovery"
-          ]
-        },
-        {
-          "id": "d72d8973b9b7",
-          "title": "Why do we hate greed but love getting rich?",
-          "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796674354,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.91,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "21d4043b0c1c",
-          "title": "Designing disagreement, embracing AI, 2026 design awards",
-          "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707669,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.871,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "dba91fce0187",
-          "title": "Your plane is built to withstand the worst. Why isn’t your product?",
-          "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797015105,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.87,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "7b58c6732bb9",
-          "title": "Cross-Boundary CSS Features for Theming and Layout in Shadow DOM | Modern CSS for Shadow DOM",
-          "url": "https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/",
-          "hn": "https://bsky.app/profile/5t3ph.bsky.social/post/3n4d6fh4t322y",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796915915,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.831,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "rachelandrew.co.uk"
-          ]
-        },
-        {
-          "id": "f626a8c96671",
-          "title": "When did you last watch your agent work?",
-          "url": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
-          "hn": "https://designsystemscollective.substack.com/p/when-did-you-last-watch-your-agent",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796623329,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.797,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "936b09391546",
-          "title": "A forklift to pick a daisy",
-          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796572854,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.788,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "2927acb10d87",
-          "title": "How learning about code changed the way I design with AI",
-          "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797122017,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.777,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
         }
       ]
     }
   },
   "items": [
     {
-      "id": "bb2be3c32438",
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n45yimekqc24",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796724000,
-      "sources": [
-        "Smashing Magazine",
-        "Bluesky"
-      ],
-      "sharers": 1,
-      "score": 7.17,
-      "why": [],
-      "authors": [
-        "smashingmagazine.com"
-      ]
-    },
-    {
-      "id": "bf519799a2a7",
-      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4fs77xvbc2k",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796976000,
-      "sources": [
-        "Smashing Magazine",
-        "Bluesky"
-      ],
-      "sharers": 1,
-      "score": 6.124,
-      "why": [],
-      "authors": [
-        "smashingmagazine.com"
-      ]
-    },
-    {
-      "id": "35949d79f903",
-      "title": "Product design in an AI world",
-      "url": "https://hcokim.com/ai-design",
-      "hn": "https://hcokim.com/ai-design",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796634721,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 3.751,
-      "why": [
-        "editor's pick at Sidebar"
-      ]
-    },
-    {
-      "id": "35f2e4bbb82c",
-      "title": "Design systems as infrastructure",
-      "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-      "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796707457,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 3.669,
-      "why": [
-        "editor's pick at Sidebar"
-      ]
-    },
-    {
-      "id": "6a47744e5323",
-      "title": "Figma's New MCP App Brings the Canvas Into Codex",
-      "url": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-      "hn": "https://southleft.substack.com/p/figmas-new-mcp-app-brings-the-canvas",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796755562,
-      "sources": [
-        "Slot Machine"
-      ],
-      "sharers": 0,
-      "score": 3.667,
-      "why": [
-        "editor's pick at Slot Machine"
-      ]
-    },
-    {
-      "id": "8aa4f3ca0f7e",
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "hn": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797012000,
-      "sources": [
-        "NN/g"
-      ],
-      "sharers": 0,
-      "score": 3.644,
-      "why": [
-        "editor's pick at NN/g"
-      ]
-    },
-    {
-      "id": "898756586a09",
-      "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
-      "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "hn": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797012000,
-      "sources": [
-        "NN/g"
-      ],
-      "sharers": 0,
-      "score": 3.644,
-      "why": [
-        "editor's pick at NN/g"
-      ]
-    },
-    {
-      "id": "0e8e12669b44",
-      "title": "The UX of Apps Inside AI Assistants",
-      "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-      "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796745189,
-      "sources": [
-        "Department of Product"
-      ],
-      "sharers": 0,
-      "score": 3.585,
-      "why": [
-        "editor's pick at Department of Product"
-      ]
-    },
-    {
-      "id": "59664ff87f4a",
-      "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
-      "url": "https://news.ycombinator.com/item?id=50796383",
-      "hn": "https://news.ycombinator.com/item?id=50796383",
-      "points": 3,
-      "comments": 11,
-      "created_at_i": 1796657321,
+      "id": "92b9de710ffb",
+      "title": "Falsehoods programmers believe about fonts (2018)",
+      "url": "https://github.com/RoelN/Font-Falsehoods",
+      "hn": "https://news.ycombinator.com/item?id=50889875",
+      "points": 35,
+      "comments": 31,
+      "created_at_i": 1797256034,
       "sources": [
         "Hacker News"
       ],
       "sharers": 0,
-      "score": 3.282,
-      "why": []
+      "score": 4.038,
+      "why": [
+        "heavily argued"
+      ]
     },
     {
-      "id": "73b47a9bdb83",
-      "title": "Do readability scores actually measure readability?",
-      "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
-      "hn": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+      "id": "f1112cff8726",
+      "title": "AI design process",
+      "url": "https://vanjek.co/bits/design-process",
+      "hn": "https://vanjek.co/bits/design-process",
       "points": 0,
       "comments": 0,
-      "created_at_i": 1796982203,
+      "created_at_i": 1797238993,
       "sources": [
         "Sidebar"
       ],
       "sharers": 0,
-      "score": 3.097,
+      "score": 2.748,
       "why": [
         "editor's pick at Sidebar"
       ]
     },
     {
-      "id": "eaa7fdd61836",
-      "title": "With the death of ECC, we lost the beauty and UX of cryptography",
-      "url": "https://pqc.wtf/sizes",
-      "hn": "https://news.ycombinator.com/item?id=50814717",
-      "points": 14,
-      "comments": 6,
-      "created_at_i": 1796764639,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 2.989,
-      "why": []
-    },
-    {
-      "id": "05f3a1ef9967",
-      "title": "Designing Google for the AI era",
-      "url": "https://design.google/library/google-ai-era-visual-identity",
-      "hn": "https://design.google/library/google-ai-era-visual-identity",
+      "id": "7e2cf4b85226",
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
       "points": 0,
       "comments": 0,
-      "created_at_i": 1796634652,
+      "created_at_i": 1797264117,
+      "sources": [
+        "Lenny's Newsletter"
+      ],
+      "sharers": 0,
+      "score": 2.589,
+      "why": [
+        "editor's pick at Lenny's Newsletter"
+      ]
+    },
+    {
+      "id": "5fc83fbe22ba",
+      "title": "Everything that hasn’t changed",
+      "url": "https://lethain.com/everything-that-hasnt-changed/",
+      "hn": "https://lethain.com/everything-that-hasnt-changed/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797239180,
       "sources": [
         "Sidebar"
       ],
       "sharers": 0,
-      "score": 2.751,
+      "score": 2.416,
       "why": [
         "editor's pick at Sidebar"
       ]
     }
   ],
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "week_label": "7–13 December 2026",
-  "iso_week": "2026-W50"
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "week_label": "14–20 December 2026",
+  "iso_week": "2026-W51"
 }
