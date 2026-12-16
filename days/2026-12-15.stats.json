@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "pool": 18,
+  "kept": 4,
+  "dropped": {
+    "lexicon": 4,
+    "below_threshold": 7,
+    "prerelease": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/",
+      "title": "Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://beta.skytalelabs.com/",
+      "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://exopack.dev",
+      "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://strawly.ai/sign-in",
+      "title": "Show HN: Strawly, a market research tool for your agent",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/tbhaxor/status/2132117379769602454",
+      "title": "Show HN: Metafy – Give URLs the preview they deserve",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50898389",
+      "title": "Show HN: Axa is a Rust Axum helper library for websites, databases, services",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50901044",
+      "title": "HN: I research expired domains before buying them",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://serifs.website/posts/making_of.cs",
+      "title": "Website written in both server-side and client-side TorqueScript",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.10",
+      "title": "Carbon (IBM) — v12.0.0-beta.10",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+      "title": "She Believed an Influencer Who Warned Against Vitamin K Shots. Her Son’s Brain Started Bleeding.",
+      "reason": "lexicon"
+    }
+  ]
+}

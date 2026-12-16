@@ -1,77 +1,75 @@
 {
-  "generated_at": "2026-12-15T04:36:44.080017+00:00",
+  "generated_at": "2026-12-16T01:10:00.821789+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "14 December 2026",
-      "period_start": "2026-12-14",
-      "period_end": "2026-12-14",
+      "label": "15 December 2026",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-15",
       "items": [
         {
-          "id": "92b9de710ffb",
-          "title": "Falsehoods programmers believe about fonts (2018)",
-          "url": "https://github.com/RoelN/Font-Falsehoods",
-          "hn": "https://news.ycombinator.com/item?id=50889875",
-          "points": 35,
-          "comments": 31,
-          "created_at_i": 1797256034,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 4.038,
-          "why": [
-            "heavily argued"
-          ]
-        },
-        {
-          "id": "f1112cff8726",
-          "title": "AI design process",
-          "url": "https://vanjek.co/bits/design-process",
-          "hn": "https://vanjek.co/bits/design-process",
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797238993,
+          "created_at_i": 1797311753,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.748,
+          "score": 4.667,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "7e2cf4b85226",
-          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "id": "dff9b9c5ae27",
+          "title": "Liquid Glass UI",
+          "url": "https://liquidglass.onemorethink.dev/",
+          "hn": "https://liquidglass.onemorethink.dev/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797264117,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.589,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "5fc83fbe22ba",
-          "title": "Everything that hasn’t changed",
-          "url": "https://lethain.com/everything-that-hasnt-changed/",
-          "hn": "https://lethain.com/everything-that-hasnt-changed/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239180,
+          "created_at_i": 1797311350,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.416,
+          "score": 3.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bd3091af6f2d",
+          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "hn": "https://news.ycombinator.com/item?id=50899045",
+          "points": 37,
+          "comments": 6,
+          "created_at_i": 1797292808,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.185,
+          "why": []
+        },
+        {
+          "id": "6339a83d25b6",
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311399,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -79,304 +77,103 @@
       ],
       "candidates": [
         {
-          "id": "92b9de710ffb",
-          "title": "Falsehoods programmers believe about fonts (2018)",
-          "url": "https://github.com/RoelN/Font-Falsehoods",
-          "hn": "https://news.ycombinator.com/item?id=50889875",
-          "points": 35,
-          "comments": 31,
-          "created_at_i": 1797256034,
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311753,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 4.667,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "dff9b9c5ae27",
+          "title": "Liquid Glass UI",
+          "url": "https://liquidglass.onemorethink.dev/",
+          "hn": "https://liquidglass.onemorethink.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311350,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bd3091af6f2d",
+          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "hn": "https://news.ycombinator.com/item?id=50899045",
+          "points": 37,
+          "comments": 6,
+          "created_at_i": 1797292808,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 4.038,
-          "why": [
-            "heavily argued"
-          ]
+          "score": 3.185,
+          "why": []
         },
         {
-          "id": "f1112cff8726",
-          "title": "AI design process",
-          "url": "https://vanjek.co/bits/design-process",
-          "hn": "https://vanjek.co/bits/design-process",
+          "id": "6339a83d25b6",
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797238993,
+          "created_at_i": 1797311399,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.748,
+          "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "7e2cf4b85226",
-          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "id": "0e6bd1fbb8a4",
+          "title": "vgpu",
+          "url": "https://vgpu.sh/",
+          "hn": "https://vgpu.sh/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797264117,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.589,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "5fc83fbe22ba",
-          "title": "Everything that hasn’t changed",
-          "url": "https://lethain.com/everything-that-hasnt-changed/",
-          "hn": "https://lethain.com/everything-that-hasnt-changed/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239180,
+          "created_at_i": 1797311460,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.416,
+          "score": 2.332,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "801a07f6d8d1",
-          "title": "Look harder",
-          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
-          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+          "id": "f913be00e4b2",
+          "title": "Bringing streaming super resolution to Windows 11 PCs",
+          "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "hn": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797239116,
+          "created_at_i": 1797311316,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.415,
+          "score": 2.331,
           "why": [
             "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "dfbf127b40ed",
-          "title": "Visualizing code helps a lot",
-          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239066,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.415,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "a267d5245b94",
-          "title": "Lost Memories",
-          "url": "https://www.lostmemories.space/",
-          "hn": "https://www.lostmemories.space/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239034,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.415,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "f2fd91665f2c",
-          "title": "DD419 / Best read unsummarised",
-          "url": "https://www.densediscovery.com/issues/419/",
-          "hn": "https://www.densediscovery.com/issues/419/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797223715,
-          "sources": [
-            "Dense Discovery"
-          ],
-          "sharers": 0,
-          "score": 2.324,
-          "why": [
-            "editor's pick at Dense Discovery"
-          ]
-        },
-        {
-          "id": "e36c4261b5f4",
-          "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
-          "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797282966,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.277,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "0fda0d966888",
-          "title": "Worldbuilding",
-          "url": "https://www.proofofconcept.pub/p/worldbuilding",
-          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797183614,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.131,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
-        },
-        {
-          "id": "109ee9eaab5f",
-          "title": "SpotCheck: an accessibility toolkit",
-          "url": "https://SpotCheck.tools",
-          "hn": "https://bsky.app/profile/xirclebox.com/post/3n4n5cicilc2m",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797258339,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.946,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "0c70009d9d32",
-          "title": "Behind the curtain: the importance of transparency in gamification and AI",
-          "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797282993,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.944,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "abc8a125f656",
-          "title": "Stop answering me. Show me where I am.",
-          "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797282943,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.943,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "fdbc7f1f904d",
-          "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
-          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797250216,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.688,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "0877aa903a1c",
-          "title": "AI displaces accessibility",
-          "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
-          "hn": "https://bsky.app/profile/spavel.bsky.social/post/3n4ljhjs6nc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797202674,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.616,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "e2b6a22a4a60",
-          "title": "Accessible interactive SVG maps - HTMHell",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
-          "hn": "https://bsky.app/profile/matuzo.at/post/3n4kxdjlna22b",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797183212,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.196,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "55c893ae0c91",
-          "title": "The best new CSS of 2026",
-          "url": "https://www.youtube.com/watch?v=4tChe14slMs",
-          "hn": "https://bsky.app/profile/kevinpowell.co/post/3n4ipnu5usp2m",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797106249,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 0.959,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
           ]
         }
       ]
@@ -391,6 +188,23 @@
       "iso_week": "2026-W51",
       "items": [
         {
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311753,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 4.667,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "92b9de710ffb",
           "title": "Falsehoods programmers believe about fonts (2018)",
           "url": "https://github.com/RoelN/Font-Falsehoods",
@@ -408,6 +222,38 @@
           ]
         },
         {
+          "id": "dff9b9c5ae27",
+          "title": "Liquid Glass UI",
+          "url": "https://liquidglass.onemorethink.dev/",
+          "hn": "https://liquidglass.onemorethink.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311350,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bd3091af6f2d",
+          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "hn": "https://news.ycombinator.com/item?id=50899045",
+          "points": 37,
+          "comments": 6,
+          "created_at_i": 1797292808,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.185,
+          "why": []
+        },
+        {
           "id": "f1112cff8726",
           "title": "AI design process",
           "url": "https://vanjek.co/bits/design-process",
@@ -420,6 +266,23 @@
           ],
           "sharers": 0,
           "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6339a83d25b6",
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311399,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -440,26 +303,26 @@
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
-        },
+        }
+      ],
+      "candidates": [
         {
-          "id": "5fc83fbe22ba",
-          "title": "Everything that hasn’t changed",
-          "url": "https://lethain.com/everything-that-hasnt-changed/",
-          "hn": "https://lethain.com/everything-that-hasnt-changed/",
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797239180,
+          "created_at_i": 1797311753,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.416,
+          "score": 4.667,
           "why": [
             "editor's pick at Sidebar"
           ]
-        }
-      ],
-      "candidates": [
+        },
         {
           "id": "92b9de710ffb",
           "title": "Falsehoods programmers believe about fonts (2018)",
@@ -478,6 +341,38 @@
           ]
         },
         {
+          "id": "dff9b9c5ae27",
+          "title": "Liquid Glass UI",
+          "url": "https://liquidglass.onemorethink.dev/",
+          "hn": "https://liquidglass.onemorethink.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311350,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "bd3091af6f2d",
+          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "hn": "https://news.ycombinator.com/item?id=50899045",
+          "points": 37,
+          "comments": 6,
+          "created_at_i": 1797292808,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.185,
+          "why": []
+        },
+        {
           "id": "f1112cff8726",
           "title": "AI design process",
           "url": "https://vanjek.co/bits/design-process",
@@ -490,6 +385,23 @@
           ],
           "sharers": 0,
           "score": 2.748,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6339a83d25b6",
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311399,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -575,6 +487,40 @@
           ],
           "sharers": 0,
           "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0e6bd1fbb8a4",
+          "title": "vgpu",
+          "url": "https://vgpu.sh/",
+          "hn": "https://vgpu.sh/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.332,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f913be00e4b2",
+          "title": "Bringing streaming super resolution to Windows 11 PCs",
+          "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "hn": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311316,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.331,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -807,6 +753,23 @@
           ]
         },
         {
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311753,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 4.667,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "3cd55661617c",
           "title": "Writing Accessible Training Instructions for Screen Reader Users",
           "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
@@ -966,21 +929,6 @@
           "why": [
             "editor's pick at Department of Product"
           ]
-        },
-        {
-          "id": "ca335027acca",
-          "title": "OpenMono: The open-source mono font",
-          "url": "https://openmono.com/",
-          "hn": "https://news.ycombinator.com/item?id=50724381",
-          "points": 67,
-          "comments": 20,
-          "created_at_i": 1796179806,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.573,
-          "why": []
         }
       ],
       "candidates": [
@@ -1039,6 +987,23 @@
           "why": [],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "63dd18772d58",
+          "title": "How to prevent drift in your Design System",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311753,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 4.667,
+          "why": [
+            "editor's pick at Sidebar"
           ]
         },
         {
@@ -1369,6 +1334,23 @@
           ]
         },
         {
+          "id": "dff9b9c5ae27",
+          "title": "Liquid Glass UI",
+          "url": "https://liquidglass.onemorethink.dev/",
+          "hn": "https://liquidglass.onemorethink.dev/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311350,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "59664ff87f4a",
           "title": "Ask HN: Apple rejected app and went non-responsive, what to do?",
           "url": "https://news.ycombinator.com/item?id=50796383",
@@ -1381,6 +1363,21 @@
           ],
           "sharers": 0,
           "score": 3.282,
+          "why": []
+        },
+        {
+          "id": "bd3091af6f2d",
+          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "hn": "https://news.ycombinator.com/item?id=50899045",
+          "points": 37,
+          "comments": 6,
+          "created_at_i": 1797292808,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.185,
           "why": []
         },
         {
@@ -1579,6 +1576,23 @@
           ],
           "sharers": 0,
           "score": 2.675,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "6339a83d25b6",
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311399,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -2111,6 +2125,40 @@
           ]
         },
         {
+          "id": "0e6bd1fbb8a4",
+          "title": "vgpu",
+          "url": "https://vgpu.sh/",
+          "hn": "https://vgpu.sh/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.332,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f913be00e4b2",
+          "title": "Bringing streaming super resolution to Windows 11 PCs",
+          "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "hn": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797311316,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.331,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "6336d2b76a68",
           "title": "Will designers be granted access to the code repository?",
           "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
@@ -2591,113 +2639,28 @@
           "why": [
             "editor's pick at AI for UX Substack"
           ]
-        },
-        {
-          "id": "9c23dff5c6b1",
-          "title": "Carbon (IBM) — v11.122.0",
-          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0",
-          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.122.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796218363,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.074,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "49c573c040bc",
-          "title": "The designer you can’t afford to cut",
-          "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796249797,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.071,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "ee765885953e",
-          "title": "Primer (GitHub) — @primer/react@38.49.0",
-          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.49.0",
-          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.49.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796903840,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.053,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "3c752921c400",
-          "title": "Why your design conversations with leadership need to be brilliant and short",
-          "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796732008,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.023,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "a03929c81759",
-          "title": "Is the way organisations think the next frontier of design?",
-          "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796731998,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.023,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "06826c36f2db",
-          "title": "Soil, seeds and weather",
-          "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
-          "hn": "https://infinitegarden.com/articles/soil-seeds-and-weather",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281756,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 1.997,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "63dd18772d58",
+      "title": "How to prevent drift in your Design System",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797311753,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 4.667,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
     {
       "id": "92b9de710ffb",
       "title": "Falsehoods programmers believe about fonts (2018)",
@@ -2714,6 +2677,38 @@
       "why": [
         "heavily argued"
       ]
+    },
+    {
+      "id": "dff9b9c5ae27",
+      "title": "Liquid Glass UI",
+      "url": "https://liquidglass.onemorethink.dev/",
+      "hn": "https://liquidglass.onemorethink.dev/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797311350,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 3.331,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
+    {
+      "id": "bd3091af6f2d",
+      "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+      "url": "https://www.recall.ai/blog/ax-app-access",
+      "hn": "https://news.ycombinator.com/item?id=50899045",
+      "points": 37,
+      "comments": 6,
+      "created_at_i": 1797292808,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.185,
+      "why": []
     },
     {
       "id": "f1112cff8726",
@@ -2733,6 +2728,23 @@
       ]
     },
     {
+      "id": "6339a83d25b6",
+      "title": "OpenType to Unicode",
+      "url": "https://microsoft.design/articles/opentype-to-unicode/",
+      "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797311399,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 2.665,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
+    {
       "id": "7e2cf4b85226",
       "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
@@ -2747,23 +2759,6 @@
       "score": 2.589,
       "why": [
         "editor's pick at Lenny's Newsletter"
-      ]
-    },
-    {
-      "id": "5fc83fbe22ba",
-      "title": "Everything that hasn’t changed",
-      "url": "https://lethain.com/everything-that-hasnt-changed/",
-      "hn": "https://lethain.com/everything-that-hasnt-changed/",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797239180,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 2.416,
-      "why": [
-        "editor's pick at Sidebar"
       ]
     }
   ],
