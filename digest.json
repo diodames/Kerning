@@ -1,179 +1,473 @@
 {
-  "generated_at": "2026-12-16T01:10:00.821789+00:00",
+  "generated_at": "2026-12-17T03:13:21.757046+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "15 December 2026",
-      "period_start": "2026-12-15",
-      "period_end": "2026-12-15",
+      "label": "16 December 2026",
+      "period_start": "2026-12-16",
+      "period_end": "2026-12-16",
       "items": [
         {
-          "id": "63dd18772d58",
-          "title": "How to prevent drift in your Design System",
-          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "id": "8ed5142a8144",
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311753,
+          "created_at_i": 1797328800,
           "sources": [
-            "Sidebar"
+            "Smashing Magazine",
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 4.667,
-          "why": [
-            "editor's pick at Sidebar"
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
           ]
         },
         {
-          "id": "dff9b9c5ae27",
-          "title": "Liquid Glass UI",
-          "url": "https://liquidglass.onemorethink.dev/",
-          "hn": "https://liquidglass.onemorethink.dev/",
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311350,
+          "created_at_i": 1797352691,
           "sources": [
-            "Sidebar"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 3.331,
+          "sharers": 2,
+          "score": 4.903,
           "why": [
-            "editor's pick at Sidebar"
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
           ]
         },
         {
-          "id": "bd3091af6f2d",
-          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
-          "url": "https://www.recall.ai/blog/ax-app-access",
-          "hn": "https://news.ycombinator.com/item?id=50899045",
-          "points": 37,
-          "comments": 6,
-          "created_at_i": 1797292808,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.185,
-          "why": []
-        },
-        {
-          "id": "6339a83d25b6",
-          "title": "OpenType to Unicode",
-          "url": "https://microsoft.design/articles/opentype-to-unicode/",
-          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "id": "db202483611d",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311399,
+          "created_at_i": 1797429900,
           "sources": [
-            "Sidebar"
+            "Product Talk"
           ],
           "sharers": 0,
-          "score": 2.665,
+          "score": 3.537,
           "why": [
-            "editor's pick at Sidebar"
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "8b55d25be337",
+          "title": "Advice for 2027 / Best posts of the year",
+          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797461656,
+          "sources": [
+            "Why Design Is Hard"
+          ],
+          "sharers": 0,
+          "score": 2.797,
+          "why": [
+            "editor's pick at Why Design Is Hard"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "63dd18772d58",
-          "title": "How to prevent drift in your Design System",
-          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-          "hn": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+          "id": "8ed5142a8144",
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311753,
+          "created_at_i": 1797328800,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797352691,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.903,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "db202483611d",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797429900,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 3.537,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "8b55d25be337",
+          "title": "Advice for 2027 / Best posts of the year",
+          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797461656,
+          "sources": [
+            "Why Design Is Hard"
+          ],
+          "sharers": 0,
+          "score": 2.797,
+          "why": [
+            "editor's pick at Why Design Is Hard"
+          ]
+        },
+        {
+          "id": "a8e649e68101",
+          "title": "You too need a design factory",
+          "url": "https://josefrichter.design/blog/design-factories",
+          "hn": "https://josefrichter.design/blog/design-factories",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407043,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 4.667,
+          "score": 2.719,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "dff9b9c5ae27",
-          "title": "Liquid Glass UI",
-          "url": "https://liquidglass.onemorethink.dev/",
-          "hn": "https://liquidglass.onemorethink.dev/",
+          "id": "42c98e107086",
+          "title": "Agency in the age of agents",
+          "url": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+          "hn": "https://lg.substack.com/p/agency-in-the-age-of-agents",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311350,
+          "created_at_i": 1797447934,
+          "sources": [
+            "The Looking Glass"
+          ],
+          "sharers": 0,
+          "score": 2.677,
+          "why": [
+            "editor's pick at The Looking Glass"
+          ]
+        },
+        {
+          "id": "7fb8a8309eef",
+          "title": "Carbon (IBM) — v11.123.0",
+          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797438170,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.598,
+          "why": [
+            "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "d3d8247d73b6",
+          "title": "The best movie posters of 2026",
+          "url": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "hn": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407011,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 3.331,
+          "score": 2.385,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "bd3091af6f2d",
-          "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
-          "url": "https://www.recall.ai/blog/ax-app-access",
-          "hn": "https://news.ycombinator.com/item?id=50899045",
-          "points": 37,
-          "comments": 6,
-          "created_at_i": 1797292808,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.185,
-          "why": []
-        },
-        {
-          "id": "6339a83d25b6",
-          "title": "OpenType to Unicode",
-          "url": "https://microsoft.design/articles/opentype-to-unicode/",
-          "hn": "https://microsoft.design/articles/opentype-to-unicode/",
+          "id": "4fecf9d23d96",
+          "title": "Touch Pianist",
+          "url": "https://touchpianist.com/",
+          "hn": "https://touchpianist.com/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311399,
+          "created_at_i": 1797406958,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.665,
+          "score": 2.385,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "0e6bd1fbb8a4",
-          "title": "vgpu",
-          "url": "https://vgpu.sh/",
-          "hn": "https://vgpu.sh/",
+          "id": "c6bdf5ec036e",
+          "title": "The “can’t they just” conundrum",
+          "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+          "hn": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311460,
+          "created_at_i": 1797406919,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.332,
+          "score": 2.385,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "f913be00e4b2",
-          "title": "Bringing streaming super resolution to Windows 11 PCs",
-          "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
-          "hn": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+          "id": "f14f44714f1f",
+          "title": "iPhone Emulator",
+          "url": "https://2007.mobile/",
+          "hn": "https://2007.mobile/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797311316,
+          "created_at_i": 1797406887,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.331,
+          "score": 2.384,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "dfc553d28d26",
+          "title": "I want your feedback",
+          "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+          "hn": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797364950,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.167,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "b73281ba0695",
+          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797343200,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.08,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "d7e6ae093241",
+          "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+          "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "hn": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797341512,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.074,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "a597fcdd1b18",
+          "title": "Keeping a conversation honest",
+          "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797460942,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.99,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "bc7f35e46861",
+          "title": "AI made our prototypes look finished before anyone decided anything",
+          "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797460906,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.99,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "e6cd207bf127",
+          "title": "How a 40-year-old design solution can help a new AI problem",
+          "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797376100,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.752,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "026936feb23d",
+          "title": "GTA 6 and what AI doesn’t design",
+          "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797375880,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.751,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "b63a56ed6afc",
+          "title": "Byte #217",
+          "url": "https://css-tricks.com/byte-217/",
+          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4scbry5qyiu",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797435461,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.644,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
+          ]
+        },
+        {
+          "id": "ee41558bd49b",
+          "title": "AI isn’t to blame. The people who own it are.",
+          "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406472,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.582,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "56e157bf482b",
+          "title": "Human-in-the-loop AI needs more than an “Approve” button",
+          "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797375891,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.417,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "92ae743eb03d",
+          "title": "Announcing Pragmatic Modern CSS Volume #1",
+          "url": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/",
+          "hn": "https://bsky.app/profile/bell.bz/post/3n4pnlyulns2i",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797342522,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.192,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
           ]
         }
       ]
@@ -187,6 +481,46 @@
       "week_label": "14–20 December 2026",
       "iso_week": "2026-W51",
       "items": [
+        {
+          "id": "8ed5142a8144",
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797328800,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797352691,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.903,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
         {
           "id": "63dd18772d58",
           "title": "How to prevent drift in your Design System",
@@ -222,6 +556,23 @@
           ]
         },
         {
+          "id": "db202483611d",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797429900,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 3.537,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
           "id": "dff9b9c5ae27",
           "title": "Liquid Glass UI",
           "url": "https://liquidglass.onemorethink.dev/",
@@ -252,6 +603,23 @@
           "sharers": 0,
           "score": 3.185,
           "why": []
+        },
+        {
+          "id": "8b55d25be337",
+          "title": "Advice for 2027 / Best posts of the year",
+          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797461656,
+          "sources": [
+            "Why Design Is Hard"
+          ],
+          "sharers": 0,
+          "score": 2.797,
+          "why": [
+            "editor's pick at Why Design Is Hard"
+          ]
         },
         {
           "id": "f1112cff8726",
@@ -307,6 +675,46 @@
       ],
       "candidates": [
         {
+          "id": "8ed5142a8144",
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797328800,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797352691,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.903,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
+          ]
+        },
+        {
           "id": "63dd18772d58",
           "title": "How to prevent drift in your Design System",
           "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
@@ -338,6 +746,23 @@
           "score": 4.038,
           "why": [
             "heavily argued"
+          ]
+        },
+        {
+          "id": "db202483611d",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797429900,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 3.537,
+          "why": [
+            "editor's pick at Product Talk"
           ]
         },
         {
@@ -373,6 +798,23 @@
           "why": []
         },
         {
+          "id": "8b55d25be337",
+          "title": "Advice for 2027 / Best posts of the year",
+          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797461656,
+          "sources": [
+            "Why Design Is Hard"
+          ],
+          "sharers": 0,
+          "score": 2.797,
+          "why": [
+            "editor's pick at Why Design Is Hard"
+          ]
+        },
+        {
           "id": "f1112cff8726",
           "title": "AI design process",
           "url": "https://vanjek.co/bits/design-process",
@@ -390,6 +832,40 @@
           ]
         },
         {
+          "id": "a8e649e68101",
+          "title": "You too need a design factory",
+          "url": "https://josefrichter.design/blog/design-factories",
+          "hn": "https://josefrichter.design/blog/design-factories",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407043,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.719,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "42c98e107086",
+          "title": "Agency in the age of agents",
+          "url": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+          "hn": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797447934,
+          "sources": [
+            "The Looking Glass"
+          ],
+          "sharers": 0,
+          "score": 2.677,
+          "why": [
+            "editor's pick at The Looking Glass"
+          ]
+        },
+        {
           "id": "6339a83d25b6",
           "title": "OpenType to Unicode",
           "url": "https://microsoft.design/articles/opentype-to-unicode/",
@@ -404,6 +880,23 @@
           "score": 2.665,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "7fb8a8309eef",
+          "title": "Carbon (IBM) — v11.123.0",
+          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797438170,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.598,
+          "why": [
+            "editor's pick at Design systems"
           ]
         },
         {
@@ -492,6 +985,74 @@
           ]
         },
         {
+          "id": "d3d8247d73b6",
+          "title": "The best movie posters of 2026",
+          "url": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "hn": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407011,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "4fecf9d23d96",
+          "title": "Touch Pianist",
+          "url": "https://touchpianist.com/",
+          "hn": "https://touchpianist.com/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406958,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "c6bdf5ec036e",
+          "title": "The “can’t they just” conundrum",
+          "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+          "hn": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406919,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f14f44714f1f",
+          "title": "iPhone Emulator",
+          "url": "https://2007.mobile/",
+          "hn": "https://2007.mobile/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406887,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.384,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "0e6bd1fbb8a4",
           "title": "vgpu",
           "url": "https://vgpu.sh/",
@@ -560,6 +1121,23 @@
           ]
         },
         {
+          "id": "dfc553d28d26",
+          "title": "I want your feedback",
+          "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+          "hn": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797364950,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.167,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "0fda0d966888",
           "title": "Worldbuilding",
           "url": "https://www.proofofconcept.pub/p/worldbuilding",
@@ -574,6 +1152,74 @@
           "score": 2.131,
           "why": [
             "editor's pick at Proof of Concept"
+          ]
+        },
+        {
+          "id": "b73281ba0695",
+          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "hn": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797343200,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 2.08,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "d7e6ae093241",
+          "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+          "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "hn": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797341512,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.074,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "a597fcdd1b18",
+          "title": "Keeping a conversation honest",
+          "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797460942,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.99,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "bc7f35e46861",
+          "title": "AI made our prototypes look finished before anyone decided anything",
+          "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797460906,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.99,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -631,6 +1277,40 @@
           ]
         },
         {
+          "id": "e6cd207bf127",
+          "title": "How a 40-year-old design solution can help a new AI problem",
+          "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797376100,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.752,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "026936feb23d",
+          "title": "GTA 6 and what AI doesn’t design",
+          "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797375880,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.751,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "fdbc7f1f904d",
           "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
           "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
@@ -645,6 +1325,26 @@
           "score": 1.688,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "b63a56ed6afc",
+          "title": "Byte #217",
+          "url": "https://css-tricks.com/byte-217/",
+          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4scbry5qyiu",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797435461,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.644,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
           ]
         },
         {
@@ -668,6 +1368,40 @@
           ]
         },
         {
+          "id": "ee41558bd49b",
+          "title": "AI isn’t to blame. The people who own it are.",
+          "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406472,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.582,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "56e157bf482b",
+          "title": "Human-in-the-loop AI needs more than an “Approve” button",
+          "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797375891,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.417,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "e2b6a22a4a60",
           "title": "Accessible interactive SVG maps - HTMHell",
           "url": "https://www.htmhell.dev/adventcalendar/2026/13/",
@@ -685,6 +1419,26 @@
           ],
           "authors": [
             "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "92ae743eb03d",
+          "title": "Announcing Pragmatic Modern CSS Volume #1",
+          "url": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/",
+          "hn": "https://bsky.app/profile/bell.bz/post/3n4pnlyulns2i",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797342522,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.192,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "piccalil.li"
           ]
         },
         {
@@ -750,6 +1504,27 @@
           "why": [],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797352691,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.903,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
           ]
         },
         {
@@ -912,23 +1687,6 @@
           "why": [
             "editor's pick at NN/g"
           ]
-        },
-        {
-          "id": "0e8e12669b44",
-          "title": "The UX of Apps Inside AI Assistants",
-          "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "hn": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796745189,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 3.585,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
         }
       ],
       "candidates": [
@@ -987,6 +1745,46 @@
           "why": [],
           "authors": [
             "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "8ed5142a8144",
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797328800,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 5.429,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "31265cff813a",
+          "title": "How I think about providing advice and guidance as an accessibility designer",
+          "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797352691,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 2,
+          "score": 4.903,
+          "why": [
+            "shared by 2 design accounts"
+          ],
+          "authors": [
+            "ericwbailey.website",
+            "piccalil.li"
           ]
         },
         {
@@ -1234,6 +2032,23 @@
           "why": []
         },
         {
+          "id": "db202483611d",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797429900,
+          "sources": [
+            "Product Talk"
+          ],
+          "sharers": 0,
+          "score": 3.537,
+          "why": [
+            "editor's pick at Product Talk"
+          ]
+        },
+        {
           "id": "8aa1efa70956",
           "title": "shadcn/ui — @shadcn/registry@0.3.1",
           "url": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
@@ -1479,6 +2294,23 @@
           "why": []
         },
         {
+          "id": "8b55d25be337",
+          "title": "Advice for 2027 / Best posts of the year",
+          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797461656,
+          "sources": [
+            "Why Design Is Hard"
+          ],
+          "sharers": 0,
+          "score": 2.797,
+          "why": [
+            "editor's pick at Why Design Is Hard"
+          ]
+        },
+        {
           "id": "dc79571beeea",
           "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
           "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
@@ -1547,6 +2379,23 @@
           ]
         },
         {
+          "id": "a8e649e68101",
+          "title": "You too need a design factory",
+          "url": "https://josefrichter.design/blog/design-factories",
+          "hn": "https://josefrichter.design/blog/design-factories",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407043,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.719,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "2b1ac00e63ad",
           "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -1561,6 +2410,23 @@
           "score": 2.682,
           "why": [
             "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "42c98e107086",
+          "title": "Agency in the age of agents",
+          "url": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+          "hn": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797447934,
+          "sources": [
+            "The Looking Glass"
+          ],
+          "sharers": 0,
+          "score": 2.677,
+          "why": [
+            "editor's pick at The Looking Glass"
           ]
         },
         {
@@ -1629,6 +2495,23 @@
           "score": 2.617,
           "why": [
             "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "7fb8a8309eef",
+          "title": "Carbon (IBM) — v11.123.0",
+          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797438170,
+          "sources": [
+            "Design systems"
+          ],
+          "sharers": 0,
+          "score": 2.598,
+          "why": [
+            "editor's pick at Design systems"
           ]
         },
         {
@@ -1933,6 +2816,74 @@
           ],
           "sharers": 0,
           "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "d3d8247d73b6",
+          "title": "The best movie posters of 2026",
+          "url": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "hn": "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797407011,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "4fecf9d23d96",
+          "title": "Touch Pianist",
+          "url": "https://touchpianist.com/",
+          "hn": "https://touchpianist.com/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406958,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "c6bdf5ec036e",
+          "title": "The “can’t they just” conundrum",
+          "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+          "hn": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406919,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.385,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f14f44714f1f",
+          "title": "iPhone Emulator",
+          "url": "https://2007.mobile/",
+          "hn": "https://2007.mobile/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797406887,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.384,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -2449,201 +3400,51 @@
           "why": [
             "editor's pick at Design systems"
           ]
-        },
-        {
-          "id": "5bfba4f110bd",
-          "title": "Spectrum (Adobe) — @react-spectrum/s2@1.9.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.9.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796172762,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.249,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "77a7b8e262f0",
-          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.6.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.6.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796172762,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.249,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "15991cddb5a2",
-          "title": "Spectrum (Adobe) — react-aria-components@1.23.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796172762,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.249,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "2d5e4d2fd04f",
-          "title": "Spectrum (Adobe) — react-aria@3.54.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.54.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796172762,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.249,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "0fda0d966888",
-          "title": "Worldbuilding",
-          "url": "https://www.proofofconcept.pub/p/worldbuilding",
-          "hn": "https://www.proofofconcept.pub/p/worldbuilding",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797183614,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.131,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
-        },
-        {
-          "id": "1cf45ca607ab",
-          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797094481,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.12,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "95cdd56ae812",
-          "title": "Primer (GitHub) — @primer/react@38.48.0",
-          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
-          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.48.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796136611,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.091,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "c8300b763e66",
-          "title": "Be brief. Be brilliant. Be gone.",
-          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-          "hn": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796133830,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.081,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "5a73f2f7e635",
-          "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
-          "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
-          "hn": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796133600,
-          "sources": [
-            "Product Talk"
-          ],
-          "sharers": 0,
-          "score": 2.08,
-          "why": [
-            "editor's pick at Product Talk"
-          ]
-        },
-        {
-          "id": "b3027820bce4",
-          "title": "Build an Accessible Responsive Header Navigation with HTML and CSS - HTMHell",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/7",
-          "hn": "https://bsky.app/profile/matuzo.at/post/3n42nk63st22q",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796622942,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 2.08,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "e307dba19dd7",
-          "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
-          "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-          "hn": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796584408,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.08,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "8ed5142a8144",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4phjyfj2c2d",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797328800,
+      "sources": [
+        "Smashing Magazine",
+        "Bluesky"
+      ],
+      "sharers": 1,
+      "score": 5.429,
+      "why": [],
+      "authors": [
+        "smashingmagazine.com"
+      ]
+    },
+    {
+      "id": "31265cff813a",
+      "title": "How I think about providing advice and guidance as an accessibility designer",
+      "url": "https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/",
+      "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4pv6for422m",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797352691,
+      "sources": [
+        "Bluesky"
+      ],
+      "sharers": 2,
+      "score": 4.903,
+      "why": [
+        "shared by 2 design accounts"
+      ],
+      "authors": [
+        "ericwbailey.website",
+        "piccalil.li"
+      ]
+    },
     {
       "id": "63dd18772d58",
       "title": "How to prevent drift in your Design System",
@@ -2679,6 +3480,23 @@
       ]
     },
     {
+      "id": "db202483611d",
+      "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+      "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "hn": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797429900,
+      "sources": [
+        "Product Talk"
+      ],
+      "sharers": 0,
+      "score": 3.537,
+      "why": [
+        "editor's pick at Product Talk"
+      ]
+    },
+    {
       "id": "dff9b9c5ae27",
       "title": "Liquid Glass UI",
       "url": "https://liquidglass.onemorethink.dev/",
@@ -2709,6 +3527,23 @@
       "sharers": 0,
       "score": 3.185,
       "why": []
+    },
+    {
+      "id": "8b55d25be337",
+      "title": "Advice for 2027 / Best posts of the year",
+      "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+      "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797461656,
+      "sources": [
+        "Why Design Is Hard"
+      ],
+      "sharers": 0,
+      "score": 2.797,
+      "why": [
+        "editor's pick at Why Design Is Hard"
+      ]
     },
     {
       "id": "f1112cff8726",
