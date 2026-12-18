@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-17",
+  "pool": 112,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 52,
+    "lexicon": 28,
+    "patch": 1,
+    "prerelease": 7,
+    "already_closed": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.alanwood.net/unicode/fonts_macosx.html",
+      "title": "Unicode fonts for Macintosh OS X computers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50923992",
+      "title": "Ask HN: How can I trust an LLM \"tutor\" to teach me?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cogniumhq.substack.com/p/76-of-107-what-our-accessibility",
+      "title": "Seven accessibility checkers on 107 known defects",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close",
+      "title": "Figma Sites unvailable past Feb 1 2027, migrate to Figma Make",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50924204",
+      "title": "Tell HN: AI tools running \"Written by AI\" checks might be a dangerous precedence",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/boscovn/mediarr",
+      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/arden-hq/arden",
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://amplifying.ai/research/coding-agents-2026",
+      "title": "2026: The Year Agents Became Users",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/ShoRoy/lit-fetch-ladder",
+      "title": "Show HN: Lit-fetch-ladder – fetches scientific articles in a ladder-like fashion",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://airtap.com/research",
+      "title": "Phone Use Benchmark",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://caratrank.com/",
+      "title": "Show HN: CaratRank - Find the Cheapest Diamond",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/paveljee/dryscala",
+      "title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/jackskip22/rapier-jxl",
+      "title": "Show HN: A WebAssembly JPEG XL encoder that makes smaller files than libjxl",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/primer/react/releases/tag/%40primer%2Fmcp%401.1.4",
+      "title": "Primer (GitHub) — @primer/mcp@1.1.4",
+      "reason": "patch"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.13",
+      "title": "Carbon (IBM) — v12.0.0-beta.13",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://adactio.com/notes/22883",
+      "title": "Wednesday session 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.lgbtqnation.com/2026/12/signs-executive-order-to-ban-trans-rights-supporters-from-getting-visas-to-enter-us/",
+      "title": "Trump signs executive order to ban trans rights supporters from getting visas to enter US - LGBTQ Nation",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://xkcd.com/3338/",
+      "title": "Internet Friends",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/16/",
+      "title": "IMG sizes=auto end of lies - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
+      "title": "Advice for 2027 / Best posts of the year",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.21142",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "title": "Jev 1.16",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50927198",
+      "title": "Ask HN: Do I need to teach my kids to read?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50931036",
+      "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Screenleap/screenleap-agent",
+      "title": "Show HN: Take over your agent's headless Chrome when it gets stuck",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/posthog/tastelab",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://collectivvsa.com/",
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
+      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.14",
+      "title": "Carbon (IBM) — v12.0.0-beta.14",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
+      "title": "Europe Fines TikTok Record €1.9B for Addictive Design",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://ideasman42.codeberg.page/font-xopaz-mono/",
+      "title": "Xopaz-Mono, retro inspired font code/terminal use",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://duckdb.org/2026/12/16/dux-preview",
+      "title": "The Dux Local User Interface for DuckDB (Preview)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://meant.sh",
+      "title": "Show HN: Meant.sh plain English to shell commands, local version for zsh",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50932138",
+      "title": "It's time for year end recaps (and sponsorships)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/18938497-use-interactive-animations-in-chat",
+      "title": "Claude Premade Animations",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50934887",
+      "title": "Ask HN: What should one do to take back the control of his life?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/hanoixan/termpaper",
+      "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://peak.unfoldml.com/",
+      "title": "Show HN: Peak, autoresearch for your pull requests",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "title": "Signs of the times: AI tools are taking takeaway posters into the uncanny valley",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://karea.app",
+      "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://atacama.sh/app",
+      "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.16",
+      "title": "Carbon (IBM) — v12.0.0-beta.16",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.15",
+      "title": "Carbon (IBM) — v12.0.0-beta.15",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://piccalil.li/blog/wrapping-up-2026/",
+      "title": "Wrapping up 2026",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://rachelandrew.co.uk/archives/2026/12/17/betting-on-the-humans/",
+      "title": "Betting on the humans",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://vale.rocks/posts/dire-developer-education-state",
+      "title": "The Dire State of Developer Education",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-dd-element/",
+      "title": "The dd element",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://glyphmachina.com",
+      "title": "Glyph Machina",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+      "title": "JavaScript: Designing a Language in 10 Days",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.sky.com/share/13624220",
+      "title": "TikTok has been fined €1,900M by the EU for \"addictive design\" features",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://app.typeroof.org/app/wikipedia/",
+      "title": "Show HN: TypeRoof – Open-source parametric typography with variable fonts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://clementrog.com/font",
+      "title": "Show HN: A font averaged from everyone's finger drawings",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pdfancy.com/",
+      "title": "Show HN: PDFancy – Edit PDF text in the browser and keep the original font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+      "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://fold.page/",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://usereticle.app/",
+      "title": "Show HN: Visual feedback for coding agents from any Mac app",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.impulselabs.ai/",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://rizamohamed.com/posts/two-letters-in-the-netaji-files",
+      "title": "Show HN: Finding a gap in the Netaji files with computer vision",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50936378",
+      "title": "Ask HN: Who is building solutions powered by AI in health?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://typerion.dev",
+      "title": "Show HN: Typerion, an open-source polyglot notebook that runs in the browser",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gemalarm.app/",
+      "title": "Show HN: Gem Alarm – a mission alarm app without ads or subscriptions",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://f-office.org/blog/word4word-bench",
+      "title": "Benchmark that measures agents' ability to preserve DOCX layout",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/",
+      "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/alienlang/alien",
+      "title": "Really?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gtfs.media/",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "title": "How AI is changing holiday shopping and product discovery",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.dockazor.com/",
+      "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "title": "Badfriend: Candiru's zero-click WeChat exploit used 6 semantic bugs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "title": "Google is now limiting Search results for users who aren't signed in",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pawelkapica.substack.com/p/beyond-search-smuggling",
+      "title": "Beyond search smuggling: 693 Claude API calls on user premises and two internets",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.18",
+      "title": "Carbon (IBM) — v12.0.0-beta.18",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.17",
+      "title": "Carbon (IBM) — v12.0.0-beta.17",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/?utm_source=the-index&utm_medium=newsletter",
+      "title": "AI Makes Your Job a Gacha Game - Anil Dash",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pawelgrzybek.com/announcing-url-space-a-bookmarking-service-for-people-who-love-the-web/?utm_source=the-index&utm_medium=newsletter",
+      "title": "Announcing url.space, a bookmarking service for people who love the web | pawelgrzybek.com",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://trib.al/FkslBJu",
+      "title": "CBS’ own investigation finds Weiss to blame for declining viewership and lost trust",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/17/",
+      "title": "[Tap tap] Uhm... is this thing on? - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "title": "That typeface could be hazardous to your driving",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://turf.build/get-started/",
+      "title": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://whiteboard.build/",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/dbos-inc/dbos-transact-rust",
+      "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sofatofu.com/",
+      "title": "Show HN: Sofatofu, a CRM not designed for humans",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://wordgap.app/",
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "title": "5 years and 100Gb of offline web browsing",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.19",
+      "title": "Carbon (IBM) — v12.0.0-beta.19",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://store.steampowered.com/app/2941710/Project_Silverfish/?beta=0",
+      "title": "Save 30% on Project Silverfish on Steam",
+      "reason": "lexicon"
+    }
+  ]
+}
