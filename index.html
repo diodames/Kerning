@@ -2028,6 +2028,120 @@
     overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
   }
   #view-account #account-pane-settings .taste-primer { margin-bottom: 20px; }
+  #view-account #account-panes .chip[hidden] { display: none !important; }
+  #account-pane-analytics .an-lede {
+    margin: 0 0 28px;
+    font-size: var(--text-meta);
+    color: var(--mute);
+    line-height: 1.55;
+    max-width: 36em;
+  }
+  #account-pane-analytics .an-sum {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 28px;
+    margin: 0 0 28px;
+  }
+  #account-pane-analytics .an-sum--tight { margin-bottom: 16px; }
+  #account-pane-analytics .an-sum-item {
+    min-width: 4.5rem;
+    font-size: var(--text-meta);
+    color: var(--mute);
+    line-height: 1.4;
+  }
+  #account-pane-analytics .an-sum-item strong {
+    display: block;
+    color: var(--ink);
+    font-weight: 500;
+    font-size: var(--text-title);
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 2px;
+  }
+  #account-pane-analytics .an-block { margin: 0 0 32px; }
+  #account-pane-analytics .an-h {
+    font-size: var(--text-meta);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+    color: var(--ink);
+  }
+  #account-pane-analytics .an-h4 {
+    font-size: var(--text-micro);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 16px 0 8px;
+  }
+  #account-pane-analytics .an-bars {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #account-pane-analytics .an-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr) auto;
+    gap: 6px 12px;
+    align-items: center;
+    margin: 0 0 8px;
+    font-size: var(--text-meta);
+    color: var(--mute);
+  }
+  #account-pane-analytics .an-bar-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+  #account-pane-analytics .an-bar-track {
+    height: 3px;
+    background: var(--line);
+    border-radius: 1px;
+    overflow: hidden;
+  }
+  #account-pane-analytics .an-bar-fill {
+    display: block;
+    height: 100%;
+    background: var(--ink);
+    border-radius: 1px;
+  }
+  #account-pane-analytics .an-bar-count { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #account-pane-analytics .an-bar-pct { color: var(--mute); }
+  #account-pane-analytics .an-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #account-pane-analytics .an-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 16px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+    font-size: var(--text-meta);
+    color: var(--ink);
+  }
+  #account-pane-analytics .an-list li:last-child { border-bottom: 1px solid var(--line); }
+  #account-pane-analytics .an-list-meta {
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+  }
+  #account-pane-analytics .an-list--titles .title {
+    flex: 1 1 12rem;
+    min-width: 0;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  #account-pane-analytics .an-list--titles a.title:hover { text-decoration: underline; }
+  #account-pane-analytics .an-cadence + .an-cadence {
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
   .tsec--ruled {
     margin: 0 0 48px; padding-top: 20px; border-top: 1px solid var(--line);
   }
@@ -2835,6 +2949,7 @@
         <button type="button" class="chip on" role="radio" aria-checked="true" data-account-pane="taste">Taste</button>
         <button type="button" class="chip" role="radio" aria-checked="false" data-account-pane="sources">Sources</button>
         <button type="button" class="chip" role="radio" aria-checked="false" data-account-pane="account">Account</button>
+        <button type="button" class="chip" role="radio" aria-checked="false" data-account-pane="analytics" hidden>Analytics</button>
         <span class="sel-dot" aria-hidden="true"></span>
       </div>
     </div>
@@ -2843,13 +2958,14 @@
       <div id="taste-body"></div>
     </div>
     <div id="account-pane-settings" class="hidden"></div>
+    <div id="account-pane-analytics" class="hidden"></div>
   </section>
   </main>
 
   <footer class="site-foot">
     <p class="note" id="footer-note">
-      A digest from Hacker News, Lobsters, and design and product publications.
-      Everything you add under Account stays in this&nbsp;browser.
+      A design and product digest, and design jobs in&nbsp;Europe.
+      Ratings, saves, and Taste stay in this&nbsp;browser.
     </p>
     <div class="foot-end">
       <p class="copy">© 2026 Kerning<span class="hero-dot" aria-hidden="true"> · </span>Crafted by <a href="https://martinandrle.com/">Martin&nbsp;Andrle</a></p>
@@ -3000,6 +3116,7 @@
 <script src="merge.js"></script>
 <script src="reader.js?v=2ef74f4a59"></script>
 <script src="jobs-filter.js?v=software"></script>
+<script src="analytics.js"></script>
 <script>
 "use strict";
 
@@ -3010,6 +3127,9 @@ const {
   JOB_ROLE_LABELS, JOB_ROLE_ORDER, JOB_SENIORITY_LABELS, JOB_SENIORITY_ORDER,
   JOB_LOC_LABELS, JOB_LOC_ORDER, jobRoleKeys, jobSeniorityKey, jobLocationKeys,
 } = KerningJobs;
+const {
+  jobsAnalytics, digestAnalytics, jobsHTML: analyticsJobsHTML, digestHTML: analyticsDigestHTML,
+} = KerningAnalytics;
 
 /* ---------------------------------------------------------------- */
 /* Config                                                            */
@@ -3020,6 +3140,8 @@ const CADENCE_KEY = "kerning:cadence";
 const SAVED_PANE_KEY = "kerning:saved-pane";
 const CADENCES = ["daily", "weekly", "monthly"];
 const SAVED_PANES = ["digest", "jobs"];
+const ADMIN_EMAILS = ["ma.andrle@gmail.com"];
+const ACCOUNT_PANES = ["taste", "sources", "account", "analytics"];
 const CADENCE_COPY = {
   daily: {
     prefix: "Yesterday",
@@ -3904,7 +4026,10 @@ async function loadJobs() {
   if (jobsStatus === "ready") pruneJobsSeen();
   syncJobsTabLabel();
   if (tab === "jobs") render();
-  else syncSelDots();
+  else {
+    syncSelDots();
+    if (tab === "account" && accountPane === "analytics") renderAnalytics();
+  }
 }
 
 function setJobsGate(html) {
@@ -3937,10 +4062,6 @@ function renderJobs() {
   const listEl = document.getElementById("jobs-list");
   if (!statusEl || !listEl) return;
   syncJobsTabLabel();
-  const foot = document.getElementById("footer-note");
-  if (foot) {
-    foot.textContent = "Collection of europe jobs.";
-  }
   if (jobsStatus === "loading" || jobsStatus === "idle") {
     statusEl.innerHTML = '<p class="note load-copy"><span class="load-copy-text">Opening jobs\u2026</span></p>';
     listEl.innerHTML = "";
@@ -4128,7 +4249,7 @@ function renderJobs() {
   }
 }
 let tastePane = "taste";
-let accountPane = "taste"; // sources | taste | account
+let accountPane = "taste"; // sources | taste | account | analytics
 let scrollAccountNewsletter = false;
 let spiderOpenId = "";
 let resourceOpen = { rss: false, github: false, substack: false };
@@ -5470,6 +5591,7 @@ function applyDigestPayload(data) {
   }
   digestPack = { generated_at: data.generated_at, cadences: packs };
   applyCadence(cadence, false);
+  if (tab === "account" && accountPane === "analytics") renderAnalytics();
 }
 
 async function pollJob(jobId, until) {
@@ -5650,6 +5772,13 @@ function showLanding(on) {
 function accountUser() {
   if (hostedMode && me) return me;
   return syncUser;
+}
+
+function isAdminUser() {
+  const user = accountUser();
+  const email = user && String(user.email || "").trim().toLowerCase();
+  if (!email) return false;
+  return ADMIN_EMAILS.some((e) => e.toLowerCase() === email);
 }
 
 function renderAuthSlot() {
@@ -6029,7 +6158,12 @@ function accountSettingsHTML() {
 }
 
 function setAccountPaneChips() {
+  const admin = isAdminUser();
   document.querySelectorAll("#account-panes .chip").forEach((c) => {
+    if (c.dataset.accountPane === "analytics") {
+      c.hidden = !admin;
+      if (!admin && accountPane === "analytics") accountPane = "taste";
+    }
     const on = c.dataset.accountPane === accountPane;
     c.classList.toggle("on", on);
     c.setAttribute("aria-checked", on ? "true" : "false");
@@ -6039,14 +6173,17 @@ function setAccountPaneChips() {
 function showAccountPane(name) {
   const taste = document.getElementById("account-pane-taste");
   const settings = document.getElementById("account-pane-settings");
+  const analytics = document.getElementById("account-pane-analytics");
   // name falsy → hide every pane (signed-out Account is sign-in only).
   const onTaste = name === "taste" || name === "sources";
   if (taste) taste.classList.toggle("hidden", !onTaste);
   if (settings) settings.classList.toggle("hidden", name !== "account");
+  if (analytics) analytics.classList.toggle("hidden", name !== "analytics");
 }
 
 function applyAccountPane(name) {
-  if (name !== "sources" && name !== "taste" && name !== "account") name = "taste";
+  if (ACCOUNT_PANES.indexOf(name) < 0) name = "taste";
+  if (name === "analytics" && !isAdminUser()) name = "taste";
   if (name === "sources" || name === "taste") {
     if (name !== "taste") spiderOpenId = "";
     tastePane = name;
@@ -6058,7 +6195,60 @@ function applyAccountPane(name) {
   if (accountPane === "taste" || accountPane === "sources") {
     renderTaste();
     document.querySelectorAll(".net").forEach((g) => moveSelDot(g, false));
+  } else if (accountPane === "analytics") {
+    renderAnalytics();
   }
+}
+
+function renderAnalytics() {
+  const el = document.getElementById("account-pane-analytics");
+  if (!el) return;
+  if (!isAdminUser()) {
+    el.innerHTML = "";
+    return;
+  }
+
+  if (jobsStatus === "idle") loadJobs();
+
+  let jobsBody = "";
+  if (jobsStatus === "loading" || jobsStatus === "idle") {
+    jobsBody = '<p class="note">Loading the jobs board\u2026</p>';
+  } else if (jobsStatus === "error") {
+    jobsBody = '<p class="note">Couldn\u2019t load jobs for this snapshot.</p>';
+  } else if (jobsStatus === "missing") {
+    jobsBody = '<p class="note">No jobs board published yet.</p>';
+  } else {
+    const stats = jobsAnalytics(jobsItems(), {
+      newMs: JOBS_NEW_MS,
+      jobRoleKeys: jobRoleKeys,
+      jobSeniorityKey: jobSeniorityKey,
+      jobLocationKeys: jobLocationKeys,
+      roleOrder: JOB_ROLE_ORDER,
+      roleLabels: JOB_ROLE_LABELS,
+      seniorityOrder: JOB_SENIORITY_ORDER,
+      seniorityLabels: JOB_SENIORITY_LABELS,
+      locOrder: JOB_LOC_ORDER,
+      locLabels: JOB_LOC_LABELS,
+    });
+    jobsBody = analyticsJobsHTML(stats, esc);
+  }
+
+  let digestBody = "";
+  if (!digestPack) {
+    digestBody = '<p class="note">Digest packs are still loading.</p>';
+  } else {
+    digestBody = analyticsDigestHTML(digestAnalytics(digestPack), esc);
+  }
+
+  el.innerHTML = '<p class="an-lede">Experiment surface for digest fodder&mdash;live board mix and the current article packs. Admin only.</p>'
+    + '<section class="tsec" aria-labelledby="analytics-jobs-h">'
+    + '<h2 id="analytics-jobs-h">Jobs board</h2>'
+    + jobsBody
+    + "</section>"
+    + '<section class="tsec tsec--ruled" aria-labelledby="analytics-digest-h">'
+    + '<h2 id="analytics-digest-h">Digest packs</h2>'
+    + digestBody
+    + "</section>";
 }
 
 function renderAccount() {
@@ -6068,28 +6258,34 @@ function renderAccount() {
   const user = accountUser();
   const showAuth = hostedMode || syncMode || syncConfigured();
   const settingsPane = document.getElementById("account-pane-settings");
+  const analyticsPane = document.getElementById("account-pane-analytics");
 
   if (user) {
     el.innerHTML = "";
     panesWrap.hidden = false;
     if (settingsPane) settingsPane.innerHTML = accountSettingsHTML();
+    if (accountPane === "analytics" && !isAdminUser()) accountPane = "taste";
     setAccountPaneChips();
     showAccountPane(accountPane);
     bindAccount();
     if (accountPane === "sources") tastePane = "sources";
     else if (accountPane === "taste") tastePane = "taste";
     if (accountPane === "taste" || accountPane === "sources") renderTaste();
+    else if (accountPane === "analytics") renderAnalytics();
     if ((!weeklyPref || weeklyPref.error) && !weeklyLoading) ensureWeeklyPref();
   } else if (showAuth) {
     el.innerHTML = accountSignedOutHTML();
     panesWrap.hidden = true;
     if (settingsPane) settingsPane.innerHTML = "";
+    if (analyticsPane) analyticsPane.innerHTML = "";
+    accountPane = "taste";
     showAccountPane("");
     bindAccount();
   } else {
     el.innerHTML = "";
     panesWrap.hidden = true;
     if (settingsPane) settingsPane.innerHTML = "";
+    if (analyticsPane) analyticsPane.innerHTML = "";
     showAccountPane("");
   }
   if (!panesWrap.hidden) moveSelDot(document.getElementById("account-panes"), false);
@@ -7346,16 +7542,11 @@ function renderDigest() {
   }
   statusEl.innerHTML = head;
   if (retryOpts) bindRetry(retryOpts);
-  const foot = document.getElementById("footer-note");
-  if (foot) {
-    foot.textContent = mode === "curated"
-      ? (hostedMode
-        ? "Built from Hacker News, publications, Substack, design-system releases, and Bluesky. Ratings and Taste stay with your account."
-        : "Built from Hacker News, design and product publications, Substack, design-system releases, and Bluesky. Ratings and Taste stay in this browser.")
-      : (hostedMode
-        ? "Live Hacker News while your digest is built. Ratings and Taste stay with your account."
-        : "Live results come from the public Hacker News search API. Ratings and Taste stay in this browser.");
-  }
+  setFooterNote(mode === "curated"
+    ? productFoot()
+    : (hostedMode
+      ? "Live Hacker News while your digest is built. " + stayLine()
+      : "Live results come from the public Hacker News search API. " + stayLine()));
   document.getElementById("cadence").classList.toggle("hidden", mode !== "curated");
   document.getElementById("range").classList.toggle("hidden", mode !== "live");
   setCadenceChips();
@@ -7569,12 +7760,6 @@ function renderSavedJobsPane() {
 
 function renderSaved() {
   const el = document.getElementById("view-saved");
-  const foot = document.getElementById("footer-note");
-  if (foot) {
-    foot.textContent = hostedMode
-      ? "Saved stories and jobs stay with your account."
-      : "Saved stories and jobs stay in this browser.";
-  }
   let wrap = document.getElementById("saved-panes-wrap");
   let bodyEl = document.getElementById("saved-pane-body");
   // Keep the Digest/Jobs chips mounted so the sel-dot can animate between them.
@@ -8297,6 +8482,21 @@ function syncSelDots(sliding) {
   });
 }
 
+function stayLine() {
+  return hostedMode
+    ? "Ratings, saves, and Taste stay with your\u00a0account."
+    : "Ratings, saves, and Taste stay in this\u00a0browser.";
+}
+
+function productFoot() {
+  return "A design and product digest, and design jobs in\u00a0Europe. " + stayLine();
+}
+
+function setFooterNote(text) {
+  const foot = document.getElementById("footer-note");
+  if (foot) foot.textContent = text;
+}
+
 function render() {
   const sliding = slideGroup;
   slideGroup = null;
@@ -8321,6 +8521,7 @@ function render() {
   document.querySelector('[data-tab="saved"]').textContent =
     "Saved" + (profile.saved.length ? " (" + profile.saved.length + ")" : "");
 
+  if (tab !== "digest") setFooterNote(productFoot());
   if (tab === "digest") renderDigest();
   else if (tab === "jobs") renderJobs();
   else if (tab === "saved") renderSaved();
@@ -9850,7 +10051,8 @@ document.getElementById("account-panes").onclick = (e) => {
 
 document.getElementById("account-panes").addEventListener("keydown", (e) => {
   if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-  const chips = Array.from(document.querySelectorAll("#account-panes [data-account-pane]"));
+  const chips = Array.from(document.querySelectorAll("#account-panes [data-account-pane]"))
+    .filter((c) => !c.hidden);
   const i = chips.findIndex((c) => c.classList.contains("on"));
   if (i < 0 || !chips.length) return;
   const next = chips[(i + (e.key === "ArrowRight" ? 1 : -1) + chips.length) % chips.length];
