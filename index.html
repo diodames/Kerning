@@ -2142,6 +2142,84 @@
     padding-top: 20px;
     border-top: 1px solid var(--line);
   }
+  #account-pane-analytics .an-chart-wrap { margin: 0 0 12px; max-width: 44rem; }
+  #account-pane-analytics .an-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  #account-pane-analytics .an-chart-grid {
+    stroke: var(--line);
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+    opacity: 0.85;
+  }
+  #account-pane-analytics .an-chart-axis {
+    stroke: color-mix(in srgb, var(--ink) 35%, var(--line));
+    stroke-width: 1;
+  }
+  #account-pane-analytics .an-chart-tick {
+    fill: var(--mute);
+    font-size: 11px;
+    font-family: inherit;
+  }
+  #account-pane-analytics .an-chart-area {
+    fill: color-mix(in srgb, var(--ink) 12%, transparent);
+    stroke: none;
+  }
+  #account-pane-analytics .an-chart-line {
+    stroke: var(--ink);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  #account-pane-analytics .an-chart-line--1 { stroke: color-mix(in srgb, var(--ink) 55%, #5b7c99); }
+  #account-pane-analytics .an-chart-line--2 { stroke: color-mix(in srgb, var(--ink) 40%, #8a6d4d); }
+  #account-pane-analytics .an-chart-line--3 { stroke: color-mix(in srgb, var(--mute) 30%, #6a8f6a); }
+  #account-pane-analytics .an-chart-line--4 { stroke: var(--mute); stroke-width: 1.5; }
+  #account-pane-analytics .an-chart-dot { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+  #account-pane-analytics .an-chart-dot--1 { stroke: color-mix(in srgb, var(--ink) 55%, #5b7c99); }
+  #account-pane-analytics .an-chart-dot--2 { stroke: color-mix(in srgb, var(--ink) 40%, #8a6d4d); }
+  #account-pane-analytics .an-chart-dot--3 { stroke: color-mix(in srgb, var(--mute) 30%, #6a8f6a); }
+  #account-pane-analytics .an-chart-dot--4 { stroke: var(--mute); }
+  #account-pane-analytics .an-chart-bar { fill: var(--ink); }
+  #account-pane-analytics .an-chart-bar--1 { fill: color-mix(in srgb, var(--ink) 55%, #5b7c99); }
+  #account-pane-analytics .an-chart-bar--2 { fill: color-mix(in srgb, var(--ink) 40%, #8a6d4d); }
+  #account-pane-analytics .an-chart-bar--3 { fill: color-mix(in srgb, var(--mute) 30%, #6a8f6a); }
+  #account-pane-analytics .an-chart-bar--4 { fill: var(--mute); }
+  #account-pane-analytics .an-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: var(--text-micro);
+    color: var(--mute);
+  }
+  #account-pane-analytics .an-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  #account-pane-analytics .an-legend-item::before {
+    content: "";
+    width: 14px;
+    height: 2px;
+    background: var(--ink);
+  }
+  #account-pane-analytics .an-legend-item--1::before {
+    background: color-mix(in srgb, var(--ink) 55%, #5b7c99);
+  }
+  #account-pane-analytics .an-legend-item--2::before {
+    background: color-mix(in srgb, var(--ink) 40%, #8a6d4d);
+  }
+  #account-pane-analytics .an-legend-item--3::before {
+    background: color-mix(in srgb, var(--mute) 30%, #6a8f6a);
+  }
+  #account-pane-analytics .an-legend-item--4::before { background: var(--mute); }
+  #account-pane-analytics .an-chart-caption { margin-top: 6px; }
   .tsec--ruled {
     margin: 0 0 48px; padding-top: 20px; border-top: 1px solid var(--line);
   }
@@ -3129,6 +3207,7 @@ const {
 } = KerningJobs;
 const {
   jobsAnalytics, digestAnalytics, jobsHTML: analyticsJobsHTML, digestHTML: analyticsDigestHTML,
+  historyHTML: analyticsHistoryHTML,
 } = KerningAnalytics;
 
 /* ---------------------------------------------------------------- */
@@ -4250,6 +4329,8 @@ function renderJobs() {
 }
 let tastePane = "taste";
 let accountPane = "taste"; // sources | taste | account | analytics
+let analyticsHistory = null; // null | {loading} | payload | {error}
+let analyticsHistoryReq = 0;
 let scrollAccountNewsletter = false;
 let spiderOpenId = "";
 let resourceOpen = { rss: false, github: false, substack: false };
@@ -6200,6 +6281,29 @@ function applyAccountPane(name) {
   }
 }
 
+function ensureAnalyticsHistory() {
+  if (!isAdminUser()) return;
+  if (analyticsHistory && !analyticsHistory.error && analyticsHistory !== "loading") return;
+  if (analyticsHistory === "loading") return;
+  const req = ++analyticsHistoryReq;
+  analyticsHistory = "loading";
+  fetch("/api/analytics?days=30")
+    .then(function (res) {
+      if (!res.ok) throw new Error(String(res.status));
+      return res.json();
+    })
+    .then(function (data) {
+      if (req !== analyticsHistoryReq) return;
+      analyticsHistory = data && typeof data === "object" ? data : { error: "bad-shape" };
+      if (tab === "account" && accountPane === "analytics") renderAnalytics();
+    })
+    .catch(function (err) {
+      if (req !== analyticsHistoryReq) return;
+      analyticsHistory = { error: (err && err.message) || "fetch-failed" };
+      if (tab === "account" && accountPane === "analytics") renderAnalytics();
+    });
+}
+
 function renderAnalytics() {
   const el = document.getElementById("account-pane-analytics");
   if (!el) return;
@@ -6209,6 +6313,7 @@ function renderAnalytics() {
   }
 
   if (jobsStatus === "idle") loadJobs();
+  ensureAnalyticsHistory();
 
   let jobsBody = "";
   if (jobsStatus === "loading" || jobsStatus === "idle") {
@@ -6233,6 +6338,13 @@ function renderAnalytics() {
     jobsBody = analyticsJobsHTML(stats, esc);
   }
 
+  let historyBody = "";
+  if (!analyticsHistory || analyticsHistory === "loading") {
+    historyBody = '<p class="note">Loading history\u2026</p>';
+  } else {
+    historyBody = analyticsHistoryHTML(analyticsHistory, esc);
+  }
+
   let digestBody = "";
   if (!digestPack) {
     digestBody = '<p class="note">Digest packs are still loading.</p>';
@@ -6240,13 +6352,17 @@ function renderAnalytics() {
     digestBody = analyticsDigestHTML(digestAnalytics(digestPack), esc);
   }
 
-  el.innerHTML = '<p class="an-lede">Experiment surface for digest fodder&mdash;live board mix and the current article packs. Admin only.</p>'
-    + '<section class="tsec" aria-labelledby="analytics-jobs-h">'
-    + '<h2 id="analytics-jobs-h">Jobs board</h2>'
+  el.innerHTML = '<p class="an-lede">Day-over-day graphs for digest planning, plus a live board snapshot. Admin only.</p>'
+    + '<section class="tsec" aria-labelledby="analytics-history-h">'
+    + '<h2 id="analytics-history-h">Over time</h2>'
+    + historyBody
+    + "</section>"
+    + '<section class="tsec tsec--ruled" aria-labelledby="analytics-jobs-h">'
+    + '<h2 id="analytics-jobs-h">Jobs board now</h2>'
     + jobsBody
     + "</section>"
     + '<section class="tsec tsec--ruled" aria-labelledby="analytics-digest-h">'
-    + '<h2 id="analytics-digest-h">Digest packs</h2>'
+    + '<h2 id="analytics-digest-h">Digest packs now</h2>'
     + digestBody
     + "</section>";
 }

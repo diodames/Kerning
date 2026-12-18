@@ -13,6 +13,7 @@ GET /api/read?id=<12 hex> answers the in-site reader from the local
 digest.json, like the Vercel function.
 
 GET /api/jobs serves local data/jobs.json (or jobs.json beside the script).
+GET /api/analytics serves historical jobs day stats + close-day series.
 """
 
 import argparse
@@ -60,6 +61,9 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/jobs":
             self._jobs()
             return
+        if path == "/api/analytics":
+            self._analytics()
+            return
         self._serve_jobs_page()
         super().do_GET()
 
@@ -79,6 +83,25 @@ class Handler(SimpleHTTPRequestHandler):
             self._json(200, data)
             return
         self._json(404, {"error": "jobs-missing"})
+
+    def _analytics(self):
+        from kerning_lib.analytics_source import (
+            DEFAULT_JOBS_DAYS,
+            MAX_JOBS_DAYS,
+            build_analytics_payload,
+        )
+        q = parse_qs(urlparse(self.path).query)
+        raw = (q.get("days") or [str(DEFAULT_JOBS_DAYS)])[-1]
+        try:
+            days = int(raw)
+        except ValueError:
+            self._json(400, {"error": "bad-days"})
+            return
+        days = min(MAX_JOBS_DAYS, max(1, days))
+        try:
+            self._json(200, build_analytics_payload(days=days))
+        except Exception as e:
+            self._json(500, {"error": str(e)})
 
     def _read(self):
         try:
