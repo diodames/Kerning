@@ -202,7 +202,7 @@
     max-width: var(--measure);
   }
   .landing h1 { margin: 0; }
-  .landing form.tadd { margin: 48px 0 0; max-width: 22rem; }
+  .landing form.tadd { margin: 48px 0 0; max-width: 100%; }
   .tabs {
     position: relative;
     display: flex; align-items: center; gap: 22px;
@@ -2115,6 +2115,16 @@
     display: flex; gap: 16px; align-items: flex-end;
     flex-wrap: wrap; margin: 12px 0 0;
   }
+  .tadd--signin {
+    width: max-content;
+    max-width: 100%;
+  }
+  .tadd--signin .tfield {
+    flex: 0 1 20rem;
+    width: 20rem;
+    max-width: 100%;
+  }
+  .tadd--signin .ui-btn { margin-bottom: 4px; }
   .tfield { flex: 1 1 16rem; min-width: 0; }
   .tfield label {
     display: block;
@@ -2716,13 +2726,13 @@
     A design and product digest that learns what you&nbsp;like
     <span class="hero-rest"><span class="hero-dot" aria-hidden="true"> · </span><span class="mute">Twelve links a&nbsp;week</span></span>
   </p>
-  <form class="tadd" id="auth-form">
+  <form class="tadd tadd--signin" id="auth-form">
     <div class="tfield">
       <label for="auth-email">Email</label>
       <input id="auth-email" name="email" type="email" autocomplete="email" required
         placeholder="you@example.com" aria-describedby="auth-msg">
     </div>
-    <button type="submit" class="btn" id="auth-submit">Email me a&nbsp;link</button>
+    <button type="submit" class="btn ui-btn" id="auth-submit">Email me a&nbsp;link</button>
   </form>
   <p class="note" id="auth-msg" role="status"></p>
 </section>
@@ -5874,12 +5884,12 @@ function accountSignedOutHTML() {
   return '<p class="note taste-primer">Sign in by email&nbsp;&mdash; no password. Saves, ratings, and an optional newsletter stay with this&nbsp;account.</p>'
     + '<section class="tsec tsec--ruled" aria-labelledby="account-signin">'
     + '<h2 id="account-signin">Sign in</h2>'
-    + '<form class="tadd" id="account-form" novalidate>'
+    + '<form class="tadd tadd--signin" id="account-form" novalidate>'
     + '<div class="tfield"><label for="account-email">Email</label>'
     + '<input id="account-email" name="email" type="email" autocomplete="email" required '
     + 'placeholder="you@example.com" aria-describedby="account-err account-msg" value="' + esc(accountDraft) + '"'
     + (accountMsg.signinErr ? ' aria-invalid="true"' : "") + "></div>"
-    + '<button type="submit" class="btn" id="account-submit"' + (accountBusy.signin ? " disabled" : "") + ">Email me a&nbsp;link</button></form>"
+    + '<button type="submit" class="btn ui-btn" id="account-submit"' + (accountBusy.signin ? " disabled" : "") + ">Email me a&nbsp;link</button></form>"
     + '<p class="field-err" id="account-err" role="status">' + esc(accountMsg.signinErr) + "</p>"
     + '<p class="note" id="account-msg" role="status">' + esc(accountMsg.signin) + "</p>"
     + "</section>";
