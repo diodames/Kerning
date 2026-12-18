@@ -214,7 +214,10 @@ def prune_jobs(
     days=JOBS_PRUNE_DAYS,
     max_age_days=JOBS_MAX_AGE_DAYS,
 ):
-    """Drop jobs not seen recently, or posted more than a month ago."""
+    """Drop jobs not seen recently, or posted more than a month ago.
+
+    Returns (store, removed) where removed is [(close_reason, item), ...].
+    """
     store = normalize_jobs(store)
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
@@ -222,10 +225,10 @@ def prune_jobs(
     now_ts = now.timestamp()
     seen_cutoff = now_ts - float(days) * 86400
     kept = []
-    pruned = 0
+    removed = []
     for it in store["items"]:
         if not posted_within_month(it.get("posted_at"), now=now, days=max_age_days):
-            pruned += 1
+            removed.append(("age_prune", dict(it)))
             continue
         seen = it.get("last_seen") or ""
         try:
@@ -237,13 +240,16 @@ def prune_jobs(
         if ts >= seen_cutoff:
             kept.append(it)
         else:
-            pruned += 1
+            removed.append(("stale_prune", dict(it)))
     store["items"] = kept
-    return store, pruned
+    return store, removed
 
 
 def dedupe_linkedin_against_ats(store):
-    """When ATS and LinkedIn share company+title, keep the ATS row."""
+    """When ATS and LinkedIn share company+title, keep the ATS row.
+
+    Returns (store, removed_items).
+    """
     store = normalize_jobs(store)
     ats_keys = set()
     for it in store["items"]:
@@ -252,17 +258,17 @@ def dedupe_linkedin_against_ats(store):
             if key:
                 ats_keys.add(key)
     if not ats_keys:
-        return store, 0
-    kept, dropped = [], 0
+        return store, []
+    kept, removed = [], []
     for it in store["items"]:
         if it["source"] == "linkedin":
             key = dedupe_key(it["company"], it["title"])
             if key and key in ats_keys:
-                dropped += 1
+                removed.append(dict(it))
                 continue
         kept.append(it)
     store["items"] = kept
-    return store, dropped
+    return store, removed
 
 
 def _board_prefix(job_id):
@@ -278,11 +284,13 @@ def drop_absent_ats(store, seen_ids, board_prefixes=None):
 
     Only touches boards we actually queried. Openings discovered via Bluesky/X
     for other companies are left for age / last_seen pruning.
+
+    Returns (store, removed_items).
     """
     store = normalize_jobs(store)
     seen = set(seen_ids or [])
     prefixes = set(board_prefixes or [])
-    kept, dropped = [], 0
+    kept, removed = [], []
     for it in store["items"]:
         if it["source"] not in ("greenhouse", "ashby", "lever"):
             kept.append(it)
@@ -292,28 +300,31 @@ def drop_absent_ats(store, seen_ids, board_prefixes=None):
             kept.append(it)
             continue
         if it["id"] not in seen:
-            dropped += 1
+            removed.append(dict(it))
             continue
         kept.append(it)
     store["items"] = kept
-    return store, dropped
+    return store, removed
 
 
 def drop_absent_source(store, source, seen_ids):
-    """Remove rows for `source` whose ids were not in this collect."""
+    """Remove rows for `source` whose ids were not in this collect.
+
+    Returns (store, removed_items).
+    """
     store = normalize_jobs(store)
     seen = set(seen_ids or [])
-    kept, dropped = [], 0
+    kept, removed = [], []
     for it in store["items"]:
         if it["source"] != source:
             kept.append(it)
             continue
         if it["id"] not in seen:
-            dropped += 1
+            removed.append(dict(it))
             continue
         kept.append(it)
     store["items"] = kept
-    return store, dropped
+    return store, removed
 
 
 def sort_jobs(store, now=None):
@@ -340,7 +351,10 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
     from kerning_lib.newsletter_jobs import fetch_uxjobs, fetch_design_scramble
     from kerning_lib.hardproblems import fetch_hardproblems
     from kerning_lib.cherrydock import fetch_cherrydock
+    from kerning_lib.yc_jobs import fetch_yc_designer
+    from kerning_lib.startupsgallery import fetch_startupsgallery
     from kerning_lib.board_feeds import fetch_board_feeds
+    from kerning_lib.sheet_sources import fetch_sheet_sources
     from kerning_fetch import fetch_linkedin_jobs
 
     incoming = []
@@ -389,11 +403,30 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
         print("cherrydock: failed (%s)" % e, file=sys.stderr)
 
     try:
+        got = fetch_yc_designer()
+        incoming.extend(got)
+    except Exception as e:
+        print("yc jobs: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_startupsgallery()
+        incoming.extend(got)
+    except Exception as e:
+        print("startupsgallery: failed (%s)" % e, file=sys.stderr)
+
+    try:
         got = fetch_board_feeds()
         incoming.extend(got)
         print("jobs board feeds: %s" % len(got), file=sys.stderr)
     except Exception as e:
         print("board feeds: failed (%s)" % e, file=sys.stderr)
+
+    try:
+        got = fetch_sheet_sources()
+        incoming.extend(got)
+        print("jobs sheet sources: %s" % len(got), file=sys.stderr)
+    except Exception as e:
+        print("sheet sources: failed (%s)" % e, file=sys.stderr)
 
     try:
         got = fetch_bluesky_jobs(days=3)
@@ -437,27 +470,53 @@ def run_collect_jobs(no_linkedin=False, no_x=False):
         print("jobs validate (incoming): failed (%s)" % e, file=sys.stderr)
 
     store, inserted, updated = upsert_jobs(store, incoming)
-    closed = 0
+    closures = []
     if ats_ids:
-        store, n = drop_absent_ats(
+        store, removed = drop_absent_ats(
             store, ats_ids, board_prefixes=board_prefixes or None
         )
-        closed += n
+        if removed:
+            closures.append(("ats_absent", removed))
     if startup_ids:
-        store, n = drop_absent_source(store, "startupjobs", startup_ids)
-        closed += n
-    store, dropped = dedupe_linkedin_against_ats(store)
-    validated = 0
+        store, removed = drop_absent_source(store, "startupjobs", startup_ids)
+        if removed:
+            closures.append(("startupjobs_absent", removed))
+    store, deduped_items = dedupe_linkedin_against_ats(store)
+    if deduped_items:
+        closures.append(("linkedin_dedupe", deduped_items))
+    validated_items = []
     try:
         from kerning_lib.job_validate import validate_job_urls
 
-        store, validated = validate_job_urls(store)
-        closed += validated
+        store, validated_items = validate_job_urls(store)
+        if validated_items:
+            closures.append(("validate_dead", validated_items))
     except Exception as e:
         print("jobs validate: failed (%s)" % e, file=sys.stderr)
-    store, pruned = prune_jobs(store)
+    store, pruned_pairs = prune_jobs(store)
+    # prune_jobs returns (reason, item) pairs — group for the archive helper.
+    pruned_by_reason = {}
+    for reason, item in pruned_pairs:
+        pruned_by_reason.setdefault(reason, []).append(item)
+    for reason, items in pruned_by_reason.items():
+        closures.append((reason, items))
     store = sort_jobs(store)
     put_json(JOBS_PATH, store)
+    try:
+        from kerning_lib.jobs_history import archive_collect
+
+        archive_collect(store["items"], closures)
+    except Exception as e:
+        print("jobs history: failed (%s)" % e, file=sys.stderr)
+    # Match prior stderr/API counters: "closed" = board sync + dead URLs only.
+    dropped = len(deduped_items)
+    pruned = len(pruned_pairs)
+    validated = len(validated_items)
+    closed = sum(
+        len(items)
+        for reason, items in closures
+        if reason in ("ats_absent", "startupjobs_absent", "validate_dead")
+    )
     print(
         "jobs: upserted %s new, %s updated, closed %s, deduped %s, pruned %s, open %s"
         % (inserted, updated, closed, dropped, pruned, len(store["items"])),

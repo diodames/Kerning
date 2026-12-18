@@ -970,12 +970,23 @@ def load_accounts(path):
     return handles
 
 
-def load_bsky_accounts(path):
-    """Read Bluesky handles from a file. Custom domains (adactio.com) are fine."""
+def load_bsky_accounts(path, include_jobs=False):
+    """Read Bluesky handles from a file. Custom domains (adactio.com) are fine.
+
+    Lines after a `# jobs-only` marker are job-board bots. The article digest
+    skips them; the jobs collect passes include_jobs=True.
+    """
     handles, seen = [], set()
+    jobs_only = False
     with open(path, encoding="utf-8") as f:
         for line in f:
-            line = line.strip()
+            raw = line.strip()
+            if raw.lower().startswith("# jobs-only"):
+                jobs_only = True
+                continue
+            if jobs_only and not include_jobs:
+                continue
+            line = raw
             if not line or line.startswith("#"):
                 continue
             line = line.split()[0]

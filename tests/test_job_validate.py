@@ -133,8 +133,9 @@ class JobValidateTests(unittest.TestCase):
                 "posted_at": now.timestamp(),
             },
         ], now=now)
-        store, n = drop_dead_urls(store, ["designscramble:dead"])
-        self.assertEqual(n, 1)
+        store, removed = drop_dead_urls(store, ["designscramble:dead"])
+        self.assertEqual(len(removed), 1)
+        self.assertEqual(removed[0]["id"], "designscramble:dead")
         self.assertEqual([it["id"] for it in store["items"]], ["designscramble:live"])
 
     def test_denylist_blocks_reupsert(self):
@@ -166,10 +167,10 @@ class JobValidateTests(unittest.TestCase):
             "source": "designscramble",
             "posted_at": now.timestamp(),
         }], now=now)
-        store, n = apply_verdicts(store, {
+        store, removed = apply_verdicts(store, {
             "designscramble:wall": ("unverified", "https://careers.example.com/jobs/1"),
         })
-        self.assertEqual(n, 0)
+        self.assertEqual(removed, [])
         self.assertEqual(store["items"][0]["status"], "unverified")
 
     def test_linkedin_guest_live_is_ok(self):

@@ -112,7 +112,8 @@ class StartupJobsTests(unittest.TestCase):
             now=now,
         )
         store, closed = drop_absent_source(store, "startupjobs", ["startupjobs:1"])
-        self.assertEqual(closed, 1)
+        self.assertEqual(len(closed), 1)
+        self.assertEqual(closed[0]["id"], "startupjobs:2")
         ids = {it["id"] for it in store["items"]}
         self.assertEqual(ids, {"startupjobs:1", "greenhouse:figma:9"})
 

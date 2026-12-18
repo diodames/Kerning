@@ -581,7 +581,15 @@ for a personal reading list the practical risk is negligible.
 ## Jobs tab (Europe)
 
 The **Jobs** tab reads `jobs.json` (via `GET /api/jobs`), separate from the
-article digest. Collect fills it from:
+article digest. That file is the **live** board only: openings prune after 14
+days unseen or 30 days by `posted_at`. For analytics, each collect also writes a
+lifecycle ledger under `jobs/history/YYYY-MM.json` (one record per job id, with
+`first_seen` / `closed_at` / `close_reason`) and a daily rollup at
+`jobs/days/YYYY-MM-DD.stats.json` on the same `data` branch. Seed an empty
+ledger from the current board with
+`KERNING_DATA_DIR=… python scripts/seed_jobs_history.py`.
+
+Collect fills the live board from:
 
 1. **Company career boards** in `companies.txt` (`greenhouse:slug`,
    `ashby:slug`, `lever:slug`) — free public JSON, runs on every collect

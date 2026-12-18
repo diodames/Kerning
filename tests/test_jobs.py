@@ -47,7 +47,8 @@ class JobsStoreTests(unittest.TestCase):
             now - timedelta(days=20)
         ).strftime("%Y-%m-%dT%H:%M:%SZ")
         store, pruned = kj.prune_jobs(store, now=now, days=14)
-        self.assertEqual(pruned, 1)
+        self.assertEqual(len(pruned), 1)
+        self.assertEqual(pruned[0][0], "stale_prune")
         self.assertEqual(store["items"], [])
 
     def test_prune_old_posted_at(self):
@@ -74,7 +75,8 @@ class JobsStoreTests(unittest.TestCase):
         }], now=now)
         store["items"][0]["posted_at"] = (now - timedelta(days=40)).timestamp()
         store, pruned = kj.prune_jobs(store, now=now)
-        self.assertEqual(pruned, 1)
+        self.assertEqual(len(pruned), 1)
+        self.assertEqual(pruned[0][0], "age_prune")
         self.assertEqual(store["items"], [])
 
     def test_is_new_job(self):
@@ -118,7 +120,8 @@ class JobsStoreTests(unittest.TestCase):
         store, closed = kj.drop_absent_ats(
             store, ["greenhouse:figma:2"], board_prefixes={"greenhouse:figma"}
         )
-        self.assertEqual(closed, 1)
+        self.assertEqual(len(closed), 1)
+        self.assertEqual(closed[0]["id"], "greenhouse:figma:1")
         self.assertEqual([it["id"] for it in store["items"]], ["linkedin:9"])
 
         # Social-discovered boards we didn't query this run are kept.
@@ -138,7 +141,7 @@ class JobsStoreTests(unittest.TestCase):
         store, closed = kj.drop_absent_ats(
             store, [], board_prefixes={"greenhouse:figma"}
         )
-        self.assertEqual(closed, 0)
+        self.assertEqual(closed, [])
         self.assertEqual(len(store["items"]), 1)
 
     def test_dedupe_linkedin_loses_to_ats(self):
@@ -171,7 +174,8 @@ class JobsStoreTests(unittest.TestCase):
             ],
         }
         store, dropped = kj.dedupe_linkedin_against_ats(store)
-        self.assertEqual(dropped, 1)
+        self.assertEqual(len(dropped), 1)
+        self.assertEqual(dropped[0]["id"], "linkedin:1")
         self.assertEqual([it["source"] for it in store["items"]], ["ashby"])
 
     def test_design_title_filter(self):

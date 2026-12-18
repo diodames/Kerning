@@ -826,24 +826,32 @@
   #jobs-list .item:hover,
   #jobs-list .item:focus-within { z-index: 2; }
   #jobs-list .jobs-title-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.375rem 0.5rem;
+    display: block;
     max-width: 100%;
     overflow: visible;
   }
-  #jobs-list .jobs-title-name {
+  /* Inline so the mark follows the last word, including when the title wraps. */
+  #jobs-list .jobs-title-row .title {
+    display: inline;
+    width: auto;
+    max-width: none;
+    text-decoration-line: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 350ms cubic-bezier(0, 0, 0.2, 1);
+  }
+  #jobs-list .jobs-title-row .title::after {
+    content: none;
+  }
+  #jobs-list .jobs-title-marks {
     display: inline-flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     gap: 0.375rem;
-    min-width: 0;
-    max-width: 100%;
-  }
-  #jobs-list .jobs-title-row .title {
-    width: auto;
-    max-width: 100%;
+    flex-shrink: 0;
+    vertical-align: middle;
+    margin-inline-start: 0.5rem;
   }
   .job-unverified {
     position: relative;
@@ -2515,6 +2523,10 @@
     #saved-jobs-list .acts .text-act:focus-visible::after,
     .rd-bottom .text-act:hover::after,
     .rd-bottom .text-act:focus-visible::after { transform: scaleX(1); }
+    #jobs-list .jobs-title-row .title:hover,
+    #jobs-list .jobs-title-row .title:focus-visible {
+      text-decoration-color: currentColor;
+    }
     .seeds:hover .seed-resource { opacity: 0.32; }
     .seeds:hover .seed-resource:hover { opacity: 1; }
     .rkind a.seed-main:hover .seed-title,
@@ -2616,6 +2628,16 @@
       max-width: 100%;
     }
     .meta > span:first-child {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .meta:has(.meta-sources) > span:first-child {
+      flex: 1 1 0;
+    }
+    .meta-sources {
+      flex: 1.4 1 0;
       min-width: 0;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -3830,6 +3852,22 @@ function jobsVisible() {
   return items;
 }
 
+/** Rows the nav may advertise. Unsigned visitors only see the first 12. */
+function jobsNavCount() {
+  if (jobsStatus !== "ready") return 0;
+  const n = jobsVisible().length;
+  if (!n) return 0;
+  if (!accountUser()) return Math.min(n, JOBS_UNSIGNED_LIMIT);
+  return n;
+}
+
+function syncJobsTabLabel() {
+  const jobsBtn = document.querySelector('[data-tab="jobs"]');
+  if (!jobsBtn) return;
+  const n = jobsNavCount();
+  jobsBtn.textContent = "Jobs" + (n ? " (" + n + ")" : "");
+}
+
 async function loadJobs() {
   if (jobsStatus === "loading") return;
   jobsStatus = "loading";
@@ -3854,7 +3892,9 @@ async function loadJobs() {
     jobsStatus = "error";
   }
   if (jobsStatus === "ready") pruneJobsSeen();
+  syncJobsTabLabel();
   if (tab === "jobs") render();
+  else syncSelDots();
 }
 
 function setJobsGate(html) {
@@ -3886,9 +3926,10 @@ function renderJobs() {
   const statusEl = document.getElementById("jobs-status");
   const listEl = document.getElementById("jobs-list");
   if (!statusEl || !listEl) return;
+  syncJobsTabLabel();
   const foot = document.getElementById("footer-note");
   if (foot) {
-    foot.textContent = "Design roles in Europe from company career pages and LinkedIn. Opens on the site.";
+    foot.textContent = "Collection of europe jobs.";
   }
   if (jobsStatus === "loading" || jobsStatus === "idle") {
     statusEl.innerHTML = '<p class="note load-copy"><span class="load-copy-text">Opening jobs\u2026</span></p>';
@@ -3910,10 +3951,6 @@ function renderJobs() {
   ensureJobsSheetFilters();
   const visible = jobsVisible();
   syncJobsFilterBadges(visible.length);
-  const jobsBtn = document.querySelector('[data-tab="jobs"]');
-  if (jobsBtn && tab === "jobs" && jobsStatus === "ready") {
-    jobsBtn.textContent = "Jobs" + (visible.length ? " (" + visible.length + ")" : "");
-  }
   if (!all.length) {
     statusEl.innerHTML = '<div class="empty"><h2>No open roles yet.</h2>'
       + '<p class="note">New roles show up after the next collect from career pages and LinkedIn.</p></div>';
@@ -4015,16 +4052,16 @@ function renderJobs() {
       ? '<span class="badge badge--secondary" data-slot="badge">New</span>'
       : "";
     const saved = isSaved(it);
+    const marks = (unverified || freshBadge)
+      ? ('<span class="jobs-title-marks">' + unverified + freshBadge + "</span>")
+      : "";
     return '<li class="item item--plain">'
       + '<div class="body">'
       + '<div class="jobs-title-row">'
-      + '<span class="jobs-title-name">'
       + '<a class="title" href="' + esc(it.url) + '" data-id="' + esc(String(it.id))
       + '" target="_blank" rel="noopener">'
       + esc(it.title) + "</a>"
-      + unverified
-      + "</span>"
-      + freshBadge
+      + marks
       + "</div>"
       + (meta ? '<div class="meta">' + meta + "</div>" : "")
       + '<div class="acts">'
@@ -4046,6 +4083,38 @@ function renderJobs() {
     }
     listEl.addEventListener("click", onJobTitleOpen);
     listEl.addEventListener("auxclick", onJobTitleOpen);
+    function clearUnverifiedTipFit(tip) {
+      if (!tip || !tip.style) return;
+      tip.style.left = "";
+      tip.style.right = "";
+      tip.style.transform = "";
+    }
+    function fitUnverifiedTip(btn) {
+      const tip = btn && btn.querySelector(".job-unverified-tip");
+      if (!tip) return;
+      clearUnverifiedTipFit(tip);
+      const margin = 8;
+      const vw = window.innerWidth;
+      const tr = tip.getBoundingClientRect();
+      let dx = 0;
+      if (tr.right > vw - margin) dx = (vw - margin) - tr.right;
+      if (tr.left + dx < margin) dx = margin - tr.left;
+      if (dx) tip.style.transform = "translateX(calc(-50% + " + dx + "px))";
+    }
+    function onUnverifiedShow(e) {
+      const btn = e.target.closest && e.target.closest(".job-unverified");
+      if (!btn) return;
+      fitUnverifiedTip(btn);
+    }
+    listEl.addEventListener("focusin", onUnverifiedShow);
+    listEl.addEventListener("pointerenter", onUnverifiedShow, true);
+    listEl.addEventListener("click", onUnverifiedShow);
+    listEl.addEventListener("focusout", function (e) {
+      const btn = e.target.closest && e.target.closest(".job-unverified");
+      if (!btn) return;
+      const tip = btn.querySelector(".job-unverified-tip");
+      if (tip) clearUnverifiedTipFit(tip);
+    });
   }
 }
 let tastePane = "taste";
@@ -7112,7 +7181,8 @@ function itemHTML(item, i) {
     + esc(item.id) + '">' + formatTitle(item.title) + "</a>"
     + '<p class="meta"><span>' + esc(dom) + "</span>"
     + (item.sources && item.sources.length > 1
-        ? '<span class="meta-sources">' + esc(item.sources.join(" + ")) + "</span>" : "")
+        ? '<span class="meta-sources" title="' + esc(item.sources.join(" + ")) + '">'
+          + esc(item.sources.join(" + ")) + "</span>" : "")
     + '<span class="meta-run">' + run.join("") + "</span></p>"
     + why
     + '<div class="acts">'
@@ -8237,11 +8307,7 @@ function render() {
 
   const q = ranked.filter((it) => !profile.ratings[it.id]).length;
   document.querySelector('[data-tab="digest"]').textContent = "Digest" + (q ? " (" + q + ")" : "");
-  const jobsBtn = document.querySelector('[data-tab="jobs"]');
-  if (jobsBtn) {
-    const n = jobsVisible().length;
-    jobsBtn.textContent = "Jobs" + (jobsStatus === "ready" && n ? " (" + n + ")" : "");
-  }
+  syncJobsTabLabel();
   document.querySelector('[data-tab="saved"]').textContent =
     "Saved" + (profile.saved.length ? " (" + profile.saved.length + ")" : "");
 

@@ -35,6 +35,16 @@ def stats_path(date_str):
     return "kerning/days/%s.stats.json" % date_str
 
 
+def jobs_history_path(yyyy_mm):
+    """Monthly lifecycle ledger for design job listings (analytics)."""
+    return "kerning/jobs/history/%s.json" % yyyy_mm
+
+
+def jobs_stats_path(date_str):
+    """Daily jobs rollup (open/new/closed counts + facet breakdowns)."""
+    return "kerning/jobs/days/%s.stats.json" % date_str
+
+
 def _data_dir():
     return os.environ.get("KERNING_DATA_DIR") or ""
 

@@ -800,24 +800,28 @@ def find_url_verdicts(items, max_workers=6, timeout=12, use_apify=True):
 
 
 def drop_dead_urls(store, dead_ids):
+    """Remove dead ids. Returns (store, removed_items)."""
     from kerning_lib.jobs import normalize_jobs
 
     store = normalize_jobs(store)
     dead = set(dead_ids or [])
     if not dead:
-        return store, 0
-    kept, n = [], 0
+        return store, []
+    kept, removed = [], []
     for it in store["items"]:
         if it["id"] in dead:
-            n += 1
+            removed.append(dict(it))
             continue
         kept.append(it)
     store["items"] = kept
-    return store, n
+    return store, removed
 
 
 def apply_verdicts(store, verdicts):
-    """Drop dead ids, set status open/unverified, extend denylist."""
+    """Drop dead ids, set status open/unverified, extend denylist.
+
+    Returns (store, removed_items).
+    """
     from kerning_lib.jobs import normalize_jobs
 
     store = normalize_jobs(store)
@@ -827,7 +831,7 @@ def apply_verdicts(store, verdicts):
             dead_ids.append(jid)
             if url:
                 dead_urls.append(url)
-    store, n = drop_dead_urls(store, dead_ids)
+    store, removed = drop_dead_urls(store, dead_ids)
     by_id = {it["id"]: it for it in store["items"]}
     for jid, (verdict, _url) in (verdicts or {}).items():
         if jid not in by_id:
@@ -838,7 +842,7 @@ def apply_verdicts(store, verdicts):
             by_id[jid]["status"] = "open"
     store["items"] = list(by_id.values())
     store["dead_urls"] = remember_dead(store.get("dead_urls"), dead_urls)
-    return store, n
+    return store, removed
 
 
 def filter_incoming(rows, dead_map):
@@ -872,16 +876,20 @@ def filter_incoming(rows, dead_map):
 
 
 def validate_job_urls(store, max_workers=6, use_apify=True):
-    """Probe store URLs; drop dead, badge unverified, update denylist."""
+    """Probe store URLs; drop dead, badge unverified, update denylist.
+
+    Returns (store, removed_items).
+    """
     store = dict(store or {})
     items = store.get("items") or []
     candidates = [it for it in items if needs_url_check(it)]
     verdicts = find_url_verdicts(
         candidates, max_workers=max_workers, use_apify=use_apify
     )
-    store, n = apply_verdicts(store, verdicts)
+    store, removed = apply_verdicts(store, verdicts)
     print(
-        "jobs validate: checked %s, dropped %s dead URLs" % (len(candidates), n),
+        "jobs validate: checked %s, dropped %s dead URLs"
+        % (len(candidates), len(removed)),
         file=sys.stderr,
     )
-    return store, n
+    return store, removed

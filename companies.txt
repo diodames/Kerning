@@ -1,5 +1,6 @@
 # Company career boards for Kerning Jobs (Europe / remote-friendly design orgs).
-# Format: greenhouse:slug | ashby:slug | lever:slug
+# Format: greenhouse:slug | ashby:slug | lever:slug | workable:slug
+#         personio:slug | teamtailor:slug | recruitee:slug | smartrecruiters:slug
 # One per line. Comments and blank lines are ignored.
 
 # Design tools & product
@@ -111,3 +112,10 @@ ashby:uipath
 ashby:splitmetrics
 greenhouse:readdle70
 greenhouse:flix
+
+# Career-site platforms sheet (tested public feeds, 18 Dec 2026)
+workable:european-dynamics
+personio:personio
+teamtailor:appsfactory
+recruitee:bunq
+smartrecruiters:Ubisoft2
