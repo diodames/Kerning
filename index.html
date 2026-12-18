@@ -2029,6 +2029,7 @@
   }
   #view-account #account-pane-settings .taste-primer { margin-bottom: 20px; }
   #view-account #account-panes .chip[hidden] { display: none !important; }
+  #account-pane-analytics #analytics-panes-wrap { margin: 0 0 28px; }
   #account-pane-analytics .an-lede {
     margin: 0 0 28px;
     font-size: var(--text-meta);
@@ -3206,8 +3207,8 @@ const {
   JOB_LOC_LABELS, JOB_LOC_ORDER, jobRoleKeys, jobSeniorityKey, jobLocationKeys,
 } = KerningJobs;
 const {
-  jobsAnalytics, digestAnalytics, jobsHTML: analyticsJobsHTML, digestHTML: analyticsDigestHTML,
-  historyHTML: analyticsHistoryHTML,
+  jobsAnalytics, digestAnalytics,   jobsHTML: analyticsJobsHTML, digestHTML: analyticsDigestHTML,
+  jobsHistoryHTML: analyticsJobsHistoryHTML, closeHistoryHTML: analyticsCloseHistoryHTML,
 } = KerningAnalytics;
 
 /* ---------------------------------------------------------------- */
@@ -4329,6 +4330,8 @@ function renderJobs() {
 }
 let tastePane = "taste";
 let accountPane = "taste"; // sources | taste | account | analytics
+let analyticsTopic = "jobs"; // jobs | digest
+const ANALYTICS_TOPICS = ["jobs", "digest"];
 let analyticsHistory = null; // null | {loading} | payload | {error}
 let analyticsHistoryReq = 0;
 let scrollAccountNewsletter = false;
@@ -6304,17 +6307,91 @@ function ensureAnalyticsHistory() {
     });
 }
 
-function renderAnalytics() {
-  const el = document.getElementById("account-pane-analytics");
-  if (!el) return;
-  if (!isAdminUser()) {
-    el.innerHTML = "";
+function analyticsPanesHTML() {
+  return '<div class="controls" id="analytics-panes-wrap">'
+    + '<div class="range" id="analytics-panes" role="radiogroup" aria-label="Analytics">'
+    + '<button type="button" class="chip' + (analyticsTopic === "jobs" ? " on" : "")
+    + '" role="radio" aria-checked="' + (analyticsTopic === "jobs" ? "true" : "false")
+    + '" data-analytics-topic="jobs">Jobs</button>'
+    + '<button type="button" class="chip' + (analyticsTopic === "digest" ? " on" : "")
+    + '" role="radio" aria-checked="' + (analyticsTopic === "digest" ? "true" : "false")
+    + '" data-analytics-topic="digest">Digest</button>'
+    + '<span class="sel-dot" aria-hidden="true"></span></div></div>';
+}
+
+function setAnalyticsTopicChips() {
+  document.querySelectorAll("#analytics-panes .chip").forEach(function (c) {
+    const on = c.dataset.analyticsTopic === analyticsTopic;
+    c.classList.toggle("on", on);
+    c.setAttribute("aria-checked", on ? "true" : "false");
+  });
+}
+
+function applyAnalyticsTopic(topic) {
+  if (ANALYTICS_TOPICS.indexOf(topic) < 0 || topic === analyticsTopic) return;
+  analyticsTopic = topic;
+  setAnalyticsTopicChips();
+  moveSelDot(document.getElementById("analytics-panes"), true);
+  renderAnalyticsBody();
+}
+
+function bindAnalyticsPanes() {
+  const panes = document.getElementById("analytics-panes");
+  if (!panes) return;
+  panes.onclick = function (e) {
+    const b = e.target.closest("[data-analytics-topic]");
+    if (!b) return;
+    applyAnalyticsTopic(b.dataset.analyticsTopic);
+  };
+  panes.onkeydown = function (e) {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const chips = Array.from(panes.querySelectorAll("[data-analytics-topic]"));
+    const i = chips.findIndex(function (c) { return c.classList.contains("on"); });
+    if (i < 0 || !chips.length) return;
+    const next = chips[(i + (e.key === "ArrowRight" ? 1 : -1) + chips.length) % chips.length];
+    next.focus();
+    applyAnalyticsTopic(next.dataset.analyticsTopic);
+    e.preventDefault();
+  };
+}
+
+function analyticsHistoryGate() {
+  if (!analyticsHistory || analyticsHistory === "loading") {
+    return '<p class="note">Loading history\u2026</p>';
+  }
+  if (analyticsHistory.error) {
+    return '<p class="note">Couldn\u2019t load history (' + esc(String(analyticsHistory.error)) + ").</p>";
+  }
+  return "";
+}
+
+function renderAnalyticsBody() {
+  const body = document.getElementById("analytics-topic-body");
+  if (!body) return;
+
+  if (analyticsTopic === "digest") {
+    let historyBody = analyticsHistoryGate();
+    if (!historyBody) {
+      historyBody = analyticsCloseHistoryHTML(analyticsHistory.close_days, esc);
+    }
+    let digestBody = "";
+    if (!digestPack) {
+      digestBody = '<p class="note">Digest packs are still loading.</p>';
+    } else {
+      digestBody = analyticsDigestHTML(digestAnalytics(digestPack), esc);
+    }
+    body.innerHTML = '<section class="tsec" aria-labelledby="analytics-history-h">'
+      + '<h2 id="analytics-history-h">Over time</h2>'
+      + historyBody
+      + "</section>"
+      + '<section class="tsec tsec--ruled" aria-labelledby="analytics-digest-h">'
+      + '<h2 id="analytics-digest-h">Digest packs now</h2>'
+      + digestBody
+      + "</section>";
     return;
   }
 
   if (jobsStatus === "idle") loadJobs();
-  ensureAnalyticsHistory();
-
   let jobsBody = "";
   if (jobsStatus === "loading" || jobsStatus === "idle") {
     jobsBody = '<p class="note">Loading the jobs board\u2026</p>';
@@ -6338,33 +6415,39 @@ function renderAnalytics() {
     jobsBody = analyticsJobsHTML(stats, esc);
   }
 
-  let historyBody = "";
-  if (!analyticsHistory || analyticsHistory === "loading") {
-    historyBody = '<p class="note">Loading history\u2026</p>';
-  } else {
-    historyBody = analyticsHistoryHTML(analyticsHistory, esc);
+  let historyBody = analyticsHistoryGate();
+  if (!historyBody) {
+    historyBody = analyticsJobsHistoryHTML(analyticsHistory.jobs_days, esc);
   }
 
-  let digestBody = "";
-  if (!digestPack) {
-    digestBody = '<p class="note">Digest packs are still loading.</p>';
-  } else {
-    digestBody = analyticsDigestHTML(digestAnalytics(digestPack), esc);
-  }
-
-  el.innerHTML = '<p class="an-lede">Day-over-day graphs for digest planning, plus a live board snapshot. Admin only.</p>'
-    + '<section class="tsec" aria-labelledby="analytics-history-h">'
+  body.innerHTML = '<section class="tsec" aria-labelledby="analytics-history-h">'
     + '<h2 id="analytics-history-h">Over time</h2>'
     + historyBody
     + "</section>"
     + '<section class="tsec tsec--ruled" aria-labelledby="analytics-jobs-h">'
     + '<h2 id="analytics-jobs-h">Jobs board now</h2>'
     + jobsBody
-    + "</section>"
-    + '<section class="tsec tsec--ruled" aria-labelledby="analytics-digest-h">'
-    + '<h2 id="analytics-digest-h">Digest packs now</h2>'
-    + digestBody
     + "</section>";
+}
+
+function renderAnalytics() {
+  const el = document.getElementById("account-pane-analytics");
+  if (!el) return;
+  if (!isAdminUser()) {
+    el.innerHTML = "";
+    return;
+  }
+
+  if (jobsStatus === "idle") loadJobs();
+  ensureAnalyticsHistory();
+  if (ANALYTICS_TOPICS.indexOf(analyticsTopic) < 0) analyticsTopic = "jobs";
+
+  el.innerHTML = '<p class="an-lede">Day-over-day graphs for digest planning, plus a live snapshot. Admin only.</p>'
+    + analyticsPanesHTML()
+    + '<div id="analytics-topic-body"></div>';
+  bindAnalyticsPanes();
+  renderAnalyticsBody();
+  moveSelDot(document.getElementById("analytics-panes"), false);
 }
 
 function renderAccount() {
@@ -8567,6 +8650,7 @@ function selDotGroups() {
     document.getElementById("cadence"),
     document.getElementById("range"),
     document.getElementById("account-panes"),
+    document.getElementById("analytics-panes"),
     document.getElementById("saved-panes"),
   ].concat(Array.from(document.querySelectorAll(".net")));
 }
