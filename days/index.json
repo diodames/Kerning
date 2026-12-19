@@ -1,323 +1,6 @@
 {
-  "updated_at": "2026-12-18T02:15:18.133569+00:00",
+  "updated_at": "2026-12-19T02:05:18.356721+00:00",
   "days": {
-    "2026-10-09": {
-      "items": [
-        {
-          "id": "dd3d9f61bef8",
-          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.5.1",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.1",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791577000,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.744,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "23e1a71d1a81",
-          "title": "AI-generated UI is fast design, not UX",
-          "url": "https://uxdesign.cc/ai-generated-ui-is-fast-design-not-ux-855ca8abcd28?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ai-generated-ui-is-fast-design-not-ux-855ca8abcd28?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791501370,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 4.572,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "8cb5a7ed0686",
-          "title": "Spectrum (Adobe) — React Spectrum S2 1.8.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.8.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.8.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791515159,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.31,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "98ada552f7b2",
-          "title": "A design system is what it does",
-          "url": "https://matthenry.fyi/posts/a-system-is-what-it-does/",
-          "hn": "https://matthenry.fyi/posts/a-system-is-what-it-does/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791531077,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.736,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "dd3d9f61bef8",
-          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.5.1",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.1",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791577000,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.744,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "23e1a71d1a81",
-          "title": "AI-generated UI is fast design, not UX",
-          "url": "https://uxdesign.cc/ai-generated-ui-is-fast-design-not-ux-855ca8abcd28?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ai-generated-ui-is-fast-design-not-ux-855ca8abcd28?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791501370,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 4.572,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "8cb5a7ed0686",
-          "title": "Spectrum (Adobe) — React Spectrum S2 1.8.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.8.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fs2%401.8.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791515159,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.31,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "5208b67d8e92",
-          "title": "Spectrum (Adobe) — React Aria Components v1.22.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.22.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.22.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791515253,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.31,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "28a463b32cd3",
-          "title": "Spectrum (Adobe) — @react-spectrum/ai@0.5.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-spectrum%2Fai%400.5.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791411908,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.92,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "61ef74abcd0c",
-          "title": "Spectrum (Adobe) — react-aria@3.53.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.53.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/react-aria%403.53.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791411908,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.92,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "a715f1b93e1e",
-          "title": "Spectrum (Adobe) — @react-aria/optimize-locales-plugin@2.1.0",
-          "url": "https://github.com/adobe/react-spectrum/releases/tag/%40react-aria%2Foptimize-locales-plugin%402.1.0",
-          "hn": "https://github.com/adobe/react-spectrum/releases/tag/%40react-aria%2Foptimize-locales-plugin%402.1.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791411908,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 3.92,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "98ada552f7b2",
-          "title": "A design system is what it does",
-          "url": "https://matthenry.fyi/posts/a-system-is-what-it-does/",
-          "hn": "https://matthenry.fyi/posts/a-system-is-what-it-does/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791531077,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.736,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "a017a7e6b7d1",
-          "title": "Are synthetic users (really) the future of UX research?",
-          "url": "https://uxdesign.cc/are-synthetic-users-really-the-future-of-ux-research-fd76fcb479ec?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/are-synthetic-users-really-the-future-of-ux-research-fd76fcb479ec?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791501402,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.238,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "66d9bdbc4e0c",
-          "title": "Standards In Progress: Making Video Posters Accessible, Responsive, and an Element | Scott Jehl, Web Designer/Developer",
-          "url": "https://scottjehl.com/posts/responsive-accessible-poster/",
-          "hn": "https://bsky.app/profile/scottjehl.com/post/3mxemq2wd7223",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791468105,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 2.827,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "59ceed286c0d",
-          "title": "Here's Issue 346 of CSS Layout News!",
-          "url": "https://csslayout.news/a/3mxc6txvaw323-issue-346",
-          "hn": "https://bsky.app/profile/rachelandrew.co.uk/post/3mxdzhauqpj25",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791447405,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.754,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "rachelandrew.co.uk"
-          ]
-        },
-        {
-          "id": "109ee9eaab5f",
-          "title": "SpotCheck: an Accessibility Bookmarklet Toolkit",
-          "url": "https://www.spotcheck.tools/?mc_cid=d93b79b2b1&mc_eid=abc73093e4",
-          "hn": "https://bsky.app/profile/meryl.bsky.social/post/3mwt6qbng6i2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1790868963,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.005,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "a9b678af0fd6",
-          "title": "The Future of CSS: Target Multiple Classes with the Class Prefix Selector",
-          "url": "https://www.bram.us/2026/08/20/the-future-of-css-target-multiple-classes-with-the-class-prefix-selector/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3mxc7k25s6l2a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1791385222,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 0.927,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        }
-      ],
-      "pool": 433,
-      "kept": 4,
-      "dropped": {
-        "already_closed": 24,
-        "lexicon": 164,
-        "below_threshold": 193,
-        "patch": 14,
-        "prerelease": 3,
-        "no_title": 22
-      }
-    },
     "2026-10-10": {
       "items": [
         {
@@ -16621,6 +16304,280 @@
         "patch": 1,
         "prerelease": 7,
         "already_closed": 1
+      }
+    },
+    "2026-12-18": {
+      "items": [
+        {
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797616800,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797616800,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0ebe7e7f2fd5",
+          "title": "26 lists that explain 2026",
+          "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582945,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "613c0dc645e7",
+          "title": "Yesterpedia",
+          "url": "https://yesterpedia.puntofisso.net/",
+          "hn": "https://yesterpedia.puntofisso.net/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582870,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "677c0e35fb16",
+          "title": "Nospeaker",
+          "url": "https://github.com/os6/nospeaker",
+          "hn": "https://github.com/os6/nospeaker",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582678,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.403,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "5ebee6e73f87",
+          "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4vkwj67yc26",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797547847,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.613,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "49b41dcffd3d",
+          "title": "The “jigglenomics” of GTA VI",
+          "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797545181,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.401,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "932ccae058fd",
+          "title": "The safe AI choice means paying a premium to fall behind",
+          "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797544977,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.4,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "1032a02f54cb",
+          "title": "The State of Video Accessibility in 2026",
+          "url": "https://www.24a11y.com/2026/the-state-of-video-accessibility-in-2026/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4orlencal22",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797314470,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.101,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        }
+      ],
+      "pool": 63,
+      "kept": 4,
+      "dropped": {
+        "below_threshold": 32,
+        "lexicon": 19,
+        "prerelease": 1
       }
     }
   }

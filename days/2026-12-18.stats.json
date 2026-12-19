@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-18",
+  "pool": 63,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 32,
+    "lexicon": 19,
+    "prerelease": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "title": "That typeface could be hazardous to your driving",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://turf.build/get-started/",
+      "title": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://whiteboard.build/",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/dbos-inc/dbos-transact-rust",
+      "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sofatofu.com/",
+      "title": "Show HN: Sofatofu, a CRM not designed for humans",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://wordgap.app/",
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "title": "5 years and 100Gb of offline web browsing",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.19",
+      "title": "Carbon (IBM) — v12.0.0-beta.19",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=d6sUfXz84ig",
+      "title": "Why everyone is (still) Big Mad about Harry Potter",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.reddit.com/r/ImaginaryMonsters/s/GnEdqxi5zQ",
+      "title": "Source: www.reddit.com/r/ImaginaryM...",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://store.steampowered.com/app/2941710/Project_Silverfish/?beta=0",
+      "title": "Save 30% on Project Silverfish on Steam",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "title": "TikTok fined $2B in Europe over addictive design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.triplelog.com/a-game-ai-written-in-z-index/",
+      "title": "Creating an AI Opponent with CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50947039",
+      "title": "Halucination is still golden in SOTA LLMs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.w3.org/TR/REC-CSS1/",
+      "title": "Cascading Style Sheets, level 1",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://vibehardware.dev",
+      "title": "Show HN: VibeHardware – Create a hardware in AR in realtime using voice",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50947925",
+      "title": "Roast my workflow: I force my frontier models to work with local models",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://snewpapers.com/connect",
+      "title": "Show HN: Extracting the Library of Congress' Newspapers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://productpicnic.com/archive/leave-futurelessness-behind/",
+      "title": "In 2027, leave futurelessness behind",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://piccalil.li/the-index/211/",
+      "title": "The Index: Issue #211",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://piccalil.li/blog/the-open-source-design-stack/",
+      "title": "The open source design stack",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/google/playground-elements?tab=readme-ov-file#playground-code-editor",
+      "title": "GitHub - google/playground-elements: Serverless coding environments for the web.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50955234",
+      "title": "Ask HN: Freshbooks Outage, and Alternatives",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/emnlmn/undertone",
+      "title": "Show HN: Transcribe you meeting in real time on Mac",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/rcarmo/rexweb",
+      "title": "Show HN: Rexweb",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://uxdesign.cc/anatomy-of-an-electronic-toy-wildfire-pinball-f51eb9920b20",
+      "title": "Designing an electronic toy – Wildfire Pinball (2020)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "title": "Who's responsible for what an AI agent does with your money? No one's sure",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://learnsystem.design/",
+      "title": "Learn System Design by Running It",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sapphire-lang.org/playground/",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://socketindex.com/",
+      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/mmajoris/firma",
+      "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://femto.style",
+      "title": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://zelvet.com/World",
+      "title": "Show HN: Writing is thinking, improve yours and socialize in your own modern MUD",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/juralle/nery",
+      "title": "Show HN: Nery – Local screen and audio memory for Windows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/vectorlens/imap-mail-mcp",
+      "title": "Show HN: Email MCP server for Claude and ChatGPT – works with any IMAP mailbox",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.politico.com/news/2026/12/17/nyc-becomes-first-american-city-to-regulate-amazon-delivery-operations-01218893",
+      "title": "NYC becomes first American city to regulate Amazon delivery operations\n\npoliti.co/4BDA0jd",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.rawsignal.ca/newsletter-archive/what-are-you-doing-about-the-morale-problem/",
+      "title": "What are you doing about the morale problem? - Johnathan & Melissa Nightingale",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-del-element/",
+      "title": "The del element",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/courses/",
+      "title": "Online Courses • Josh W. Comeau",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/18/",
+      "title": "Conditionally loading images - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/da/f9/KqTaPANO.gif?hh=278&ww=498&mp4=rwoIxB15KYS4&webm=jBjCKESKiAq6",
+      "title": "The Mask Dancing",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://alvaromontoro.com/blog/68119/html-stock-market-portfolio",
+      "title": "Can the Web Beat Wall Street? Introducing the HTML Stock Market Portfolio",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/hridaya423/kelvin",
+      "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://metarank.co/",
+      "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://rewindvm.dev/",
+      "title": "Show HN: Rewind – A deterministic VM finding bugs and replaying execution",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/laros-labs/canon",
+      "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "title": "Show HN: Assert – A new way to review software",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957580",
+      "title": "As a swe what do you do in a year?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://telosplatforms.com/products/distribution-factory",
+      "title": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://igorsyrbu.github.io/openboard/",
+      "title": "OpenBoard · A local project manager for the Mac",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957745",
+      "title": "Claude Code is killing the Clean Code star",
+      "reason": "below_threshold"
+    }
+  ]
+}

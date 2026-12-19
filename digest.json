@@ -1,217 +1,200 @@
 {
-  "generated_at": "2026-12-18T02:15:18.146240+00:00",
+  "generated_at": "2026-12-19T02:05:18.374582+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "17 December 2026",
-      "period_start": "2026-12-17",
-      "period_end": "2026-12-17",
+      "label": "18 December 2026",
+      "period_start": "2026-12-18",
+      "period_end": "2026-12-18",
       "items": [
         {
-          "id": "e92f8f9a3279",
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4uq2ixufc27",
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797494400,
+          "created_at_i": 1797616800,
           "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.791,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "090fd4464bae",
-          "title": "Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion",
-          "url": "https://evatype.dev/",
-          "hn": "https://news.ycombinator.com/item?id=50937635",
-          "points": 6,
-          "comments": 5,
-          "created_at_i": 1797522486,
-          "sources": [
-            "Hacker News"
+            "NN/g"
           ],
           "sharers": 0,
-          "score": 3.243,
-          "why": []
-        },
-        {
-          "id": "c69b89eae5a2",
-          "title": "The Unsexier Gap in Design Systems",
-          "url": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "hn": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796993132,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 2.95,
+          "score": 3.644,
           "why": [
-            "editor's pick at Slot Machine"
+            "editor's pick at NN/g"
           ]
         },
         {
-          "id": "021f284845b5",
-          "title": "You can have power over AI’s presence in your life",
-          "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
-          "hn": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797495965,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.401,
+          "score": 3.402,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "e92f8f9a3279",
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4uq2ixufc27",
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797494400,
+          "created_at_i": 1797616800,
           "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.791,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "090fd4464bae",
-          "title": "Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion",
-          "url": "https://evatype.dev/",
-          "hn": "https://news.ycombinator.com/item?id=50937635",
-          "points": 6,
-          "comments": 5,
-          "created_at_i": 1797522486,
-          "sources": [
-            "Hacker News"
+            "NN/g"
           ],
           "sharers": 0,
-          "score": 3.243,
-          "why": []
-        },
-        {
-          "id": "c69b89eae5a2",
-          "title": "The Unsexier Gap in Design Systems",
-          "url": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "hn": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796993132,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 2.95,
+          "score": 3.644,
           "why": [
-            "editor's pick at Slot Machine"
+            "editor's pick at NN/g"
           ]
         },
         {
-          "id": "021f284845b5",
-          "title": "You can have power over AI’s presence in your life",
-          "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
-          "hn": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797495965,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.401,
+          "score": 3.402,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "d03da1db0c7c",
-          "title": "The most interesting question in the world right now",
-          "url": "https://michaelrbock.com/most/",
-          "hn": "https://michaelrbock.com/most/",
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797495878,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "0ebe7e7f2fd5",
+          "title": "26 lists that explain 2026",
+          "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582945,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.4,
+          "score": 2.404,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "82fe758795bd",
-          "title": "Evidence from scaling agents at Anthropic",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "hn": "https://www.anthropic.com/institute/scaling-agents",
+          "id": "613c0dc645e7",
+          "title": "Yesterpedia",
+          "url": "https://yesterpedia.puntofisso.net/",
+          "hn": "https://yesterpedia.puntofisso.net/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797495832,
+          "created_at_i": 1797582870,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.4,
+          "score": 2.404,
           "why": [
             "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "674e5c90342f",
-          "title": "Drawably",
-          "url": "https://www.drawably.dev/",
-          "hn": "https://www.drawably.dev/",
+          "id": "677c0e35fb16",
+          "title": "Nospeaker",
+          "url": "https://github.com/os6/nospeaker",
+          "hn": "https://github.com/os6/nospeaker",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797495796,
+          "created_at_i": 1797582678,
           "sources": [
             "Sidebar"
           ],
           "sharers": 0,
-          "score": 2.4,
+          "score": 2.403,
           "why": [
             "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "e1a8f67e6a14",
-          "title": "Primer (GitHub) — @primer/react@38.50.0",
-          "url": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.50.0",
-          "hn": "https://github.com/primer/react/releases/tag/%40primer%2Freact%4038.50.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797465271,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 2.232,
-          "why": [
-            "editor's pick at Design systems"
           ]
         },
         {
@@ -226,46 +209,12 @@
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 2.195,
+          "score": 1.613,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "42c98e107086",
-          "title": "Agency in the age of agents",
-          "url": "https://lg.substack.com/p/agency-in-the-age-of-agents",
-          "hn": "https://lg.substack.com/p/agency-in-the-age-of-agents",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797447934,
-          "sources": [
-            "The Looking Glass"
-          ],
-          "sharers": 0,
-          "score": 2.153,
-          "why": [
-            "editor's pick at The Looking Glass"
-          ]
-        },
-        {
-          "id": "ddfeff6012a5",
-          "title": "December 7 - December 13 Round Up: Prompt-Driven Design, AI Decision Checklists, Building Your Own Tools",
-          "url": "https://aiforux.substack.com/p/december-7-december-13-round-up-prompt",
-          "hn": "https://aiforux.substack.com/p/december-7-december-13-round-up-prompt",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797191135,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.01,
-          "why": [
-            "editor's pick at AI for UX Substack"
           ]
         },
         {
@@ -280,7 +229,7 @@
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.971,
+          "score": 1.401,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -297,182 +246,29 @@
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.969,
+          "score": 1.4,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "6bb7d3b39106",
-          "title": "A Changing Design Industry, and a Few Things I’m Grateful For",
-          "url": "https://weandthecolor.substack.com/p/a-changing-design-industry-and-a",
-          "hn": "https://weandthecolor.substack.com/p/a-changing-design-industry-and-a",
+          "id": "1032a02f54cb",
+          "title": "The State of Video Accessibility in 2026",
+          "url": "https://www.24a11y.com/2026/the-state-of-video-accessibility-in-2026/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4orlencal22",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1796911945,
-          "sources": [
-            "WE AND THE COLOR's Substack"
-          ],
-          "sharers": 0,
-          "score": 1.942,
-          "why": [
-            "editor's pick at WE AND THE COLOR's Substack"
-          ]
-        },
-        {
-          "id": "7362b8e4f830",
-          "title": "Agentic Ontologies Explained",
-          "url": "https://departmentofproduct.substack.com/p/agentic-ontologies-explained",
-          "hn": "https://departmentofproduct.substack.com/p/agentic-ontologies-explained",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797347495,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.855,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "16ac8d8e24f6",
-          "title": "Remixable Scrollytelling With Animation Timelines",
-          "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4sav53yfaym",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797433961,
+          "created_at_i": 1797314470,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.83,
+          "score": 1.101,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "dd76c5cc19e5",
-          "title": "Automating the boring work is the lazy use of AI",
-          "url": "https://designsystemscollective.substack.com/p/automating-the-boring-work-is-the",
-          "hn": "https://designsystemscollective.substack.com/p/automating-the-boring-work-is-the",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797228093,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.701,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "eb740ca94c20",
-          "title": "🔵 CEO calls this “the hardest year in Canva’s history”",
-          "url": "https://departmentofproduct.substack.com/p/ceo-calls-this-the-hardest-year-in",
-          "hn": "https://departmentofproduct.substack.com/p/ceo-calls-this-the-hardest-year-in",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797165366,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.662,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "a01ac930e953",
-          "title": "TBM 455: Specificity",
-          "url": "https://cutlefish.substack.com/p/tbm-455-specificity",
-          "hn": "https://cutlefish.substack.com/p/tbm-455-specificity",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796978235,
-          "sources": [
-            "The Beautiful Mess"
-          ],
-          "sharers": 0,
-          "score": 1.615,
-          "why": [
-            "editor's pick at The Beautiful Mess"
-          ]
-        },
-        {
-          "id": "970a4be81030",
-          "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
-          "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-          "hn": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796932951,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 1.61,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "b6da54b4f038",
-          "title": "The crit is the part your agents can't read",
-          "url": "https://designsystemscollective.substack.com/p/the-crit-is-the-part-your-agents",
-          "hn": "https://designsystemscollective.substack.com/p/the-crit-is-the-part-your-agents",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796907562,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.609,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "a597fcdd1b18",
-          "title": "Keeping a conversation honest",
-          "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797460942,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.411,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "bc7f35e46861",
-          "title": "AI made our prototypes look finished before anyone decided anything",
-          "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797460906,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.411,
-          "why": [
-            "editor's pick at UX Collective"
+            "ericwbailey.website"
           ]
         }
       ]
@@ -580,6 +376,23 @@
           ]
         },
         {
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797616800,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "db202483611d",
           "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
           "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
@@ -594,6 +407,40 @@
           "score": 3.537,
           "why": [
             "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Sidebar"
           ]
         },
         {
@@ -642,57 +489,6 @@
           "sharers": 0,
           "score": 3.185,
           "why": []
-        },
-        {
-          "id": "c69b89eae5a2",
-          "title": "The Unsexier Gap in Design Systems",
-          "url": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "hn": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796993132,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 2.95,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "8b55d25be337",
-          "title": "Advice for 2027 / Best posts of the year",
-          "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
-          "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797461656,
-          "sources": [
-            "Why Design Is Hard"
-          ],
-          "sharers": 0,
-          "score": 2.797,
-          "why": [
-            "editor's pick at Why Design Is Hard"
-          ]
-        },
-        {
-          "id": "f1112cff8726",
-          "title": "AI design process",
-          "url": "https://vanjek.co/bits/design-process",
-          "hn": "https://vanjek.co/bits/design-process",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797238993,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.748,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ],
       "candidates": [
@@ -790,6 +586,23 @@
           ]
         },
         {
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797616800,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "db202483611d",
           "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
           "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
@@ -804,6 +617,40 @@
           "score": 3.537,
           "why": [
             "editor's pick at Product Talk"
+          ]
+        },
+        {
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Sidebar"
           ]
         },
         {
@@ -868,6 +715,23 @@
           "score": 2.95,
           "why": [
             "editor's pick at Slot Machine"
+          ]
+        },
+        {
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -1053,6 +917,57 @@
           ],
           "sharers": 0,
           "score": 2.415,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "0ebe7e7f2fd5",
+          "title": "26 lists that explain 2026",
+          "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582945,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "613c0dc645e7",
+          "title": "Yesterpedia",
+          "url": "https://yesterpedia.puntofisso.net/",
+          "hn": "https://yesterpedia.puntofisso.net/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582870,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "677c0e35fb16",
+          "title": "Nospeaker",
+          "url": "https://github.com/os6/nospeaker",
+          "hn": "https://github.com/os6/nospeaker",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582678,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.403,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -1606,131 +1521,6 @@
           ],
           "sharers": 0,
           "score": 1.701,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "fdbc7f1f904d",
-          "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
-          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797250216,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.688,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "eb740ca94c20",
-          "title": "🔵 CEO calls this “the hardest year in Canva’s history”",
-          "url": "https://departmentofproduct.substack.com/p/ceo-calls-this-the-hardest-year-in",
-          "hn": "https://departmentofproduct.substack.com/p/ceo-calls-this-the-hardest-year-in",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797165366,
-          "sources": [
-            "Department of Product"
-          ],
-          "sharers": 0,
-          "score": 1.662,
-          "why": [
-            "editor's pick at Department of Product"
-          ]
-        },
-        {
-          "id": "b63a56ed6afc",
-          "title": "Byte #217",
-          "url": "https://css-tricks.com/byte-217/",
-          "hn": "https://bsky.app/profile/css-tricks.com/post/3n4scbry5qyiu",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797435461,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.644,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "0877aa903a1c",
-          "title": "AI displaces accessibility",
-          "url": "https://productpicnic.com/archive/ai-displaces-accessibility/?utm_source=productpicnic&utm_medium=email",
-          "hn": "https://bsky.app/profile/spavel.bsky.social/post/3n4ljhjs6nc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797202674,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.616,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "a01ac930e953",
-          "title": "TBM 455: Specificity",
-          "url": "https://cutlefish.substack.com/p/tbm-455-specificity",
-          "hn": "https://cutlefish.substack.com/p/tbm-455-specificity",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796978235,
-          "sources": [
-            "The Beautiful Mess"
-          ],
-          "sharers": 0,
-          "score": 1.615,
-          "why": [
-            "editor's pick at The Beautiful Mess"
-          ]
-        },
-        {
-          "id": "970a4be81030",
-          "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
-          "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-          "hn": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796932951,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 1.61,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "b6da54b4f038",
-          "title": "The crit is the part your agents can't read",
-          "url": "https://designsystemscollective.substack.com/p/the-crit-is-the-part-your-agents",
-          "hn": "https://designsystemscollective.substack.com/p/the-crit-is-the-part-your-agents",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796907562,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.609,
           "why": [
             "editor's pick at Design Systems Collective"
           ]
@@ -2293,6 +2083,23 @@
           ]
         },
         {
+          "id": "bae08606c013",
+          "title": "Top 10 UX Articles of 2026",
+          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797616800,
+          "sources": [
+            "NN/g"
+          ],
+          "sharers": 0,
+          "score": 3.644,
+          "why": [
+            "editor's pick at NN/g"
+          ]
+        },
+        {
           "id": "0e8e12669b44",
           "title": "The UX of Apps Inside AI Assistants",
           "url": "https://departmentofproduct.substack.com/p/the-ux-of-apps-inside-ai-assistants",
@@ -2372,6 +2179,40 @@
           "sharers": 0,
           "score": 3.482,
           "why": []
+        },
+        {
+          "id": "c5ae9a4899be",
+          "title": "32 free 3D icons for your site",
+          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627685,
+          "sources": [
+            "Pablo Stanley"
+          ],
+          "sharers": 0,
+          "score": 3.403,
+          "why": [
+            "editor's pick at Pablo Stanley"
+          ]
+        },
+        {
+          "id": "2ee0f369c521",
+          "title": "Does accessibility reduce the cost of AI?",
+          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582608,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 3.402,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
         },
         {
           "id": "1951d3d0aee3",
@@ -2601,6 +2442,23 @@
           "score": 2.95,
           "why": [
             "editor's pick at Slot Machine"
+          ]
+        },
+        {
+          "id": "0a7f8d914f3b",
+          "title": "DOJ’s ADA Title II web accessibility rule explained",
+          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797627186,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.932,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -3146,6 +3004,57 @@
           ]
         },
         {
+          "id": "0ebe7e7f2fd5",
+          "title": "26 lists that explain 2026",
+          "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "hn": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582945,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "613c0dc645e7",
+          "title": "Yesterpedia",
+          "url": "https://yesterpedia.puntofisso.net/",
+          "hn": "https://yesterpedia.puntofisso.net/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582870,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.404,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "677c0e35fb16",
+          "title": "Nospeaker",
+          "url": "https://github.com/os6/nospeaker",
+          "hn": "https://github.com/os6/nospeaker",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797582678,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.403,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "021f284845b5",
           "title": "You can have power over AI’s presence in your life",
           "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
@@ -3552,125 +3461,6 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "4e954bbb22ad",
-          "title": "Medium's 2026 in Stories",
-          "url": "https://medium.com/go/2026-in-stories/",
-          "hn": "https://medium.com/go/2026-in-stories/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792640,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "2dec73285590",
-          "title": "Book of Shapes",
-          "url": "https://bookofshapes.com/",
-          "hn": "https://bookofshapes.com/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792580,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "1f71f807255e",
-          "title": "Software is dead, personalized software is not",
-          "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-          "hn": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792520,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "5dbd80e2ec7a",
-          "title": "A (short) love letter to running",
-          "url": "https://fabs.run/",
-          "hn": "https://fabs.run/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796879040,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "7f23fa8293bb",
-          "title": "What the data center boom looks like from the sky",
-          "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
-          "hn": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796878920,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "8ead89513810",
-          "title": "Every dog in NYC",
-          "url": "https://everydog.nyc/",
-          "hn": "https://everydog.nyc/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "33fbec3cd7e5",
-          "title": "Playgrnd",
-          "url": "https://www.playgrnd.tools/",
-          "hn": "https://www.playgrnd.tools/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796792460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
@@ -3770,6 +3560,23 @@
       ]
     },
     {
+      "id": "bae08606c013",
+      "title": "Top 10 UX Articles of 2026",
+      "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797616800,
+      "sources": [
+        "NN/g"
+      ],
+      "sharers": 0,
+      "score": 3.644,
+      "why": [
+        "editor's pick at NN/g"
+      ]
+    },
+    {
       "id": "db202483611d",
       "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
       "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
@@ -3784,6 +3591,40 @@
       "score": 3.537,
       "why": [
         "editor's pick at Product Talk"
+      ]
+    },
+    {
+      "id": "c5ae9a4899be",
+      "title": "32 free 3D icons for your site",
+      "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+      "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797627685,
+      "sources": [
+        "Pablo Stanley"
+      ],
+      "sharers": 0,
+      "score": 3.403,
+      "why": [
+        "editor's pick at Pablo Stanley"
+      ]
+    },
+    {
+      "id": "2ee0f369c521",
+      "title": "Does accessibility reduce the cost of AI?",
+      "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+      "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797582608,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 3.402,
+      "why": [
+        "editor's pick at Sidebar"
       ]
     },
     {
@@ -3832,57 +3673,6 @@
       "sharers": 0,
       "score": 3.185,
       "why": []
-    },
-    {
-      "id": "c69b89eae5a2",
-      "title": "The Unsexier Gap in Design Systems",
-      "url": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-      "hn": "https://southleft.substack.com/p/the-unsexier-gap-in-design-systems",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1796993132,
-      "sources": [
-        "Slot Machine"
-      ],
-      "sharers": 0,
-      "score": 2.95,
-      "why": [
-        "editor's pick at Slot Machine"
-      ]
-    },
-    {
-      "id": "8b55d25be337",
-      "title": "Advice for 2027 / Best posts of the year",
-      "url": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
-      "hn": "https://whydesignishard.substack.com/p/advice-for-2027-best-posts-of-the",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797461656,
-      "sources": [
-        "Why Design Is Hard"
-      ],
-      "sharers": 0,
-      "score": 2.797,
-      "why": [
-        "editor's pick at Why Design Is Hard"
-      ]
-    },
-    {
-      "id": "f1112cff8726",
-      "title": "AI design process",
-      "url": "https://vanjek.co/bits/design-process",
-      "hn": "https://vanjek.co/bits/design-process",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797238993,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 2.748,
-      "why": [
-        "editor's pick at Sidebar"
-      ]
     }
   ],
   "week_start": "2026-12-14",
