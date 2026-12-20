@@ -1,269 +1,116 @@
 {
-  "generated_at": "2026-12-19T02:05:18.374582+00:00",
+  "generated_at": "2026-12-20T01:52:50.956217+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "18 December 2026",
-      "period_start": "2026-12-18",
-      "period_end": "2026-12-18",
+      "label": "19 December 2026",
+      "period_start": "2026-12-19",
+      "period_end": "2026-12-19",
       "items": [
         {
-          "id": "bae08606c013",
-          "title": "Top 10 UX Articles of 2026",
-          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797616800,
+          "created_at_i": 1797696603,
           "sources": [
-            "NN/g"
+            "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 3.644,
+          "score": 2.593,
           "why": [
-            "editor's pick at NN/g"
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "c5ae9a4899be",
-          "title": "32 free 3D icons for your site",
-          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
-          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+          "id": "46b814f0e14f",
+          "title": "Software Factories in Practice",
+          "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "hn": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797627685,
+          "created_at_i": 1797520295,
           "sources": [
-            "Pablo Stanley"
+            "Department of Product"
           ],
           "sharers": 0,
-          "score": 3.403,
+          "score": 1.855,
           "why": [
-            "editor's pick at Pablo Stanley"
+            "editor's pick at Department of Product"
           ]
         },
         {
-          "id": "2ee0f369c521",
-          "title": "Does accessibility reduce the cost of AI?",
-          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
-          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+          "id": "9e9dbee4064e",
+          "title": "The Accessibility of Four New Elements and Attributes in HTML",
+          "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4q23o4bwg2r",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797582608,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.402,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0a7f8d914f3b",
-          "title": "DOJ’s ADA Title II web accessibility rule explained",
-          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797627186,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.932,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "bae08606c013",
-          "title": "Top 10 UX Articles of 2026",
-          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797616800,
-          "sources": [
-            "NN/g"
-          ],
-          "sharers": 0,
-          "score": 3.644,
-          "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "c5ae9a4899be",
-          "title": "32 free 3D icons for your site",
-          "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
-          "hn": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797627685,
-          "sources": [
-            "Pablo Stanley"
-          ],
-          "sharers": 0,
-          "score": 3.403,
-          "why": [
-            "editor's pick at Pablo Stanley"
-          ]
-        },
-        {
-          "id": "2ee0f369c521",
-          "title": "Does accessibility reduce the cost of AI?",
-          "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
-          "hn": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797582608,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.402,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0a7f8d914f3b",
-          "title": "DOJ’s ADA Title II web accessibility rule explained",
-          "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797627186,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.932,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "0ebe7e7f2fd5",
-          "title": "26 lists that explain 2026",
-          "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
-          "hn": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797582945,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.404,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "613c0dc645e7",
-          "title": "Yesterpedia",
-          "url": "https://yesterpedia.puntofisso.net/",
-          "hn": "https://yesterpedia.puntofisso.net/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797582870,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.404,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "677c0e35fb16",
-          "title": "Nospeaker",
-          "url": "https://github.com/os6/nospeaker",
-          "hn": "https://github.com/os6/nospeaker",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797582678,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.403,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "5ebee6e73f87",
-          "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
-          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
-          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n4vkwj67yc26",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797547847,
+          "created_at_i": 1797357967,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.613,
+          "score": 1.073,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
             "ericwbailey.website"
           ]
-        },
+        }
+      ],
+      "candidates": [
         {
-          "id": "49b41dcffd3d",
-          "title": "The “jigglenomics” of GTA VI",
-          "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797545181,
+          "created_at_i": 1797696603,
           "sources": [
-            "UX Collective"
+            "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 1.401,
+          "score": 2.593,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "932ccae058fd",
-          "title": "The safe AI choice means paying a premium to fall behind",
-          "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+          "id": "46b814f0e14f",
+          "title": "Software Factories in Practice",
+          "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "hn": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797544977,
+          "created_at_i": 1797520295,
           "sources": [
-            "UX Collective"
+            "Department of Product"
           ],
           "sharers": 0,
-          "score": 1.4,
+          "score": 1.855,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Department of Product"
           ]
         },
         {
-          "id": "1032a02f54cb",
-          "title": "The State of Video Accessibility in 2026",
-          "url": "https://www.24a11y.com/2026/the-state-of-video-accessibility-in-2026/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4orlencal22",
+          "id": "9e9dbee4064e",
+          "title": "The Accessibility of Four New Elements and Attributes in HTML",
+          "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4q23o4bwg2r",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797314470,
+          "created_at_i": 1797357967,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.101,
+          "score": 1.073,
           "why": [
             "spotted on Bluesky"
           ],
@@ -834,6 +681,23 @@
           "score": 2.598,
           "why": [
             "editor's pick at Design systems"
+          ]
+        },
+        {
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797696603,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.593,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
           ]
         },
         {
@@ -1455,6 +1319,23 @@
           ]
         },
         {
+          "id": "46b814f0e14f",
+          "title": "Software Factories in Practice",
+          "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "hn": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797520295,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 1.855,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
           "id": "16ac8d8e24f6",
           "title": "Remixable Scrollytelling With Animation Timelines",
           "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
@@ -1489,40 +1370,6 @@
           "score": 1.752,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "026936feb23d",
-          "title": "GTA 6 and what AI doesn’t design",
-          "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797375880,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.751,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "dd76c5cc19e5",
-          "title": "Automating the boring work is the lazy use of AI",
-          "url": "https://designsystemscollective.substack.com/p/automating-the-boring-work-is-the",
-          "hn": "https://designsystemscollective.substack.com/p/automating-the-boring-work-is-the",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797228093,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 1.701,
-          "why": [
-            "editor's pick at Design Systems Collective"
           ]
         }
       ]
@@ -2698,6 +2545,23 @@
           ]
         },
         {
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797696603,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.593,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "f285cbde6311",
           "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
@@ -3436,23 +3300,6 @@
           "points": 0,
           "comments": 0,
           "created_at_i": 1796360580,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.329,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "2856278d4582",
-          "title": "2026 App Store Awards",
-          "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-          "hn": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796360520,
           "sources": [
             "Sidebar"
           ],

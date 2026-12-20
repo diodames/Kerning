@@ -1,57 +1,6 @@
 {
-  "updated_at": "2026-12-19T02:05:18.356721+00:00",
+  "updated_at": "2026-12-20T01:52:50.938687+00:00",
   "days": {
-    "2026-10-10": {
-      "items": [
-        {
-          "id": "7a975c8b8f8b",
-          "title": "Chrome 154 lets iframes size to their content with one line of CSS",
-          "url": "https://alfy.blog/2026/10/09/iframe-that-finally-fit-their-content.html",
-          "hn": "https://news.ycombinator.com/item?id=50036173",
-          "points": 17,
-          "comments": 1,
-          "created_at_i": 1791636896,
-          "sources": [
-            "Lobsters",
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 6.176,
-          "why": [
-            "picked up by Lobsters and Hacker News"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "7a975c8b8f8b",
-          "title": "Chrome 154 lets iframes size to their content with one line of CSS",
-          "url": "https://alfy.blog/2026/10/09/iframe-that-finally-fit-their-content.html",
-          "hn": "https://news.ycombinator.com/item?id=50036173",
-          "points": 17,
-          "comments": 1,
-          "created_at_i": 1791636896,
-          "sources": [
-            "Lobsters",
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 6.176,
-          "why": [
-            "picked up by Lobsters and Hacker News"
-          ]
-        }
-      ],
-      "pool": 72,
-      "kept": 1,
-      "dropped": {
-        "below_threshold": 47,
-        "lexicon": 16,
-        "patch": 6,
-        "already_closed": 1,
-        "no_title": 1
-      }
-    },
     "2026-10-11": {
       "items": [
         {
@@ -16578,6 +16527,127 @@
         "below_threshold": 32,
         "lexicon": 19,
         "prerelease": 1
+      }
+    },
+    "2026-12-19": {
+      "items": [
+        {
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797696603,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.593,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "46b814f0e14f",
+          "title": "Software Factories in Practice",
+          "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "hn": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797520295,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 1.855,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "9e9dbee4064e",
+          "title": "The Accessibility of Four New Elements and Attributes in HTML",
+          "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4q23o4bwg2r",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797357967,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.073,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "3da340162b45",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "hn": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797696603,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.593,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "46b814f0e14f",
+          "title": "Software Factories in Practice",
+          "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "hn": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797520295,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 1.855,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "9e9dbee4064e",
+          "title": "The Accessibility of Four New Elements and Attributes in HTML",
+          "url": "https://www.24a11y.com/2026/the-accessibility-of-four-new-elements-and-attributes-in-html/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4q23o4bwg2r",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797357967,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.073,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        }
+      ],
+      "pool": 42,
+      "kept": 3,
+      "dropped": {
+        "below_threshold": 22,
+        "lexicon": 14,
+        "already_closed": 3
       }
     }
   }

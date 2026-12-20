@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-19",
+  "pool": 42,
+  "kept": 3,
+  "dropped": {
+    "below_threshold": 22,
+    "lexicon": 14,
+    "already_closed": 3
+  },
+  "dropped_items": [
+    {
+      "url": "https://github.com/hridaya423/kelvin",
+      "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://metarank.co/",
+      "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://rewindvm.dev/",
+      "title": "Show HN: Rewind – A deterministic VM finding bugs and replaying execution",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/laros-labs/canon",
+      "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "title": "Show HN: Assert – A new way to review software",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957580",
+      "title": "As a swe what do you do in a year?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50958895",
+      "title": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://telosplatforms.com/products/distribution-factory",
+      "title": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://igorsyrbu.github.io/openboard/",
+      "title": "OpenBoard · A local project manager for the Mac",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50957745",
+      "title": "Claude Code is killing the Clean Code star",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Top 10 UX Articles of 2026",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+      "title": "DOJ’s ADA Title II web accessibility rule explained",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqy0er9xd207o",
+      "title": "Meet the 103-year-old man repeatedly mistaken for a toddler",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pablostanley.substack.com/p/i-made-some-puffy-3d-icons",
+      "title": "32 free 3D icons for your site",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/",
+      "title": "China Cancels Dune:Part 3 After Costume Designer Cites Dalai Lama Inspiration",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://goodrag.design/",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50959200",
+      "title": "Modern Problems Require Modern Solutions",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://byhand.website/",
+      "title": "byhand.website",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50962027",
+      "title": "Ask HN: Why doesn't HN have an option for Dark-Mode?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://breach.blue",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mlnews.fyi/",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "title": "Why Europe's search data sharing mandate puts users' privacy at risk",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://narioinc.github.io/sentinel-v2/",
+      "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/",
+      "title": "CSS Refactoring with an AI Safety Net",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50950624",
+      "title": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50966033",
+      "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/19/top-tasks-less-but-better/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Top Tasks: Less, But Better",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/sumant1122/crabpad",
+      "title": "Show HN: CrabPad – A local-first Rust notebook with a live Stack/Heap visualizer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pebblestonecms.com",
+      "title": "Show HN: Pebblestone – Your DB, displayed in sheets, managed via API and MCP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://inertui.dev/",
+      "title": "Inert-UI: An HTML and CSS UI library for server-rendered apps",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://citadel5.com/gs-base.html",
+      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://guise.nightmode.dev/",
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://areweoverelectronyet.com",
+      "title": "Are we over Electron yet?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/journal/22884",
+      "title": "Journal: The Wood at Midwinter by Susanna Clarke An enchanting and creepy fairly tale. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context",
+      "title": "TBM 457: Context, Context, Context",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/email/2026-12-18-whats-next/",
+      "title": "What should I do next? • Josh W. Comeau",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/19/",
+      "title": "text-scale and what it solves - HTMHell",
+      "reason": "lexicon"
+    }
+  ]
+}
