@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-20",
+  "pool": 70,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 22,
+    "lexicon": 11
+  },
+  "dropped_items": [
+    {
+      "url": "https://int10h.org/oldschool-pc-fonts/fontlist/",
+      "title": "The Ultimate Oldschool PC Font Pack",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50971917",
+      "title": "Psychological advisory: rotate safety work with other types of work",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://fontsinuse.com/uses/82398/the-tony-bennett-bill-evans-album",
+      "title": "The Tony Bennett/Bill Evans Album",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.joshwcomeau.com/email/2026-12-18-whats-next/",
+      "title": "What should I do next? • Josh W. Comeau",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/19/",
+      "title": "text-scale and what it solves - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50974475",
+      "title": "Ask HN: Shoud softwares go headless now?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50972713",
+      "title": "The Barriers Around Harness Development",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809",
+      "title": "Show HN: Soundloom – Relaxing and Focus Sounds",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://cloud.tencent.com/developer/article/2816195",
+      "title": "Now thadevelopers use AI to automatically identify issues in user interactions?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50976023",
+      "title": "Ask HN: How has the ability to create games changed your gaming habits?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50976393",
+      "title": "Show HN: Memoria – An agent-native second brain, stored in Git",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "title": "The idea was so cool, I just had to try it",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/20/",
+      "title": "HTML I refuse to use - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/",
+      "title": "Typeface Choice Affects How Quickly, Accurately Drivers Read In-Car Screens",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://vespin.dev/",
+      "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/Shabang-Systems/elucidate",
+      "title": "Show HN: a plain text presentation/design/animation/simulation app",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.webdesignmuseum.org/",
+      "title": "Web Design Museum",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nounogram.com/",
+      "title": "Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
+      "title": "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50978406",
+      "title": "Ask HN: Anyone else losing track of projects across multiple accounts?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/emberian/trjitt",
+      "title": "Show HN: Verified Compilation of SBPF to GPU (and CPU)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50975400",
+      "title": "Quantum Computing as a Future Career",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50977960",
+      "title": "Ask HN: Is there no way to delete ChatGPT Codex Cloud sessions?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu",
+      "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
+      "title": "Family of UnitedHealthcare CEO speaks out in court ahead of Luigi Mangione's sentencing",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.eurekalert.org/news-releases/1156561",
+      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50982371",
+      "title": "Let the Agent Work",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50982395",
+      "title": "Memoria – An agent-native second brain, stored in Git",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
+      "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
+      "reason": "below_threshold"
+    }
+  ]
+}
