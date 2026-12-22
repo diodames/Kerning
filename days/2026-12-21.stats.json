@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-21",
+  "pool": 72,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 36,
+    "lexicon": 16,
+    "already_closed": 2,
+    "prerelease": 1,
+    "no_title": 4
+  },
+  "dropped_items": [
+    {
+      "url": "https://www.eurekalert.org/news-releases/1156561",
+      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/simoneamico-ux-dev/allowance",
+      "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50982371",
+      "title": "Let the Agent Work",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50982395",
+      "title": "Memoria – An agent-native second brain, stored in Git",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
+      "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aiforux.substack.com/p/december-14-december-20-round-up",
+      "title": "December 14 - December 20 Round Up: AI Isn’t to Blame, Avoiding AI Slop, Figma Make vs Lovable",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://departmentofproduct.substack.com/p/openais-co-founder-says-the-best",
+      "title": "🔵 OpenAI’s co-founder says “the best UI is no UI”",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://maggieappleton.com/unreasonable-times",
+      "title": "Speculative Design in Unreasonable Times",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://truthful.ai/papers/poisonless-poisoning/",
+      "title": "Inducing Backdoors via Inconspicuous Edits to Clean Data",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://float64co.github.io/mech-concept-illustration/",
+      "title": "A History of Mech Concept Illustration",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://abixb.github.io/hindsight/",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/",
+      "title": "The Rotten Science Behind the MSG Scare",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/Kobee1203/source-viewer-web-extension",
+      "title": "Show HN: Open-source View Source with XPath/JSONPath search and font viewer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.core77.com/posts/146046/Vintage-Portable-Projection-Screens-had-Better-UX-Than-Modern-Ones",
+      "title": "Vintage Portable Projection Screens Had Better UX Than Modern Ones",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://bar.snowtarn.dev/replays",
+      "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50991121",
+      "title": "I ended up with two sounds in a voice interface for Claude Code",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf-accessure",
+      "title": "Hancom Launches OpenDataLoader Accessure, PDF accessibility auto-tagging tool",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://scalecraft.opendev.co.in/",
+      "title": "Show HN: A system design interview practice platform",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path/",
+      "title": "Hanging holiday lights with CSS offset-path",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/qingtengCHINA/ClickAgain",
+      "title": "Show HN: ClickAgain – Click an active Dock icon again to minimize on macOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.artificialdeficiency.com/en",
+      "title": "Show HN: Artificial Deficiency",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://harkstar.com/",
+      "title": "Show HN: Harkstar – Event analytics and push notifications in one product",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://crewchief.cc",
+      "title": "Show HN: Crew Chief – Record a car noise, pull the codes, fix it yourself",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/CryogenicPlanet/agent-compress",
+      "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://diskit.cc/",
+      "title": "Show HN: DiskIT – Find what's eating your disk",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.20",
+      "title": "Carbon (IBM) — v12.0.0-beta.20",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://adactio.com/notes/22885",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.bram.us/2026/12/20/retargetable-view-transitions/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50996332",
+      "title": "Ask HN: Why don't ChatGPT and Claude have their own email service?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50998615",
+      "title": "Ask HN: Do you support guardrails on models helping do dangerous things?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50993440",
+      "title": "Ask HN: Do we get the Turing test wrong?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://peakcss.com",
+      "title": "Peak – Zero-JS semantic CSS layer with OKLCH theming and native popovers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+      "title": "Designing for Memory: 197 Historias Ilustradas, from Book to Web",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tv.ope.cool/",
+      "title": "Show HN: Listen to your Spotify via YouTube videos",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://app.tbx.ai/debug-detective",
+      "title": "Show HN: Debug Detective – Build intuition for debugging production incidents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50993369",
+      "title": "Ask HN: How ontology should be implemented?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50993158",
+      "title": "Ask HN: Is the IT industry thinking about who will replace today's seniors?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50993434",
+      "title": "Show HN: News Updates Before they become Headlines",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+      "title": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50994369",
+      "title": "Ask HN: Are you entitled to unrestricted AI models?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://moonshi.ink/",
+      "title": "Show HN: Moonshi – A Model Trained for Writing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://poros-mcp.vercel.app/",
+      "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22888",
+      "title": "Monday session 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22887",
+      "title": "Still thinking about the glorious pavlova that Louise made for the Clearleft Christmas do! 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22886",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://crowlines.net/",
+      "title": "Most popular shirts this year! It's been a very bird year crowlines.net",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/",
+      "title": "One Attacker Toolkit, Four Third-Party Providers: Inside a WebRTC Magecart Campaign - Source Defense",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.htmhell.dev/adventcalendar/2026/21/",
+      "title": "The unreasonable usefulness of document.currentScript - HTMHell",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.24a11y.com/2026/how-nomorecraptions-became-an-online-revolution-and-is-still-important-today/",
+      "title": "How #NoMoreCRAPtions Became an Online Revolution and is Still Important Today",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "title": "A Link To Links About Links",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/choosing-a-tech-stack-heres-what-ycs-top-100-use",
+      "title": "Choosing a tech stack in 2027? Here's what YC's Top 100 use—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/hplush/slowreader/blob/main/scripts/check-comments.ts",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://evilmartians.com/services/ai-seo",
+      "title": "AI SEO and LLM visibility audit services by Evil Martians",
+      "reason": "lexicon"
+    }
+  ]
+}
