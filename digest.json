@@ -1,77 +1,74 @@
 {
-  "generated_at": "2026-12-22T03:53:18.805688+00:00",
+  "generated_at": "2026-12-23T03:18:04.536909+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "21 December 2026",
-      "period_start": "2026-12-21",
-      "period_end": "2026-12-21",
+      "label": "22 December 2026",
+      "period_start": "2026-12-22",
+      "period_end": "2026-12-22",
       "items": [
         {
-          "id": "e3fdef5d484b",
-          "title": "How to engineer brand visual design",
-          "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839802,
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
           "sources": [
-            "UX Collective"
+            "Hacker News",
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 2.923,
+          "score": 6.65,
+          "why": []
+        },
+        {
+          "id": "53f6b127dcad",
+          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "hn": "https://news.ycombinator.com/item?id=51003559",
+          "points": 44,
+          "comments": 14,
+          "created_at_i": 1797929077,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.217,
+          "why": []
+        },
+        {
+          "id": "8044da4ba4c6",
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266?ref=rss",
+          "hn": "https://sidebar.io/out/50266?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.995,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "64d8c14c9b32",
-          "title": "Speech is the next major frontier for UX and design",
-          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+          "id": "34ce8cf3de53",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "hn": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797839756,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "73a0909175e9",
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797887392,
+          "created_at_i": 1797946317,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.74,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "404c26785979",
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "hn": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797885486,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.724,
+          "score": 2.523,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
@@ -79,227 +76,224 @@
       ],
       "candidates": [
         {
-          "id": "e3fdef5d484b",
-          "title": "How to engineer brand visual design",
-          "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839802,
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
           "sources": [
-            "UX Collective"
+            "Hacker News",
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 2.923,
+          "score": 6.65,
+          "why": []
+        },
+        {
+          "id": "53f6b127dcad",
+          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "hn": "https://news.ycombinator.com/item?id=51003559",
+          "points": 44,
+          "comments": 14,
+          "created_at_i": 1797929077,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.217,
+          "why": []
+        },
+        {
+          "id": "8044da4ba4c6",
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266?ref=rss",
+          "hn": "https://sidebar.io/out/50266?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.995,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Sidebar"
           ]
         },
         {
-          "id": "64d8c14c9b32",
-          "title": "Speech is the next major frontier for UX and design",
-          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+          "id": "34ce8cf3de53",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "hn": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797839756,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "73a0909175e9",
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797887392,
+          "created_at_i": 1797946317,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.74,
+          "score": 2.523,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "404c26785979",
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "hn": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+          "id": "5c6eb5b97935",
+          "title": "Designing AI Recommendations Users Can Own",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "hn": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797885486,
+          "created_at_i": 1797944400,
           "sources": [
-            "Lenny's Newsletter"
+            "Smashing Magazine"
           ],
           "sharers": 0,
-          "score": 2.724,
+          "score": 2.509,
           "why": [
-            "editor's pick at Lenny's Newsletter"
+            "editor's pick at Smashing Magazine"
           ]
         },
         {
-          "id": "e808041824fc",
-          "title": "Ego, not AI, will be the downfall of the designer",
-          "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+          "id": "cb86d7fc7150",
+          "title": "How to innovate?",
+          "url": "https://sidebar.io/out/50265?ref=rss",
+          "hn": "https://sidebar.io/out/50265?ref=rss",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797890453,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "20a96c14b000",
+          "title": "AI can’t see (yet)",
+          "url": "https://sidebar.io/out/50267?ref=rss",
+          "hn": "https://sidebar.io/out/50267?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "b309f3b585da",
+          "title": "The collapse of insects",
+          "url": "https://sidebar.io/out/50268?ref=rss",
+          "hn": "https://sidebar.io/out/50268?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "993e362c72e5",
+          "title": "Compressing the world",
+          "url": "https://sidebar.io/out/50269?ref=rss",
+          "hn": "https://sidebar.io/out/50269?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f9ce33b1c3d2",
+          "title": "How to get an design approved that still holds two weeks later",
+          "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797978406,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 2.634,
+          "score": 2.315,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "f76495d2c448",
-          "title": "My new job is figuring out my new job",
-          "url": "https://sidebar.io/out/50264?ref=rss",
-          "hn": "https://sidebar.io/out/50264?ref=rss",
+          "id": "516129ed4ecc",
+          "title": "How to survive (and thrive) in content in 2027",
+          "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0f4ffe9076d1",
-          "title": "What we want from work in 2026",
-          "url": "https://sidebar.io/out/50261?ref=rss",
-          "hn": "https://sidebar.io/out/50261?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "555ad0e9ee95",
-          "title": "Good Rag",
-          "url": "https://sidebar.io/out/50262?ref=rss",
-          "hn": "https://sidebar.io/out/50262?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "8c2e4ecfa54b",
-          "title": "Clackety",
-          "url": "https://sidebar.io/out/50263?ref=rss",
-          "hn": "https://sidebar.io/out/50263?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "04e0b073fd78",
-          "title": "Learning depth",
-          "url": "https://sidebar.io/out/50260?ref=rss",
-          "hn": "https://sidebar.io/out/50260?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "7cc0e98c5bf1",
-          "title": "Why fashion designers sketch in fabric, not pixels",
-          "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797890476,
+          "created_at_i": 1797978309,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.968,
+          "score": 1.981,
           "why": [
             "editor's pick at UX Collective"
           ]
         },
         {
-          "id": "aaac9c0a3010",
-          "title": "CSS Wrapped 2026: How we built it  |  Blog  |  Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/css-wrapped-2026-case-study?hl=en",
-          "hn": "https://bsky.app/profile/una.im/post/3n57khubunk24",
+          "id": "5a83bdd615c5",
+          "title": "Goodbye Arc",
+          "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797890953,
+          "created_at_i": 1797978233,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.98,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "787f23abc23e",
+          "title": "Don't Make Me Think, rev 4: A Common Sense Approach to UX Research and Design, 4th Edition | Peachpit",
+          "url": "https://www.peachpit.com/store/dont-make-me-think-rev-4-a-common-sense-approach-to-9780135958728",
+          "hn": "https://bsky.app/profile/a11yartificer.com/post/3n5736hl5bc2k",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797874532,
           "sources": [
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 1.839,
+          "score": 1.864,
           "why": [
             "spotted on Bluesky"
           ],
           "authors": [
-            "una.im"
-          ]
-        },
-        {
-          "id": "a0624cff58d7",
-          "title": "Human in the loop, GTA VI, Your idea sucks",
-          "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797854824,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.687,
-          "why": [
-            "editor's pick at UX Collective"
+            "zeldman.bsky.social"
           ]
         }
       ]
@@ -314,6 +308,54 @@
       "iso_week": "2026-W52",
       "items": [
         {
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.65,
+          "why": []
+        },
+        {
+          "id": "53f6b127dcad",
+          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "hn": "https://news.ycombinator.com/item?id=51003559",
+          "points": 44,
+          "comments": 14,
+          "created_at_i": 1797929077,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.217,
+          "why": []
+        },
+        {
+          "id": "8044da4ba4c6",
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266?ref=rss",
+          "hn": "https://sidebar.io/out/50266?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.995,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
           "id": "e3fdef5d484b",
           "title": "How to engineer brand visual design",
           "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
@@ -383,6 +425,54 @@
         }
       ],
       "candidates": [
+        {
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.65,
+          "why": []
+        },
+        {
+          "id": "53f6b127dcad",
+          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "hn": "https://news.ycombinator.com/item?id=51003559",
+          "points": 44,
+          "comments": 14,
+          "created_at_i": 1797929077,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.217,
+          "why": []
+        },
+        {
+          "id": "8044da4ba4c6",
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266?ref=rss",
+          "hn": "https://sidebar.io/out/50266?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.995,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
         {
           "id": "e3fdef5d484b",
           "title": "How to engineer brand visual design",
@@ -466,6 +556,40 @@
           "score": 2.634,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "34ce8cf3de53",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "hn": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797946317,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.523,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5c6eb5b97935",
+          "title": "Designing AI Recommendations Users Can Own",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "hn": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797944400,
+          "sources": [
+            "Smashing Magazine"
+          ],
+          "sharers": 0,
+          "score": 2.509,
+          "why": [
+            "editor's pick at Smashing Magazine"
           ]
         },
         {
@@ -554,6 +678,125 @@
           ]
         },
         {
+          "id": "cb86d7fc7150",
+          "title": "How to innovate?",
+          "url": "https://sidebar.io/out/50265?ref=rss",
+          "hn": "https://sidebar.io/out/50265?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "20a96c14b000",
+          "title": "AI can’t see (yet)",
+          "url": "https://sidebar.io/out/50267?ref=rss",
+          "hn": "https://sidebar.io/out/50267?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "b309f3b585da",
+          "title": "The collapse of insects",
+          "url": "https://sidebar.io/out/50268?ref=rss",
+          "hn": "https://sidebar.io/out/50268?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "993e362c72e5",
+          "title": "Compressing the world",
+          "url": "https://sidebar.io/out/50269?ref=rss",
+          "hn": "https://sidebar.io/out/50269?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "f9ce33b1c3d2",
+          "title": "How to get an design approved that still holds two weeks later",
+          "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797978406,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.315,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "516129ed4ecc",
+          "title": "How to survive (and thrive) in content in 2027",
+          "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797978309,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.981,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "5a83bdd615c5",
+          "title": "Goodbye Arc",
+          "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797978233,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.98,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "7cc0e98c5bf1",
           "title": "Why fashion designers sketch in fabric, not pixels",
           "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
@@ -568,6 +811,26 @@
           "score": 1.968,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "787f23abc23e",
+          "title": "Don't Make Me Think, rev 4: A Common Sense Approach to UX Research and Design, 4th Edition | Peachpit",
+          "url": "https://www.peachpit.com/store/dont-make-me-think-rev-4-a-common-sense-approach-to-9780135958728",
+          "hn": "https://bsky.app/profile/a11yartificer.com/post/3n5736hl5bc2k",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797874532,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.864,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
           ]
         },
         {
@@ -651,6 +914,22 @@
           "authors": [
             "smashingmagazine.com"
           ]
+        },
+        {
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.65,
+          "why": []
         },
         {
           "id": "31265cff813a",
@@ -816,23 +1095,6 @@
           "why": [
             "editor's pick at Slot Machine"
           ]
-        },
-        {
-          "id": "894cba6341f5",
-          "title": "December 14 - December 20 Round Up: AI Isn’t to Blame, Avoiding AI Slop, Figma Make vs Lovable",
-          "url": "https://aiforux.substack.com/p/december-14-december-20-round-up",
-          "hn": "https://aiforux.substack.com/p/december-14-december-20-round-up",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797789816,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 3.646,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
         }
       ],
       "candidates": [
@@ -873,6 +1135,22 @@
           "authors": [
             "smashingmagazine.com"
           ]
+        },
+        {
+          "id": "88d92766e597",
+          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+          "hn": "https://news.ycombinator.com/item?id=51000901",
+          "points": 82,
+          "comments": 22,
+          "created_at_i": 1797899207,
+          "sources": [
+            "Hacker News",
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 6.65,
+          "why": []
         },
         {
           "id": "bf519799a2a7",
@@ -1446,6 +1724,21 @@
           "why": []
         },
         {
+          "id": "53f6b127dcad",
+          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "hn": "https://news.ycombinator.com/item?id=51003559",
+          "points": 44,
+          "comments": 14,
+          "created_at_i": 1797929077,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.217,
+          "why": []
+        },
+        {
           "id": "bd3091af6f2d",
           "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
           "url": "https://www.recall.ai/blog/ax-app-access",
@@ -1556,6 +1849,23 @@
           "score": 3.025,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "8044da4ba4c6",
+          "title": "Microinteraction examples in CSS & JS",
+          "url": "https://sidebar.io/out/50266?ref=rss",
+          "hn": "https://sidebar.io/out/50266?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797915660,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.995,
+          "why": [
+            "editor's pick at Sidebar"
           ]
         },
         {
@@ -2116,6 +2426,23 @@
           ]
         },
         {
+          "id": "34ce8cf3de53",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "hn": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797946317,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.523,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "734b28b978bc",
           "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
           "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
@@ -2164,6 +2491,23 @@
           "score": 2.51,
           "why": [
             "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "5c6eb5b97935",
+          "title": "Designing AI Recommendations Users Can Own",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "hn": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797944400,
+          "sources": [
+            "Smashing Magazine"
+          ],
+          "sharers": 0,
+          "score": 2.509,
+          "why": [
+            "editor's pick at Smashing Magazine"
           ]
         },
         {
@@ -2454,96 +2798,59 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "4fecf9d23d96",
-          "title": "Touch Pianist",
-          "url": "https://touchpianist.com/",
-          "hn": "https://touchpianist.com/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797406958,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.385,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "c6bdf5ec036e",
-          "title": "The “can’t they just” conundrum",
-          "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
-          "hn": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797406919,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.385,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "f14f44714f1f",
-          "title": "iPhone Emulator",
-          "url": "https://2007.mobile/",
-          "hn": "https://2007.mobile/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797406887,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.384,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0f296174d25b",
-          "title": "Everybody is a sh*t designer: why design is being overlooked",
-          "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796935034,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.377,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "2afd64e9aeb7",
-          "title": "The discipline of deletion",
-          "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-          "hn": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796281676,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.372,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "88d92766e597",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "hn": "https://news.ycombinator.com/item?id=51000901",
+      "points": 82,
+      "comments": 22,
+      "created_at_i": 1797899207,
+      "sources": [
+        "Hacker News",
+        "Lobsters"
+      ],
+      "sharers": 0,
+      "score": 6.65,
+      "why": []
+    },
+    {
+      "id": "53f6b127dcad",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "hn": "https://news.ycombinator.com/item?id=51003559",
+      "points": 44,
+      "comments": 14,
+      "created_at_i": 1797929077,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.217,
+      "why": []
+    },
+    {
+      "id": "8044da4ba4c6",
+      "title": "Microinteraction examples in CSS & JS",
+      "url": "https://sidebar.io/out/50266?ref=rss",
+      "hn": "https://sidebar.io/out/50266?ref=rss",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1797915660,
+      "sources": [
+        "Sidebar"
+      ],
+      "sharers": 0,
+      "score": 2.995,
+      "why": [
+        "editor's pick at Sidebar"
+      ]
+    },
     {
       "id": "e3fdef5d484b",
       "title": "How to engineer brand visual design",
