@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-24",
+  "pool": 45,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 25,
+    "lexicon": 7,
+    "prerelease": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://blog.velocifyer.com/Posts/8%2CHow%20to%20self-host%20a%20font%20from%20Google%20Fonts%2C%20the%20easy%20way%2C%20via%20NPM/",
+      "title": "How to self-host a web font from Google Fonts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://geist-mono-highlight.vercel.app/",
+      "title": "Geist Mono Highlight: A language-agnostic color font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+      "title": "Stable Audio Signature Models: make an audio model yours",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/WilliamSmithEdward/StarfallCSS",
+      "title": "StarfallCSS – Twig-inspired CSS templates compiled to layer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "http://nature.com/articles/s40494-026-03127-w",
+      "title": "Matthew's Star of Bethlehem is inconsistent with natural objects",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/y-times-y/ytimesy",
+      "title": "Show HN: YtimesY - Stop Forking T3 Code",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/",
+      "title": "Why I don't use AI in research",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://codepen.io/editor/alowpoly/pen/01a2a34c-539d-7e33-b9ba-d99d8db874d2",
+      "title": "SkiFree (CSS-Only)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32",
+      "title": "I vibe coded a $65 T‑800 that hunts Santa using Jev and an ESP32!—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "title": "Slop Sans: The Font That Outwits AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.cloaked.com/models/cypher-pii",
+      "title": "Cloaked Sans PII: a PII filtering and redaction model in a 190KB font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51033310",
+      "title": "Ask HN: Has anyone else had Codex capabilities arbitrarily restricted overnight?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51031704",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51032259",
+      "title": "Tell HN: MalwareBazaar changed their terms from CC0",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+      "title": "Standing on the shoulders of giants",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://nerdy.dev/scroll-flips-a-prop",
+      "title": "Flop-a-Prop on Scroll",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.twitch.tv/alekgator",
+      "title": "Alekgator - Live on Twitch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://trib.al/f4amQjU",
+      "title": "Ancient demon head worth £100k found hidden in suitcase at Heathrow Airport",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://stylus.dev/",
+      "title": "Show HN: Stylus – agentic vector graphics editor",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.anyadrozdova.dev/fake-fonts",
+      "title": "Fake Fonts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gissio.github.io/font_DotMatrix/",
+      "title": "DotMatrix: A coding font struck dot by dot",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://pgdorm.wergstatt.eu/",
+      "title": "Show HN: Pgdorm – An ORM that closes the SQL testing gap",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51039415",
+      "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://causality-lab.vercel.app/",
+      "title": "Show HN: Causality – A System Design Simulator",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/strom-kt/strom",
+      "title": "Show HN: Strom – A lightweight DAG execution engine for Kotlin coroutines",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://blog.afoot.net/p/you-cant-project-manage-your-way",
+      "title": "You Can't Project-Manage Your Way to AI-Native",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+      "title": "Rendering HTML with SXML and GNU Guile (2015)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.23",
+      "title": "Carbon (IBM) — v12.0.0-beta.23",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://hushmono.lwn.lol/",
+      "title": "Show HN: Hush Mono – a font that masks API keys and passwords",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cubemage.natn.io/",
+      "title": "Show HN: Augmented Reality Rubik's Cube solver and coach",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51042375",
+      "title": "Ask HN: What AI provider lets you do security work?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51031674",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22892",
+      "title": "Spending Christmas Eve watching Ben Terrett on University Challenge. 🔗",
+      "reason": "lexicon"
+    }
+  ]
+}

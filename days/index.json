@@ -1,89 +1,6 @@
 {
-  "updated_at": "2026-12-24T03:13:31.517815+00:00",
+  "updated_at": "2026-12-25T03:02:52.027642+00:00",
   "days": {
-    "2026-10-15": {
-      "items": [
-        {
-          "id": "0ae9ab126394",
-          "title": "Furifont, a Japanese font that shows furigana",
-          "url": "https://furifont.antfu.me/",
-          "hn": "https://news.ycombinator.com/item?id=50100994",
-          "points": 17,
-          "comments": 10,
-          "created_at_i": 1792040423,
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "sharers": 0,
-          "score": 6.749,
-          "why": [
-            "picked up by Hacker News and Lobsters"
-          ]
-        },
-        {
-          "id": "e21151c97423",
-          "title": "We read 102 EU shop accessibility statements",
-          "url": "https://scandiary.com/accessibility-statements",
-          "hn": "https://scandiary.com/accessibility-statements",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792033320,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.309,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "0ae9ab126394",
-          "title": "Furifont, a Japanese font that shows furigana",
-          "url": "https://furifont.antfu.me/",
-          "hn": "https://news.ycombinator.com/item?id=50100994",
-          "points": 17,
-          "comments": 10,
-          "created_at_i": 1792040423,
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "sharers": 0,
-          "score": 6.749,
-          "why": [
-            "picked up by Hacker News and Lobsters"
-          ]
-        },
-        {
-          "id": "e21151c97423",
-          "title": "We read 102 EU shop accessibility statements",
-          "url": "https://scandiary.com/accessibility-statements",
-          "hn": "https://scandiary.com/accessibility-statements",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792033320,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.309,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "pool": 57,
-      "kept": 2,
-      "dropped": {
-        "lexicon": 22,
-        "below_threshold": 30,
-        "no_title": 3
-      }
-    },
     "2026-10-16": {
       "items": [
         {
@@ -17694,6 +17611,289 @@
         "lexicon": 13,
         "prerelease": 1,
         "no_title": 3
+      }
+    },
+    "2026-12-24": {
+      "items": [
+        {
+          "id": "a6ab9192f014",
+          "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+          "url": "https://www.elarisbrowser.com/",
+          "hn": "https://news.ycombinator.com/item?id=51029005",
+          "points": 20,
+          "comments": 4,
+          "created_at_i": 1798060595,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 2.937,
+          "why": []
+        },
+        {
+          "id": "e809e0ff5f6d",
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279?ref=rss",
+          "hn": "https://sidebar.io/out/50279?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.662,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "ba47326fcc60",
+          "title": "How Slop Sans fits a model inside a font",
+          "url": "https://kevinaleman.com/slop-sans/",
+          "hn": "https://news.ycombinator.com/item?id=51029353",
+          "points": 11,
+          "comments": 0,
+          "created_at_i": 1798062536,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 2.567,
+          "why": []
+        },
+        {
+          "id": "d84c3d8ea7c4",
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275?ref=rss",
+          "hn": "https://sidebar.io/out/50275?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "a6ab9192f014",
+          "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+          "url": "https://www.elarisbrowser.com/",
+          "hn": "https://news.ycombinator.com/item?id=51029005",
+          "points": 20,
+          "comments": 4,
+          "created_at_i": 1798060595,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 2.937,
+          "why": []
+        },
+        {
+          "id": "e809e0ff5f6d",
+          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+          "url": "https://sidebar.io/out/50279?ref=rss",
+          "hn": "https://sidebar.io/out/50279?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.662,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "ba47326fcc60",
+          "title": "How Slop Sans fits a model inside a font",
+          "url": "https://kevinaleman.com/slop-sans/",
+          "hn": "https://news.ycombinator.com/item?id=51029353",
+          "points": 11,
+          "comments": 0,
+          "created_at_i": 1798062536,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 2.567,
+          "why": []
+        },
+        {
+          "id": "d84c3d8ea7c4",
+          "title": "A language for nobody",
+          "url": "https://sidebar.io/out/50275?ref=rss",
+          "hn": "https://sidebar.io/out/50275?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "d2beb8602dfa",
+          "title": "Nocamera: a MacBook that sees color through its screen",
+          "url": "https://sidebar.io/out/50276?ref=rss",
+          "hn": "https://sidebar.io/out/50276?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "224b91e042c3",
+          "title": "Books from the Steve Jobs archive",
+          "url": "https://sidebar.io/out/50277?ref=rss",
+          "hn": "https://sidebar.io/out/50277?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "222371177979",
+          "title": "Absorbing friction for others",
+          "url": "https://sidebar.io/out/50278?ref=rss",
+          "hn": "https://sidebar.io/out/50278?ref=rss",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798088460,
+          "sources": [
+            "Sidebar"
+          ],
+          "sharers": 0,
+          "score": 2.328,
+          "why": [
+            "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "47607d939726",
+          "title": "What happens when our tools start thinking with us?",
+          "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798131088,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.812,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "4b862cf15fd2",
+          "title": "Good enough for whom?",
+          "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798106510,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.637,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "3540e38ff965",
+          "title": "The year AI made us rethink what designers actually do",
+          "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798061355,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.391,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "fc2b415d0c68",
+          "title": "Beyond the Checklist: Why Designers, Developers, and Content Authors Need Dedicated Accessibility Crafts",
+          "url": "https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4wczr27bf2u",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797573725,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.014,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        },
+        {
+          "id": "2b2cf347dc24",
+          "title": "Does the Accessibility Maturity Model Work for Small Businesses?",
+          "url": "https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/",
+          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4v33pnyai2s",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1797530841,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.01,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "ericwbailey.website"
+          ]
+        }
+      ],
+      "pool": 45,
+      "kept": 4,
+      "dropped": {
+        "below_threshold": 25,
+        "lexicon": 7,
+        "prerelease": 1
       }
     }
   }
