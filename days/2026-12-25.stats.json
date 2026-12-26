@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-25",
+  "pool": 26,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 12,
+    "lexicon": 9
+  },
+  "dropped_items": [
+    {
+      "url": "https://tla-ts-git-aiden-tla-mono-font-5ee1-aiden-bais-projects.vercel.app/font",
+      "title": "TLA Mono: Formally verification for fonts",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mnemosyneresearch.com/findings/plainsight",
+      "title": "Show HN: I made an open source font that shows hidden text",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://faderportarcade.com",
+      "title": "Show HN: Opus 5.6 turned my music mixer into a browser arcade",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hooverdamusa.com/",
+      "title": "Show HN: Hoover Dam – using spare Tokens for public good",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "title": "Tell HN: Merry Christmas",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.kitces.com/blog/dual-income-households-financial-stability-single-income-nonlinearity/",
+      "title": "Why Two Incomes Aren't Always Better Than One (2017)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51046492",
+      "title": "Ask HN: How on Earth do you begin to study for staff interviews?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+      "title": "AI weddings and a daughter: A human-designed problem, not machine consciousness",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://marelle.forge.apps.education.fr/",
+      "title": "Marelle, a free and versatile educational font",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aryansaxena.fyi/",
+      "title": "Show HN: Aryansaxena.fyi – make your own camera, play with ideas",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/syrax90/mobaide",
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://buttondown.com/SaraSoueidan/archive/your-purpose-in-life-isnt-what-you-do/",
+      "title": "The Inside Track",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://rejigged.app/",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://juicefs.com/en/blog/engineering/design-fuse-kernel-user-space",
+      "title": "The Design Journey of FUSE: From Kernel-Space to User-Space File Systems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51052163",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22893",
+      "title": "Nollaig shona daoibh, a chairde! 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://arcade.nerdy.dev/santavania/santavania",
+      "title": "Santavania",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/LQkkeN/tailwindcss-hdr",
+      "title": "Show HN: Tailwind CSS HDR",
+      "reason": "below_threshold"
+    }
+  ]
+}
