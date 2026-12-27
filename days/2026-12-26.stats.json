@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-26",
+  "pool": 38,
+  "kept": 3,
+  "dropped": {
+    "below_threshold": 25,
+    "lexicon": 8,
+    "already_closed": 1,
+    "no_title": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://news.ycombinator.com/item?id=51055255",
+      "title": "References matter more than prompts: about 1 in 4 of my 7,065 prompts used one",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/LQkkeN/tailwindcss-hdr",
+      "title": "Show HN: Tailwind CSS HDR",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Top 10 UX Videos of 2026",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/frizzoot/Scuro",
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51055923",
+      "title": "Ask HN: Claude reset burned under 12 hours",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Freenet 1.0",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://trimroder.net/sv",
+      "title": "Show HN: Blog exploring human-machine-interaction",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51059543",
+      "title": "Ask HN: I can't get YC Office Hours Similator to work",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51060159",
+      "title": "Ask HN: What Are Your Predictions?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://inoads.com/purple/",
+      "title": "Project Purple – An interactive exploration of how Apple designed the iPhone",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51059710",
+      "title": "Ask HN: Views on Intentionality in Agentic Development",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gigbot.work",
+      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "title": "Static site hosting, only slightly overengineered",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/journal/22894",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf",
+      "title": "Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+      "title": "Show HN: SNMP Browser for Windows with a built-in MCP server",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://site3dhomeforum.multiscreensite.com/",
+      "title": "Big House A 3D interactive building where every user gets a room and a microblog",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/grlbrwrg/moshammer",
+      "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51061491",
+      "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51062643",
+      "title": "Tell HN: Why is this running? witr turns 1",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://hydral.loyc.net/",
+      "title": "Hydral: Write Once Run Everywhere UI ― concise code, HTML/CSS in terminals",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://cleto.dev/bloodterm/",
+      "title": "Show HN: A web terminal made for touchscreens written in blood",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://icarus-ide.com/",
+      "title": "Show HN: Icarus, a fast C/C++ IDE for Windows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22896",
+      "title": "Níl aon tinteán mar tinteáin do mháthair. 🔥 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22895",
+      "title": "Hanging out with Serena the dog and Leo the cat. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-y3RGeaxksY",
+      "title": "This Janet Jackson BASSLINE breaks laptops",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51065358",
+      "title": "Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://labs.jessylin.com/iphone",
+      "title": "Show HN: I made a little time machine to go phone shopping in 2006",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://polymervcs.com/",
+      "title": "Show HN: PolymerVCS – A from-the-ground-up VCS designed for game dev",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51067049",
+      "title": "Ask HN: How are you managing your anxiety around cyber incidents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51061366",
+      "title": "Built AXIOM a new search engine with vector embedding and bm25",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/celoyd/sandal",
+      "title": "GitHub - celoyd/sandal: A Landsat (OLI) pansharpener",
+      "reason": "lexicon"
+    }
+  ]
+}

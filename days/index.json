@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-26T02:56:56.397082+00:00",
+  "updated_at": "2026-12-27T02:32:09.407870+00:00",
   "days": {
-    "2026-10-17": {
-      "items": [],
-      "candidates": [],
-      "pool": 28,
-      "kept": 0,
-      "dropped": {
-        "below_threshold": 20,
-        "lexicon": 8
-      }
-    },
     "2026-10-18": {
       "items": [
         {
@@ -17822,6 +17812,118 @@
       "dropped": {
         "below_threshold": 12,
         "lexicon": 9
+      }
+    },
+    "2026-12-26": {
+      "items": [
+        {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.64,
+          "why": []
+        },
+        {
+          "id": "d41dd45c0047",
+          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798061473,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 1.756,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.64,
+          "why": []
+        },
+        {
+          "id": "d41dd45c0047",
+          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798061473,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 1.756,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        }
+      ],
+      "pool": 38,
+      "kept": 3,
+      "dropped": {
+        "below_threshold": 25,
+        "lexicon": 8,
+        "already_closed": 1,
+        "no_title": 1
       }
     }
   }

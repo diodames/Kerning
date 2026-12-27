@@ -1,162 +1,111 @@
 {
-  "generated_at": "2026-12-26T02:56:56.413188+00:00",
+  "generated_at": "2026-12-27T02:32:09.426947+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "25 December 2026",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-25",
+      "label": "26 December 2026",
+      "period_start": "2026-12-26",
+      "period_end": "2026-12-26",
       "items": [
         {
-          "id": "580329bef06d",
-          "title": "A proposal for a new KDE design system",
-          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-          "hn": "https://news.ycombinator.com/item?id=51046184",
-          "points": 81,
-          "comments": 46,
-          "created_at_i": 1798173501,
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 4.231,
+          "score": 3.64,
           "why": []
         },
         {
-          "id": "ba93341007ab",
-          "title": "Top 10 UX Videos of 2026",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "d41dd45c0047",
+          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798221600,
+          "created_at_i": 1798061473,
           "sources": [
-            "NN/g"
+            "The Beautiful Mess"
           ],
           "sharers": 0,
-          "score": 3.644,
+          "score": 1.756,
           "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "9f1c084036b2",
-          "title": "A product manager’s 24 reflections on 2026",
-          "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226495,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.885,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "f24585928c01",
-          "title": "Human-led is a losing brand",
-          "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226431,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.884,
-          "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at The Beautiful Mess"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "580329bef06d",
-          "title": "A proposal for a new KDE design system",
-          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-          "hn": "https://news.ycombinator.com/item?id=51046184",
-          "points": 81,
-          "comments": 46,
-          "created_at_i": 1798173501,
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 4.231,
+          "score": 3.64,
           "why": []
         },
         {
-          "id": "ba93341007ab",
-          "title": "Top 10 UX Videos of 2026",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "d41dd45c0047",
+          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798221600,
+          "created_at_i": 1798061473,
           "sources": [
-            "NN/g"
+            "The Beautiful Mess"
           ],
           "sharers": 0,
-          "score": 3.644,
+          "score": 1.756,
           "why": [
-            "editor's pick at NN/g"
-          ]
-        },
-        {
-          "id": "9f1c084036b2",
-          "title": "A product manager’s 24 reflections on 2026",
-          "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226495,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.885,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "f24585928c01",
-          "title": "Human-led is a losing brand",
-          "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226431,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.884,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "4659b9d21258",
-          "title": "From glossy buttons to Liquid Glass",
-          "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798158896,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.444,
-          "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at The Beautiful Mess"
           ]
         }
       ]
@@ -187,6 +136,23 @@
           "why": []
         },
         {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
           "id": "580329bef06d",
           "title": "A proposal for a new KDE design system",
           "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
@@ -217,6 +183,21 @@
           "why": [
             "editor's pick at NN/g"
           ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.64,
+          "why": []
         },
         {
           "id": "47e76844b249",
@@ -266,21 +247,6 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "a6ab9192f014",
-          "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-          "url": "https://www.elarisbrowser.com/",
-          "hn": "https://news.ycombinator.com/item?id=51029005",
-          "points": 20,
-          "comments": 4,
-          "created_at_i": 1798060595,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.937,
-          "why": []
         },
         {
           "id": "e3fdef5d484b",
@@ -349,23 +315,6 @@
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
-        },
-        {
-          "id": "e809e0ff5f6d",
-          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
-          "url": "https://sidebar.io/out/50279?ref=rss",
-          "hn": "https://sidebar.io/out/50279?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.662,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ],
       "candidates": [
@@ -384,6 +333,23 @@
           "sharers": 0,
           "score": 6.65,
           "why": []
+        },
+        {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
         },
         {
           "id": "580329bef06d",
@@ -416,6 +382,21 @@
           "why": [
             "editor's pick at NN/g"
           ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.64,
+          "why": []
         },
         {
           "id": "47e76844b249",
@@ -1166,6 +1147,23 @@
           ]
         },
         {
+          "id": "d41dd45c0047",
+          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
+          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798061473,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 1.756,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
           "id": "a0624cff58d7",
           "title": "Human in the loop, GTA VI, Your idea sucks",
           "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
@@ -1376,6 +1374,23 @@
           ]
         },
         {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
           "id": "3cd55661617c",
           "title": "Writing Accessible Training Instructions for Screen Reader Users",
           "url": "https://www.24a11y.com/2026/writing-accessible-training-instructions-for-screen-reader-users/",
@@ -1479,23 +1494,6 @@
           ],
           "sharers": 0,
           "score": 3.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "35f2e4bbb82c",
-          "title": "Design systems as infrastructure",
-          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "hn": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796707457,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.669,
           "why": [
             "editor's pick at Sidebar"
           ]
@@ -1649,6 +1647,23 @@
           "score": 4.667,
           "why": [
             "editor's pick at Sidebar"
+          ]
+        },
+        {
+          "id": "e54cd5bebe5f",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 4.388,
+          "why": [
+            "editor's pick at SVPG"
           ]
         },
         {
@@ -1911,6 +1926,21 @@
           "why": [
             "editor's pick at NN/g"
           ]
+        },
+        {
+          "id": "eca09f0621bc",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev/",
+          "hn": "https://news.ycombinator.com/item?id=51058779",
+          "points": 71,
+          "comments": 15,
+          "created_at_i": 1798273342,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.64,
+          "why": []
         },
         {
           "id": "0e8e12669b44",
@@ -3162,40 +3192,6 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "dfbf127b40ed",
-          "title": "Visualizing code helps a lot",
-          "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-          "hn": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239066,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.415,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "a267d5245b94",
-          "title": "Lost Memories",
-          "url": "https://www.lostmemories.space/",
-          "hn": "https://www.lostmemories.space/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239034,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.415,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
@@ -3216,6 +3212,23 @@
       "sharers": 0,
       "score": 6.65,
       "why": []
+    },
+    {
+      "id": "e54cd5bebe5f",
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+      "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798310885,
+      "sources": [
+        "SVPG"
+      ],
+      "sharers": 0,
+      "score": 4.388,
+      "why": [
+        "editor's pick at SVPG"
+      ]
     },
     {
       "id": "580329bef06d",
@@ -3248,6 +3261,21 @@
       "why": [
         "editor's pick at NN/g"
       ]
+    },
+    {
+      "id": "eca09f0621bc",
+      "title": "Moonotype: A font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "hn": "https://news.ycombinator.com/item?id=51058779",
+      "points": 71,
+      "comments": 15,
+      "created_at_i": 1798273342,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.64,
+      "why": []
     },
     {
       "id": "47e76844b249",
@@ -3297,21 +3325,6 @@
       "why": [
         "editor's pick at Sidebar"
       ]
-    },
-    {
-      "id": "a6ab9192f014",
-      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "url": "https://www.elarisbrowser.com/",
-      "hn": "https://news.ycombinator.com/item?id=51029005",
-      "points": 20,
-      "comments": 4,
-      "created_at_i": 1798060595,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 2.937,
-      "why": []
     },
     {
       "id": "e3fdef5d484b",
@@ -3379,23 +3392,6 @@
       "score": 2.724,
       "why": [
         "editor's pick at Lenny's Newsletter"
-      ]
-    },
-    {
-      "id": "e809e0ff5f6d",
-      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
-      "url": "https://sidebar.io/out/50279?ref=rss",
-      "hn": "https://sidebar.io/out/50279?ref=rss",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1798088460,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 2.662,
-      "why": [
-        "editor's pick at Sidebar"
       ]
     }
   ],
