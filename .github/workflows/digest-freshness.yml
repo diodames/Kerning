@@ -33,18 +33,39 @@ jobs:
         run: |
           set -euo pipefail
           python3 <<'PY'
-          import json, os, urllib.request
+          import json, os, time, urllib.error, urllib.request
           from datetime import datetime, timedelta
           try:
               from zoneinfo import ZoneInfo
           except ImportError:
               from backports.zoneinfo import ZoneInfo
 
+          def fetch_digest(url, attempts=4):
+              last = None
+              for i in range(attempts):
+                  try:
+                      with urllib.request.urlopen(url, timeout=20) as r:
+                          return json.loads(r.read().decode())
+                  except urllib.error.HTTPError as e:
+                      last = e
+                      if e.code not in (429, 500, 502, 503, 504) or i == attempts - 1:
+                          raise
+                      wait = 2 ** i
+                      print("fetch_retry", i + 1, "HTTP", e.code, "wait", wait)
+                      time.sleep(wait)
+                  except urllib.error.URLError as e:
+                      last = e
+                      if i == attempts - 1:
+                          raise
+                      wait = 2 ** i
+                      print("fetch_retry", i + 1, type(e).__name__, e.reason, "wait", wait)
+                      time.sleep(wait)
+              raise last
+
           tz = ZoneInfo(os.environ.get("DIGEST_TZ") or "Europe/Prague")
           yday = (datetime.now(tz).date() - timedelta(days=1)).isoformat()
           url = os.environ["DIGEST_URL"]
-          with urllib.request.urlopen(url, timeout=20) as r:
-              digest = json.loads(r.read().decode())
+          digest = fetch_digest(url)
           daily = ((digest.get("cadences") or {}).get("daily") or {})
           got = daily.get("period_start") or ""
           print("expected_daily", yday)
