@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-27",
+  "pool": 30,
+  "kept": 3,
+  "dropped": {
+    "below_threshold": 21,
+    "lexicon": 6
+  },
+  "dropped_items": [
+    {
+      "url": "https://news.ycombinator.com/item?id=51065358",
+      "title": "Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://labs.jessylin.com/iphone",
+      "title": "Show HN: I made a little time machine to go phone shopping in 2006",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://polymervcs.com/",
+      "title": "Show HN: PolymerVCS – A from-the-ground-up VCS designed for game dev",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/boristsr/buncha.ai",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51067049",
+      "title": "Ask HN: How are you managing your anxiety around cyber incidents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51061366",
+      "title": "Built AXIOM a new search engine with vector embedding and bm25",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/celoyd/sandal",
+      "title": "GitHub - celoyd/sandal: A Landsat (OLI) pansharpener",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://startscreen.gg/",
+      "title": "Show HN: StartScreen – share your vibe coded games",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+      "title": "Textism, Retooled and Rejoiced",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://veritassans.com/",
+      "title": "Veritas Sans v0.13 · Live font tester",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+      "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/journal/22898",
+      "title": "Journal: Books I read in 2026 27 books, all fiction, with some real stand-outs. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://thecolophon.com/",
+      "title": "Show HN: The Colophon – A curated collection of web design, typefaces and tools",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/rebalhassan/hamnava",
+      "title": "Show HN: An open-source alternative to heyclicky",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/yungbose/status/2137222067720163453",
+      "title": "Show HN: I turned my dog into an ESP32 Tamagotchi – repo to make your own",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.userium.com/",
+      "title": "Catch common usability problems (with AI) before user testing",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/mahimaica/status/2136670868042326197",
+      "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://astryx.atmeta.com/",
+      "title": "Astryx: Open-source design system that's customizable and agent ready",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://icon.cooking/demo",
+      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51076754",
+      "title": "Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://adactio.com/notes/22899",
+      "title": "Sunday session in Cork 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://nerdy.dev/naked-view-transitions",
+      "title": "Naked View Transitions",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://krzyzanowskim.com/notosans-markdown/",
+      "title": "Show HN: A font that styles Markdown as you type",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.github.com/WalshyDev/ferristype",
+      "title": "Ferristype: a font that runs Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gitlab.com/ckardaris/flare-for-thunderbird",
+      "title": "Show HN: Flare for Thunderbird – A CSS theme inspired by Firefox Nova",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/denniscorsi/free-time",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "reason": "below_threshold"
+    }
+  ]
+}

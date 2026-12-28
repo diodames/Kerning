@@ -1,111 +1,115 @@
 {
-  "generated_at": "2026-12-27T02:32:09.426947+00:00",
+  "generated_at": "2026-12-28T02:50:20.114892+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "26 December 2026",
-      "period_start": "2026-12-26",
-      "period_end": "2026-12-26",
+      "label": "27 December 2026",
+      "period_start": "2026-12-27",
+      "period_end": "2026-12-27",
       "items": [
         {
-          "id": "e54cd5bebe5f",
-          "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798310885,
+          "created_at_i": 1798390230,
           "sources": [
-            "SVPG"
+            "AI for UX Substack"
           ],
           "sharers": 0,
-          "score": 4.388,
+          "score": 2.945,
           "why": [
-            "editor's pick at SVPG"
+            "editor's pick at AI for UX Substack"
           ]
         },
         {
-          "id": "eca09f0621bc",
-          "title": "Moonotype: A font that runs Lua",
-          "url": "https://moonotype.jross.dev/",
-          "hn": "https://news.ycombinator.com/item?id=51058779",
-          "points": 71,
-          "comments": 15,
-          "created_at_i": 1798273342,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.64,
-          "why": []
-        },
-        {
-          "id": "d41dd45c0047",
-          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
-          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
-          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798061473,
+          "created_at_i": 1798380219,
           "sources": [
-            "The Beautiful Mess"
+            "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.756,
+          "score": 2.736,
           "why": [
-            "editor's pick at The Beautiful Mess"
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "e54cd5bebe5f",
-          "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798310885,
+          "created_at_i": 1798390230,
           "sources": [
-            "SVPG"
+            "AI for UX Substack"
           ],
           "sharers": 0,
-          "score": 4.388,
+          "score": 2.945,
           "why": [
-            "editor's pick at SVPG"
+            "editor's pick at AI for UX Substack"
           ]
         },
         {
-          "id": "eca09f0621bc",
-          "title": "Moonotype: A font that runs Lua",
-          "url": "https://moonotype.jross.dev/",
-          "hn": "https://news.ycombinator.com/item?id=51058779",
-          "points": 71,
-          "comments": 15,
-          "created_at_i": 1798273342,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.64,
-          "why": []
-        },
-        {
-          "id": "d41dd45c0047",
-          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
-          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
-          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798061473,
+          "created_at_i": 1798380219,
           "sources": [
-            "The Beautiful Mess"
+            "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.756,
+          "score": 2.736,
           "why": [
-            "editor's pick at The Beautiful Mess"
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         }
       ]
@@ -249,6 +253,23 @@
           ]
         },
         {
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798390230,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 2.945,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
           "id": "e3fdef5d484b",
           "title": "How to engineer brand visual design",
           "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
@@ -295,23 +316,6 @@
           ],
           "sharers": 0,
           "score": 2.74,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "404c26785979",
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "hn": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797885486,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.724,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
@@ -448,6 +452,23 @@
           ]
         },
         {
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798390230,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 2.945,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
           "id": "a6ab9192f014",
           "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
           "url": "https://www.elarisbrowser.com/",
@@ -531,6 +552,23 @@
           ]
         },
         {
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798380219,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.736,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "404c26785979",
           "title": "My honest Opus 5.6 and Sonnet 5.6 review",
           "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
@@ -579,6 +617,23 @@
           "score": 2.634,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         },
         {
@@ -2386,6 +2441,23 @@
           ]
         },
         {
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798390230,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 2.945,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
           "id": "a6ab9192f014",
           "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
           "url": "https://www.elarisbrowser.com/",
@@ -2618,6 +2690,23 @@
           ]
         },
         {
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798380219,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.736,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
           "id": "404c26785979",
           "title": "My honest Opus 5.6 and Sonnet 5.6 review",
           "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
@@ -2768,6 +2857,23 @@
           "score": 2.634,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
           ]
         },
         {
@@ -3141,57 +3247,6 @@
           "why": [
             "editor's pick at Sidebar"
           ]
-        },
-        {
-          "id": "7ac4e27a9ea1",
-          "title": "Every AI word of 2026",
-          "url": "https://armanckeser.com/writing/ai-words-2026",
-          "hn": "https://armanckeser.com/writing/ai-words-2026",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634617,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.417,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "5fc83fbe22ba",
-          "title": "Everything that hasn’t changed",
-          "url": "https://lethain.com/everything-that-hasnt-changed/",
-          "hn": "https://lethain.com/everything-that-hasnt-changed/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239180,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.416,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "801a07f6d8d1",
-          "title": "Look harder",
-          "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
-          "hn": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797239116,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.415,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
@@ -3327,6 +3382,23 @@
       ]
     },
     {
+      "id": "4dcf56cc9ca4",
+      "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+      "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+      "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798390230,
+      "sources": [
+        "AI for UX Substack"
+      ],
+      "sharers": 0,
+      "score": 2.945,
+      "why": [
+        "editor's pick at AI for UX Substack"
+      ]
+    },
+    {
       "id": "e3fdef5d484b",
       "title": "How to engineer brand visual design",
       "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
@@ -3373,23 +3445,6 @@
       ],
       "sharers": 0,
       "score": 2.74,
-      "why": [
-        "editor's pick at Lenny's Newsletter"
-      ]
-    },
-    {
-      "id": "404c26785979",
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "hn": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797885486,
-      "sources": [
-        "Lenny's Newsletter"
-      ],
-      "sharers": 0,
-      "score": 2.724,
       "why": [
         "editor's pick at Lenny's Newsletter"
       ]

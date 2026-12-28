@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-27T02:32:09.407870+00:00",
+  "updated_at": "2026-12-28T02:50:20.098827+00:00",
   "days": {
-    "2026-10-18": {
-      "items": [
-        {
-          "id": "24fa58c5607d",
-          "title": "August in Servo: CSS Grid, text selection, and more",
-          "url": "https://servo.org/blog/2026/10/09/august-in-servo/",
-          "hn": "https://news.ycombinator.com/item?id=50137257",
-          "points": 28,
-          "comments": 0,
-          "created_at_i": 1792290141,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.678,
-          "why": []
-        }
-      ],
-      "candidates": [
-        {
-          "id": "24fa58c5607d",
-          "title": "August in Servo: CSS Grid, text selection, and more",
-          "url": "https://servo.org/blog/2026/10/09/august-in-servo/",
-          "hn": "https://news.ycombinator.com/item?id=50137257",
-          "points": 28,
-          "comments": 0,
-          "created_at_i": 1792290141,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.678,
-          "why": []
-        }
-      ],
-      "pool": 40,
-      "kept": 1,
-      "dropped": {
-        "below_threshold": 22,
-        "lexicon": 15,
-        "patch": 1,
-        "no_title": 1
-      }
-    },
     "2026-10-19": {
       "items": [
         {
@@ -17924,6 +17880,120 @@
         "lexicon": 8,
         "already_closed": 1,
         "no_title": 1
+      }
+    },
+    "2026-12-27": {
+      "items": [
+        {
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798390230,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 2.945,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798380219,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.736,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "4dcf56cc9ca4",
+          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798390230,
+          "sources": [
+            "AI for UX Substack"
+          ],
+          "sharers": 0,
+          "score": 2.945,
+          "why": [
+            "editor's pick at AI for UX Substack"
+          ]
+        },
+        {
+          "id": "acd3f610f783",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798380219,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.736,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "697b80f051d0",
+          "title": "Proof of Concept in 2026",
+          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798393038,
+          "sources": [
+            "Proof of Concept"
+          ],
+          "sharers": 0,
+          "score": 2.633,
+          "why": [
+            "editor's pick at Proof of Concept"
+          ]
+        }
+      ],
+      "pool": 30,
+      "kept": 3,
+      "dropped": {
+        "below_threshold": 21,
+        "lexicon": 6
       }
     }
   }
