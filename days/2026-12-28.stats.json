@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-28",
+  "pool": 43,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 25,
+    "already_closed": 1,
+    "lexicon": 9,
+    "prerelease": 1,
+    "no_title": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://krzyzanowskim.com/notosans-markdown/",
+      "title": "Show HN: A font that styles Markdown as you type",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.github.com/WalshyDev/ferristype",
+      "title": "Ferristype: a font that runs Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://gitlab.com/ckardaris/flare-for-thunderbird",
+      "title": "Show HN: Flare for Thunderbird – A CSS theme inspired by Firefox Nova",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/denniscorsi/free-time",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+      "title": "December 21 - December 27 Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://ohm.crnicholson.com",
+      "title": "Ohm – Type a resistor value and this font draws the resistor",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/obscreen/obscreen",
+      "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51081343",
+      "title": "Ask HN: How do you organize and keep track of your hundreds of Git repositories?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32252",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://skorokithakis.github.io/vim.ttf/",
+      "title": "Show HN: Vim.ttf, Vim in a font, because why not",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51085767",
+      "title": "Ask HN: Why is UI/UX still awful for most major apps/websites?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51083728",
+      "title": "Ask HN: Will AI make operating system moats weaker",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://karaa.dev/",
+      "title": "Show HN: I turned Erbil's 6,000 years old citadel into my developer portfolio",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "title": "Doomerism is more exhausting than AI",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kivwick.in/",
+      "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://canyoubeatastylesheet.com/",
+      "title": "A 5-ply chess engine in pure CSS, ~1400 ELO",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.w3.org/blog/CSS/2026/12/18/css-spatial-fpwd/",
+      "title": "First Working Draft of CSS Spatial (3D) Layout",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://kuanyui.github.io/qkiss/",
+      "title": "Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/elearningplugins/briansjobsearch-mcp",
+      "title": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51089024",
+      "title": "Ask HN: What are your low/no AI side projects?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/knhash/Arak",
+      "title": "Show HN: Nudge Instagram Reels recommendations toward a topic",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://referencer.io",
+      "title": "Show HN: Referencer – Browse product teardowns to design better hardware",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.24",
+      "title": "Carbon (IBM) — v12.0.0-beta.24",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://urbandirty.com/",
+      "title": "Free texture photos for your desktop and designs | Urban Dirty",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://shorturl.at/CnNI4",
+      "title": "Forward deployed engineers: hire them, contract them, or hand deployment to a firm?—Martian Chronicles, Evil Martians’ team blog",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://noricli.dev",
+      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51093240",
+      "title": "Ask HN: Does your ChatGPT/Anthropic username influence performance?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://asawicki.info/news_1809_silver_computing_and_cognitive_accessibility",
+      "title": "Silver Computing and Cognitive Accessibility",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51095001",
+      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "title": "Tell HN: I am still not convinced",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://marbler.corporateshill.com/welcome",
+      "title": "Show HN: Water Marbling in the Browser (open source)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://briglia.dev/apps",
+      "title": "Show HN: Turnkey self hosted Muse/Grokbot",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tinyurl.com/bestof2026dm",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Gratitude in the Time of Private Equity",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://nerdy.dev/www-ep265-ai-agents-have-entered-their-main-character-era",
+      "title": "WWW Ep265 AI Agents Have Entered Their Main Character Era",
+      "reason": "lexicon"
+    }
+  ]
+}

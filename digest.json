@@ -1,149 +1,18 @@
 {
-  "generated_at": "2026-12-28T02:50:20.114892+00:00",
+  "generated_at": "2026-12-29T04:38:25.731940+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "27 December 2026",
-      "period_start": "2026-12-27",
-      "period_end": "2026-12-27",
+      "label": "28 December 2026",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-28",
       "items": [
         {
-          "id": "4dcf56cc9ca4",
-          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
-          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798390230,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.945,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "acd3f610f783",
-          "title": "The danger of delegating UX research synthesis to AI",
-          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798380219,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.736,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "697b80f051d0",
-          "title": "Proof of Concept in 2026",
-          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798393038,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.633,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "4dcf56cc9ca4",
-          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
-          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798390230,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.945,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "acd3f610f783",
-          "title": "The danger of delegating UX research synthesis to AI",
-          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798380219,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.736,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "697b80f051d0",
-          "title": "Proof of Concept in 2026",
-          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798393038,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.633,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
-        }
-      ]
-    },
-    "weekly": {
-      "label": "21–27 December 2026",
-      "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
-      "week_start": "2026-12-21",
-      "week_end": "2026-12-27",
-      "week_label": "21–27 December 2026",
-      "iso_week": "2026-W52",
-      "items": [
-        {
-          "id": "88d92766e597",
-          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
-          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-          "hn": "https://news.ycombinator.com/item?id=51000901",
-          "points": 82,
-          "comments": 22,
-          "created_at_i": 1797899207,
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "sharers": 0,
-          "score": 6.65,
-          "why": []
-        },
-        {
-          "id": "e54cd5bebe5f",
+          "id": "e1353e6f7052",
           "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
           "points": 0,
           "comments": 0,
           "created_at_i": 1798310885,
@@ -151,171 +20,58 @@
             "SVPG"
           ],
           "sharers": 0,
-          "score": 4.388,
+          "score": 3.601,
           "why": [
             "editor's pick at SVPG"
           ]
         },
         {
-          "id": "580329bef06d",
-          "title": "A proposal for a new KDE design system",
-          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-          "hn": "https://news.ycombinator.com/item?id=51046184",
-          "points": 81,
-          "comments": 46,
-          "created_at_i": 1798173501,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 4.231,
-          "why": []
-        },
-        {
-          "id": "ba93341007ab",
-          "title": "Top 10 UX Videos of 2026",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798221600,
+          "created_at_i": 1798480412,
           "sources": [
-            "NN/g"
+            "The Beautiful Mess"
           ],
           "sharers": 0,
-          "score": 3.644,
+          "score": 2.641,
           "why": [
-            "editor's pick at NN/g"
+            "editor's pick at The Beautiful Mess"
           ]
         },
         {
-          "id": "eca09f0621bc",
-          "title": "Moonotype: A font that runs Lua",
-          "url": "https://moonotype.jross.dev/",
-          "hn": "https://news.ycombinator.com/item?id=51058779",
-          "points": 71,
-          "comments": 15,
-          "created_at_i": 1798273342,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.64,
-          "why": []
-        },
-        {
-          "id": "47e76844b249",
-          "title": "Treat Your Design System Like an API",
-          "url": "https://southleft.substack.com/p/treat-your-design-system-like-an",
-          "hn": "https://southleft.substack.com/p/treat-your-design-system-like-an",
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797943543,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 3.397,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "53f6b127dcad",
-          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-          "url": "https://news.ycombinator.com/item?id=51003559",
-          "hn": "https://news.ycombinator.com/item?id=51003559",
-          "points": 44,
-          "comments": 14,
-          "created_at_i": 1797929077,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.217,
-          "why": []
-        },
-        {
-          "id": "8044da4ba4c6",
-          "title": "Microinteraction examples in CSS & JS",
-          "url": "https://sidebar.io/out/50266?ref=rss",
-          "hn": "https://sidebar.io/out/50266?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.995,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "4dcf56cc9ca4",
-          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
-          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798390230,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.945,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "e3fdef5d484b",
-          "title": "How to engineer brand visual design",
-          "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839802,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "64d8c14c9b32",
-          "title": "Speech is the next major frontier for UX and design",
-          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839756,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "73a0909175e9",
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797887392,
+          "created_at_i": 1798473663,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.74,
+          "score": 2.588,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
@@ -323,26 +79,10 @@
       ],
       "candidates": [
         {
-          "id": "88d92766e597",
-          "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
-          "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-          "hn": "https://news.ycombinator.com/item?id=51000901",
-          "points": 82,
-          "comments": 22,
-          "created_at_i": 1797899207,
-          "sources": [
-            "Hacker News",
-            "Lobsters"
-          ],
-          "sharers": 0,
-          "score": 6.65,
-          "why": []
-        },
-        {
-          "id": "e54cd5bebe5f",
+          "id": "e1353e6f7052",
           "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-          "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
           "points": 0,
           "comments": 0,
           "created_at_i": 1798310885,
@@ -350,332 +90,53 @@
             "SVPG"
           ],
           "sharers": 0,
-          "score": 4.388,
+          "score": 3.601,
           "why": [
             "editor's pick at SVPG"
           ]
         },
         {
-          "id": "580329bef06d",
-          "title": "A proposal for a new KDE design system",
-          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-          "hn": "https://news.ycombinator.com/item?id=51046184",
-          "points": 81,
-          "comments": 46,
-          "created_at_i": 1798173501,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 4.231,
-          "why": []
-        },
-        {
-          "id": "ba93341007ab",
-          "title": "Top 10 UX Videos of 2026",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "hn": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798221600,
+          "created_at_i": 1798480412,
           "sources": [
-            "NN/g"
+            "The Beautiful Mess"
           ],
           "sharers": 0,
-          "score": 3.644,
+          "score": 2.641,
           "why": [
-            "editor's pick at NN/g"
+            "editor's pick at The Beautiful Mess"
           ]
         },
         {
-          "id": "eca09f0621bc",
-          "title": "Moonotype: A font that runs Lua",
-          "url": "https://moonotype.jross.dev/",
-          "hn": "https://news.ycombinator.com/item?id=51058779",
-          "points": 71,
-          "comments": 15,
-          "created_at_i": 1798273342,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.64,
-          "why": []
-        },
-        {
-          "id": "47e76844b249",
-          "title": "Treat Your Design System Like an API",
-          "url": "https://southleft.substack.com/p/treat-your-design-system-like-an",
-          "hn": "https://southleft.substack.com/p/treat-your-design-system-like-an",
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797943543,
-          "sources": [
-            "Slot Machine"
-          ],
-          "sharers": 0,
-          "score": 3.397,
-          "why": [
-            "editor's pick at Slot Machine"
-          ]
-        },
-        {
-          "id": "53f6b127dcad",
-          "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-          "url": "https://news.ycombinator.com/item?id=51003559",
-          "hn": "https://news.ycombinator.com/item?id=51003559",
-          "points": 44,
-          "comments": 14,
-          "created_at_i": 1797929077,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.217,
-          "why": []
-        },
-        {
-          "id": "8044da4ba4c6",
-          "title": "Microinteraction examples in CSS & JS",
-          "url": "https://sidebar.io/out/50266?ref=rss",
-          "hn": "https://sidebar.io/out/50266?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.995,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "4dcf56cc9ca4",
-          "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
-          "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798390230,
-          "sources": [
-            "AI for UX Substack"
-          ],
-          "sharers": 0,
-          "score": 2.945,
-          "why": [
-            "editor's pick at AI for UX Substack"
-          ]
-        },
-        {
-          "id": "a6ab9192f014",
-          "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-          "url": "https://www.elarisbrowser.com/",
-          "hn": "https://news.ycombinator.com/item?id=51029005",
-          "points": 20,
-          "comments": 4,
-          "created_at_i": 1798060595,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.937,
-          "why": []
-        },
-        {
-          "id": "e3fdef5d484b",
-          "title": "How to engineer brand visual design",
-          "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839802,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "64d8c14c9b32",
-          "title": "Speech is the next major frontier for UX and design",
-          "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797839756,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.923,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "9f1c084036b2",
-          "title": "A product manager’s 24 reflections on 2026",
-          "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226495,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.885,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "73a0909175e9",
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797887392,
+          "created_at_i": 1798473663,
           "sources": [
             "Lenny's Newsletter"
           ],
           "sharers": 0,
-          "score": 2.74,
+          "score": 2.588,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
         },
         {
-          "id": "acd3f610f783",
-          "title": "The danger of delegating UX research synthesis to AI",
-          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798380219,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.736,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "404c26785979",
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "hn": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797885486,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.724,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "e809e0ff5f6d",
-          "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
-          "url": "https://sidebar.io/out/50279?ref=rss",
-          "hn": "https://sidebar.io/out/50279?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.662,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "e808041824fc",
-          "title": "Ego, not AI, will be the downfall of the designer",
-          "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797890453,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.634,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "697b80f051d0",
-          "title": "Proof of Concept in 2026",
-          "url": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "hn": "https://www.proofofconcept.pub/p/proof-of-concept-in-2026",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798393038,
-          "sources": [
-            "Proof of Concept"
-          ],
-          "sharers": 0,
-          "score": 2.633,
-          "why": [
-            "editor's pick at Proof of Concept"
-          ]
-        },
-        {
-          "id": "ba47326fcc60",
-          "title": "How Slop Sans fits a model inside a font",
-          "url": "https://kevinaleman.com/slop-sans/",
-          "hn": "https://news.ycombinator.com/item?id=51029353",
-          "points": 11,
-          "comments": 0,
-          "created_at_i": 1798062536,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 2.567,
-          "why": []
-        },
-        {
-          "id": "34ce8cf3de53",
-          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
-          "hn": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797946317,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.523,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "3c5629849084",
-          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-          "hn": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798030963,
+          "created_at_i": 1798462972,
           "sources": [
             "Lenny's Newsletter"
           ],
@@ -686,647 +147,220 @@
           ]
         },
         {
-          "id": "5c6eb5b97935",
-          "title": "Designing AI Recommendations Users Can Own",
-          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "hn": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "id": "ca5f59ac13a5",
+          "title": "What have you stopped explaining?",
+          "url": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
+          "hn": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797944400,
-          "sources": [
-            "Smashing Magazine"
-          ],
-          "sharers": 0,
-          "score": 2.509,
-          "why": [
-            "editor's pick at Smashing Magazine"
-          ]
-        },
-        {
-          "id": "f76495d2c448",
-          "title": "My new job is figuring out my new job",
-          "url": "https://sidebar.io/out/50264?ref=rss",
-          "hn": "https://sidebar.io/out/50264?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0f4ffe9076d1",
-          "title": "What we want from work in 2026",
-          "url": "https://sidebar.io/out/50261?ref=rss",
-          "hn": "https://sidebar.io/out/50261?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "555ad0e9ee95",
-          "title": "Good Rag",
-          "url": "https://sidebar.io/out/50262?ref=rss",
-          "hn": "https://sidebar.io/out/50262?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "8c2e4ecfa54b",
-          "title": "Clackety",
-          "url": "https://sidebar.io/out/50263?ref=rss",
-          "hn": "https://sidebar.io/out/50263?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "04e0b073fd78",
-          "title": "Learning depth",
-          "url": "https://sidebar.io/out/50260?ref=rss",
-          "hn": "https://sidebar.io/out/50260?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797829260,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "cb86d7fc7150",
-          "title": "How to innovate?",
-          "url": "https://sidebar.io/out/50265?ref=rss",
-          "hn": "https://sidebar.io/out/50265?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "20a96c14b000",
-          "title": "AI can’t see (yet)",
-          "url": "https://sidebar.io/out/50267?ref=rss",
-          "hn": "https://sidebar.io/out/50267?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "b309f3b585da",
-          "title": "The collapse of insects",
-          "url": "https://sidebar.io/out/50268?ref=rss",
-          "hn": "https://sidebar.io/out/50268?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "993e362c72e5",
-          "title": "Compressing the world",
-          "url": "https://sidebar.io/out/50269?ref=rss",
-          "hn": "https://sidebar.io/out/50269?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797915660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "c3dd72abe28a",
-          "title": "We are entering the software singularity",
-          "url": "https://sidebar.io/out/50270?ref=rss",
-          "hn": "https://sidebar.io/out/50270?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798002060,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6558149c8398",
-          "title": "Mixtape",
-          "url": "https://sidebar.io/out/50271?ref=rss",
-          "hn": "https://sidebar.io/out/50271?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798002060,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "005dd6ae7aab",
-          "title": "A universe for agents",
-          "url": "https://sidebar.io/out/50272?ref=rss",
-          "hn": "https://sidebar.io/out/50272?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798002060,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "0db4373c85f3",
-          "title": "Every Apple app icon since 1997",
-          "url": "https://sidebar.io/out/50273?ref=rss",
-          "hn": "https://sidebar.io/out/50273?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798002060,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "16357532cf7e",
-          "title": "Every blocker is a tool you haven’t built yet",
-          "url": "https://sidebar.io/out/50274?ref=rss",
-          "hn": "https://sidebar.io/out/50274?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798002060,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "d84c3d8ea7c4",
-          "title": "A language for nobody",
-          "url": "https://sidebar.io/out/50275?ref=rss",
-          "hn": "https://sidebar.io/out/50275?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "d2beb8602dfa",
-          "title": "Nocamera: a MacBook that sees color through its screen",
-          "url": "https://sidebar.io/out/50276?ref=rss",
-          "hn": "https://sidebar.io/out/50276?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "224b91e042c3",
-          "title": "Books from the Steve Jobs archive",
-          "url": "https://sidebar.io/out/50277?ref=rss",
-          "hn": "https://sidebar.io/out/50277?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "222371177979",
-          "title": "Absorbing friction for others",
-          "url": "https://sidebar.io/out/50278?ref=rss",
-          "hn": "https://sidebar.io/out/50278?ref=rss",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798088460,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.328,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "f9ce33b1c3d2",
-          "title": "How to get an design approved that still holds two weeks later",
-          "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797978406,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 2.315,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "73fb3745cd8b",
-          "title": "12 things I learned this year through writing",
-          "url": "https://blobzine.substack.com/p/12-things-i-learned-this-year-through",
-          "hn": "https://blobzine.substack.com/p/12-things-i-learned-this-year-through",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797953190,
-          "sources": [
-            "Blob"
-          ],
-          "sharers": 0,
-          "score": 2.099,
-          "why": [
-            "editor's pick at Blob"
-          ]
-        },
-        {
-          "id": "516129ed4ecc",
-          "title": "How to survive (and thrive) in content in 2027",
-          "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797978309,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.981,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "5a83bdd615c5",
-          "title": "Goodbye Arc",
-          "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797978233,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.98,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "7cc0e98c5bf1",
-          "title": "Why fashion designers sketch in fabric, not pixels",
-          "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797890476,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.968,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "3540e38ff965",
-          "title": "The year AI made us rethink what designers actually do",
-          "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798061355,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.951,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "f24585928c01",
-          "title": "Human-led is a losing brand",
-          "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798226431,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.884,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "787f23abc23e",
-          "title": "Don't Make Me Think, rev 4: A Common Sense Approach to UX Research and Design, 4th Edition | Peachpit",
-          "url": "https://www.peachpit.com/store/dont-make-me-think-rev-4-a-common-sense-approach-to-9780135958728",
-          "hn": "https://bsky.app/profile/a11yartificer.com/post/3n5736hl5bc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797874532,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.864,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "zeldman.bsky.social"
-          ]
-        },
-        {
-          "id": "aaac9c0a3010",
-          "title": "CSS Wrapped 2026: How we built it  |  Blog  |  Chrome for Developers",
-          "url": "https://developer.chrome.com/blog/css-wrapped-2026-case-study?hl=en",
-          "hn": "https://bsky.app/profile/una.im/post/3n57khubunk24",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797890953,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.839,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "una.im"
-          ]
-        },
-        {
-          "id": "47607d939726",
-          "title": "What happens when our tools start thinking with us?",
-          "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798131088,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.812,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "997219678ef2",
-          "title": "How many agents do you need?",
-          "url": "https://designsystemscollective.substack.com/p/how-many-agents-do-you-need",
-          "hn": "https://designsystemscollective.substack.com/p/how-many-agents-do-you-need",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797832880,
+          "created_at_i": 1798437734,
           "sources": [
             "Design Systems Collective"
           ],
           "sharers": 0,
-          "score": 1.797,
+          "score": 2.349,
           "why": [
             "editor's pick at Design Systems Collective"
           ]
         },
         {
-          "id": "d41dd45c0047",
-          "title": "TBM 458: The Slop Machinery Has Gotten a Major Upgrade",
-          "url": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
-          "hn": "https://cutlefish.substack.com/p/tbm-458-the-slop-machinery-has-gotten",
+          "id": "b1556350a14b",
+          "title": "My favorite design in the Japanese New Year",
+          "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798061473,
+          "created_at_i": 1798453439,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.979,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ]
+    },
+    "weekly": {
+      "label": "28 December 2026 – 3 January 2027",
+      "period_start": "2026-12-28",
+      "period_end": "2027-01-03",
+      "week_start": "2026-12-28",
+      "week_end": "2027-01-03",
+      "week_label": "28 December 2026 – 3 January 2027",
+      "iso_week": "2026-W53",
+      "items": [
+        {
+          "id": "e1353e6f7052",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 3.601,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798480412,
           "sources": [
             "The Beautiful Mess"
           ],
           "sharers": 0,
-          "score": 1.756,
+          "score": 2.641,
           "why": [
             "editor's pick at The Beautiful Mess"
           ]
         },
         {
-          "id": "a0624cff58d7",
-          "title": "Human in the loop, GTA VI, Your idea sucks",
-          "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797854824,
+          "created_at_i": 1798473663,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.588,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "e1353e6f7052",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 3.601,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798480412,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 2.641,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798473663,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.588,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "ca5f59ac13a5",
+          "title": "What have you stopped explaining?",
+          "url": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
+          "hn": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798437734,
+          "sources": [
+            "Design Systems Collective"
+          ],
+          "sharers": 0,
+          "score": 2.349,
+          "why": [
+            "editor's pick at Design Systems Collective"
+          ]
+        },
+        {
+          "id": "b1556350a14b",
+          "title": "My favorite design in the Japanese New Year",
+          "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798453439,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.687,
+          "score": 1.979,
           "why": [
             "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "5ac98298f601",
-          "title": "Use CSS to enforce the use of the <code>lang</code> attribute - HTMHell",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/23/",
-          "hn": "https://bsky.app/profile/ericwbailey.website/post/3n5duyoiylc2k",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798039694,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.64,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "4b862cf15fd2",
-          "title": "Good enough for whom?",
-          "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798106510,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.637,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "4659b9d21258",
-          "title": "From glossy buttons to Liquid Glass",
-          "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798158896,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 1.444,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "fc2b415d0c68",
-          "title": "Beyond the Checklist: Why Designers, Developers, and Content Authors Need Dedicated Accessibility Crafts",
-          "url": "https://www.24a11y.com/2026/beyond-the-checklist-why-designers-developers-and-content-authors-need-dedicated-accessibility-crafts/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4wczr27bf2u",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797573725,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.014,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        },
-        {
-          "id": "2b2cf347dc24",
-          "title": "Does the Accessibility Maturity Model Work for Small Businesses?",
-          "url": "https://www.24a11y.com/2026/does-the-accessibility-maturity-model-work-for-small-businesses/",
-          "hn": "https://bsky.app/profile/24accessibility.bsky.social/post/3n4v33pnyai2s",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797530841,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.01,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
           ]
         }
       ]
@@ -1996,6 +1030,23 @@
           "sharers": 0,
           "score": 3.64,
           "why": []
+        },
+        {
+          "id": "e1353e6f7052",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 3.601,
+          "why": [
+            "editor's pick at SVPG"
+          ]
         },
         {
           "id": "0e8e12669b44",
@@ -2826,6 +1877,23 @@
           ]
         },
         {
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798480412,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 2.641,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
           "id": "b79d18931dad",
           "title": "The mindsets you need thrive in the AI era",
           "url": "https://www.proofofconcept.pub/p/the-mindsets-you-need-thrive-in-the",
@@ -2991,6 +2059,23 @@
           ],
           "sharers": 0,
           "score": 2.589,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798473663,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.588,
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
@@ -3164,6 +2249,23 @@
           ]
         },
         {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
           "id": "5c6eb5b97935",
           "title": "Designing AI Recommendations Users Can Own",
           "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
@@ -3179,100 +2281,16 @@
           "why": [
             "editor's pick at Smashing Magazine"
           ]
-        },
-        {
-          "id": "330e1633055e",
-          "title": "Watching users is how you make products better",
-          "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-          "hn": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796982491,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.432,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "1c6b9ce27f0c",
-          "title": "So all software is free as in money now?",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-          "hn": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796982392,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.431,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "8e3250f3fe89",
-          "title": "In the spotlight: The winners of Readymag Websites of the Year",
-          "url": "https://bit.ly/side-mag6",
-          "hn": "https://bit.ly/side-mag6",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634780,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.418,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "87a5ce7fb3cd",
-          "title": "Polykatamari",
-          "url": "https://polykatamari.bisks.net/",
-          "hn": "https://polykatamari.bisks.net/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634684,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 2.418,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
         }
       ]
     }
   },
   "items": [
     {
-      "id": "88d92766e597",
-      "title": "Apple has a private CSS property to add Liquid Glass effects to web content (2025)",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "hn": "https://news.ycombinator.com/item?id=51000901",
-      "points": 82,
-      "comments": 22,
-      "created_at_i": 1797899207,
-      "sources": [
-        "Hacker News",
-        "Lobsters"
-      ],
-      "sharers": 0,
-      "score": 6.65,
-      "why": []
-    },
-    {
-      "id": "e54cd5bebe5f",
+      "id": "e1353e6f7052",
       "title": "2027 – The Year of the Product Model",
-      "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-      "hn": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+      "url": "https://www.svpg.com/year-of-the-product-model/",
+      "hn": "https://www.svpg.com/year-of-the-product-model/",
       "points": 0,
       "comments": 0,
       "created_at_i": 1798310885,
@@ -3280,178 +2298,65 @@
         "SVPG"
       ],
       "sharers": 0,
-      "score": 4.388,
+      "score": 3.601,
       "why": [
         "editor's pick at SVPG"
       ]
     },
     {
-      "id": "580329bef06d",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "hn": "https://news.ycombinator.com/item?id=51046184",
-      "points": 81,
-      "comments": 46,
-      "created_at_i": 1798173501,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 4.231,
-      "why": []
-    },
-    {
-      "id": "ba93341007ab",
-      "title": "Top 10 UX Videos of 2026",
-      "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "hn": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "id": "02878223f887",
+      "title": "TBM 459: Beyond Things (A PM Superskill)",
+      "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+      "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
       "points": 0,
       "comments": 0,
-      "created_at_i": 1798221600,
+      "created_at_i": 1798480412,
       "sources": [
-        "NN/g"
+        "The Beautiful Mess"
       ],
       "sharers": 0,
-      "score": 3.644,
+      "score": 2.641,
       "why": [
-        "editor's pick at NN/g"
+        "editor's pick at The Beautiful Mess"
       ]
     },
     {
-      "id": "eca09f0621bc",
-      "title": "Moonotype: A font that runs Lua",
-      "url": "https://moonotype.jross.dev/",
-      "hn": "https://news.ycombinator.com/item?id=51058779",
-      "points": 71,
-      "comments": 15,
-      "created_at_i": 1798273342,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 3.64,
-      "why": []
-    },
-    {
-      "id": "47e76844b249",
-      "title": "Treat Your Design System Like an API",
-      "url": "https://southleft.substack.com/p/treat-your-design-system-like-an",
-      "hn": "https://southleft.substack.com/p/treat-your-design-system-like-an",
+      "id": "6ff2ea6564d8",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
       "points": 0,
       "comments": 0,
-      "created_at_i": 1797943543,
-      "sources": [
-        "Slot Machine"
-      ],
-      "sharers": 0,
-      "score": 3.397,
-      "why": [
-        "editor's pick at Slot Machine"
-      ]
-    },
-    {
-      "id": "53f6b127dcad",
-      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-      "url": "https://news.ycombinator.com/item?id=51003559",
-      "hn": "https://news.ycombinator.com/item?id=51003559",
-      "points": 44,
-      "comments": 14,
-      "created_at_i": 1797929077,
-      "sources": [
-        "Hacker News"
-      ],
-      "sharers": 0,
-      "score": 3.217,
-      "why": []
-    },
-    {
-      "id": "8044da4ba4c6",
-      "title": "Microinteraction examples in CSS & JS",
-      "url": "https://sidebar.io/out/50266?ref=rss",
-      "hn": "https://sidebar.io/out/50266?ref=rss",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797915660,
-      "sources": [
-        "Sidebar"
-      ],
-      "sharers": 0,
-      "score": 2.995,
-      "why": [
-        "editor's pick at Sidebar"
-      ]
-    },
-    {
-      "id": "4dcf56cc9ca4",
-      "title": "21 December - 27 December Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
-      "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-      "hn": "https://aiforux.substack.com/p/21-december-27-december-round-up",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1798390230,
-      "sources": [
-        "AI for UX Substack"
-      ],
-      "sharers": 0,
-      "score": 2.945,
-      "why": [
-        "editor's pick at AI for UX Substack"
-      ]
-    },
-    {
-      "id": "e3fdef5d484b",
-      "title": "How to engineer brand visual design",
-      "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-      "hn": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797839802,
-      "sources": [
-        "UX Collective"
-      ],
-      "sharers": 0,
-      "score": 2.923,
-      "why": [
-        "editor's pick at UX Collective"
-      ]
-    },
-    {
-      "id": "64d8c14c9b32",
-      "title": "Speech is the next major frontier for UX and design",
-      "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-      "hn": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797839756,
-      "sources": [
-        "UX Collective"
-      ],
-      "sharers": 0,
-      "score": 2.923,
-      "why": [
-        "editor's pick at UX Collective"
-      ]
-    },
-    {
-      "id": "73a0909175e9",
-      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-      "hn": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-      "points": 0,
-      "comments": 0,
-      "created_at_i": 1797887392,
+      "created_at_i": 1798473663,
       "sources": [
         "Lenny's Newsletter"
       ],
       "sharers": 0,
-      "score": 2.74,
+      "score": 2.588,
+      "why": [
+        "editor's pick at Lenny's Newsletter"
+      ]
+    },
+    {
+      "id": "c4790e627aa4",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798462972,
+      "sources": [
+        "Lenny's Newsletter"
+      ],
+      "sharers": 0,
+      "score": 2.51,
       "why": [
         "editor's pick at Lenny's Newsletter"
       ]
     }
   ],
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27",
-  "week_label": "21–27 December 2026",
-  "iso_week": "2026-W52"
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "week_label": "28 December 2026 – 3 January 2027",
+  "iso_week": "2026-W53"
 }

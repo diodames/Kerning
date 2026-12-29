@@ -1,168 +1,6 @@
 {
-  "updated_at": "2026-12-28T02:50:20.098827+00:00",
+  "updated_at": "2026-12-29T04:38:25.719173+00:00",
   "days": {
-    "2026-10-19": {
-      "items": [
-        {
-          "id": "80ceede0d016",
-          "title": "UX designers are not designing interfaces, they design personalities",
-          "url": "https://uxdesign.cc/ux-designers-are-not-designing-interfaces-they-design-personalities-d94d874bb43d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ux-designers-are-not-designing-interfaces-they-design-personalities-d94d874bb43d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792408332,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.822,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "ccff1dda2253",
-          "title": "Beautiful icons that make products feel premium",
-          "url": "https://bit.ly/side-hug1",
-          "hn": "https://bit.ly/side-hug1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792386660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.019,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6a453cfb00e7",
-          "title": "CSS Layout News in the ATmosphere | Rachel Andrew",
-          "url": "https://rachelandrew.co.uk/archives/2026/09/04/css-layout-news-in-the-atmosphere/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3myafdae6qx25",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792422229,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 2.323,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "496af745f9e3",
-          "title": "An Open Letter to Matt Mullenweg on Accessibility in WordPress",
-          "url": "https://blindaccessjournal.com/2026/10/an-open-letter-to-matt-mullenweg-on-accessibility-in-wordpress/",
-          "hn": "https://bsky.app/profile/weirdwriter.caneandable.social.ap.brid.gy/post/3my6ujy3szik2",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792369840,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.661,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "80ceede0d016",
-          "title": "UX designers are not designing interfaces, they design personalities",
-          "url": "https://uxdesign.cc/ux-designers-are-not-designing-interfaces-they-design-personalities-d94d874bb43d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/ux-designers-are-not-designing-interfaces-they-design-personalities-d94d874bb43d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792408332,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.822,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "ccff1dda2253",
-          "title": "Beautiful icons that make products feel premium",
-          "url": "https://bit.ly/side-hug1",
-          "hn": "https://bit.ly/side-hug1",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792386660,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.019,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "6a453cfb00e7",
-          "title": "CSS Layout News in the ATmosphere | Rachel Andrew",
-          "url": "https://rachelandrew.co.uk/archives/2026/09/04/css-layout-news-in-the-atmosphere/?utm_source=the-index&utm_medium=newsletter",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3myafdae6qx25",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792422229,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 2.323,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        },
-        {
-          "id": "496af745f9e3",
-          "title": "An Open Letter to Matt Mullenweg on Accessibility in WordPress",
-          "url": "https://blindaccessjournal.com/2026/10/an-open-letter-to-matt-mullenweg-on-accessibility-in-wordpress/",
-          "hn": "https://bsky.app/profile/weirdwriter.caneandable.social.ap.brid.gy/post/3my6ujy3szik2",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792369840,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.661,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "ericwbailey.website"
-          ]
-        }
-      ],
-      "pool": 56,
-      "kept": 4,
-      "dropped": {
-        "below_threshold": 26,
-        "lexicon": 23,
-        "no_title": 2,
-        "prerelease": 1
-      }
-    },
     "2026-10-20": {
       "items": [
         {
@@ -17994,6 +17832,191 @@
       "dropped": {
         "below_threshold": 21,
         "lexicon": 6
+      }
+    },
+    "2026-12-28": {
+      "items": [
+        {
+          "id": "e1353e6f7052",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 3.601,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798480412,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 2.641,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798473663,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.588,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "e1353e6f7052",
+          "title": "2027 – The Year of the Product Model",
+          "url": "https://www.svpg.com/year-of-the-product-model/",
+          "hn": "https://www.svpg.com/year-of-the-product-model/",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798310885,
+          "sources": [
+            "SVPG"
+          ],
+          "sharers": 0,
+          "score": 3.601,
+          "why": [
+            "editor's pick at SVPG"
+          ]
+        },
+        {
+          "id": "02878223f887",
+          "title": "TBM 459: Beyond Things (A PM Superskill)",
+          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798480412,
+          "sources": [
+            "The Beautiful Mess"
+          ],
+          "sharers": 0,
+          "score": 2.641,
+          "why": [
+            "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
+          "id": "6ff2ea6564d8",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798473663,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.588,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "c4790e627aa4",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798462972,
+          "sources": [
+            "Lenny's Newsletter"
+          ],
+          "sharers": 0,
+          "score": 2.51,
+          "why": [
+            "editor's pick at Lenny's Newsletter"
+          ]
+        },
+        {
+          "id": "ca5f59ac13a5",
+          "title": "What have you stopped explaining?",
+          "url": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
+          "hn": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798437734,
+          "sources": [
+            "Design Systems Collective"
+          ],
+          "sharers": 0,
+          "score": 2.349,
+          "why": [
+            "editor's pick at Design Systems Collective"
+          ]
+        },
+        {
+          "id": "b1556350a14b",
+          "title": "My favorite design in the Japanese New Year",
+          "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798453439,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.979,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "pool": 43,
+      "kept": 4,
+      "dropped": {
+        "below_threshold": 25,
+        "already_closed": 1,
+        "lexicon": 9,
+        "prerelease": 1,
+        "no_title": 1
       }
     }
   }
