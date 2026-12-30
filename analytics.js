@@ -7,6 +7,21 @@
     map[key] = (map[key] || 0) + (n == null ? 1 : n);
   }
 
+  function isHttpUrl(url) {
+    var raw = String(url || "");
+    if (!raw || /\s/.test(raw)) return false;
+    try {
+      var parsed = new URL(raw);
+      return (parsed.protocol === "http:" || parsed.protocol === "https:") && Boolean(parsed.host);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function safeHref(url) {
+    return isHttpUrl(url) ? String(url) : "./";
+  }
+
   function sortedEntries(map) {
     return Object.keys(map).map(function (k) {
       return { key: k, count: map[k] };
@@ -315,7 +330,7 @@
       html += '<div class="an-block"><h3 class="an-h">Newest on the board</h3><ol class="an-list an-list--titles">';
       stats.newest.forEach(function (it) {
         const title = it.url
-          ? '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + "</a>"
+          ? '<a class="title" href="' + esc(safeHref(it.url)) + '" target="_blank" rel="noopener">' + esc(it.title) + "</a>"
           : '<span class="title">' + esc(it.title) + "</span>";
         const meta = [it.company, it.source].filter(Boolean).join(" · ");
         html += "<li>" + title
@@ -745,6 +760,8 @@
     jobsAnalytics: jobsAnalytics,
     digestAnalytics: digestAnalytics,
     jobsHTML: jobsHTML,
+    safeHref: safeHref,
+    isHttpUrl: isHttpUrl,
     digestHTML: digestHTML,
     barsHTML: barsHTML,
     chartHTML: chartHTML,

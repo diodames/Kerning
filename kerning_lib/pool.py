@@ -3,6 +3,7 @@
 from datetime import datetime, timedelta, timezone
 
 from kerning_fetch import canonical
+from kerning_lib.http_url import is_http_url
 from kerning_lib.windows import POOL_RETENTION_DAYS, prague_date_str, to_prague
 
 
@@ -28,16 +29,21 @@ def normalize_pool(data):
 
 def row_to_pool_fields(row, now_iso):
     url = row.get("url") or ""
+    if not is_http_url(url):
+        url = ""
     key = row.get("key") or canonical(url)
     sources = list(row.get("sources") or [])
     source = row.get("source") or (sources[0] if sources else "unknown")
     if source and source not in sources:
         sources.insert(0, source)
+    discussion = row.get("discussion") or row.get("hn") or ""
+    if discussion and not is_http_url(discussion):
+        discussion = ""
     return {
         "key": key,
         "url": url,
         "title": (row.get("title") or "").strip(),
-        "discussion": row.get("discussion") or row.get("hn") or "",
+        "discussion": discussion,
         "source": source,
         "sources": sources,
         "points": int(row.get("points") or 0),
@@ -63,7 +69,7 @@ def upsert_rows(pool, rows, now=None):
     for row in rows or []:
         fields = row_to_pool_fields(row, now_iso)
         key = fields["key"]
-        if not key:
+        if not key or not fields["url"]:
             continue
         existing = items.get(key)
         if existing is None:

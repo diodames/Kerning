@@ -11,6 +11,7 @@ import re
 import sys
 from datetime import datetime, timezone
 
+from kerning_lib.http_url import is_http_url
 from kerning_lib.store import get_json, put_json
 
 JOBS_PATH = "kerning/jobs.json"
@@ -84,7 +85,7 @@ def normalize_item(raw):
     job_id = str(raw.get("id") or "").strip()
     title = str(raw.get("title") or "").strip()
     url = str(raw.get("url") or "").strip()
-    if not job_id or not title or not url:
+    if not job_id or not title or not url or not is_http_url(url):
         return None
     company = str(raw.get("company") or "").strip()
     location = str(raw.get("location") or "").strip()

@@ -238,6 +238,8 @@ export {
   SLOT_HOURS, readerDue, lastClosedDates, packFromDays, weekLabel, isoWeekId,
   readerWeekId, render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
   WEEKLY_LIMIT, CANDIDATE_LIMIT, JOBS_LIMIT, JOBS_DAYS,
+  normalizeProfile, rankFor, safeRankFor, publishedRank, mailsForReaders,
+  letterPythonEnv, safeHref, isHttpUrl, applySendState,
 };
 
 function parseArgs(argv) {
@@ -265,7 +267,7 @@ function resolveJobsPath(args) {
 function recentJobs(items, now, limit) {
   const cutoff = ((now && now.getTime ? now.getTime() : Date.now()) / 1000) - JOBS_DAYS * 86400;
   const list = (items || [])
-    .filter((j) => Number(j.posted_at || 0) >= cutoff && j.title && j.url)
+    .filter((j) => Number(j.posted_at || 0) >= cutoff && j.title && isHttpUrl(j.url))
     .sort((a, b) => Number(b.posted_at || 0) - Number(a.posted_at || 0));
   const cap = limit === undefined ? JOBS_LIMIT : limit;
   return cap == null ? list : list.slice(0, cap);
@@ -318,6 +320,30 @@ function esc(s) {
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
+function isHttpUrl(url) {
+  const raw = String(url || "");
+  if (!raw || /\s/.test(raw)) return false;
+  try {
+    const parsed = new URL(raw);
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") && Boolean(parsed.host);
+  } catch (e) {
+    return false;
+  }
+}
+
+function safeHref(url) {
+  return isHttpUrl(url) ? String(url) : "#";
+}
+
+function applySendState(prefs, states) {
+  if (!states) return prefs;
+  return (prefs || []).map((row) => Object.assign({}, row, {
+    last_sent_week: Object.prototype.hasOwnProperty.call(states, row.user_id)
+      ? states[row.user_id]
+      : null,
+  }));
+}
+
 // Same shape as mapDigestItems() in index.html.
 function mapItems(items) {
   return (items || []).map((it) => ({
@@ -336,12 +362,138 @@ function mapItems(items) {
   }));
 }
 
-function normalizeProfile(p) {
-  const out = Object.assign({}, p || {});
-  out.ratings = out.ratings || {};
-  out.saved = out.saved || [];
-  out.seeds = Object.assign({ people: [], resources: [], articles: [] }, out.seeds || {});
+const PROFILE_LIMITS = {
+  ratings: 10000,
+  saved: 2000,
+  people: 1000,
+  articles: 500,
+  resources: 300,
+  links: 20,
+  authors: 8,
+  id: 240,
+  title: 500,
+  url: 2048,
+  handle: 120,
+  name: 200,
+};
+
+function isPlainObject(v) {
+  return !!v && typeof v === "object" && !Array.isArray(v);
+}
+
+function clipStr(v, n) {
+  if (typeof v !== "string" && typeof v !== "number") return "";
+  const s = String(v);
+  return s.length > n ? s.slice(0, n) : s;
+}
+
+function clipList(arr, n) {
+  return Array.isArray(arr) ? arr.slice(0, n) : [];
+}
+
+function normalizeAuthors(raw) {
+  return clipList(raw, PROFILE_LIMITS.authors)
+    .map((a) => clipStr(a, PROFILE_LIMITS.name))
+    .filter(Boolean);
+}
+
+function normalizeRating(rec) {
+  if (!isPlainObject(rec)) return null;
+  const r = Number(rec.r);
+  if (!Number.isFinite(r) || r === 0) return null;
+  return {
+    r: r,
+    title: clipStr(rec.title, PROFILE_LIMITS.title),
+    url: clipStr(rec.url, PROFILE_LIMITS.url),
+    authors: normalizeAuthors(rec.authors),
+  };
+}
+
+function normalizeSavedItem(it) {
+  if (!isPlainObject(it)) return null;
+  const id = clipStr(it.id, PROFILE_LIMITS.id);
+  const url = clipStr(it.url, PROFILE_LIMITS.url);
+  if (!id && !url) return null;
+  return {
+    id: id || url,
+    title: clipStr(it.title, PROFILE_LIMITS.title),
+    url: url,
+    authors: normalizeAuthors(it.authors),
+  };
+}
+
+function normalizeLink(lnk) {
+  if (!isPlainObject(lnk)) return null;
+  const url = clipStr(lnk.url, PROFILE_LIMITS.url);
+  if (!url) return null;
+  return { url: url, title: clipStr(lnk.title, PROFILE_LIMITS.title) };
+}
+
+function normalizePerson(p) {
+  if (!isPlainObject(p)) return null;
+  const handle = clipStr(p.handle, PROFILE_LIMITS.handle);
+  if (!handle) return null;
+  const out = {
+    handle: handle,
+    links: clipList(p.links, PROFILE_LIMITS.links).map(normalizeLink).filter(Boolean),
+  };
+  if (p.id) out.id = clipStr(p.id, PROFILE_LIMITS.id);
+  if (p.network) out.network = clipStr(p.network, 40);
+  if (p.pack) out.pack = clipStr(p.pack, 40);
+  if (p.name) out.name = clipStr(p.name, PROFILE_LIMITS.name);
+  if (p.addedAt != null && Number.isFinite(Number(p.addedAt))) out.addedAt = Number(p.addedAt);
   return out;
+}
+
+function normalizeArticle(a) {
+  if (!isPlainObject(a)) return null;
+  const url = clipStr(a.url, PROFILE_LIMITS.url);
+  if (!url) return null;
+  return {
+    id: clipStr(a.id, PROFILE_LIMITS.id) || ("art:" + url),
+    url: url,
+    title: clipStr(a.title, PROFILE_LIMITS.title),
+  };
+}
+
+function normalizeResource(r) {
+  if (!isPlainObject(r)) return null;
+  const url = clipStr(r.url || r.feed, PROFILE_LIMITS.url);
+  const name = clipStr(r.name, PROFILE_LIMITS.name);
+  if (!url && !name) return null;
+  return {
+    id: clipStr(r.id, PROFILE_LIMITS.id),
+    kind: clipStr(r.kind, 40),
+    name: name,
+    url: clipStr(r.url, PROFILE_LIMITS.url),
+    feed: clipStr(r.feed, PROFILE_LIMITS.url),
+    repo: clipStr(r.repo, PROFILE_LIMITS.url),
+  };
+}
+
+function normalizeProfile(p) {
+  const src = isPlainObject(p) ? p : {};
+  const seedsIn = isPlainObject(src.seeds) ? src.seeds : {};
+  const ratingsIn = isPlainObject(src.ratings) ? src.ratings : {};
+  const ratings = {};
+  Object.keys(ratingsIn).slice(0, PROFILE_LIMITS.ratings).forEach((id) => {
+    const rec = normalizeRating(ratingsIn[id]);
+    const key = clipStr(id, PROFILE_LIMITS.id);
+    if (rec && key) ratings[key] = rec;
+  });
+  return {
+    ratings: ratings,
+    saved: clipList(src.saved, PROFILE_LIMITS.saved).map(normalizeSavedItem).filter(Boolean),
+    seeds: {
+      people: clipList(seedsIn.people, PROFILE_LIMITS.people).map(normalizePerson).filter(Boolean),
+      resources: clipList(seedsIn.resources, PROFILE_LIMITS.resources).map(normalizeResource).filter(Boolean),
+      articles: clipList(seedsIn.articles, PROFILE_LIMITS.articles).map(normalizeArticle).filter(Boolean),
+    },
+  };
+}
+
+function publishedRank(pack) {
+  return { items: mapItems((pack && pack.items) || []), personal: false };
 }
 
 function rankFor(profile, pack) {
@@ -350,6 +502,32 @@ function rankFor(profile, pack) {
   const p = normalizeProfile(profile);
   const weights = buildWeights(p, candidates);
   return { items: personalize(p, weights, candidates, picks), personal: hasLearnedTaste(p, weights) };
+}
+
+function safeRankFor(profile, pack) {
+  try {
+    return rankFor(profile, pack);
+  } catch (e) {
+    console.error("rank: using published picks");
+    return publishedRank(pack);
+  }
+}
+
+function readerMail(reader, pack, ranked, unsubUrl, letter, jobPool) {
+  const jobs = filterJobsForPref(jobPool, reader);
+  return render(pack, ranked, unsubUrl, letter, jobs);
+}
+
+function mailsForReaders(readers, pack, jobPool) {
+  return (readers || []).map((reader) => {
+    const ranked = safeRankFor(reader && reader.profile, pack);
+    try {
+      return { ok: true, ranked: ranked, mail: readerMail(reader, pack, ranked, "", null, jobPool) };
+    } catch (e) {
+      console.error("reader mail failed");
+      return { ok: false, ranked: publishedRank(pack), mail: null };
+    }
+  });
 }
 
 function itemMeta(it) {
@@ -365,7 +543,7 @@ function itemMetaHtml(it) {
   const why = (it.reasons || []).map((r) => r[0]).filter(Boolean);
   const bits = [];
   if (domain) {
-    bits.push(`<a href="${esc(it.url)}" style="color:#6b6b6b;text-decoration:none;">${esc(domain)}</a>`);
+    bits.push(`<a href="${esc(safeHref(it.url))}" style="color:#6b6b6b;text-decoration:none;">${esc(domain)}</a>`);
   }
   if (why.length) bits.push(esc(why[0]));
   return bits.join(" &middot; ");
@@ -374,7 +552,7 @@ function itemMetaHtml(it) {
 function siteHtml(it) {
   const domain = domainOf(it.url);
   if (!domain) return "";
-  return `<a href="${esc(it.url)}" style="color:#6b6b6b;text-decoration:none;">${esc(domain)}</a>`;
+  return `<a href="${esc(safeHref(it.url))}" style="color:#6b6b6b;text-decoration:none;">${esc(domain)}</a>`;
 }
 
 function noteFor(notes, it) {
@@ -394,7 +572,7 @@ function listRows(items) {
               <span style="font-size:16px;line-height:22px;color:#8a8a8a;">${String(i + 1).padStart(2, "0")}</span>
             </td>
             <td style="vertical-align:top;padding:0 0 18px;">
-              <a href="${esc(it.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:22px;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>
+              <a href="${esc(safeHref(it.url))}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:22px;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>
               <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${itemMetaHtml(it)}</div>
             </td>
           </tr>`).join("");
@@ -409,7 +587,7 @@ function letterRows(items, notes) {
     return `
           <tr>
             <td colspan="2" style="vertical-align:top;padding:0 0 22px;">
-              <a href="${esc(it.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>${body}
+              <a href="${esc(safeHref(it.url))}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(it.title)}</a>${body}
               <div style="font-size:13px;line-height:1.5;color:#6b6b6b;padding-top:3px;">${siteHtml(it)}</div>
             </td>
           </tr>`;
@@ -435,7 +613,7 @@ function jobsRows(jobs) {
             <td colspan="2" style="padding:32px 0 16px;border-top:1px solid #dcdad5;">
               <span style="font-size:14px;font-weight:600;letter-spacing:-0.01em;color:#1a1a1a;">Jobs last seven days</span>
               <span style="font-size:13px;color:#8a8a8a;"> &middot; </span>
-              <a href="${esc(jobsUrl)}" style="font-size:13px;color:#8a8a8a;text-decoration:none;">See all</a>
+              <a href="${esc(safeHref(jobsUrl))}" style="font-size:13px;color:#8a8a8a;text-decoration:none;">See all</a>
             </td>
           </tr>`;
   const rows = jobs.map((job) => {
@@ -446,7 +624,7 @@ function jobsRows(jobs) {
     return `
           <tr>
             <td colspan="2" style="vertical-align:top;padding:0 0 16px;">
-              <a href="${esc(job.url)}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(job.title)}</a>${metaDiv}
+              <a href="${esc(safeHref(job.url))}" style="color:#1a1a1a;text-decoration:none;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:-0.01em;">${esc(job.title)}</a>${metaDiv}
             </td>
           </tr>`;
   }).join("");
@@ -484,7 +662,7 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
   const ctaBtn = (href, pad, label) => `
           <tr>
             <td colspan="2" style="padding:${pad};">
-              <a href="${esc(href)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">${esc(label)}</a>
+              <a href="${esc(safeHref(href))}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-size:15px;font-weight:500;padding:12px 22px;border-radius:999px;">${esc(label)}</a>
             </td>
           </tr>`;
   const digestCta = ctaBtn(SITE_URL, "14px 0 48px", "Open Kerning");
@@ -504,8 +682,8 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
 
   const footer = unsubUrl
     ? `You get this because you turned on the newsletter in your Kerning account.<br>
-              <a href="${esc(unsubUrl)}" style="color:#8a8a8a;">Unsubscribe</a> &middot; <a href="${esc(SITE_URL)}" style="color:#8a8a8a;">${esc(SITE_URL.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`
-    : `Preview. <a href="${esc(SITE_URL)}" style="color:#8a8a8a;">${esc(SITE_URL)}</a>`;
+              <a href="${esc(safeHref(unsubUrl))}" style="color:#8a8a8a;">Unsubscribe</a> &middot; <a href="${esc(safeHref(SITE_URL))}" style="color:#8a8a8a;">${esc(SITE_URL.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`
+    : `Preview. <a href="${esc(safeHref(SITE_URL))}" style="color:#8a8a8a;">${esc(SITE_URL)}</a>`;
 
   const html = `<!doctype html>
 <html lang="en">
@@ -581,30 +759,79 @@ async function supabase(path, init) {
 }
 
 async function loadPrefs() {
+  const selects = [
+    "user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone,jobs,jobs_locations,jobs_roles,jobs_seniority",
+    "user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone",
+    "user_id,email,unsub_token,last_sent_week",
+    "user_id,email,unsub_token,send_dow,send_slot,timezone,jobs,jobs_locations,jobs_roles,jobs_seniority",
+    "user_id,email,unsub_token",
+  ];
+  let lastErr;
+  for (const cols of selects) {
+    try {
+      return await supabase("email_prefs?weekly=eq.true&select=" + cols);
+    } catch (err) {
+      lastErr = err;
+      const msg = String(err.message || err);
+      if (!/jobs|jobs_locations|jobs_roles|jobs_seniority|send_dow|send_slot|timezone|last_sent_week|42703|PGRST204/i.test(msg)) {
+        throw err;
+      }
+    }
+  }
+  throw lastErr;
+}
+
+async function loadSendState(ids) {
+  if (!ids.length) return {};
   try {
-    return await supabase(
-      "email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone,jobs,jobs_locations,jobs_roles,jobs_seniority"
+    const rows = await supabase(
+      "email_send_state?select=user_id,last_sent_week&user_id=in.(" + ids.join(",") + ")"
     );
+    const byId = {};
+    (rows || []).forEach((r) => { byId[r.user_id] = r.last_sent_week; });
+    return byId;
   } catch (err) {
     const msg = String(err.message || err);
-    if (!/jobs|jobs_locations|jobs_roles|jobs_seniority|send_dow|send_slot|timezone|42703|PGRST204/i.test(msg)) {
-      throw err;
-    }
-    try {
-      return await supabase(
-        "email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week,send_dow,send_slot,timezone"
-      );
-    } catch (err2) {
-      const msg2 = String(err2.message || err2);
-      if (!/send_dow|send_slot|timezone|42703|PGRST204/i.test(msg2)) throw err2;
-      return await supabase("email_prefs?weekly=eq.true&select=user_id,email,unsub_token,last_sent_week");
-    }
+    if (/email_send_state|PGRST205|42P01|Could not find the table/i.test(msg)) return null;
+    throw err;
+  }
+}
+
+async function markSent(userId, weekId) {
+  const stamp = new Date().toISOString();
+  try {
+    await supabase("email_send_state", {
+      method: "POST",
+      headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
+      body: JSON.stringify({ user_id: userId, last_sent_week: weekId, updated_at: stamp }),
+    });
+  } catch (err) {
+    const msg = String(err.message || err);
+    if (!/email_send_state|PGRST205|42P01|Could not find the table/i.test(msg)) throw err;
+    await supabase("email_prefs?user_id=eq." + userId, {
+      method: "PATCH",
+      headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({ last_sent_week: weekId }),
+    });
+    return;
+  }
+  try {
+    await supabase("email_prefs?user_id=eq." + userId, {
+      method: "PATCH",
+      headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({ last_sent_week: weekId }),
+    });
+  } catch (err) {
+    const msg = String(err.message || err);
+    if (!/last_sent_week|42703|PGRST204/i.test(msg)) throw err;
   }
 }
 
 async function loadReaders(now) {
   const prefs = await loadPrefs();
-  const due = prefs.filter((r) => readerDue(r, now));
+  const states = await loadSendState(prefs.map((r) => r.user_id));
+  const merged = applySendState(prefs, states);
+  const due = merged.filter((r) => readerDue(r, now));
   if (!due.length) return [];
   const ids = due.map((r) => r.user_id).join(",");
   const rows = await supabase("profiles?select=user_id,data&user_id=in.(" + ids + ")");
@@ -648,6 +875,43 @@ function pythonBin() {
   return "python3";
 }
 
+const LETTER_ENV_KEYS = [
+  "PATH",
+  "ANTHROPIC_API_KEY",
+  "KERNING_TLDR_MODEL",
+  "HOME",
+  "LANG",
+  "LC_ALL",
+  "LC_CTYPE",
+  "TZ",
+  "TMPDIR",
+  "TMP",
+  "TEMP",
+  "SSL_CERT_FILE",
+  "SSL_CERT_DIR",
+  "REQUESTS_CA_BUNDLE",
+  "CURL_CA_BUNDLE",
+  "HTTP_PROXY",
+  "HTTPS_PROXY",
+  "NO_PROXY",
+  "ALL_PROXY",
+  "http_proxy",
+  "https_proxy",
+  "no_proxy",
+  "all_proxy",
+];
+
+function letterPythonEnv(src) {
+  src = src || process.env;
+  const env = {};
+  for (let i = 0; i < LETTER_ENV_KEYS.length; i++) {
+    const key = LETTER_ENV_KEYS[i];
+    if (src[key]) env[key] = src[key];
+  }
+  if (!env.PATH) env.PATH = "/usr/bin:/bin";
+  return env;
+}
+
 // One process writes every reader's letter. {} means each email stays a list.
 function lettersFor(groups) {
   let run;
@@ -657,6 +921,7 @@ function lettersFor(groups) {
       encoding: "utf8",
       cwd: ROOT,
       timeout: 9 * 60 * 1000,
+      env: letterPythonEnv(),
     });
   } catch (err) {
     console.error("letter: " + redact(err.message));
@@ -729,12 +994,12 @@ async function main() {
   if (ONLY) readers = readers.filter((r) => String(r.email).toLowerCase() === ONLY);
   console.log(total + " reader(s) due, " + readers.length + " after KERNING_MAIL_ONLY.");
 
-  const ranked = readers.map((reader) => rankFor(reader.profile, pack));
+  const ranked = readers.map((reader) => safeRankFor(reader.profile, pack));
   let letters = {};
   if ((process.env.ANTHROPIC_API_KEY || "").trim()) {
     letters = lettersFor(ranked.map((r, i) => ({
       key: String(i),
-      items: r.items.map((it) => ({ id: it.id, url: it.url, title: it.title })),
+      items: (r.items || []).map((it) => ({ id: it.id, url: it.url, title: it.title })),
     })));
   }
 
@@ -742,35 +1007,31 @@ async function main() {
   let sent = 0, failed = 0;
   for (let i = 0; i < readers.length; i++) {
     const reader = readers[i];
-    // Previews can land in a public artifact, so they never carry a real token.
-    const unsubUrl = args.dryRun && reader.unsubUrl ? SITE_URL + "?unsubscribe=preview" : reader.unsubUrl;
-    const letter = letterFor(letters, String(i));
-    const jobs = filterJobsForPref(jobPool, reader);
-    const mail = render(pack, ranked[i], unsubUrl, letter, jobs);
-    const tag = "reader " + (i + 1) + (ranked[i].personal ? " (personal)" : " (published picks)")
-      + (letter ? ", letter" : ", list");
-    if (args.dryRun) {
-      const base = join(args.out, "weekly-" + (i + 1));
-      writeFileSync(base + ".html", mail.html);
-      writeFileSync(base + ".txt", mail.subject + "\n\n" + mail.text);
-      console.log("Wrote " + base + ".html, " + tag);
-      continue;
-    }
+    const tagBase = "reader " + (i + 1);
     try {
+      // Previews can land in a public artifact, so they never carry a real token.
+      const unsubUrl = args.dryRun && reader.unsubUrl ? SITE_URL + "?unsubscribe=preview" : reader.unsubUrl;
+      const letter = letterFor(letters, String(i));
+      const mail = readerMail(reader, pack, ranked[i], unsubUrl, letter, jobPool);
+      const tag = tagBase + (ranked[i].personal ? " (personal)" : " (published picks)")
+        + (letter ? ", letter" : ", list");
+      if (args.dryRun) {
+        const base = join(args.out, "weekly-" + (i + 1));
+        writeFileSync(base + ".html", mail.html);
+        writeFileSync(base + ".txt", mail.subject + "\n\n" + mail.text);
+        console.log("Wrote " + base + ".html, " + tag);
+        continue;
+      }
       await send(reader, mail);
       const weekId = readerWeekId(reader, now);
       if (weekId && reader.userId !== "local") {
-        await supabase("email_prefs?user_id=eq." + reader.userId, {
-          method: "PATCH",
-          headers: { Prefer: "return=minimal" },
-          body: JSON.stringify({ last_sent_week: weekId }),
-        });
+        await markSent(reader.userId, weekId);
       }
       sent++;
       console.log("Sent " + tag);
     } catch (err) {
       failed++;
-      console.error("Failed " + tag + ": " + redact(err.message));
+      console.error("Failed " + tagBase + ": " + redact(err && err.message ? err.message : "error"));
     }
   }
   if (!args.dryRun) console.log("Sent " + sent + ", failed " + failed + ".");

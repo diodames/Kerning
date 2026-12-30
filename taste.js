@@ -99,6 +99,14 @@
     return false;
   }
 
+  function asList(value) {
+    return Array.isArray(value) ? value : [];
+  }
+
+  function asMap(value) {
+    return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+  }
+
   function tokensOf(item) {
     const hay = ((item.title || "") + " " + domainOf(item.url)).toLowerCase();
     const set = new Set();
@@ -109,7 +117,7 @@
     }
     const d = domainOf(item.url);
     if (d) set.add("site:" + d);
-    (item.authors || []).forEach((a) => {
+    asList(item.authors).forEach((a) => {
       if (a) set.add("person:" + String(a).toLowerCase());
     });
     return Array.from(set);
@@ -124,9 +132,10 @@
   // Rating records carry their own title, url, and authors; `items` only
   // fills gaps for older records that lack them.
   function buildWeights(profile, items) {
+    profile = asMap(profile);
     const byId = {};
-    (items || []).forEach((it) => { if (it && !byId[it.id]) byId[it.id] = it; });
-    const seeds = profile.seeds || {};
+    asList(items).forEach((it) => { if (it && !byId[it.id]) byId[it.id] = it; });
+    const seeds = asMap(profile.seeds);
     const weights = {};
     function bump(tokens, delta) {
       tokens.forEach((t) => {
@@ -134,23 +143,23 @@
       });
     }
     const articleCanons = {};
-    (seeds.articles || []).forEach((a) => {
+    asList(seeds.articles).forEach((a) => {
       if (!a || !a.url) return;
       const c = canonUrl(a.url);
       if (c) articleCanons[c] = true;
       bump(tokensOf({ title: a.title || "", url: a.url }), 1);
     });
-    (seeds.people || []).forEach((p) => {
+    asList(seeds.people).forEach((p) => {
       if (!p || !p.handle) return;
       bump(["person:" + String(p.handle).toLowerCase()], 2);
       const seen = new Set();
-      (p.links || []).forEach((lnk) => {
+      asList(p.links).forEach((lnk) => {
         tokensOf({ title: (lnk && lnk.title) || "", url: (lnk && lnk.url) || "" })
           .forEach((t) => { if (t.indexOf("person:") !== 0) seen.add(t); });
       });
       bump(Array.from(seen), 1);
     });
-    const ratings = profile.ratings || {};
+    const ratings = asMap(profile.ratings);
     Object.keys(ratings).forEach((id) => {
       const rec = ratings[id];
       if (!rec || !rec.r) return;
@@ -159,7 +168,7 @@
         id: id,
         title: src.title || rec.title || "",
         url: src.url || rec.url || "",
-        authors: src.authors || rec.authors || [],
+        authors: asList(src.authors).length ? src.authors : asList(rec.authors),
       };
       let toks = tokensOf(item);
       if (rec.r < 0) toks = toks.filter((t) => t.indexOf("site:") !== 0);
@@ -173,11 +182,12 @@
   // Only the reader's own signals count; the default people pack seeds
   // weights for everyone and must not reorder the published picks.
   function hasLearnedTaste(profile, weights) {
-    const seeds = profile.seeds || {};
-    const own = Object.keys(profile.ratings || {}).length > 0
-      || (seeds.articles || []).length > 0
-      || (seeds.people || []).some((p) => !isPackPerson(p));
-    return own && Object.keys(weights).some((k) => weights[k]);
+    profile = asMap(profile);
+    const seeds = asMap(profile.seeds);
+    const own = Object.keys(asMap(profile.ratings)).length > 0
+      || asList(seeds.articles).length > 0
+      || asList(seeds.people).some((p) => !isPackPerson(p));
+    return own && Object.keys(weights || {}).some((k) => weights[k]);
   }
 
   function learnedScore(weights, item) {
@@ -189,7 +199,7 @@
 
   function downvotedCanons(profile) {
     const set = {};
-    const ratings = profile.ratings || {};
+    const ratings = asMap(asMap(profile).ratings);
     Object.keys(ratings).forEach((id) => {
       const rec = ratings[id];
       if (!rec || !(rec.r < 0)) return;
@@ -201,7 +211,7 @@
 
   function isDownvoted(profile, item, canons) {
     if (!item) return false;
-    const rec = (profile.ratings || {})[item.id];
+    const rec = asMap(asMap(profile).ratings)[item.id];
     if (rec && rec.r < 0) return true;
     const c = canonUrl(item.url);
     return !!(c && (canons || downvotedCanons(profile))[c]);

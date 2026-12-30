@@ -4269,7 +4269,7 @@ function renderJobs() {
     return '<li class="item item--plain">'
       + '<div class="body">'
       + '<div class="jobs-title-row">'
-      + '<a class="title" href="' + esc(it.url) + '" data-id="' + esc(String(it.id))
+      + '<a class="title" href="' + esc(safeHref(it.url)) + '" data-id="' + esc(String(it.id))
       + '" target="_blank" rel="noopener">'
       + esc(it.title) + "</a>"
       + marks
@@ -5903,7 +5903,12 @@ async function signOut(e) {
 
 const SUPABASE_URL = "https://qypugamdqsykhkqwtmxi.supabase.co";
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF5cHVnYW1kcXN5a2hrcXd0bXhpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE1NzM2MjgsImV4cCI6MjEwNzE0OTYyOH0.NnNiuJ9dOPSGr97wVlJ0HX7tKulW8IzxlNvvSBoNWH0";
-const SUPABASE_JS = "https://esm.sh/@supabase/supabase-js@2";
+// Official browser build: @supabase/supabase-js 2.121.0
+// Source: https://registry.npmjs.org/@supabase/supabase-js/-/supabase-js-2.121.0.tgz
+// File: package/dist/umd/supabase.js
+// SHA-256: 4ec3b7e87b1e41c3b11e62ff3a5a066bb8f35cc18a9f06ea97e03ed58952b782
+const SUPABASE_JS = "vendor/supabase-js-2.121.0.umd.js";
+const SUPABASE_JS_SHA256 = "4ec3b7e87b1e41c3b11e62ff3a5a066bb8f35cc18a9f06ea97e03ed58952b782";
 const SYNC_DEBOUNCE_MS = 1000;
 
 let syncMode = false;
@@ -5931,9 +5936,29 @@ function syncCallbackInUrl() {
   return /(^|[#&])(access_token|error_description)=/.test(location.hash.slice(1));
 }
 
+function loadSupabaseJs() {
+  if (window.supabase && typeof window.supabase.createClient === "function") {
+    return Promise.resolve(window.supabase);
+  }
+  return new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = SUPABASE_JS;
+    script.async = true;
+    script.onload = () => {
+      if (window.supabase && typeof window.supabase.createClient === "function") {
+        resolve(window.supabase);
+      } else {
+        reject(new Error("supabase"));
+      }
+    };
+    script.onerror = () => reject(new Error("supabase"));
+    document.head.appendChild(script);
+  });
+}
+
 async function syncLoadClient() {
   if (syncClient) return syncClient;
-  const mod = await import(SUPABASE_JS);
+  const mod = await loadSupabaseJs();
   syncClient = mod.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
     // Implicit flow: the emailed link works even when opened in another browser.
     auth: { flowType: "implicit", persistSession: true, detectSessionInUrl: true, autoRefreshToken: true },
@@ -5986,7 +6011,7 @@ async function syncInit() {
       await syncNow();
     }
     rerenderAccount();
-  } catch (e) { /* offline or blocked CDN: this browser keeps working alone */ }
+  } catch (e) { /* offline or blocked client: this browser keeps working alone */ }
 }
 
 function scheduleSync() {
@@ -7492,7 +7517,7 @@ function bindAuthForm() {
       }
       if (data.devLink) {
         setAuthNote(msg, "No mail server in this environment. "
-          + '<a class="link" href="' + esc(data.devLink) + '">Open the sign-in&nbsp;link</a>.', true);
+          + '<a class="link" href="' + esc(safeHref(data.devLink)) + '">Open the sign-in&nbsp;link</a>.', true);
       } else {
         setAuthNote(msg, "Check your inbox. The link expires in 20&nbsp;minutes.", true);
       }
@@ -7573,16 +7598,16 @@ function itemHTML(item, i) {
     run.push("<span>" + item.points + " point" + (item.points === 1 ? "" : "s") + "</span>");
   }
   if (item.comments > 0) {
-    run.push('<span><a href="' + esc(hn || item.url) + '" target="_blank" rel="noreferrer">'
+    run.push('<span><a href="' + esc(safeHref(hn || item.url)) + '" target="_blank" rel="noreferrer">'
       + item.comments + " comment" + (item.comments === 1 ? "" : "s") + "</a></span>");
   } else if (hn && canonUrl(hn) !== canonUrl(item.url)) {
-    run.push('<span><a href="' + esc(hn) + '" target="_blank" rel="noreferrer">Discussion</a></span>');
+    run.push('<span><a href="' + esc(safeHref(hn)) + '" target="_blank" rel="noreferrer">Discussion</a></span>');
   }
   run.push("<span>" + itemWhen(item.created_at_i) + "</span>");
   return '<li class="item">'
     + '<span class="rank">' + n + "</span>"
     + '<div class="body">'
-    + '<a class="title" href="' + esc(item.url) + '" target="_blank" rel="noreferrer" data-read="'
+    + '<a class="title" href="' + esc(safeHref(item.url)) + '" target="_blank" rel="noreferrer" data-read="'
     + esc(item.id) + '">' + formatTitle(item.title) + "</a>"
     + '<p class="meta"><span>' + esc(dom) + "</span>"
     + (item.sources && item.sources.length > 1
@@ -7626,7 +7651,7 @@ function savedItemHTML(item) {
   return '<li class="item item--plain">'
     + '<div class="body">'
     + (href
-        ? '<a class="title" href="' + esc(href) + '" target="_blank" rel="noreferrer" data-read="'
+        ? '<a class="title" href="' + esc(safeHref(href)) + '" target="_blank" rel="noreferrer" data-read="'
           + esc(item.id) + '">' + formatTitle(title) + "</a>"
         : '<span class="title">' + formatTitle(title) + "</span>")
     + (meta.length ? '<p class="meta">' + meta.join("") + "</p>" : "")
@@ -7911,7 +7936,7 @@ function savedJobItemHTML(job) {
   return '<li class="item item--plain">'
     + '<div class="body">'
     + (href
-      ? '<a class="title" href="' + esc(href) + '" target="_blank" rel="noopener">'
+      ? '<a class="title" href="' + esc(safeHref(href)) + '" target="_blank" rel="noopener">'
         + esc(job.title || href) + "</a>"
       : '<span class="title">' + esc(job.title || "Untitled") + "</span>")
     + (meta ? '<div class="meta">' + meta + "</div>" : "")
@@ -8209,7 +8234,7 @@ function resourceHref(r) {
     const repo = String(r.repo || "").replace(/\.git$/i, "").replace(/^\/+|\/+$/g, "");
     if (repo) return "https://github.com/" + repo;
     const url = r.url || "";
-    if (/^https?:\/\//i.test(url)) return url;
+    if (isHttpUrl(url)) return url;
     if (url.indexOf("/") >= 0) return "https://github.com/" + url.replace(/^\/+/, "");
     return "";
   }
@@ -8223,9 +8248,10 @@ function resourceHref(r) {
     path = path.replace(/\/(feed|rss|atom)(\.(xml|rss|atom))?$/i, "");
     path = path.replace(/\/(feed|rss)$/i, "");
     u.pathname = path || "/";
-    return u.toString();
+    const href = u.toString();
+    return isHttpUrl(href) ? href : "";
   } catch (e) {
-    return /^https?:\/\//i.test(raw) ? raw : "";
+    return isHttpUrl(raw) ? raw : "";
   }
 }
 
@@ -8251,7 +8277,7 @@ function resourceItem(r) {
   const label = '<span class="seed-title">' + esc(name) + "</span>"
     + (showHost ? '<span class="seed-host">(' + esc(host) + ")</span>" : "");
   const main = href
-    ? '<a class="seed-main" href="' + esc(href) + '" target="_blank" rel="noreferrer">'
+    ? '<a class="seed-main" href="' + esc(safeHref(href)) + '" target="_blank" rel="noreferrer">'
       + label + "</a>"
     : '<div class="seed-main">' + label + "</div>";
   return '<li class="seed seed-resource">' + main
@@ -8374,7 +8400,7 @@ function articleChip(item, dropAct, asLink) {
   const title = item.title || host;
   const showHost = host && title.trim().toLowerCase() !== String(host).toLowerCase();
   const editable = dropAct === "drop-article" && !asLink;
-  const href = !editable && item.url ? item.url : "";
+  const href = !editable && isHttpUrl(item.url) ? item.url : "";
   const hostSpan = showHost ? '<span class="seed-host">(' + esc(host) + ")</span>" : "";
   const whenMs = item.addedAt || item.at;
   const when = addedWhenLabel(whenMs);
@@ -8391,7 +8417,7 @@ function articleChip(item, dropAct, asLink) {
       + ' value="' + esc(title) + '" aria-label="Title for ' + esc(host) + '">'
       + hostSpan + whenSpan + "</div>"
     : href
-      ? '<a class="seed-main" href="' + esc(href) + '" target="_blank" rel="noreferrer">'
+      ? '<a class="seed-main" href="' + esc(safeHref(href)) + '" target="_blank" rel="noreferrer">'
         + '<span class="seed-title">' + esc(title) + "</span>"
         + hostSpan + whenSpan + "</a>"
       : '<div class="seed-main">'
@@ -8818,8 +8844,19 @@ function readerUrl(id) {
   return location.pathname + KerningReader.withRead(location.search, id) + location.hash;
 }
 
+function isHttpUrl(url) {
+  const raw = String(url || "");
+  if (!raw || /\s/.test(raw)) return false;
+  try {
+    const parsed = new URL(raw);
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") && Boolean(parsed.host);
+  } catch (e) {
+    return false;
+  }
+}
+
 function safeHref(url) {
-  return /^https?:\/\//i.test(String(url || "")) ? String(url) : "./";
+  return isHttpUrl(url) ? String(url) : "./";
 }
 
 function fetchRead(id) {
@@ -8941,14 +8978,14 @@ function readerDate(iso) {
 
 function readerDiscussion(item) {
   const hn = item.hn || "";
-  if (!/^https?:\/\//i.test(hn) || canonUrl(hn) === canonUrl(item.url)) return null;
+  if (!isHttpUrl(hn) || canonUrl(hn) === canonUrl(item.url)) return null;
   const onHn = domainOf(hn) === "news.ycombinator.com";
   const n = Number(item.comments) || 0;
   const label = n > 0
     ? n + " comment" + (n === 1 ? "" : "s") + (onHn ? " on Hacker News" : "")
     : (onHn ? "Discussion on Hacker News" : "Discussion");
   const a = document.createElement("a");
-  a.href = hn;
+  a.href = safeHref(hn);
   a.target = "_blank";
   a.rel = "noreferrer";
   a.textContent = label;

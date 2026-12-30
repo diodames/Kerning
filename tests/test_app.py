@@ -139,6 +139,12 @@ class AppTests(unittest.TestCase):
         self.assertEqual(found.json()["view"], "reader")
         self.assertEqual(read.call_args[0][0]["url"], "https://example.com/posts/a")
         self.assertEqual(found.headers["cache-control"], "private, no-store")
+        blocked = self.client.get("/api/read?id=aaaaaaaaaaaa&x=1")
+        self.assertEqual(blocked.status_code, 400)
+        self.assertEqual(blocked.json()["error"], "bad-query")
+        wrong_v = self.client.get("/api/read?id=aaaaaaaaaaaa&v=9")
+        self.assertEqual(wrong_v.status_code, 400)
+        self.assertEqual(wrong_v.json()["error"], "bad-query")
 
     def test_upsert_pool(self):
         db = SessionLocal()

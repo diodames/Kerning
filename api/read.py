@@ -5,6 +5,7 @@ digest. See kerning_lib/reader.py for the reader, frame, and link rules.
 """
 
 from http.server import BaseHTTPRequestHandler
+from urllib.parse import urlparse
 import json
 import os
 import sys
@@ -16,7 +17,7 @@ if _ROOT not in sys.path:
 
 from kerning_lib import tldr  # noqa: E402
 from kerning_lib.digest_source import fetch_digest  # noqa: E402
-from kerning_lib.http import query_params  # noqa: E402
+from kerning_lib.http import parse_read_query  # noqa: E402
 from kerning_lib.reader import ID_RE, find_item, read_item  # noqa: E402
 
 DIGEST_TTL = 600
@@ -47,7 +48,11 @@ def lookup(item_id, now=None):
 
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
-        item_id = query_params(self).get("id", "")
+        parsed = parse_read_query(urlparse(self.path or "").query)
+        if parsed is None:
+            _send(self, 400, {"error": "bad-query"}, "no-store")
+            return
+        item_id = parsed["id"]
         if not ID_RE.match(item_id):
             _send(self, 400, {"error": "bad-id"}, "no-store")
             return

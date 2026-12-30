@@ -10,6 +10,7 @@ from unittest.mock import patch
 from requests.structures import CaseInsensitiveDict
 
 from kerning_lib import reader
+from kerning_lib.http import parse_read_query
 
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _SPEC = importlib.util.spec_from_file_location("api_read", os.path.join(_ROOT, "api", "read.py"))
@@ -603,6 +604,22 @@ class ReadRequest(api_read.handler):
         return json.loads(self.wfile.getvalue().decode("utf-8"))
 
 
+class ReadQueryTests(unittest.TestCase):
+    def test_parse_read_query_allows_id_and_current_version(self):
+        self.assertEqual(parse_read_query("id=aaaaaaaaaaaa"), {"id": "aaaaaaaaaaaa", "v": None})
+        self.assertEqual(parse_read_query("id=aaaaaaaaaaaa&v=3"), {"id": "aaaaaaaaaaaa", "v": "3"})
+
+    def test_parse_read_query_rejects_cache_busting_shapes(self):
+        for query in (
+            "id=aaaaaaaaaaaa&n=1",
+            "id=aaaaaaaaaaaa&id=bbbbbbbbbbbb",
+            "id=aaaaaaaaaaaa&v=9",
+            "id=aaaaaaaaaaaa&v=",
+            "",
+        ):
+            self.assertIsNone(parse_read_query(query), query)
+
+
 class ReadHandlerTests(unittest.TestCase):
     DIGEST = {"cadences": {"weekly": {"items": [{"id": "aaaaaaaaaaaa", "url": "https://a.example/"}]}}}
 
@@ -627,6 +644,28 @@ class ReadHandlerTests(unittest.TestCase):
             self.assertEqual(req.sent["Cache-Control"], "no-store")
             fetch.assert_not_called()
             read.assert_not_called()
+
+    def test_extra_duplicate_and_wrong_version_are_rejected_without_fetching(self):
+        for query in (
+            "?id=aaaaaaaaaaaa&url=https://evil.example/",
+            "?id=aaaaaaaaaaaa&x=1",
+            "?id=aaaaaaaaaaaa&id=aaaaaaaaaaaa",
+            "?id=aaaaaaaaaaaa&v=3&v=3",
+            "?id=aaaaaaaaaaaa&v=4",
+            "?id=aaaaaaaaaaaa&v=2",
+            "?v=3",
+        ):
+            req, fetch, read = self.get(query)
+            self.assertEqual(req.status, 400, query)
+            self.assertEqual(req.json(), {"error": "bad-query"})
+            self.assertEqual(req.sent["Cache-Control"], "no-store")
+            fetch.assert_not_called()
+            read.assert_not_called()
+
+    def test_current_read_version_is_accepted(self):
+        req, _, read = self.get("?id=aaaaaaaaaaaa&v=3")
+        self.assertEqual(req.status, 200)
+        read.assert_called_once()
 
     def test_unknown_id_is_not_found(self):
         req, _, read = self.get("?id=bbbbbbbbbbbb")

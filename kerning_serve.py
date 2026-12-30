@@ -109,7 +109,12 @@ class Handler(SimpleHTTPRequestHandler):
         except ImportError as e:
             self._json(501, {"error": "reader needs trafilatura and nh3: %s" % e})
             return
-        item_id = (parse_qs(urlparse(self.path).query).get("id") or [""])[-1]
+        from kerning_lib.http import parse_read_query
+        parsed = parse_read_query(urlparse(self.path).query)
+        if parsed is None:
+            self._json(400, {"error": "bad-query"})
+            return
+        item_id = parsed["id"]
         if not ID_RE.match(item_id):
             self._json(400, {"error": "bad-id"})
             return

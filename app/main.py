@@ -21,6 +21,7 @@ from app.db import get_db, init_db
 from app.jobs import enqueue
 from app.mail import send_magic_link
 from app.models import Job, MagicLink, Profile, Session as DbSession, Story, User, UserDigest
+from kerning_lib.http import parse_read_query
 from kerning_lib.reader import ID_RE, find_item, read_item
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,6 +32,7 @@ STATIC_OK = {
     "/bsky-accounts.txt", "/substack.txt", "/favicon.svg", "/favicon.png",
     "/favicon.ico", "/apple-touch-icon.png", "/og-image.png", "/llms.txt",
     "/taste.js", "/merge.js", "/reader.js",
+    "/vendor/supabase-js-2.121.0.umd.js",
 }
 _HITS = defaultdict(deque)
 
@@ -328,8 +330,15 @@ def put_profile(body: dict, user: User = Depends(current_user), db: Session = De
 
 
 @app.get("/api/read")
-def api_read(id: str = "", user: User = Depends(current_user), db: Session = Depends(get_db)):
+def api_read(request: Request, user: User = Depends(current_user), db: Session = Depends(get_db)):
     """How to show one story from this reader's digest. Same rules as the public route."""
+    parsed = parse_read_query(request.url.query)
+    if parsed is None:
+        return JSONResponse(
+            {"error": "bad-query"}, status_code=400,
+            headers={"Cache-Control": "no-store", "X-Robots-Tag": "noindex"},
+        )
+    id = parsed["id"]
     if not ID_RE.match(id or ""):
         return JSONResponse(
             {"error": "bad-id"}, status_code=400,

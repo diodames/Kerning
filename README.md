@@ -214,9 +214,13 @@ They don't hide in Original, on the link-out and end cards, while text
 settings are open, or during the flash after a rating. With reduced motion
 they fade instead of sliding.
 
-The browser asks `GET /api/read?id=<id>` which view to use. It takes a story
-id, never a URL, so it only fetches stories in the current digest (picks or
-candidates). Unknown ids get a 404 and malformed ones a 400. Answers are
+The browser asks `GET /api/read?id=<id>&v=<READ_VERSION>` which view to use.
+It takes a story id, never a URL, so it only fetches stories in the current
+digest (picks or candidates). The only query keys allowed are `id` and
+optional `v`. Extra keys, duplicate keys, and a `v` other than the current
+`READ_VERSION` get a 400 before any digest fetch or TL;DR call, so a changed
+query string cannot skip the CDN cache and re-run the paid summary. Unknown
+ids get a 404 and malformed ones a 400. Answers are
 cached for 5 minutes in the browser and a day at the edge, then served stale
 for up to a week while they refresh. Failed fetches are cached for an hour.
 The fetch identifies itself as `KerningReader/1.0`, refuses private
@@ -240,6 +244,15 @@ for the hosted app. Without the key, or when the model is slow or fails,
 articles open as before with no TL;DR. While the key is set, an answer
 missing its TL;DR is cached for an hour instead of a day, so a later open
 tries again.
+
+The TL;DR memo is an in-process map of 256 entries. That does not survive a
+new serverless instance, so a cache miss still calls the model. A durable
+cache belongs in a store this project already uses (a Supabase table keyed
+by story id and article URL, written with the service role, no client
+policies). Pair it with a shared rate limit (Vercel WAF, or a counter in
+that same store). Do not add a new vendor for this without deciding first.
+Until that exists, `/api/read` still depends on the CDN cache plus the
+query-string lock above.
 
 **Publisher policy.** Only free articles show in reader view, and they are
 always credited and linked:
@@ -341,9 +354,11 @@ Evening in their timezone (default Monday morning). A GitHub Action
 `scripts/weekly_email.mjs`, which cuts those seven days from `days/` on
 the `data` branch, loads opted-in readers due at that local time, and
 sends through [Resend](https://resend.com) (free: 3,000 emails a month,
-100 a day). Each reader gets at most one email per ISO week
-(`last_sent_week` is the reader's week at send time). The in-app Weekly
-tab stays a Monday–Sunday magazine week.
+100 a day). Each reader gets at most one email per ISO week. Send state
+lives in `email_send_state.last_sent_week` (the reader's week at send
+time). That table has RLS on and no client policies, so a signed-in
+reader cannot reset it by updating or recreating `email_prefs`. The
+in-app Weekly tab stays a Monday–Sunday magazine week.
 
 When `ANTHROPIC_API_KEY` is set, the email is a one-page letter about that
 reader's own stories, in the order their taste ranked them. The opening is
@@ -376,6 +391,10 @@ Setup:
      last_sent_week text,
      updated_at timestamptz not null default now()
    );
+   -- last_sent_week on email_prefs is leftover from the first schema.
+   -- New projects still create it so the copy step below has a source;
+   -- the mailer reads email_send_state. Drop the column only after the
+   -- mailer that writes email_send_state is deployed.
    alter table public.email_prefs enable row level security;
    create policy "own email prefs" on public.email_prefs
      for all using (auth.uid() = user_id)
@@ -405,7 +424,36 @@ Setup:
      add column if not exists jobs_locations jsonb not null default '[]'::jsonb,
      add column if not exists jobs_roles jsonb not null default '[]'::jsonb,
      add column if not exists jobs_seniority jsonb not null default '[]'::jsonb;
+
+   -- Send state: clients must not read or write this table.
+   -- Full script: supabase/email_send_state.sql
+   create table if not exists public.email_send_state (
+     user_id uuid primary key references auth.users on delete cascade,
+     last_sent_week text,
+     updated_at timestamptz not null default now()
+   );
+   insert into public.email_send_state (user_id, last_sent_week, updated_at)
+   select user_id, last_sent_week, coalesce(updated_at, now())
+   from public.email_prefs
+   where last_sent_week is not null
+   on conflict (user_id) do nothing;
+   alter table public.email_send_state enable row level security;
+   revoke all on table public.email_send_state from public, anon, authenticated;
+   grant all on table public.email_send_state to service_role;
    ```
+
+   Deploy order so nobody is mailed twice:
+
+   1. Run `supabase/email_send_state.sql` (create table, copy
+      `last_sent_week`, RLS, revoke). The current mailer still reads
+      `email_prefs`, so this step does not change who is due.
+   2. Deploy `scripts/weekly_email.mjs` that reads and writes
+      `email_send_state`. Until the table exists it falls back to
+      `email_prefs.last_sent_week`.
+   3. After that mailer has run, drop `email_prefs.last_sent_week`.
+
+   Do not deploy the new mailer before the copy: an empty
+   `email_send_state` would treat everyone as unsent.
 
 2. Create a Resend account and an API key (Sending access).
 3. GitHub → Settings → Secrets and variables → Actions, add:

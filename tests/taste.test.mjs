@@ -60,6 +60,20 @@ test("a liked story listed under articles counts once", () => {
   assert.equal(both["site:type.example"], 1);
 });
 
+test("malformed profile fields do not crash weighting", () => {
+  const items = [item("1", "Typography", "https://type.example/a")];
+  assert.doesNotThrow(() => buildWeights({ seeds: { people: "x" } }, items));
+  assert.doesNotThrow(() => buildWeights({
+    ratings: "nope",
+    seeds: { articles: "y", people: [{ handle: "ann", links: "z" }] },
+  }, items));
+  assert.doesNotThrow(() => personalize({ seeds: { people: "x" } }, {}, items, items));
+  const w = buildWeights({
+    ratings: { a: { r: 1, title: "Typography basics", url: "https://type.example/a", authors: "Ann" } },
+  }, []);
+  assert.equal(w.typography, 1);
+});
+
 test("without learned taste the published picks come back unchanged", () => {
   const picks = [item("1", "One", "https://a.example/1"), item("2", "Two", "https://b.example/2")];
   const cands = picks.concat([item("3", "Typography", "https://c.example/3", { score: 50 })]);

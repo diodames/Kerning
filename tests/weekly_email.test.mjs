@@ -5,7 +5,8 @@ import { dirname, join } from "node:path";
 import {
   readerDue, SLOT_HOURS, lastClosedDates, packFromDays, weekLabel, isoWeekId,
   render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
-  WEEKLY_LIMIT, JOBS_LIMIT,
+  WEEKLY_LIMIT, JOBS_LIMIT, normalizeProfile, rankFor, safeRankFor,
+  mailsForReaders, letterPythonEnv, applySendState,
 } from "../scripts/weekly_email.mjs";
 
 const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
@@ -394,4 +395,124 @@ test("filterJobsForPref opts out, filters facets, empty means all", () => {
   const many = Array.from({ length: JOBS_LIMIT + 5 }, (_, i) =>
     sampleJob(200 + i, 1e9, { title: "Product Designer", location: "Remote" }));
   assert.equal(filterJobsForPref(many, { jobs: true }).length, JOBS_LIMIT);
+});
+
+test("normalizeProfile drops bad types and caps sizes", () => {
+  const bad = normalizeProfile({
+    ratings: "nope",
+    saved: { id: "x" },
+    seeds: {
+      people: "x",
+      resources: [{ name: "Keep", url: "https://keep.example/feed" }, "skip", { nope: true }],
+      articles: [{ url: "https://ok.example/a", title: "Ok" }, null, { title: "no url" }],
+    },
+  });
+  assert.deepEqual(bad.ratings, {});
+  assert.deepEqual(bad.saved, []);
+  assert.deepEqual(bad.seeds.people, []);
+  assert.equal(bad.seeds.resources.length, 1);
+  assert.equal(bad.seeds.articles.length, 1);
+
+  const long = "x".repeat(600);
+  const trimmed = normalizeProfile({
+    ratings: { ["id-" + long]: { r: 1, title: long, url: "https://ex.example/" + long } },
+    seeds: { people: [{ handle: "ann", links: "nope" }] },
+  });
+  const ids = Object.keys(trimmed.ratings);
+  assert.equal(ids.length, 1);
+  assert.ok(ids[0].length <= 240);
+  assert.ok(trimmed.ratings[ids[0]].title.length <= 500);
+  assert.deepEqual(trimmed.seeds.people[0].links, []);
+});
+
+test("a broken profile ranks as published picks and does not throw", () => {
+  const pack = {
+    items: [dayItem(1), dayItem(2)],
+    candidates: [dayItem(1), dayItem(2), dayItem(3, { title: "Typography notes" })],
+  };
+  assert.doesNotThrow(() => rankFor({ seeds: { people: "x" } }, pack));
+  const ranked = safeRankFor({ seeds: { people: "x" } }, pack);
+  assert.equal(ranked.personal, false);
+  assert.deepEqual(ranked.items.map((it) => it.id), ["item-1", "item-2"]);
+});
+
+test("one bad profile still lets the valid reader get a personal mail", () => {
+  const pack = {
+    label: "5–11 November 2026",
+    items: [dayItem(1, { title: "Generic news" }), dayItem(2, { title: "Other news" })],
+    candidates: [
+      dayItem(1, { title: "Generic news" }),
+      dayItem(2, { title: "Other news" }),
+      dayItem(3, { title: "Typography and kerning", score: 4 }),
+    ],
+  };
+  const readers = [
+    { profile: { seeds: { people: "x" } }, jobs: true, email: "bad@example.com" },
+    {
+      profile: {
+        ratings: { x: { r: 1, title: "Typography and kerning notes", url: "https://c.example/old" } },
+        seeds: { people: [], resources: [], articles: [] },
+      },
+      jobs: true,
+      email: "good@example.com",
+    },
+  ];
+  const out = mailsForReaders(readers, pack, []);
+  assert.equal(out.length, 2);
+  assert.equal(out[0].ok, true);
+  assert.equal(out[1].ok, true);
+  assert.equal(out[0].ranked.personal, false);
+  assert.equal(out[1].ranked.personal, true);
+  assert.match(out[0].mail.text, /The last seven days as published/);
+  assert.match(out[1].mail.text, /ranked by your taste/);
+  assert.doesNotMatch(JSON.stringify(out), /bad@example.com|good@example.com/);
+});
+
+test("letter Python env keeps only the needed keys", () => {
+  const env = letterPythonEnv({
+    PATH: "/usr/bin",
+    ANTHROPIC_API_KEY: "anth",
+    KERNING_TLDR_MODEL: "model",
+    HTTPS_PROXY: "http://proxy.example:8080",
+    SUPABASE_SERVICE_ROLE_KEY: "service-role",
+    RESEND_API_KEY: "resend",
+    HOME: "/tmp",
+  });
+  assert.equal(env.PATH, "/usr/bin");
+  assert.equal(env.ANTHROPIC_API_KEY, "anth");
+  assert.equal(env.KERNING_TLDR_MODEL, "model");
+  assert.equal(env.HTTPS_PROXY, "http://proxy.example:8080");
+  assert.equal(env.HOME, "/tmp");
+  assert.equal(env.SUPABASE_SERVICE_ROLE_KEY, undefined);
+  assert.equal(env.RESEND_API_KEY, undefined);
+});
+
+test("applySendState ignores a client-writable last_sent_week once send state exists", () => {
+  const prefs = [
+    { user_id: "a", last_sent_week: null },
+    { user_id: "b", last_sent_week: "2026-W01" },
+  ];
+  const merged = applySendState(prefs, { a: "2026-W10" });
+  assert.equal(merged[0].last_sent_week, "2026-W10");
+  assert.equal(merged[1].last_sent_week, null);
+  assert.equal(applySendState(prefs, null)[1].last_sent_week, "2026-W01");
+});
+
+test("email links drop javascript and data URLs", () => {
+  const pack = { label: "Week", items: [] };
+  const ranked = {
+    personal: false,
+    items: [{ id: "x", title: "Bad", url: "javascript:alert(1)", reasons: [] }],
+  };
+  const mail = render(pack, ranked, "javascript:alert(1)", null, [{
+    id: "j",
+    title: "Role",
+    company: "Co",
+    location: "City",
+    url: "data:text/html,hi",
+    posted_at: 1,
+  }]);
+  assert.doesNotMatch(mail.html, /javascript:/i);
+  assert.doesNotMatch(mail.html, /data:text\/html/i);
+  assert.match(mail.html, /href="#"/);
 });

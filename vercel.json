@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "pip install requests feedparser \"trafilatura>=2,<3\" \"nh3>=0.3\"",
+  "installCommand": "pip install --require-hashes -r requirements-vercel.txt",
   "env": {
     "DIGEST_TZ": "Europe/Prague"
   },
@@ -47,5 +47,19 @@
   "rewrites": [
     { "source": "/jobs", "destination": "/index.html" },
     { "source": "/jobs/", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "frame-ancestors 'none'" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://api.fontshare.com; font-src 'self' https://cdn.fontshare.com; img-src 'self' data: https: http:; connect-src 'self' https://qypugamdqsykhkqwtmxi.supabase.co wss://qypugamdqsykhkqwtmxi.supabase.co https://hn.algolia.com https://ipwho.is https://public.api.bsky.app; frame-src https: http: about:; worker-src 'self'"
+        }
+      ]
+    }
   ]
 }
