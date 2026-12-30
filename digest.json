@@ -1,13 +1,213 @@
 {
-  "generated_at": "2026-12-29T04:38:25.731940+00:00",
+  "generated_at": "2026-12-30T03:29:39.459287+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "28 December 2026",
-      "period_start": "2026-12-28",
-      "period_end": "2026-12-28",
+      "label": "29 December 2026",
+      "period_start": "2026-12-29",
+      "period_end": "2026-12-29",
       "items": [
+        {
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798538400,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 6.836,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.803,
+          "why": []
+        },
+        {
+          "id": "8be070ee57f6",
+          "title": "One of your most valuable design skills is explaining what you rejected",
+          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798575234,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.245,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a68aa5360500",
+          "title": "Decoding the future: The evolution of human experience",
+          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798540145,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.648,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798538400,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 6.836,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.803,
+          "why": []
+        },
+        {
+          "id": "8be070ee57f6",
+          "title": "One of your most valuable design skills is explaining what you rejected",
+          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798575234,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.245,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a68aa5360500",
+          "title": "Decoding the future: The evolution of human experience",
+          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798540145,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.648,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "d873631a3739",
+          "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+          "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798540115,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.647,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ]
+    },
+    "weekly": {
+      "label": "28 December 2026 – 3 January 2027",
+      "period_start": "2026-12-28",
+      "period_end": "2027-01-03",
+      "week_start": "2026-12-28",
+      "week_end": "2027-01-03",
+      "week_label": "28 December 2026 – 3 January 2027",
+      "iso_week": "2026-W53",
+      "items": [
+        {
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798538400,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 6.836,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.803,
+          "why": []
+        },
         {
           "id": "e1353e6f7052",
           "title": "2027 – The Year of the Product Model",
@@ -75,9 +275,77 @@
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
+        },
+        {
+          "id": "8be070ee57f6",
+          "title": "One of your most valuable design skills is explaining what you rejected",
+          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798575234,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.245,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "a68aa5360500",
+          "title": "Decoding the future: The evolution of human experience",
+          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798540145,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.648,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
         }
       ],
       "candidates": [
+        {
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798538400,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 6.836,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.803,
+          "why": []
+        },
         {
           "id": "e1353e6f7052",
           "title": "2027 – The Year of the Product Model",
@@ -161,6 +429,23 @@
           "score": 2.349,
           "why": [
             "editor's pick at Design Systems Collective"
+          ]
+        },
+        {
+          "id": "8be070ee57f6",
+          "title": "One of your most valuable design skills is explaining what you rejected",
+          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798575234,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.245,
+          "why": [
+            "editor's pick at UX Collective"
           ]
         },
         {
@@ -179,186 +464,37 @@
           "why": [
             "editor's pick at UX Collective"
           ]
-        }
-      ]
-    },
-    "weekly": {
-      "label": "28 December 2026 – 3 January 2027",
-      "period_start": "2026-12-28",
-      "period_end": "2027-01-03",
-      "week_start": "2026-12-28",
-      "week_end": "2027-01-03",
-      "week_label": "28 December 2026 – 3 January 2027",
-      "iso_week": "2026-W53",
-      "items": [
-        {
-          "id": "e1353e6f7052",
-          "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/year-of-the-product-model/",
-          "hn": "https://www.svpg.com/year-of-the-product-model/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798310885,
-          "sources": [
-            "SVPG"
-          ],
-          "sharers": 0,
-          "score": 3.601,
-          "why": [
-            "editor's pick at SVPG"
-          ]
         },
         {
-          "id": "02878223f887",
-          "title": "TBM 459: Beyond Things (A PM Superskill)",
-          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
-          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
+          "id": "a68aa5360500",
+          "title": "Decoding the future: The evolution of human experience",
+          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798480412,
-          "sources": [
-            "The Beautiful Mess"
-          ],
-          "sharers": 0,
-          "score": 2.641,
-          "why": [
-            "editor's pick at The Beautiful Mess"
-          ]
-        },
-        {
-          "id": "6ff2ea6564d8",
-          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798473663,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.588,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "c4790e627aa4",
-          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798462972,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "e1353e6f7052",
-          "title": "2027 – The Year of the Product Model",
-          "url": "https://www.svpg.com/year-of-the-product-model/",
-          "hn": "https://www.svpg.com/year-of-the-product-model/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798310885,
-          "sources": [
-            "SVPG"
-          ],
-          "sharers": 0,
-          "score": 3.601,
-          "why": [
-            "editor's pick at SVPG"
-          ]
-        },
-        {
-          "id": "02878223f887",
-          "title": "TBM 459: Beyond Things (A PM Superskill)",
-          "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
-          "hn": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798480412,
-          "sources": [
-            "The Beautiful Mess"
-          ],
-          "sharers": 0,
-          "score": 2.641,
-          "why": [
-            "editor's pick at The Beautiful Mess"
-          ]
-        },
-        {
-          "id": "6ff2ea6564d8",
-          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-          "hn": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798473663,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.588,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "c4790e627aa4",
-          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798462972,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "ca5f59ac13a5",
-          "title": "What have you stopped explaining?",
-          "url": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
-          "hn": "https://designsystemscollective.substack.com/p/what-have-you-stopped-explaining",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798437734,
-          "sources": [
-            "Design Systems Collective"
-          ],
-          "sharers": 0,
-          "score": 2.349,
-          "why": [
-            "editor's pick at Design Systems Collective"
-          ]
-        },
-        {
-          "id": "b1556350a14b",
-          "title": "My favorite design in the Japanese New Year",
-          "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798453439,
+          "created_at_i": 1798540145,
           "sources": [
             "UX Collective"
           ],
           "sharers": 0,
-          "score": 1.979,
+          "score": 1.648,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "d873631a3739",
+          "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+          "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798540115,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.647,
           "why": [
             "editor's pick at UX Collective"
           ]
@@ -390,19 +526,19 @@
           ]
         },
         {
-          "id": "e92f8f9a3279",
-          "title": "The Accessibility Debt Of Vibe Coding",
-          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n4uq2ixufc27",
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1797494400,
+          "created_at_i": 1798538400,
           "sources": [
             "Smashing Magazine",
             "Bluesky"
           ],
           "sharers": 1,
-          "score": 6.791,
+          "score": 6.836,
           "why": [],
           "authors": [
             "smashingmagazine.com"
@@ -571,21 +707,19 @@
           ]
         },
         {
-          "id": "35949d79f903",
-          "title": "Product design in an AI world",
-          "url": "https://hcokim.com/ai-design",
-          "hn": "https://hcokim.com/ai-design",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796634721,
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
           "sources": [
-            "Sidebar"
+            "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.751,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
+          "score": 3.803,
+          "why": []
         }
       ],
       "candidates": [
@@ -603,6 +737,25 @@
           ],
           "sharers": 1,
           "score": 7.17,
+          "why": [],
+          "authors": [
+            "smashingmagazine.com"
+          ]
+        },
+        {
+          "id": "d175bf9d3d24",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798538400,
+          "sources": [
+            "Smashing Magazine",
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 6.836,
           "why": [],
           "authors": [
             "smashingmagazine.com"
@@ -845,6 +998,21 @@
           "why": [
             "editor's pick at NN/g"
           ]
+        },
+        {
+          "id": "0e0db219b38f",
+          "title": "TexFont: A font that typesets LaTeX",
+          "url": "https://theblazehen.github.io/texfont/",
+          "hn": "https://news.ycombinator.com/item?id=51106701",
+          "points": 67,
+          "comments": 11,
+          "created_at_i": 1798564392,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.803,
+          "why": []
         },
         {
           "id": "32e2a65cb58d",
@@ -2247,45 +2415,45 @@
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
-        },
-        {
-          "id": "c4790e627aa4",
-          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "hn": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798462972,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "5c6eb5b97935",
-          "title": "Designing AI Recommendations Users Can Own",
-          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "hn": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1797944400,
-          "sources": [
-            "Smashing Magazine"
-          ],
-          "sharers": 0,
-          "score": 2.509,
-          "why": [
-            "editor's pick at Smashing Magazine"
-          ]
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "d175bf9d3d24",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798538400,
+      "sources": [
+        "Smashing Magazine",
+        "Bluesky"
+      ],
+      "sharers": 1,
+      "score": 6.836,
+      "why": [],
+      "authors": [
+        "smashingmagazine.com"
+      ]
+    },
+    {
+      "id": "0e0db219b38f",
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "hn": "https://news.ycombinator.com/item?id=51106701",
+      "points": 67,
+      "comments": 11,
+      "created_at_i": 1798564392,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.803,
+      "why": []
+    },
     {
       "id": "e1353e6f7052",
       "title": "2027 – The Year of the Product Model",
@@ -2352,6 +2520,40 @@
       "score": 2.51,
       "why": [
         "editor's pick at Lenny's Newsletter"
+      ]
+    },
+    {
+      "id": "8be070ee57f6",
+      "title": "One of your most valuable design skills is explaining what you rejected",
+      "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+      "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798575234,
+      "sources": [
+        "UX Collective"
+      ],
+      "sharers": 0,
+      "score": 2.245,
+      "why": [
+        "editor's pick at UX Collective"
+      ]
+    },
+    {
+      "id": "a68aa5360500",
+      "title": "Decoding the future: The evolution of human experience",
+      "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+      "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798540145,
+      "sources": [
+        "UX Collective"
+      ],
+      "sharers": 0,
+      "score": 1.648,
+      "why": [
+        "editor's pick at UX Collective"
       ]
     }
   ],

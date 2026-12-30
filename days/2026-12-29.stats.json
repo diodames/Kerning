@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-29",
+  "pool": 58,
+  "kept": 4,
+  "dropped": {
+    "lexicon": 17,
+    "below_threshold": 35,
+    "no_title": 1
+  },
+  "dropped_items": [
+    {
+      "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://severinbucher.com/posts/software-engineers-are-plumbers/",
+      "title": "Software Engineers Are Plumbers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/m8urnett/hunter2",
+      "title": "A font that turns everything into asterisks, except hunter2",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://noricli.dev",
+      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51093240",
+      "title": "Ask HN: Does your ChatGPT/Anthropic username influence performance?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://asawicki.info/news_1809_silver_computing_and_cognitive_accessibility",
+      "title": "Silver Computing and Cognitive Accessibility",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51095001",
+      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "title": "Tell HN: I am still not convinced",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://marbler.corporateshill.com/welcome",
+      "title": "Show HN: Water Marbling in the Browser (open source)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://briglia.dev/apps",
+      "title": "Show HN: Turnkey self hosted Muse/Grokbot",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://tinyurl.com/bestof2026dm",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Gratitude in the Time of Private Equity",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://nerdy.dev/www-ep265-ai-agents-have-entered-their-main-character-era",
+      "title": "WWW Ep265 AI Agents Have Entered Their Main Character Era",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51101377",
+      "title": "Ask HN: Help Me Switch from Claude",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/0xyjad/cssneuralnets",
+      "title": "Show HN: I compiled a neural network into CSS and got 97.52% on MNIST",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
+      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://icons.stylokit.com/",
+      "title": "7,644 handcrafted icons for designers, developers, and AI-powered workflows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://utilitar.io/efimera",
+      "title": "Show HN: Efimera – I wrote an OS to run Python",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.japanailist.com/",
+      "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51100111",
+      "title": "Tell HN: Google Search requires login after 3 free pages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://lite-xl.com/playground/",
+      "title": "Lite XL compiled into WebAssembly",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "title": "HTML Cheat Sheet",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://zeldman.com/2026/12/29/brushes-with-greatness-the-diane-arbus-gig-that-almost-was/?utm_source=bluesky&utm_medium=jetpack_social",
+      "title": "Brushes with Greatness: the Diane Arbus Gig That Almost Was.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://app.uxwoz.com/",
+      "title": "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://spillover.igerman.cc/",
+      "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/matmanna/dactyl",
+      "title": "Show HN: Dactyl - the terminal made for you to fly",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/tarek369/screendock",
+      "title": "Show HN: ScreenDock – Your Android tablet as 2nd screen for you Mac",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Ixway-Labs/ixway",
+      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/MorganDavid/describe-browser",
+      "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://new-year.lokenlow.com/",
+      "title": "Show HN: Couldn't buy a Christmas Tree so I vibe-coded one",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/polis-sites/polis",
+      "title": "Show HN: Polis – a social network from signed static files and a domain",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://substate.dev/",
+      "title": "Show HN: Substate – Wake an agent whose edits overlap with others",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://daneb.github.io/ai-system-design-primer/index.html",
+      "title": "The AI System Design Primer",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://skycanvaspro.vercel.app",
+      "title": "Show HN: SkyCanvasPro – Figma-compatible canvas for AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/quaylabshq/thencee",
+      "title": "Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51108505",
+      "title": "Ask HN: All things considered is management what corporations value?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/haelan-ai/ouro-linux",
+      "title": "Show HN: Ouro Linux – A Linux distro with a mind of its own",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://play.gamingcouch.com",
+      "title": "Show HN: Gamingcouch.com a year later, party games with phones as controllers",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://manazir.dev/work/paper-ergon-agentic-project-workspace",
+      "title": "Ergon: A workspace where small teams and their AI agents build projects",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://atewithme-demo.netlify.app/entries.html",
+      "title": "Show HN: Atewithme – A food journal for what you ate, with whom, where and why",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51106102",
+      "title": "Ask HN: Are there efforts to train public, community-oriented AI models?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/randomNinja64/NyoCoder",
+      "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/ameesme/fiche",
+      "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://deployhut.site/",
+      "title": "deployhut: Deploy configs for sourcehut pages",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://deathgarage.bandcamp.com/track/ghosts-of-xmas",
+      "title": "Ghosts Of Xmas, by Death Garage",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://macwright.com/2026/12/29/year-in-review",
+      "title": "2026 Year in Review",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://kagi.com/products/mail",
+      "title": "Kagi Mail - Stop chasing inbox zero. Focus on emails that need you.",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://chesscii.com/",
+      "title": "Show HN: Play Chess with Keyboard",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "reason": "lexicon"
+    }
+  ]
+}
