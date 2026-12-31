@@ -25,3 +25,9 @@ class CronAuthTests(unittest.TestCase):
     def test_missing_secret_denies(self):
         os.environ.pop("CRON_SECRET", None)
         self.assertFalse(cron_authorized({"Authorization": "Bearer s3cret"}))
+
+    def test_non_ascii_secret_compares_safely(self):
+        os.environ["CRON_SECRET"] = "tajemství"
+        self.assertTrue(cron_authorized({"Authorization": "Bearer tajemství"}))
+        self.assertFalse(cron_authorized({"Authorization": "Bearer tajemstvi"}))
+        self.assertFalse(cron_authorized({"Authorization": "Bearer tajemství-extra"}))

@@ -173,33 +173,6 @@ def is_denylisted(url, dead_map):
     return bool(key and key in (dead_map or {}))
 
 
-def _dbg(hypothesis_id, location, message, data):
-    # #region agent log
-    try:
-        import json as _json
-        with open(
-            "/Users/diodames/git-local/Design digest/.cursor/debug-49c8d4.log",
-            "a",
-            encoding="utf-8",
-        ) as _fh:
-            _fh.write(
-                _json.dumps(
-                    {
-                        "sessionId": "49c8d4",
-                        "hypothesisId": hypothesis_id,
-                        "location": location,
-                        "message": message,
-                        "data": data,
-                        "timestamp": int(time.time() * 1000),
-                    }
-                )
-                + "\n"
-            )
-    except Exception:
-        pass
-    # #endregion
-
-
 def _path_job_ids(url):
     parsed = urlparse(url or "")
     blob = " ".join((parsed.path or "", parsed.query or "", parsed.fragment or ""))
@@ -389,19 +362,6 @@ def _check_amazon(url):
                 verdict = classify_response(
                     200, body, final_url=str(r.url or url), orig_url=url
                 )
-        # #region agent log
-        _dbg(
-            "B",
-            "job_validate.py:_check_amazon",
-            "amazon atoz",
-            {
-                "jid": jid,
-                "status": int(r.status_code or 0),
-                "title": (title or "")[:120],
-                "verdict": verdict,
-            },
-        )
-        # #endregion
         return verdict
     except Exception:
         return "unverified"
@@ -605,23 +565,6 @@ def check_job_url(url, timeout=12):
         except Exception:
             verdict = None
         if verdict in ("dead", "ok", "unverified"):
-            # #region agent log
-            host = (urlparse(url).netloc or "").lower()
-            if any(
-                h in host
-                for h in ("amazon.jobs", "mattel.com", "civilservicejobs", "atoz.amazon")
-            ):
-                _dbg(
-                    "B-C-D",
-                    "job_validate.py:checker",
-                    "specialized checker",
-                    {
-                        "checker": checker.__name__,
-                        "orig": url[:180],
-                        "verdict": verdict,
-                    },
-                )
-            # #endregion
             return verdict
 
     try:
@@ -649,37 +592,9 @@ def check_job_url(url, timeout=12):
         finally:
             r.close()
         body = b"".join(chunks).decode("utf-8", "ignore")
-        hist = []
-        try:
-            hist = [
-                {"status": int(h.status_code or 0), "url": str(h.url or "")[:180]}
-                for h in (r.history or [])
-            ]
-        except Exception:
-            hist = []
         verdict = classify_response(
             status, body, final_url=final_url, orig_url=url
         )
-        # #region agent log
-        _dbg(
-            "B-C-D",
-            "job_validate.py:check_job_url",
-            "generic html probe",
-            {
-                "orig": url[:220],
-                "status": status,
-                "final": (final_url or "")[:220],
-                "same_host": urlparse(url).netloc == urlparse(final_url or "").netloc,
-                "hist": hist[:6],
-                "title_snip": (body[body.lower().find("<title"): body.lower().find("<title") + 80] if "<title" in body.lower() else "")[:80],
-                "bot": bool(_BOT_WALL.search(body)),
-                "hard_closed": bool(_HARD_CLOSED.search(body)),
-                "closed_html": bool(_CLOSED_HTML.search(body)),
-                "looks_open": bool(_LOOKS_OPEN.search(body)),
-                "verdict": verdict,
-            },
-        )
-        # #endregion
         return verdict
     except Exception:
         return "unverified"

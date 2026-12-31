@@ -14,7 +14,7 @@ from kerning_lib.analytics_source import (  # noqa: E402
     MAX_JOBS_DAYS,
     build_analytics_payload,
 )
-from kerning_lib.http import query_params  # noqa: E402
+from kerning_lib.http import log_internal, public_error, query_params  # noqa: E402
 
 EDGE_CACHE = "public, max-age=60, s-maxage=300, stale-while-revalidate=120"
 
@@ -32,7 +32,8 @@ class handler(BaseHTTPRequestHandler):
         try:
             data = build_analytics_payload(days=days)
         except Exception as e:
-            _send(self, 500, {"error": str(e)})
+            log_internal("api/analytics", e)
+            _send(self, 500, public_error())
             return
         _send(self, 200, data, cache=EDGE_CACHE)
 

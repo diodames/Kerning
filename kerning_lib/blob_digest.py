@@ -97,7 +97,9 @@ def run_rebuild(force=False, tz_name=None):
     except subprocess.TimeoutExpired:
         return 504, {"error": "fetch-timeout"}
     except (OSError, ValueError) as e:
-        return 500, {"error": str(e)}
+        from kerning_lib.http import log_internal, public_error
+        log_internal("blob_digest", e)
+        return 500, public_error()
     finally:
         _delete(LOCK_PATH)
 

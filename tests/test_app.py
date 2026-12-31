@@ -39,6 +39,50 @@ class AppTests(unittest.TestCase):
         r = self.client.get("/health")
         self.assertEqual(r.status_code, 200)
 
+    def test_rate_limit_trusts_fly_client_ip_only_on_fly(self):
+        from app import main as app_main
+
+        app_main._HITS.clear()
+        fly = TestClient(app)
+        with patch.dict(os.environ, {"FLY_APP_NAME": "kerning"}):
+            for i in range(8):
+                r = fly.post(
+                    "/auth/request",
+                    json={"email": "fly-a-%s@example.com" % i},
+                    headers={"Fly-Client-IP": "203.0.113.10"},
+                )
+                self.assertEqual(r.status_code, 200, r.text)
+            blocked = fly.post(
+                "/auth/request",
+                json={"email": "fly-a-blocked@example.com"},
+                headers={"Fly-Client-IP": "203.0.113.10"},
+            )
+            self.assertEqual(blocked.status_code, 429)
+            other = fly.post(
+                "/auth/request",
+                json={"email": "fly-b@example.com"},
+                headers={"Fly-Client-IP": "203.0.113.11"},
+            )
+            self.assertEqual(other.status_code, 200, other.text)
+
+        app_main._HITS.clear()
+        local = TestClient(app)
+        with patch.dict(os.environ, {"FLY_APP_NAME": ""}):
+            for i in range(8):
+                r = local.post(
+                    "/auth/request",
+                    json={"email": "local-%s@example.com" % i},
+                    headers={"Fly-Client-IP": "198.51.100.%s" % i},
+                )
+                self.assertEqual(r.status_code, 200, r.text)
+            spoofed = local.post(
+                "/auth/request",
+                json={"email": "local-spoof@example.com"},
+                headers={"Fly-Client-IP": "198.51.100.99"},
+            )
+            self.assertEqual(spoofed.status_code, 429)
+        app_main._HITS.clear()
+
     def test_me_requires_session(self):
         r = TestClient(app).get("/me")
         self.assertEqual(r.status_code, 401)

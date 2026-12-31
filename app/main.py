@@ -1,6 +1,8 @@
 """FastAPI app: auth, profile, digest, static reader."""
 
 import hashlib
+import ipaddress
+import os
 import re
 import secrets
 import time
@@ -51,6 +53,18 @@ def _as_utc(dt):
     if dt.tzinfo is None:
         return dt.replace(tzinfo=timezone.utc)
     return dt
+
+
+def client_ip(request):
+    """Client IP for rate limits. Trust Fly-Client-IP only on Fly."""
+    if os.environ.get("FLY_APP_NAME"):
+        raw = (request.headers.get("fly-client-ip") or "").split(",")[0].strip()
+        try:
+            return str(ipaddress.ip_address(raw))
+        except ValueError:
+            pass
+    host = request.client.host if request.client else ""
+    return host or "unknown"
 
 
 def _rate_ok(key, n, window_s):
@@ -184,7 +198,7 @@ def health():
 
 @app.post("/auth/request")
 def auth_request(body: EmailIn, request: Request, db: Session = Depends(get_db)):
-    ip = request.client.host if request.client else "unknown"
+    ip = client_ip(request)
     if not _rate_ok("auth-ip:" + ip, 8, 3600):
         raise HTTPException(429, "too many sign-in requests. try again later.")
     email = (body.email or "").strip().lower()

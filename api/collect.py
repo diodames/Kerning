@@ -9,7 +9,7 @@ if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
 from kerning_lib.collect import run_collect  # noqa: E402
-from kerning_lib.http import require_cron, send_json  # noqa: E402
+from kerning_lib.http import log_internal, public_error, require_cron, send_json  # noqa: E402
 
 
 class handler(BaseHTTPRequestHandler):
@@ -29,7 +29,8 @@ def _run(http):
     try:
         payload = run_collect()
     except Exception as e:
-        send_json(http, 500, {"error": str(e)})
+        log_internal("api/collect", e)
+        send_json(http, 500, public_error())
         return
     status = 202 if payload.get("status") == "running" else 200
     send_json(http, status, payload)

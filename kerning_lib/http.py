@@ -1,6 +1,7 @@
 """Tiny helpers for Vercel Python function handlers."""
 
 import json
+import sys
 from urllib.parse import parse_qs, urlparse
 
 from kerning_lib.auth import cron_authorized
@@ -61,3 +62,13 @@ def require_cron(http):
         return True
     send_json(http, 401, {"error": "unauthorized"})
     return False
+
+
+def log_internal(label, exc):
+    """Log an exception class and a short message. Never send this to the client."""
+    msg = str(exc).replace("\n", " ")[:300]
+    sys.stderr.write("%s: %s: %s\n" % (label, type(exc).__name__, msg))
+
+
+def public_error():
+    return {"error": "server-error"}

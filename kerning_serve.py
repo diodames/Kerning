@@ -23,7 +23,7 @@ import subprocess
 import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _FETCH = os.path.join(_HERE, "kerning_fetch.py")
@@ -34,27 +34,89 @@ _JOBS_CANDIDATES = (
 )
 
 from kerning_fetch import digest_current  # noqa: E402
+from kerning_lib.http import log_internal, public_error  # noqa: E402
+
+STATIC_OK = {
+    "/index.html", "/digest.json", "/digest.md", "/accounts.txt",
+    "/bsky-accounts.txt", "/substack.txt", "/favicon.svg", "/favicon.png",
+    "/favicon.ico", "/apple-touch-icon.png", "/og-image.png", "/llms.txt",
+    "/taste.js", "/merge.js", "/reader.js", "/jobs-filter.js", "/analytics.js",
+    "/vendor/supabase-js-2.121.0.umd.js",
+}
 
 
 def _is_loopback(host):
     return host in ("127.0.0.1", "::1", "localhost", "::ffff:127.0.0.1")
 
 
-class Handler(SimpleHTTPRequestHandler):
-    def _serve_jobs_page(self):
-        path = self.path.split("?", 1)[0].rstrip("/") or "/"
-        if path != "/jobs":
-            return False
-        query = self.path.split("?", 1)[1] if "?" in self.path else ""
-        self.path = "/index.html" + (("?" + query) if query else "")
+def safe_static_path(raw_path):
+    """Return an allowlisted file path, or None if the request must 404."""
+    path = unquote((raw_path or "").split("?", 1)[0])
+    if not path.startswith("/") or "\x00" in path:
+        return None
+    parts = [p for p in path.split("/") if p not in ("", ".")]
+    if any(p == ".." for p in parts):
+        return None
+    if path in ("/", ""):
+        return "/index.html"
+    trimmed = path.rstrip("/") or "/"
+    if trimmed == "/jobs":
+        return "/index.html"
+    if path in STATIC_OK:
+        return path
+    return None
+
+
+def rebuild_request_ok(client_host, headers):
+    """POST /rebuild is loopback-only and rejects a foreign Host or Origin."""
+    if not _is_loopback(client_host):
+        return False
+    host = ""
+    origin = ""
+    if headers is not None and hasattr(headers, "get"):
+        host = headers.get("Host") or headers.get("host") or ""
+        origin = headers.get("Origin") or headers.get("origin") or ""
+    hostname = host.rsplit("]", 1)[-1]
+    if hostname.startswith(":"):
+        hostname = host
+    if host.startswith("["):
+        hostname = host[1:].split("]", 1)[0]
+    else:
+        hostname = host.split(":")[0]
+    if hostname.lower() not in ("127.0.0.1", "localhost", "::1"):
+        return False
+    if not origin:
         return True
+    parsed = urlparse(origin)
+    if parsed.scheme not in ("http", "https"):
+        return False
+    if (parsed.hostname or "").lower() not in ("127.0.0.1", "localhost", "::1"):
+        return False
+    return parsed.netloc.lower() == host.lower()
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def _serve_allowed_static(self):
+        target = safe_static_path(self.path)
+        if target is None:
+            self.send_error(404)
+            return
+        query = self.path.split("?", 1)[1] if "?" in self.path else ""
+        self.path = target + (("?" + query) if query else "")
+        if self.command == "HEAD":
+            super().do_HEAD()
+        else:
+            super().do_GET()
 
     def do_HEAD(self):
-        self._serve_jobs_page()
-        super().do_HEAD()
+        path = unquote(self.path.split("?", 1)[0]).rstrip("/")
+        if path in ("/api/read", "/api/jobs", "/api/analytics"):
+            self.send_error(405)
+            return
+        self._serve_allowed_static()
 
     def do_GET(self):
-        path = self.path.split("?", 1)[0].rstrip("/")
+        path = unquote(self.path.split("?", 1)[0]).rstrip("/")
         if path == "/api/read":
             self._read()
             return
@@ -64,8 +126,11 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/analytics":
             self._analytics()
             return
-        self._serve_jobs_page()
-        super().do_GET()
+        self._serve_allowed_static()
+
+    def list_directory(self, path):
+        self.send_error(404)
+        return None
 
     def _jobs(self):
         for path in _JOBS_CANDIDATES:
@@ -101,13 +166,15 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             self._json(200, build_analytics_payload(days=days))
         except Exception as e:
-            self._json(500, {"error": str(e)})
+            log_internal("serve/analytics", e)
+            self._json(500, public_error())
 
     def _read(self):
         try:
             from kerning_lib.reader import ID_RE, find_item, read_item
         except ImportError as e:
-            self._json(501, {"error": "reader needs trafilatura and nh3: %s" % e})
+            log_internal("serve/read", e)
+            self._json(501, {"error": "reader-unavailable"})
             return
         from kerning_lib.http import parse_read_query
         parsed = parse_read_query(urlparse(self.path).query)
@@ -134,7 +201,7 @@ class Handler(SimpleHTTPRequestHandler):
         if path != "/rebuild":
             self.send_error(404)
             return
-        if not _is_loopback(self.client_address[0]):
+        if not rebuild_request_ok(self.client_address[0], self.headers):
             self.send_error(403, "rebuild is local only")
             return
         length = int(self.headers.get("Content-Length") or 0)
@@ -143,7 +210,8 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             payload = rebuild()
         except Exception as e:
-            self._json(500, {"rebuilt": False, "error": str(e)})
+            log_internal("serve/rebuild", e)
+            self._json(500, {"rebuilt": False, "error": "server-error"})
             return
         self._json(200, payload)
 

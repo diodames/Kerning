@@ -711,6 +711,7 @@ class ReadHandlerTests(unittest.TestCase):
         with patch.object(api_read, "fetch_digest", side_effect=RuntimeError("down")):
             req.do_GET()
         self.assertEqual(req.status, 502)
+        self.assertEqual(req.json(), {"error": "server-error"})
         self.assertEqual(req.sent["Cache-Control"], "no-store")
 
     def test_digest_is_memoized_and_refreshed_on_a_stale_miss(self):

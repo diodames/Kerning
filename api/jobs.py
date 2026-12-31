@@ -10,6 +10,7 @@ if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
 from kerning_lib.digest_source import fetch_jobs  # noqa: E402
+from kerning_lib.http import log_internal, public_error  # noqa: E402
 
 EDGE_CACHE = "public, max-age=30, s-maxage=120, stale-while-revalidate=60"
 
@@ -19,7 +20,8 @@ class handler(BaseHTTPRequestHandler):
         try:
             data = fetch_jobs()
         except Exception as e:
-            _send(self, 500, {"error": str(e)})
+            log_internal("api/jobs", e)
+            _send(self, 500, public_error())
             return
         if data is None:
             _send(self, 404, {"error": "jobs-missing"})

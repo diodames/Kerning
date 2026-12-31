@@ -13,7 +13,14 @@ if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
 from kerning_lib.close import run_close  # noqa: E402
-from kerning_lib.http import query_params, read_json_body, require_cron, send_json  # noqa: E402
+from kerning_lib.http import (  # noqa: E402
+    log_internal,
+    public_error,
+    query_params,
+    read_json_body,
+    require_cron,
+    send_json,
+)
 
 
 class handler(BaseHTTPRequestHandler):
@@ -37,7 +44,8 @@ def _run(http, date=None, force=False):
     try:
         payload = run_close(date=date, force=force)
     except Exception as e:
-        send_json(http, 500, {"error": str(e)})
+        log_internal("api/close", e)
+        send_json(http, 500, public_error())
         return
     status = 202 if payload.get("status") == "running" else 200
     send_json(http, status, payload)

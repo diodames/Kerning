@@ -17,7 +17,7 @@ if _ROOT not in sys.path:
 
 from kerning_lib import tldr  # noqa: E402
 from kerning_lib.digest_source import fetch_digest  # noqa: E402
-from kerning_lib.http import parse_read_query  # noqa: E402
+from kerning_lib.http import log_internal, parse_read_query, public_error  # noqa: E402
 from kerning_lib.reader import ID_RE, find_item, read_item  # noqa: E402
 
 DIGEST_TTL = 600
@@ -59,7 +59,8 @@ class handler(BaseHTTPRequestHandler):
         try:
             item = lookup(item_id)
         except Exception as e:
-            _send(self, 502, {"error": str(e)}, "no-store")
+            log_internal("api/read", e)
+            _send(self, 502, public_error(), "no-store")
             return
         if item is None:
             _send(self, 404, {"error": "not-in-digest"}, MISSING_CACHE)

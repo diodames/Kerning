@@ -10,6 +10,7 @@ if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
 from kerning_lib.digest_source import fetch_digest  # noqa: E402
+from kerning_lib.http import log_internal, public_error  # noqa: E402
 
 # Digest changes once a night. Keep the shared cache short so a late close
 # is visible within a couple of minutes — not held for a day via SWR.
@@ -21,7 +22,8 @@ class handler(BaseHTTPRequestHandler):
         try:
             data = fetch_digest()
         except Exception as e:
-            _send(self, 500, {"error": str(e)})
+            log_internal("api/digest", e)
+            _send(self, 500, public_error())
             return
         if data is None:
             _send(self, 404, {"error": "digest-missing"})

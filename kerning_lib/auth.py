@@ -1,5 +1,6 @@
 """Bearer CRON_SECRET for collect/close endpoints."""
 
+import hmac
 import os
 
 
@@ -17,4 +18,6 @@ def cron_authorized(headers):
         return False
     if hasattr(headers, "get"):
         raw = headers.get("Authorization") or headers.get("authorization") or ""
-    return str(raw).strip() == "Bearer " + secret
+    got = str(raw).strip().encode("utf-8")
+    expected = ("Bearer " + secret).encode("utf-8")
+    return hmac.compare_digest(got, expected)
