@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-30",
+  "pool": 36,
+  "kept": 4,
+  "dropped": {
+    "below_threshold": 17,
+    "lexicon": 11,
+    "no_title": 2,
+    "prerelease": 2
+  },
+  "dropped_items": [
+    {
+      "url": "https://chesscii.com/",
+      "title": "Show HN: Play Chess with Keyboard",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/mishafyi/OpenFigma-MCP",
+      "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51113067",
+      "title": "Tell HN: Don't host your bug bounty on HackerOne",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://latch.starlightnet.work/",
+      "title": "Latch",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ekiWdMmnwls",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://pawbar.codelif.in",
+      "title": "Show HN: Pawbar, a status bar made of kitty windows",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51116456",
+      "title": "Tell HN: Going Real Hard-Core",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://answerwisedev.github.io/ReaderCore/",
+      "title": "Show HN: ReaderCore – WebView-free C++20 e-book layout and typography engine",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://ponder.bible/read/psalms/23",
+      "title": "Show HN: Ponder – Browser Bible Study with interlinear for self/small groups",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51121498",
+      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://timecuckoo.com/en-us",
+      "title": "Show HN: Time Cuckoo – Party game on the TV that you can play with your phones",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51120462",
+      "title": "Ask HN: Any real evidence that ANT cares about \"safety?\"",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/arsh-infinity/pythagorean-circle",
+      "title": "Show HN: Can AI spot mistakes that a normal Human can?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.25",
+      "title": "Carbon (IBM) — v12.0.0-beta.25",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+      "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-dfn-element/",
+      "title": "The dfn element",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://toolsday.com",
+      "title": "marcoroth.dev - website and blog",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027",
+      "title": "15 Predictions for AI in 2027",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://pen.new",
+      "title": "CodePen Login",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://livelaugh.blog/posts/done-counting-sheep/",
+      "title": "i'm done counting sheep",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.fingers.email/upgrade?offer_id=0e3e185e-5ce2-4fde-840d-86a574569a6f",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://github.com/anything-that-has-blood/blooddesign",
+      "title": "Show HN: A design canvas you share with your coding agent, written in Blood lang",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "title": "Toronto Subway (Typeface)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sandrodb.thyago.dev",
+      "title": "Show HN: SandroDB my own toy relational database written in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://loccomp.com/",
+      "title": "Show HN: Loccomp – a nuanced way to compare job offers across countries",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://someniak.github.io/tessera/",
+      "title": "Show HN: Tessera – a local slide library that runs in your browser offline",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.26",
+      "title": "Carbon (IBM) — v12.0.0-beta.26",
+      "reason": "prerelease"
+    }
+  ]
+}

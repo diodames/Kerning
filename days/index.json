@@ -1,119 +1,6 @@
 {
-  "updated_at": "2026-12-30T03:29:39.438618+00:00",
+  "updated_at": "2026-12-31T03:41:07.531859+00:00",
   "days": {
-    "2026-10-21": {
-      "items": [
-        {
-          "id": "2173d7d018fa",
-          "title": "Carbon (IBM) — v11.119.0",
-          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.119.0",
-          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.119.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792565454,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.388,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "eb40d45d68e1",
-          "title": "Show HN: Sumi.css – CSS Framework",
-          "url": "https://github.com/vladocar/Sumi.css",
-          "hn": "https://news.ycombinator.com/item?id=50180039",
-          "points": 71,
-          "comments": 18,
-          "created_at_i": 1792587033,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.472,
-          "why": []
-        },
-        {
-          "id": "3f5b0ec5e9f0",
-          "title": "A simple guide to calm UI",
-          "url": "https://maxschmitt.me/posts/calm",
-          "hn": "https://maxschmitt.me/posts/calm",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792571167,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.423,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "2173d7d018fa",
-          "title": "Carbon (IBM) — v11.119.0",
-          "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.119.0",
-          "hn": "https://github.com/carbon-design-system/carbon/releases/tag/v11.119.0",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792565454,
-          "sources": [
-            "Design systems"
-          ],
-          "sharers": 0,
-          "score": 4.388,
-          "why": [
-            "editor's pick at Design systems"
-          ]
-        },
-        {
-          "id": "eb40d45d68e1",
-          "title": "Show HN: Sumi.css – CSS Framework",
-          "url": "https://github.com/vladocar/Sumi.css",
-          "hn": "https://news.ycombinator.com/item?id=50180039",
-          "points": 71,
-          "comments": 18,
-          "created_at_i": 1792587033,
-          "sources": [
-            "Hacker News"
-          ],
-          "sharers": 0,
-          "score": 3.472,
-          "why": []
-        },
-        {
-          "id": "3f5b0ec5e9f0",
-          "title": "A simple guide to calm UI",
-          "url": "https://maxschmitt.me/posts/calm",
-          "hn": "https://maxschmitt.me/posts/calm",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792571167,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.423,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        }
-      ],
-      "pool": 58,
-      "kept": 3,
-      "dropped": {
-        "below_threshold": 29,
-        "already_closed": 1,
-        "lexicon": 23,
-        "prerelease": 1,
-        "no_title": 1
-      }
-    },
     "2026-10-22": {
       "items": [
         {
@@ -17951,6 +17838,154 @@
         "lexicon": 17,
         "below_threshold": 35,
         "no_title": 1
+      }
+    },
+    "2026-12-30": {
+      "items": [
+        {
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.08,
+          "why": []
+        },
+        {
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
+          "sources": [
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 2.789,
+          "why": []
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798576212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.575,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.08,
+          "why": []
+        },
+        {
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
+          "sources": [
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 2.789,
+          "why": []
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798576212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.575,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
+          ]
+        }
+      ],
+      "pool": 36,
+      "kept": 4,
+      "dropped": {
+        "below_threshold": 17,
+        "lexicon": 11,
+        "no_title": 2,
+        "prerelease": 2
       }
     }
   }

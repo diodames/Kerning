@@ -1,166 +1,147 @@
 {
-  "generated_at": "2026-12-30T03:29:39.459287+00:00",
+  "generated_at": "2026-12-31T03:41:07.546988+00:00",
   "cadence": "weekly",
   "window_days": 7,
   "cadences": {
     "daily": {
-      "label": "29 December 2026",
-      "period_start": "2026-12-29",
-      "period_end": "2026-12-29",
+      "label": "30 December 2026",
+      "period_start": "2026-12-30",
+      "period_end": "2026-12-30",
       "items": [
         {
-          "id": "d175bf9d3d24",
-          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798538400,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.836,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "0e0db219b38f",
-          "title": "TexFont: A font that typesets LaTeX",
-          "url": "https://theblazehen.github.io/texfont/",
-          "hn": "https://news.ycombinator.com/item?id=51106701",
-          "points": 67,
-          "comments": 11,
-          "created_at_i": 1798564392,
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.803,
+          "score": 3.08,
           "why": []
         },
         {
-          "id": "8be070ee57f6",
-          "title": "One of your most valuable design skills is explaining what you rejected",
-          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798575234,
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
           "sources": [
-            "UX Collective"
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 2.245,
+          "score": 2.789,
+          "why": []
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Department of Product"
           ]
         },
         {
-          "id": "a68aa5360500",
-          "title": "Decoding the future: The evolution of human experience",
-          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798540145,
+          "created_at_i": 1798576212,
           "sources": [
-            "UX Collective"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 1.648,
+          "sharers": 1,
+          "score": 1.575,
           "why": [
-            "editor's pick at UX Collective"
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
           ]
         }
       ],
       "candidates": [
         {
-          "id": "d175bf9d3d24",
-          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-          "hn": "https://bsky.app/profile/smashingmagazine.com/post/3n5smebscms2g",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798538400,
-          "sources": [
-            "Smashing Magazine",
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 6.836,
-          "why": [],
-          "authors": [
-            "smashingmagazine.com"
-          ]
-        },
-        {
-          "id": "0e0db219b38f",
-          "title": "TexFont: A font that typesets LaTeX",
-          "url": "https://theblazehen.github.io/texfont/",
-          "hn": "https://news.ycombinator.com/item?id=51106701",
-          "points": 67,
-          "comments": 11,
-          "created_at_i": 1798564392,
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
           "sources": [
             "Hacker News"
           ],
           "sharers": 0,
-          "score": 3.803,
+          "score": 3.08,
           "why": []
         },
         {
-          "id": "8be070ee57f6",
-          "title": "One of your most valuable design skills is explaining what you rejected",
-          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798575234,
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
           "sources": [
-            "UX Collective"
+            "Lobsters"
           ],
           "sharers": 0,
-          "score": 2.245,
+          "score": 2.789,
+          "why": []
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
           "why": [
-            "editor's pick at UX Collective"
+            "editor's pick at Department of Product"
           ]
         },
         {
-          "id": "a68aa5360500",
-          "title": "Decoding the future: The evolution of human experience",
-          "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
           "points": 0,
           "comments": 0,
-          "created_at_i": 1798540145,
+          "created_at_i": 1798576212,
           "sources": [
-            "UX Collective"
+            "Bluesky"
           ],
-          "sharers": 0,
-          "score": 1.648,
+          "sharers": 1,
+          "score": 1.575,
           "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "d873631a3739",
-          "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
-          "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798540115,
-          "sources": [
-            "UX Collective"
+            "spotted on Bluesky"
           ],
-          "sharers": 0,
-          "score": 1.647,
-          "why": [
-            "editor's pick at UX Collective"
+          "authors": [
+            "zeldman.bsky.social"
           ]
         }
       ]
@@ -226,6 +207,36 @@
           ]
         },
         {
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.08,
+          "why": []
+        },
+        {
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
+          "sources": [
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 2.789,
+          "why": []
+        },
+        {
           "id": "02878223f887",
           "title": "TBM 459: Beyond Things (A PM Superskill)",
           "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
@@ -240,6 +251,23 @@
           "score": 2.641,
           "why": [
             "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -309,6 +337,26 @@
           "why": [
             "editor's pick at UX Collective"
           ]
+        },
+        {
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798576212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.575,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
+          ]
         }
       ],
       "candidates": [
@@ -364,6 +412,36 @@
           ]
         },
         {
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.08,
+          "why": []
+        },
+        {
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
+          "sources": [
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 2.789,
+          "why": []
+        },
+        {
           "id": "02878223f887",
           "title": "TBM 459: Beyond Things (A PM Superskill)",
           "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
@@ -378,6 +456,23 @@
           "score": 2.641,
           "why": [
             "editor's pick at The Beautiful Mess"
+          ]
+        },
+        {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
+          "why": [
+            "editor's pick at Department of Product"
           ]
         },
         {
@@ -497,6 +592,26 @@
           "score": 1.647,
           "why": [
             "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "3aa50e4f1c0c",
+          "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+          "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+          "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798576212,
+          "sources": [
+            "Bluesky"
+          ],
+          "sharers": 1,
+          "score": 1.575,
+          "why": [
+            "spotted on Bluesky"
+          ],
+          "authors": [
+            "zeldman.bsky.social"
           ]
         }
       ]
@@ -1543,6 +1658,21 @@
           ]
         },
         {
+          "id": "779132fdb994",
+          "title": "An image diffusion model inside a font",
+          "url": "https://glyphs.maxbridgland.com/",
+          "hn": "https://news.ycombinator.com/item?id=51099688",
+          "points": 56,
+          "comments": 8,
+          "created_at_i": 1798524421,
+          "sources": [
+            "Hacker News"
+          ],
+          "sharers": 0,
+          "score": 3.08,
+          "why": []
+        },
+        {
           "id": "44eb851bd87a",
           "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
           "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
@@ -1822,6 +1952,21 @@
           "why": [
             "editor's pick at Why Design Is Hard"
           ]
+        },
+        {
+          "id": "e29a8726c5fe",
+          "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+          "url": "https://kol-ot.org/en/",
+          "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+          "points": 5,
+          "comments": 2,
+          "created_at_i": 1798632624,
+          "sources": [
+            "Lobsters"
+          ],
+          "sharers": 0,
+          "score": 2.789,
+          "why": []
         },
         {
           "id": "dc79571beeea",
@@ -2164,6 +2309,23 @@
           ]
         },
         {
+          "id": "ea4277adcab9",
+          "title": "How the World’s Top Teams Decide what to Build Next",
+          "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798647862,
+          "sources": [
+            "Department of Product"
+          ],
+          "sharers": 0,
+          "score": 2.599,
+          "why": [
+            "editor's pick at Department of Product"
+          ]
+        },
+        {
           "id": "7fb8a8309eef",
           "title": "Carbon (IBM) — v11.123.0",
           "url": "https://github.com/carbon-design-system/carbon/releases/tag/v11.123.0",
@@ -2364,57 +2526,6 @@
           "why": [
             "editor's pick at Lenny's Newsletter"
           ]
-        },
-        {
-          "id": "6d78b050a551",
-          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "hn": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796648574,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "8e85223d587e",
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "hn": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1796821364,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
-        },
-        {
-          "id": "3c5629849084",
-          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-          "hn": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1798030963,
-          "sources": [
-            "Lenny's Newsletter"
-          ],
-          "sharers": 0,
-          "score": 2.51,
-          "why": [
-            "editor's pick at Lenny's Newsletter"
-          ]
         }
       ]
     }
@@ -2472,6 +2583,36 @@
       ]
     },
     {
+      "id": "779132fdb994",
+      "title": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/",
+      "hn": "https://news.ycombinator.com/item?id=51099688",
+      "points": 56,
+      "comments": 8,
+      "created_at_i": 1798524421,
+      "sources": [
+        "Hacker News"
+      ],
+      "sharers": 0,
+      "score": 3.08,
+      "why": []
+    },
+    {
+      "id": "e29a8726c5fe",
+      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+      "url": "https://kol-ot.org/en/",
+      "hn": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
+      "points": 5,
+      "comments": 2,
+      "created_at_i": 1798632624,
+      "sources": [
+        "Lobsters"
+      ],
+      "sharers": 0,
+      "score": 2.789,
+      "why": []
+    },
+    {
       "id": "02878223f887",
       "title": "TBM 459: Beyond Things (A PM Superskill)",
       "url": "https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill",
@@ -2486,6 +2627,23 @@
       "score": 2.641,
       "why": [
         "editor's pick at The Beautiful Mess"
+      ]
+    },
+    {
+      "id": "ea4277adcab9",
+      "title": "How the World’s Top Teams Decide what to Build Next",
+      "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+      "hn": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798647862,
+      "sources": [
+        "Department of Product"
+      ],
+      "sharers": 0,
+      "score": 2.599,
+      "why": [
+        "editor's pick at Department of Product"
       ]
     },
     {
@@ -2554,6 +2712,26 @@
       "score": 1.648,
       "why": [
         "editor's pick at UX Collective"
+      ]
+    },
+    {
+      "id": "3aa50e4f1c0c",
+      "title": "Haishoku Sokan Turns 581 Japanese Color Combinations Into UI Palettes",
+      "url": "https://webdesignerdepot.com/haishoku-sokan-ui-color-palettes/?utm_source=bluesky&utm_medium=social&utm_campaign=new-story",
+      "hn": "https://bsky.app/profile/webdesignerdepot.bsky.social/post/3n5tio75xtz2q",
+      "points": 0,
+      "comments": 0,
+      "created_at_i": 1798576212,
+      "sources": [
+        "Bluesky"
+      ],
+      "sharers": 1,
+      "score": 1.575,
+      "why": [
+        "spotted on Bluesky"
+      ],
+      "authors": [
+        "zeldman.bsky.social"
       ]
     }
   ],
