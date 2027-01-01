@@ -1,160 +1,6 @@
 {
-  "updated_at": "2026-12-31T03:41:07.531859+00:00",
+  "updated_at": "2027-01-01T03:46:00.154739+00:00",
   "days": {
-    "2026-10-22": {
-      "items": [
-        {
-          "id": "c49e7f776020",
-          "title": "Buy vs. build is now also a UX decision, especially in enterprise",
-          "url": "https://uxdesign.cc/buy-versus-build-is-now-also-a-ux-decision-especially-in-enterprise-6b4345715c63?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/buy-versus-build-is-now-also-a-ux-decision-especially-in-enterprise-6b4345715c63?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792706136,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.798,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "715488e848ea",
-          "title": "Interfere Design System",
-          "url": "https://design.interfere.com/",
-          "hn": "https://design.interfere.com/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792641840,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.663,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "b046014d2a19",
-          "title": "The fastest gun in UX",
-          "url": "https://www.doc.cc/articles/fastest-gun",
-          "hn": "https://www.doc.cc/articles/fastest-gun",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792641900,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.33,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "9be29a91e12d",
-          "title": "Native masonry layouts with CSS grid lanes",
-          "url": "https://piccalil.li/blog/native-masonry-layouts-with-css-grid-lanes/",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3myhxrpfti62a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792682560,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.665,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        }
-      ],
-      "candidates": [
-        {
-          "id": "c49e7f776020",
-          "title": "Buy vs. build is now also a UX decision, especially in enterprise",
-          "url": "https://uxdesign.cc/buy-versus-build-is-now-also-a-ux-decision-especially-in-enterprise-6b4345715c63?source=rss----138adf9c44c---4",
-          "hn": "https://uxdesign.cc/buy-versus-build-is-now-also-a-ux-decision-especially-in-enterprise-6b4345715c63?source=rss----138adf9c44c---4",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792706136,
-          "sources": [
-            "UX Collective"
-          ],
-          "sharers": 0,
-          "score": 3.798,
-          "why": [
-            "editor's pick at UX Collective"
-          ]
-        },
-        {
-          "id": "715488e848ea",
-          "title": "Interfere Design System",
-          "url": "https://design.interfere.com/",
-          "hn": "https://design.interfere.com/",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792641840,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.663,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "b046014d2a19",
-          "title": "The fastest gun in UX",
-          "url": "https://www.doc.cc/articles/fastest-gun",
-          "hn": "https://www.doc.cc/articles/fastest-gun",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792641900,
-          "sources": [
-            "Sidebar"
-          ],
-          "sharers": 0,
-          "score": 3.33,
-          "why": [
-            "editor's pick at Sidebar"
-          ]
-        },
-        {
-          "id": "9be29a91e12d",
-          "title": "Native masonry layouts with CSS grid lanes",
-          "url": "https://piccalil.li/blog/native-masonry-layouts-with-css-grid-lanes/",
-          "hn": "https://bsky.app/profile/piccalil.li/post/3myhxrpfti62a",
-          "points": 0,
-          "comments": 0,
-          "created_at_i": 1792682560,
-          "sources": [
-            "Bluesky"
-          ],
-          "sharers": 1,
-          "score": 1.665,
-          "why": [
-            "spotted on Bluesky"
-          ],
-          "authors": [
-            "piccalil.li"
-          ]
-        }
-      ],
-      "pool": 55,
-      "kept": 4,
-      "dropped": {
-        "below_threshold": 33,
-        "lexicon": 18
-      }
-    },
     "2026-10-23": {
       "items": [
         {
@@ -17986,6 +17832,140 @@
         "lexicon": 11,
         "no_title": 2,
         "prerelease": 2
+      }
+    },
+    "2026-12-31": {
+      "items": [
+        {
+          "id": "0def854dc9c8",
+          "title": "Beyond the interface: how AI is rewriting UX",
+          "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798712533,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.978,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "355bdba0dbf6",
+          "title": "Gems, games and guilt: my year of Duolingo",
+          "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798757805,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.998,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "0def854dc9c8",
+          "title": "Beyond the interface: how AI is rewriting UX",
+          "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798712533,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 2.978,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "355bdba0dbf6",
+          "title": "Gems, games and guilt: my year of Duolingo",
+          "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798757805,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.998,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "ffd234d25c9f",
+          "title": "Designing for intentionality in the post-interface era",
+          "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798712567,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.978,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "c99eee833005",
+          "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+          "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798712667,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.646,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        },
+        {
+          "id": "33fb29f3ff0c",
+          "title": "Nobody knows anything",
+          "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
+          "hn": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
+          "points": 0,
+          "comments": 0,
+          "created_at_i": 1798712483,
+          "sources": [
+            "UX Collective"
+          ],
+          "sharers": 0,
+          "score": 1.645,
+          "why": [
+            "editor's pick at UX Collective"
+          ]
+        }
+      ],
+      "pool": 67,
+      "kept": 2,
+      "dropped": {
+        "below_threshold": 43,
+        "prerelease": 1,
+        "no_title": 3,
+        "already_closed": 1,
+        "lexicon": 14
       }
     }
   }

@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-31",
+  "pool": 67,
+  "kept": 2,
+  "dropped": {
+    "below_threshold": 43,
+    "prerelease": 1,
+    "no_title": 3,
+    "already_closed": 1,
+    "lexicon": 14
+  },
+  "dropped_items": [
+    {
+      "url": "https://github.com/anything-that-has-blood/blooddesign",
+      "title": "Show HN: A design canvas you share with your coding agent, written in Blood lang",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "title": "Toronto Subway (Typeface)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51125892",
+      "title": "Ask HN: Do you use a debugger anymore?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://sandrodb.thyago.dev",
+      "title": "Show HN: SandroDB my own toy relational database written in Rust",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://nudgeui.com/",
+      "title": "Show HN: Nudge is a design panel for your (web) codebase",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://loccomp.com/",
+      "title": "Show HN: Loccomp – a nuanced way to compare job offers across countries",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://someniak.github.io/tessera/",
+      "title": "Show HN: Tessera – a local slide library that runs in your browser offline",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://retrotechcollector.app",
+      "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/carbon-design-system/carbon/releases/tag/v12.0.0-beta.26",
+      "title": "Carbon (IBM) — v12.0.0-beta.26",
+      "reason": "prerelease"
+    },
+    {
+      "url": "https://arcade.nerdy.dev/",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://nerdy.dev/argyle-arcade",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://departmentofproduct.substack.com/p/how-the-worlds-top-teams-decide-what",
+      "title": "How the World’s Top Teams Decide what to Build Next",
+      "reason": "already_closed"
+    },
+    {
+      "url": "https://mastodon.online/@nikitonsky/117877245573232368",
+      "title": "If the Win32 color picker was designed today",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "title": "Fonts Can Do What?!",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51129320",
+      "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51130131",
+      "title": "Tell HN: Security Incident at Zoho",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://mj1618.github.io/handfeel-ux-atlas/",
+      "title": "Comprehensive(-ish) Index of UI/UX components",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.adashape.com",
+      "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/artisanstreet/editor",
+      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/viditvidit/helios-ade",
+      "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/gsluthra/jump-kick",
+      "title": "Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "title": "Maybe We're All a Bit Liable?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+      "title": "Show HN: Firefox Reader View for clutter-free web pages",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "title": "4chan has now banned real pornography site-wide",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://newyearsbingo.app/",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/journal/22901",
+      "title": "Journal: 2026 Looking back on the last twelve months. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://shorturl.at/2ui1D",
+      "title": "",
+      "reason": "no_title"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "title": "Trump designates site of Tulsa race massacre as a national monument",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://medium.com/riskified-technology/when-agents-write-the-code-design-is-the-job-lessons-from-three-months-of-system-design-with-claud-e771a5ead266",
+      "title": "When Agents Write the Code, Design Is the Job",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/KellerAI/pudding",
+      "title": "Pudding, a spec language for proving design requirements, on Z3",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/",
+      "title": "The Agentic Design Patterns That Survived 2026 in Production",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://theskill.net/skills/skl_yhy0l53j7b5099e8e7wv/robot-reinforcement-learning",
+      "title": "Robot reinforcement-learning design guide",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://jeffhuang.com/designed_to_last/",
+      "title": "This Page Is Designed to Last",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ROKzRMYDmoY",
+      "title": "The Last Interface You'll Ever Design",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://digital.hagley.org/challenge?destination=%2FIDSA_Innovation",
+      "title": "Innovation: The Journal of the Industrial Designers Society of America",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://doomanalysis.com/",
+      "title": "Show HN: 10k Montecarlo Simulations of the Future",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "title": "Gucci battles PR disaster after boss says top customers 'milked like cows'",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://37signals.com/notice/2026-12-30",
+      "title": "Basecamp – Some of our customers' account details were exposed",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51128050",
+      "title": "CS Junior Here",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints",
+      "title": "OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://unmitigatedrisk.com/2026/12/the-cost-of-being-wrong-about-cryptography/",
+      "title": "The cost of being wrong about cryptography",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51126635",
+      "title": "Ask HN: Low-tech fallbacks in case of more severe telecom disruptions?",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://p2chat.michaelwflaherty.com/",
+      "title": "Show HN: I built my own perfect Discord replacement",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+      "title": "OpenAI's chip guru considers going 'full vertical'",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://openai.com/form/appeal/",
+      "title": "Unauthorized ChatGPT Pro Upgrade – $761.88 Charged Without My Consent",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://andreyor.st/posts/2026-12-22-im-building-a-fantasy-console--2026-year-recap/",
+      "title": "I'm building a fantasy console / 2026 year recap",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/dan-blank/gln-compact",
+      "title": "Show HN: Pruning constantterm/gln with static rules (tools and demo, >19% WIP)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://www.construct.net/en/blogs/construct-official-blog-1/construct-2026-year-review-1907",
+      "title": "Construct in 2026: Year in Review",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/kichiemon/gsc-cannibal",
+      "title": "Show HN: Gsc-cannibal – Find keyword cannibalization in Search Console data",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://theramayana.app/",
+      "title": "Show HN: An Interactive Ramayana Exploration",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://github.com/kromych/badc",
+      "title": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51132327",
+      "title": "Show HN: Crane – A Text Editor for huge Files",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://novag3.com/",
+      "title": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51128503",
+      "title": "Ask HN: What personal tool did you build with coding agents in 2026?",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+      "title": "Contributing to Firefox in 2026",
+      "reason": "below_threshold"
+    },
+    {
+      "url": "https://adactio.com/notes/22902",
+      "title": "Seeing out the year playing tunes at a kitchen session. 🔗",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://heckbrewing.com/",
+      "title": "Heck Non-Alcoholic Craft Beer",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://lynnandtonic.com",
+      "title": "Lynn Fisher",
+      "reason": "lexicon"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-460-the-new-corporate-and-why",
+      "title": "TBM 460: The New Corporate (And Why You Aren’t Crazy)",
+      "reason": "lexicon"
+    }
+  ]
+}
