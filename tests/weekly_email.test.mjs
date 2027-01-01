@@ -6,7 +6,7 @@ import {
   readerDue, SLOT_HOURS, lastClosedDates, packFromDays, weekLabel, isoWeekId,
   render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
   WEEKLY_LIMIT, JOBS_LIMIT, normalizeProfile, rankFor, safeRankFor,
-  mailsForReaders, letterPythonEnv, applySendState,
+  mailsForReaders, letterPythonEnv, applySendState, parseRestBody,
 } from "../scripts/weekly_email.mjs";
 
 const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
@@ -485,6 +485,14 @@ test("letter Python env keeps only the needed keys", () => {
   assert.equal(env.HOME, "/tmp");
   assert.equal(env.SUPABASE_SERVICE_ROLE_KEY, undefined);
   assert.equal(env.RESEND_API_KEY, undefined);
+});
+
+test("PostgREST return=minimal empty body is a successful write", () => {
+  assert.equal(parseRestBody(201, ""), null);
+  assert.equal(parseRestBody(200, ""), null);
+  assert.equal(parseRestBody(204, ""), null);
+  assert.deepEqual(parseRestBody(200, "[]"), []);
+  assert.deepEqual(parseRestBody(200, '[{"user_id":"a"}]'), [{ user_id: "a" }]);
 });
 
 test("applySendState ignores a client-writable last_sent_week once send state exists", () => {

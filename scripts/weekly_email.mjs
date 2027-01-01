@@ -239,7 +239,7 @@ export {
   readerWeekId, render, recentJobs, resolveJobsPath, loadJobs, filterJobsForPref,
   WEEKLY_LIMIT, CANDIDATE_LIMIT, JOBS_LIMIT, JOBS_DAYS,
   normalizeProfile, rankFor, safeRankFor, publishedRank, mailsForReaders,
-  letterPythonEnv, safeHref, isHttpUrl, applySendState,
+  letterPythonEnv, safeHref, isHttpUrl, applySendState, parseRestBody,
 };
 
 function parseArgs(argv) {
@@ -744,6 +744,13 @@ function render(pack, ranked, unsubUrl, letter, jobs) {
   return { subject: subject, html: html, text: text };
 }
 
+// PostgREST writes with Prefer: return=minimal answer 201/200 and an empty
+// body, not 204. JSON.parse("") throws "Unexpected end of JSON input".
+function parseRestBody(status, text) {
+  if (status === 204 || !text) return null;
+  return JSON.parse(text);
+}
+
 async function supabase(path, init) {
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!key) throw new Error("SUPABASE_SERVICE_ROLE_KEY is not set");
@@ -754,8 +761,9 @@ async function supabase(path, init) {
       "Content-Type": "application/json",
     }, (init && init.headers) || {}),
   }));
-  if (!res.ok) throw new Error("Supabase " + path.split("?")[0] + " failed: " + res.status + " " + (await res.text()));
-  return res.status === 204 ? null : res.json();
+  const text = await res.text();
+  if (!res.ok) throw new Error("Supabase " + path.split("?")[0] + " failed: " + res.status + " " + text);
+  return parseRestBody(res.status, text);
 }
 
 async function loadPrefs() {
